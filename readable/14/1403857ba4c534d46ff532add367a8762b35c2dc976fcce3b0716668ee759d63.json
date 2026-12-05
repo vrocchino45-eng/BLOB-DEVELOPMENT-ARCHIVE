@@ -1,0 +1,75 @@
+{
+  "base": "a38e7401d9f929a96f17bfee84cde7e303fd3456",
+  "checkout": "E:\\BLOB-CH03-I1\\repository",
+  "detached": true,
+  "files": [
+    {
+      "path": "src/routes/GraveMemoryRouteSystem.js",
+      "change": "modify",
+      "beforeSha256": "701dcbf25c2b39e3e8f89db996ff3ec0d6cf17e7d18ee3e7c01fcfa9d3e0bad5",
+      "afterSha256": "52c9969016daa427ae7b3ad78fcb9bd8ad78c70382f9a145ebe44bcd8589f3e7",
+      "rawGitBlob": "bdbe86b4fe504abdd0a673f83de3f8dbb95f8a6e",
+      "bytes": 80468
+    },
+    {
+      "path": "scripts/testCH03GraveRecoilSettling.mjs",
+      "change": "add",
+      "beforeSha256": null,
+      "afterSha256": "d9067e916f6d4276ee941b2254cfcac3979ad48907b643ef632d63723817fa5c",
+      "rawGitBlob": "5a13118e85a45d93ff2191fec38fdb7f91493370",
+      "bytes": 16463
+    }
+  ],
+  "staged": [],
+  "committed": false,
+  "patch": "ch03-i1-only.patch",
+  "patchSha256": "59c6d0791943356210b5e0bc90dfe7a16ecbf1b098233f5ae91501791a75bfe5",
+  "patchAppliesToCH02P1": true,
+  "reconstructedFileHashesMatch": true,
+  "gates": {
+    "focused": 29,
+    "maintained": 210,
+    "supplemental": 9,
+    "mountedHub": 18,
+    "neutralCH02P1Comparisons": 26,
+    "matchedRecoilComparisons": 28,
+    "receipt": 18,
+    "productionBuild": true,
+    "noNewMaterialRegressions": true
+  },
+  "evidence": [
+    {
+      "name": "preflight-manifest.json",
+      "sha256": "38702a343bd9f45958b75f84ae64f8dc66a6dd6ad8debc29b2fd8b0f5ac0babc"
+    },
+    {
+      "name": "protected-verification.json",
+      "sha256": "38702a343bd9f45958b75f84ae64f8dc66a6dd6ad8debc29b2fd8b0f5ac0babc"
+    },
+    {
+      "name": "recovery-budget-proof.json",
+      "sha256": "da2b49df6471fdf7670598236ebec40eb5afa37af2b0ebcffc3aa8d2cd564d21"
+    },
+    {
+      "name": "matched-grave-parity.json",
+      "sha256": "cb9710b6e19250f215233bcc7e1d9ed8dc498ffc0cae434d996ad3899f52aa94"
+    },
+    {
+      "name": "native-results.json",
+      "sha256": "1faadbfaae272492c16bc07fc4ee558ee0c55e238947dae985e06ca81be857ab"
+    },
+    {
+      "name": "receipt-regression.json",
+      "sha256": "928c8b4eb72e7e4c63d07e04bbee3abc1172a42d11a137d04e6e4b78b2866f07"
+    },
+    {
+      "name": "build-comparison.json",
+      "sha256": "83a8ee0b7bdea80d45b5dcc1702c6290a72144e918cd6f8ce43159983ac61498"
+    },
+    {
+      "name": "baseline-exceptions.json",
+      "sha256": "9ec507d1f80da706c8c2d35fef423ae9f6d6a16521ec428f853b88318c124d42"
+    }
+  ],
+  "verdict": "READY FOR CH03 INTEGRATION REVIEW"
+}

@@ -1,0 +1,25 @@
+{
+  "revision": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+  "originalFixtures": {
+    "path": "results/IN06-original-17.tap",
+    "passed": 17,
+    "failed": 0
+  },
+  "shelfRegression": {
+    "path": "results/Native-Shelf-regressions.tap",
+    "passed": 42,
+    "failed": 0
+  },
+  "classification": "fresh Windows automated tests on exact isolated IN06",
+  "publishedTranscriptLineEndings": "LF; raw Windows TAP originals archived locally",
+  "originalTranscripts": [
+    {
+      "name": "IN06-original-17.tap",
+      "sha256": "8c7b20beee3aecd308d0c6d7716bc5249e2115bbf55910f63d36be1b3136f458"
+    },
+    {
+      "name": "Native-Shelf-regressions.tap",
+      "sha256": "6884fa1659ef770f580be0a76ae317fbc2200b60a0a1a78119e429a3f77429da"
+    }
+  ]
+}

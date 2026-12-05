@@ -1,0 +1,62 @@
+{
+  "admissionStatus": "EXACT_V15_ISOLATED_QUALIFICATION_RETAINED",
+  "priorEvidence": "../../v16/fl-i02/ISOLATED-ADMISSION.json",
+  "energySource": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+  "oldAdmission": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+  "labFreshRerun": {
+    "stats": {
+      "tests": 16,
+      "pass": 16,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "rawSHA256": "f2e58436f2e253a31bfdd4653675be4e14beba201e80a6634fd60786f9512d17",
+    "publishedSHA256": "9fbe9b00c1da94a32635573cfc4d0d6975e0c5cae4f4245fa254848d346a6850"
+  },
+  "nativeExistingFreshRerun": {
+    "stats": {
+      "tests": 13,
+      "pass": 13,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "rawSHA256": "d0e23d84129d882cdf906ef33f35f4c5e1e165c20bf5ce1009f3ae58578ce866",
+    "publishedSHA256": "ed10a936707dd21713a085851da926142078f96350f40dcb3e01298909d4c505"
+  },
+  "exactPublishedLabHashes": [
+    {
+      "path": "lab/regulator.mjs",
+      "sha256": "d82634fdf90b1fdb7ebf78d53d26215810474f1f8d1ecd03efd2d2a747a6bd7d",
+      "bytes": 6344
+    },
+    {
+      "path": "lab/regulator.test.mjs",
+      "sha256": "5b7adc57efa5f15331109b9ef48a14417dbb6c2b157aaba4efad9bee95549e4d",
+      "bytes": 15502
+    }
+  ],
+  "exactTraceSHA256": "7015305fa65c4376643842307ced767497ee0904dd9c02c0e13bab20909a37d6",
+  "byteIdenticalTrace": true,
+  "accounting": {
+    "measuredIntervals": 77,
+    "intervalsWithSettlement": 56,
+    "intervalsWithNoEnergyChange": 21,
+    "maxFloatResidualE": 2.7755575615628914e-17,
+    "integerResidualQ": 0
+  },
+  "calibration": {
+    "capacityE": 0.2,
+    "ratingEPerTs": 1,
+    "intervalTs": 0.0125,
+    "interruptionTs": 0.1,
+    "actualOutageChargeE": 0.1,
+    "actualExhaustionChargeE": 0.025,
+    "modeledInternalLossE": 0
+  },
+  "runtimeChanges": [],
+  "proposedNativeReceiverDisposition": "ARCHITECTURE_ONLY_EXISTING_INPUT_CAPACITY_AND_UNMEASURED_OUTPUT_BLOCKERS"
+}

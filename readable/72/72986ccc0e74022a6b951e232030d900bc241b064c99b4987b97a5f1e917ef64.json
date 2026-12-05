@@ -1,0 +1,113 @@
+{
+  "nativeReference": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+  "labReference": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+  "pinnedLabCases": 9,
+  "productionChanges": 0,
+  "nativeExecution": "not run; future qualification requires Director approval",
+  "source": "Wave 15 v4 energy ownership and exact FL-I02 isolated register",
+  "proposed": [
+    {
+      "id": "B01",
+      "case": "Closed compatible single path",
+      "criterion": "Two owner-authenticated tissue ports, bounded interval; one source-side debit, separately accepted receiver allowance/credit, per-loss term and residual closure.",
+      "labCaseOrdinals": [
+        1,
+        2,
+        6
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "B02",
+      "case": "Direction and rate",
+      "criterion": "Check zero drive, reverse drive, wrong port orientation and matched resistance increase. Verify measured interval and calibrated rate; maintain source/receiver identity.",
+      "labCaseOrdinals": [
+        1,
+        4,
+        7
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "B03",
+      "case": "Incompatible ports",
+      "criterion": "Wrong material signature, socket/face identity or physical contact refuses with zero changes.",
+      "labCaseOrdinals": [
+        4,
+        8
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "B04",
+      "case": "Insufficient source budget",
+      "criterion": "Empty and nonzero-but-insufficient quantity/energy reject the whole proposed native interval. Source cannot be recreated by reopen.",
+      "labCaseOrdinals": [
+        5,
+        6,
+        7,
+        9
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "B05",
+      "case": "Insufficient receiver allowance",
+      "criterion": "Full, partial and concurrently invalidated receiver allowance each leave source, receiver and losses unchanged under the scoped all-or-nothing proposal.",
+      "labCaseOrdinals": [
+        5,
+        6
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "B06",
+      "case": "Interrupted transfer",
+      "criterion": "Open, obstructed or unmounted path before or at precommit. Both endpoints retain state. Fresh compatible witness requires a new valid key; no queued delivery or catch-up.",
+      "labCaseOrdinals": [
+        3,
+        9
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "B07",
+      "case": "Stale identity or scope",
+      "criterion": "Replay after path recommissioning/remount or swap site, port, direction, step or generation/epoch. Reject without an energy record.",
+      "labCaseOrdinals": [
+        8,
+        9
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "B08",
+      "case": "Duplicate settlement",
+      "criterion": "Duplicate, out-of-order and reentrant requests cause one owner commit at most. Reopen preserves the watermark; mount invalidates, with no refill.",
+      "labCaseOrdinals": [
+        2,
+        8,
+        9
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "B09",
+      "case": "Rejected transfer and loss parity",
+      "criterion": "Owner veto, nonfinite interval/calibration, inconsistent actual measured debit vs delivery/loss. Zero physical debit, acceptance, loss and half-commit.",
+      "labCaseOrdinals": [
+        6,
+        7,
+        8
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "B10",
+      "case": "Unchanged normalized controls",
+      "criterion": "Match exact F1/B5/CH02 on and off, including receiver pressure and retained imprint, reserve settlement, conservation and C2 provenance.",
+      "labCaseOrdinals": [],
+      "status": "PROPOSED_UNEXECUTED"
+    }
+  ]
+}

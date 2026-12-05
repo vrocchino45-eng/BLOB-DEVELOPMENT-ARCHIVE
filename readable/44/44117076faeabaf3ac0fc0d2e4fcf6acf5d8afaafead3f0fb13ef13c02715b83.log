@@ -1,0 +1,20 @@
+vite v7.1.0 building for production...
+transforming...
+✓ 181 modules transformed.
+
+(!) outDir E:\BLOB-PARALLEL-CONVERGENCE-WAVE-02\track-a\evidence\dist is not inside project root and will not be emptied.
+Use --emptyOutDir to override.
+
+rendering chunks...
+computing gzip size...
+../evidence/dist/index.html                                       2.17 kB │ gzip:   0.75 kB
+../evidence/dist/assets/RuntimeDiagnosticSummary-Lnqmd6PF.js     10.27 kB │ gzip:   3.89 kB
+../evidence/dist/assets/ChemistryDebugPanel-Dp_qn8qI.js          26.49 kB │ gzip:   8.33 kB
+../evidence/dist/assets/RecipeDebugOverlay-CipxEfqk.js           45.63 kB │ gzip:  14.18 kB
+../evidence/dist/assets/index-bbE6dZc5.js                     2,837.18 kB │ gzip: 741.24 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1m 21s

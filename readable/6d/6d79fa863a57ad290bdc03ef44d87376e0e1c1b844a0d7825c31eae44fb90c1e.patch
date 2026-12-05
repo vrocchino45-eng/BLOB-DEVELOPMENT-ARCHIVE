@@ -1,0 +1,114 @@
+diff --git a/.github/workflows/blob-ci09-chromium.yml b/.github/workflows/blob-ci09-chromium.yml
+new file mode 100644
+index 0000000..e1a2a9c
+--- /dev/null
++++ b/.github/workflows/blob-ci09-chromium.yml
+@@ -0,0 +1,54 @@
++name: BLOB CI09 IN05 Chromium replay
++on:
++  push:
++    branches: [candidate/ci09-in05-c1]
++permissions:
++  contents: read
++jobs:
++  chromium-replay:
++    runs-on: ubuntu-24.04
++    timeout-minutes: 16
++    env:
++      BLOB_BOT_CHROMIUM_ARGS: '["--use-gl=angle","--use-angle=swiftshader","--enable-unsafe-swiftshader"]'
++    steps:
++      - name: Set the runner-scoped Chromium cache
++        run: echo "PLAYWRIGHT_BROWSERS_PATH=$RUNNER_TEMP/blob-ci09-chromium" >> "$GITHUB_ENV"
++      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
++        with:
++          persist-credentials: false
++          fetch-depth: 0
++      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
++        with:
++          node-version: '24.14.0'
++          cache: npm
++          cache-dependency-path: |
++            package-lock.json
++            BLOB_BOT_SERIES1/package-lock.json
++      - name: Install both locked dependency sets
++        run: |
++          node scripts/ci08-verify.mjs --install
++          npm ci --prefix BLOB_BOT_SERIES1 --no-audit --no-fund
++      - name: Install the Playwright-locked Chromium
++        run: node BLOB_BOT_SERIES1/node_modules/playwright/cli.js install --with-deps chromium
++      - name: Run the bounded staged browser case
++        run: node scripts/verifyCI05Chromium.mjs CI09_CHROMIUM_RESULTS
++      - name: Run pinned PI04 and PI05 browser controls on IN05
++        run: node scripts/verifyCI08Legacy.mjs "$GITHUB_WORKSPACE" CI09_LEGACY_RESULTS
++      - name: Run pinned PI06 tangential impact browser cases
++        run: node scripts/verifyCI08Impact.mjs "$GITHUB_WORKSPACE" CI09_MOUNTED_RESULTS
++      - name: Verify receiver-confirmed Shelf cue
++        run: node scripts/verifyCI08Shelf.mjs "$GITHUB_WORKSPACE" CI09_SHELF_RESULTS
++      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
++        if: always()
++        with:
++          name: blob-ci09-chromium-${{ github.sha }}
++          path: |
++            CI09_MOUNTED_RESULTS/summary.json
++            CI09_LEGACY_RESULTS/summary.json
++            CI09_SHELF_RESULTS/UI04-browser.json
++            CI09_SHELF_RESULTS/UI04-accepted.png
++            CI09_CHROMIUM_RESULTS/C01.json
++            CI09_CHROMIUM_RESULTS/browser.log
++            CI09_CHROMIUM_RESULTS/summary.json
++          if-no-files-found: warn
++          retention-days: 14
+diff --git a/.github/workflows/blob-ci09-deterministic.yml b/.github/workflows/blob-ci09-deterministic.yml
+new file mode 100644
+index 0000000..a8953d2
+--- /dev/null
++++ b/.github/workflows/blob-ci09-deterministic.yml
+@@ -0,0 +1,48 @@
++name: BLOB CI09 IN05 deterministic verification
++on:
++  push:
++    branches: [candidate/ci09-in05-c1]
++permissions:
++  contents: read
++jobs:
++  node-verification:
++    runs-on: ubuntu-24.04
++    timeout-minutes: 20
++    steps:
++      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
++        with:
++          persist-credentials: false
++          fetch-depth: 0
++      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
++        with:
++          node-version: '24.14.0'
++          cache: npm
++      - name: Install from the committed lockfile
++        run: node scripts/ci08-verify.mjs --install
++      - name: Run runtime, numerical and pinned Director verification
++        run: |
++          git worktree add --detach "$RUNNER_TEMP/blob-wave09-in01" 462f1278ea069b41b4c0216335f4bb9363ee38af
++          git worktree add --detach "$RUNNER_TEMP/blob-wave10-ui03-rev3" 133c979aa0fd420eeede40d51df55c7bda668663
++          git worktree add --detach "$RUNNER_TEMP/blob-wave10-in02-rev4" 85b2b2732321646d0b9eed9fc159b72b87dff790
++          git worktree add --detach "$RUNNER_TEMP/blob-wave11-pi05-rev5" 0ce25cb38a303a63bcb86adb3be6c820fcde182f
++          git worktree add --detach "$RUNNER_TEMP/blob-wave12-in03-rev6" cb4b746f4e677e8bc104b9bdd42eb8de4029980f
++          node scripts/ci08-verify.mjs CI09_RESULTS --numerical "$RUNNER_TEMP/blob-wave09-in01" "$RUNNER_TEMP/blob-wave10-ui03-rev3" "$RUNNER_TEMP/blob-wave10-in02-rev4" "$RUNNER_TEMP/blob-wave11-pi05-rev5" "$RUNNER_TEMP/blob-wave12-in03-rev6"
++      - name: Run FL-I01 and the 45 UI04 cases
++        run: |
++          node --test --test-reporter=tap BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-pathway.test.mjs > CI09_RESULTS/FL-I01.log
++          node --test --test-reporter=tap scripts/testC2ContextualLabels.mjs scripts/testF1SiltFlow.mjs scripts/testUI03PlayerInformation.mjs scripts/testUI04ShelfInformation.mjs > CI09_RESULTS/UI04.log
++          node BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-witness.mjs CI09_RESULTS/FL-I01.json
++      - name: Upload verification evidence
++        if: always()
++        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
++        with:
++          name: blob-ci09-deterministic-${{ github.sha }}
++          path: |
++            CI09_RESULTS/*.log
++            CI09_RESULTS/summary.json
++            CI09_RESULTS/FL-I01.json
++            CI09_RESULTS/mounted.json
++            CI09_RESULTS/pi05-mounted.json
++            CI09_RESULTS/pi06-mounted.json
++          if-no-files-found: warn
++          retention-days: 14

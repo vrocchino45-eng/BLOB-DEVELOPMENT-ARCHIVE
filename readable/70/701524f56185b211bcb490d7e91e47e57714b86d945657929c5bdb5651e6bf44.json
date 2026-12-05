@@ -1,0 +1,208 @@
+{
+  "startingReference": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "referenceFixtureRevision": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+  "nativeStatus": "blocked-prerequisites; no native run",
+  "controls": {
+    "sameAcrossCases": [
+      "exactly three authenticated material ids and generations",
+      "latest owner-stamped distinct releases",
+      "same Host/cell/mount/action and ordered frame/substep",
+      "identical constitutive properties, masses, initial state and total connector stock",
+      "same rigid declared frame",
+      "same pin and independent roller",
+      "identical planar load sequence and duration",
+      "no receipt, chemistry, inventory, or progression delta"
+    ],
+    "gates": [
+      "native preload/reaction witness",
+      "single authorized attachment settlement boundary",
+      "identity/custody and ordering for three specimens",
+      "geometry-to-physics witness",
+      "bounded small-deformation validity"
+    ]
+  },
+  "matrix": {
+    "mode": "laboratory reference targets for future native harness; no parameter is a production tuning rule",
+    "nodes": [
+      [
+        0,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "supports": [
+      {
+        "node": 0,
+        "fix": [
+          "x",
+          "y"
+        ]
+      },
+      {
+        "node": 1,
+        "fix": [
+          "y"
+        ]
+      }
+    ],
+    "freeCoordinates": [
+      "node1.x",
+      "node2.x",
+      "node2.y"
+    ],
+    "stock": [
+      {
+        "bar": [
+          0,
+          2
+        ],
+        "EA": 1000,
+        "quantity": 1
+      },
+      {
+        "bar": [
+          1,
+          2
+        ],
+        "EA": 1000,
+        "quantity": 1
+      },
+      {
+        "bar": [
+          0,
+          1
+        ],
+        "EA": 1000,
+        "quantity": 1
+      }
+    ],
+    "oneDirectionLoads": [
+      {
+        "at": 2,
+        "force": [
+          0,
+          -1
+        ]
+      },
+      {
+        "at": 2,
+        "force": [
+          0.4,
+          -1
+        ]
+      }
+    ],
+    "matchedCycle": [
+      [
+        0,
+        0
+      ],
+      [
+        0.4,
+        -1
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        -0.4,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "cases": [
+      {
+        "id": "open",
+        "activeBars": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "inactiveRetainedStock": [
+          [
+            0,
+            1
+          ]
+        ],
+        "expectedRank": 2,
+        "expectedReaction": "no admissible equilibrium; record mechanism, not a substituted displacement"
+      },
+      {
+        "id": "closed",
+        "activeBars": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "inactiveRetainedStock": [],
+        "expectedRank": 3,
+        "reactions": [
+          {
+            "load": [
+              0,
+              -1
+            ],
+            "pin": [
+              0,
+              0.5
+            ],
+            "roller": [
+              0,
+              0.5
+            ]
+          },
+          {
+            "load": [
+              0.4,
+              -1
+            ],
+            "pin": [
+              -0.4,
+              0.3
+            ],
+            "roller": [
+              0,
+              0.7
+            ]
+          }
+        ],
+        "expected": "free residual force and moment balance near zero; |u| in admitted linear range; independent elastic energy = ramp work; fixed support work zero; reversible load reversal"
+      }
+    ]
+  },
+  "negativeControls": [
+    "late/stale release",
+    "duplicate participant",
+    "competing grip or seat",
+    "unverified third body or changed connector stock",
+    "missing support",
+    "identities reused across remount",
+    "closed mesh with no settled connection",
+    "partial settlement after overload"
+  ]
+}

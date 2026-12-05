@@ -1,0 +1,17 @@
+# Mechanical calibration and approval boundary
+
+The [NF02 dimensional contract](../../wave-08/v1/NF02-dimensional-contract.md) is a draft. It defines `Lw` as an authored world unit, `Ts` as an admitted simulation second, and `Mr` as an explicitly authored inertial reference. The [machine-readable contract](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/286da835ab8ef6cfbcf5a58e7d2a68e8f3d39b56/BLOB_BOT_SERIES1/director/numerics/NF02-contract.json) leaves metric length and mass scales unset. Elapsed simulation and elapsed wall time are separate. The mounted trajectory measures geometry and speed in route-local authored units and advances in simulation microsteps capped at 0.025 seconds. The actual interval must be captured for every settlement. No native Mr value for this released specimen is admitted. The observed Q8 is inventory accounting. There is no Q-to-Mr conversion.
+
+| Quantity | Scope and unit |
+| --- | --- |
+| Mass | Awaiting a fixture-local inertial value in Mr, with Director provenance |
+| Distance, velocity, acceleration | Lw, Lw/Ts, Lw/Ts² in the stationary rigid frame |
+| Momentum and impulse | Mr·Lw/Ts |
+| Applied force and interval-average reaction | Mr·Lw/Ts², derived from separately sourced impulses over the actual h |
+| Work, energy, residual | Mr·Lw²/Ts², reported with an explicit evaluation rule |
+
+For Director review only, a reference example uses 1 Mr, 0.025 Ts and inward signed loads of −0.4 and −0.8 Mr·Lw/Ts² from a revisioned fixture schedule. With zero initial gap and zero native trial normal speed, the proposed solver would return impulses of +0.010 and +0.020 Mr·Lw/Ts, zero accepted normal motion and zero support work. A matched free control using the same semi-implicit step would reach −0.010 and −0.020 Lw/Ts and move −0.00025 and −0.00050 Lw. These values illustrate the dimensional contract. They are neither live targets nor measurements. Native normal drive in the mounted case must be observed and included. NF02’s analytical absolute and relative tolerances of 1e-12 are suitable for the arithmetic example. A native contact envelope must separately specify absolute gap, surface residual, normal-angle deviation, impulse balance, interval bounds and work residual before any qualification run.
+
+Record signed applied work using the applied force and accepted specimen displacement. Record support work using reaction and actual boundary contact-point displacement under the stationary constraint, and also record reaction against accepted normal specimen displacement as a consistency check. Report native drive and declared losses separately. Semi-implicit position integration can make force times step displacement differ from the discrete kinetic-energy change. Publish the signed residual with its evaluation rule and calibrated bound, and reserve a loss claim for an independently witnessed loss mechanism. Do not translate pressure, Flow, reserve or imprint into these mechanical units.
+
+The existing ingress tolerances were frozen before the regression replay and apply only to the elliptic surface test, normal and speed projection. New support-specific tolerances and the example fixture calibration remain approval items. No qualification run used the example.

@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: one supported series path exactly retains the FL-I01 comparison at 1.0 and 1.6 qF/Ts
+ok 1 - one supported series path exactly retains the FL-I01 comparison at 1.0 and 1.6 qF/Ts
+  ---
+  duration_ms: 22.2269
+  type: 'test'
+  ...
+# Subtest: two paths in parallel share drive and settle their summed transfer once
+ok 2 - two paths in parallel share drive and settle their summed transfer once
+  ---
+  duration_ms: 9.7242
+  type: 'test'
+  ...
+# Subtest: branch interruption and reconnection leave the other branch valid without catch-up
+ok 3 - branch interruption and reconnection leave the other branch valid without catch-up
+  ---
+  duration_ms: 4.0918
+  type: 'test'
+  ...
+# Subtest: interface mismatch isolates one branch and increasing resistance reduces its matched current
+ok 4 - interface mismatch isolates one branch and increasing resistance reduces its matched current
+  ---
+  duration_ms: 6.0616
+  type: 'test'
+  ...
+# Subtest: capacity limiting shortens the shared interval and splits delivery in current proportion
+ok 5 - capacity limiting shortens the shared interval and splits delivery in current proportion
+  ---
+  duration_ms: 4.8763
+  type: 'test'
+  ...
+# Subtest: source energy and receiver energy are distinct bounded credits
+ok 6 - source energy and receiver energy are distinct bounded credits
+  ---
+  duration_ms: 7.634
+  type: 'test'
+  ...
+# Subtest: empty source, equal potential and reverse direction remain zero transfer
+ok 7 - empty source, equal potential and reverse direction remain zero transfer
+  ---
+  duration_ms: 5.8497
+  type: 'test'
+  ...
+# Subtest: invalid geometry, interfaces, nonfinite intervals and duplicate specimen IDs reject atomically
+ok 8 - invalid geometry, interfaces, nonfinite intervals and duplicate specimen IDs reject atomically
+  ---
+  duration_ms: 7.5465
+  type: 'test'
+  ...
+# Subtest: repeat evaluation, shared owner reopening and partitioned time preserve settlement
+ok 9 - repeat evaluation, shared owner reopening and partitioned time preserve settlement
+  ---
+  duration_ms: 11.9326
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 950.1371

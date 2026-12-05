@@ -1,0 +1,63 @@
+{
+  "revision": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+  "firstFailure": {
+    "signature": "ETIMEDOUT",
+    "transformedModules": 186,
+    "originalLimitSeconds": 240
+  },
+  "intermediateAttempts": {
+    "stage": "before Vite",
+    "signature": "ENOENT",
+    "count": 2,
+    "authority": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4"
+  },
+  "successfulRetry": {
+    "elapsedSeconds": 38.6043337,
+    "productionOutputs": 541,
+    "manifestDifferences": 0,
+    "archiveDirectoryEntries": 543,
+    "nonBuildRecords": [
+      "build.log",
+      "summary.json"
+    ]
+  },
+  "windowsCopyManifest": [
+    {
+      "name": "initial-failure/production-build.log",
+      "sha256": "79fa70e56faf2e63b7d41798a7a003018e23db45c3e3da25de42185d33653616",
+      "bytes": 268
+    },
+    {
+      "name": "successful-retry/build.log",
+      "sha256": "1750f353440ace9efbaeb32539b6eb1d259e6f465b7fda3f6645d294f60fdf4b",
+      "bytes": 1237
+    },
+    {
+      "name": "successful-retry/byte-parity.json",
+      "sha256": "97574bb8719e3e98702c1ee9326218b42f24a127c0431768dad117c4bd95c383",
+      "bytes": 188
+    },
+    {
+      "name": "successful-retry/summary.json",
+      "sha256": "8aaa0e36e69537bdd0cfde1f90c4d7b1ea0e1c34c5513d9273d0bdf79d83949d",
+      "bytes": 120
+    }
+  ],
+  "baselineExceptions": [
+    [
+      "smokeLS1E1",
+      "Cannot read properties of undefined (reading 'observe')"
+    ],
+    [
+      "smokeLS1E2",
+      "ERR_UNSUPPORTED_RESOLVE_REQUEST"
+    ]
+  ],
+  "priorWindowsC01": 18,
+  "priorWindowsPreparedSilt": {
+    "passed": 10,
+    "total": 10
+  },
+  "originalCI10HostedZipsVerified": 12,
+  "correction": "The v2 prose used the archive directory count. The pinned build manifest and actual production output counts are both 541."
+}

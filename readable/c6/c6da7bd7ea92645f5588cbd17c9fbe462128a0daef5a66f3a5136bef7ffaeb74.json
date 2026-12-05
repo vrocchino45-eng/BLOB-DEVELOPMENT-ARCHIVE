@@ -1,0 +1,60 @@
+{
+  "disposition": "awaiting-director",
+  "baseline": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "candidate": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+  "tooling": "286da835ab8ef6cfbcf5a58e7d2a68e8f3d39b56",
+  "evidence": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+  "tree": "1d50d2d8811fb5ae3d0830ea7629c7ad598d4e27",
+  "parents": [
+    "69da2320e3f1ebd1ba950ced696660ad3018cdd9",
+    "efba37044bb50b6c6b2435d5f367200248c8c81a"
+  ],
+  "patchSHA256": "01f7e1b89e3bbcab9ddd1a874e7f6aa0c16f0c32709c9f5de65219ce6681d8e3",
+  "reconstructedTreeMatches": true,
+  "files": [
+    {
+      "path": "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.mjs",
+      "sha256": "bc04f187990f71ac897be6bc3dea04ea402cdeb384c87e21a4982aee2b7f071b",
+      "blob": "541128d456c156f5359ffe6fca1e5f8c22144346",
+      "bytes": 4035
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-fixture.mjs",
+      "sha256": "900895796c560be18d79ad2358de2fcda103e4118268ea31aab338f511fab2c1",
+      "blob": "5cfcda8742ca475dee127a1b5b2c02c29b16ef2e",
+      "bytes": 758
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs",
+      "sha256": "8940272d4e9876d97db683b0c4778174cc0fd21bf0d9fb0b65bb236ce8599b9a",
+      "blob": "e9c205645e0e84f6dc584bd6a761fb8b5fe0dbd5",
+      "bytes": 4420
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.mjs",
+      "sha256": "0b6b6e5da906717a159f47b663022348498f19a7b377bf4ee83909cc5df55fd6",
+      "blob": "6f2d9a3761241e2deebdf8e6b6e5b046ea498233",
+      "bytes": 4373
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-fixtures.mjs",
+      "sha256": "c132c919d5cb0de0e101d43f91fc3aa36a13894ce878d439ee2c92f5e437dfa9",
+      "blob": "2368d1ee22044fc29435f05d83228e46330d8305",
+      "bytes": 941
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs",
+      "sha256": "028c378559bf522ab386d15596a71eccf895f291f8bbf9ad2c287a78d6d8b23f",
+      "blob": "da81df0c27e04d989b24d85a4f497197532e56df",
+      "bytes": 5010
+    }
+  ],
+  "unchanged": {
+    "src": "f6fea839ba7dcbc95add0a72862614164dab409a",
+    "public": "389835ac69b0e2ed64c5fc03b5c4a6e86d7c30ba",
+    "package.json": "a33adf9257e26c18e7fb7b3606372f287adbafb6",
+    "package-lock.json": "f90cb4467940e26a50e2636bd4d2ffddbce027a3",
+    "index.html": "9c0eaaf4635baa212dfa6da0e87d817dd6461a5f"
+  },
+  "sourceScope": "Six previously qualified experimental files only"
+}

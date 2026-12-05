@@ -1,0 +1,55 @@
+{
+  "sourceEvidence": "94629eb53393b90115da6b73ba50e270b71dfafe",
+  "verifiedV14Files": 16,
+  "carriedForwardEnergyEvidenceVerified": {
+    "EVIDENCE/director/wave-15/v12/fl-i02/CALIBRATION.json": "39688364db71c2d1f71853974c89e5ec7f9201f8fc076840df7679ee26192bf1",
+    "EVIDENCE/director/wave-15/v12/fl-i02/RESULTS.json": "5672f4599d1e57d7eaecf4ed634c1e6672ea54e551051616fee4d2c5ece70d33",
+    "EVIDENCE/director/wave-15/v12/fl-i02/CANDIDATE-MANIFEST.json": "cfa861158253afc671f0e4d4865d04da4f43d6fa7f57fa0879d71a9700afb7f9",
+    "EVIDENCE/director/wave-15/v12/fl-i02/REGRESSIONS.json": "1c2f301c95d28489627098aeddf818601d00da69618b0a7b5892c7c8c85e2282",
+    "EVIDENCE/director/wave-15/v11/fl-i02/BOUNDED-ADMISSION.json": "645602b09d0254c6dbd8c704494e000005611cad25d6b637d9f01ef09e467ac0",
+    "EVIDENCE/director/wave-15/v13/fl-i02/BOUNDED-ADMISSION.json": "c148b71b3749a63365bb8e5968afa5502f98b3d98256cd789dbe464b0d1840dc",
+    "EVIDENCE/director/wave-15/v13/pi08/REGRESSIONS.json": "4f735b64746855926723e4b75a268a8643ea78dcc8407917908bd19076627fc0",
+    "EVIDENCE/director/wave-15/v12/pi08/BROWSER.json": "b21004fb544a9408bdf3054efeac98786a3bd0143ef108c9c360d9154065adf2"
+  },
+  "preflight": {
+    "originalCheckoutClean": true,
+    "originalIndexUnchanged": true,
+    "protectedLocalRefsUnchanged": true,
+    "checkedWorktrees": 12,
+    "verifiedRecoveryFiles": 91,
+    "recoveryBundleVerified": true,
+    "candidates": {
+      "pi08": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "fl-i02": "dfaa970efa3900b58e2c142c206b76586dd34eee"
+    },
+    "FLI02V10": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+    "IN06": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+    "IN06Status": "isolated-only",
+    "M01": "unqualified",
+    "wave16": "unopened"
+  },
+  "candidateLineage": {
+    "pi08": {
+      "candidate": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "parent": "97f1fdd92867f580909584f640d9326d762bef35",
+      "tree": "ab9340800d90122741388f950661fd56be8c2edc",
+      "sourceSHA256": {
+        "scripts/testPI08NativeAttachment.mjs": "22458753d614ae982b54e48625a82d5c9e53633e82cf150c335371d91e14af8b",
+        "src/contact/SiltTrajectoryMemory.js": "64b7c08db64efabbf57365c8859d6f017090113164298f77a839eb2682aeafb2",
+        "src/routes/SiltPressureRouteSystem.js": "cc7ada9605d5f9746a75e272eed06753190b6a0a249d3ad152e77f1d163b5156"
+      }
+    },
+    "fl-i02": {
+      "candidate": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+      "parent": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+      "tree": "3742893d1e57ea1a3d00e62f6cb9738bca14c9d3",
+      "sourceSHA256": {
+        "scripts/testFLI02NativeEnergySettlement.mjs": "498ba98896cf2f5172f9232bab748c3a2a8d3d8fe7819b668a377fa3e3b97af9",
+        "src/world/RegionalTerritoryExpansion.js": "1daf11c5422bc7227a2a92ad23d2f4bd224ba17f603b712af61b12891bbb7bac"
+      }
+    }
+  },
+  "revisedSourceFiles": [],
+  "promotedBaseline": false,
+  "integratedTracks": false
+}

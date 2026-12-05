@@ -1,0 +1,2840 @@
+{
+  "identity": "BLOB-PARALLEL-CONVERGENCE-WAVE-02",
+  "sourcePath": "E:/BLOB-PARALLEL-CONVERGENCE-WAVE-02",
+  "selectedSourcePaths": [],
+  "selectionNote": "Selected exact checkout changes and development evidence. The inventory covers the source root; this ZIP scope excludes remaining mirrored, generated or individually unreviewed items.",
+  "dispositionsOutsideSelection": {
+    "outside-selected-evidence-scope": 7922,
+    "staged-batch-cap": 4072
+  },
+  "archives": [
+    {
+      "filename": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "files": 399,
+      "uncompressedBytes": 41999999,
+      "compressedBytes": 3218339,
+      "sha256": "4ca84bea4545ae4c1e1453dbf9a818a69b206385b9ade1a9e98cf827153f4057",
+      "verifiedExtractedMembers": 399,
+      "materializedMemberPaths": [
+        "track-a/repository/scripts/testPI02DirectedSiltLaunch.mjs",
+        "track-a/repository/C62_SOURCE_DIFF_RESULTS/status.txt"
+      ]
+    }
+  ],
+  "sourceRepositories": [
+    {
+      "path": "track-a/repository",
+      "head": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+      "branch": "integration/pi02-p1",
+      "parent": "8a15b59530733fdccc61118b4d8f14174f49566a",
+      "integration": "IN05 not present in local object store",
+      "worktreeSelectedChanges": [
+        "scripts/testPI02DirectedSiltLaunch.mjs",
+        "src/contact/SiltTrajectoryMemory.js",
+        "src/input/InputSystem.js",
+        "src/player/CoreRadialPerformanceSystem.js",
+        "src/routes/SiltPressureRouteSystem.js",
+        "src/targeting/TargetingSystem.js"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "track-a/repository/scripts/testPI02DirectedSiltLaunch.mjs",
+      "bytes": 21229,
+      "sha256": "8595821fe54361afead3c17541c725088b69048ac605260b3ed574ab57ebbe86",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/85/8595821fe54361afead3c17541c725088b69048ac605260b3ed574ab57ebbe86.mjs"
+    },
+    {
+      "path": "track-a/repository/src/contact/SiltTrajectoryMemory.js",
+      "bytes": 7668,
+      "sha256": "0414184ef505462e512721723a76b7dbb6f396c9e204d572fed4e679abd71fc2",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/04/0414184ef505462e512721723a76b7dbb6f396c9e204d572fed4e679abd71fc2.js"
+    },
+    {
+      "path": "track-a/repository/src/input/InputSystem.js",
+      "bytes": 49449,
+      "sha256": "dd4859c02f583fac51694d73019983a8bab53c4ddb5805c54ed0530da58957dc",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/dd/dd4859c02f583fac51694d73019983a8bab53c4ddb5805c54ed0530da58957dc.js"
+    },
+    {
+      "path": "track-a/repository/src/player/CoreRadialPerformanceSystem.js",
+      "bytes": 27384,
+      "sha256": "4fafffef6eb8da9d425e3acb54fbab3fc5cdfeafd7d1548723826d7006a4cde7",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/4f/4fafffef6eb8da9d425e3acb54fbab3fc5cdfeafd7d1548723826d7006a4cde7.js"
+    },
+    {
+      "path": "track-a/repository/src/routes/SiltPressureRouteSystem.js",
+      "bytes": 153099,
+      "sha256": "756f353689c1124f6330fe4bf4e49a642a09d3f08160d24df4abe5ac4a2bbfbd",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/75/756f353689c1124f6330fe4bf4e49a642a09d3f08160d24df4abe5ac4a2bbfbd.js"
+    },
+    {
+      "path": "track-a/repository/src/targeting/TargetingSystem.js",
+      "bytes": 60746,
+      "sha256": "3a212674122b216793ce807e76d5eee7a69fc9269bbc58835b1c56f4eaa98ca0",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/3a/3a212674122b216793ce807e76d5eee7a69fc9269bbc58835b1c56f4eaa98ca0.js"
+    },
+    {
+      "path": "SHARED_DEPENDENCY_AND_IMPLEMENTATION_ORDER.md",
+      "bytes": 5509,
+      "sha256": "3c848580bb5e0e0e79da46f746dee947879339d16035a67201674cdf141489b5",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/3c/3c848580bb5e0e0e79da46f746dee947879339d16035a67201674cdf141489b5.md"
+    },
+    {
+      "path": "audit-admission.json",
+      "bytes": 238034,
+      "sha256": "5889c231da4b43efc2521494b104892b1f832c427769e573bec109628eb6eea5",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/58/5889c231da4b43efc2521494b104892b1f832c427769e573bec109628eb6eea5.json"
+    },
+    {
+      "path": "wave02-verification.json",
+      "bytes": 3146,
+      "sha256": "eeb9068db9334abe4eae357139ada7c902dae666f5fb82a9ddb921d610f79417",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ee/eeb9068db9334abe4eae357139ada7c902dae666f5fb82a9ddb921d610f79417.json"
+    },
+    {
+      "path": "track-a/evidence/PI02-I1-only.patch",
+      "bytes": 44604,
+      "sha256": "8edd4520524804ad9c778bf24f1ebf64c8a68ecef93c041ea46c07eb17b3c7ea",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/8e/8edd4520524804ad9c778bf24f1ebf64c8a68ecef93c041ea46c07eb17b3c7ea.patch"
+    },
+    {
+      "path": "track-a/evidence/launch-focused.tap",
+      "bytes": 6414,
+      "sha256": "b567f230dfc97fa528f97f8901e4361c580bfc6a72aeb039230b4f1947a1c030",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b5/b567f230dfc97fa528f97f8901e4361c580bfc6a72aeb039230b4f1947a1c030.tap"
+    },
+    {
+      "path": "track-a/evidence/maintained.tap",
+      "bytes": 58175,
+      "sha256": "868d5a0edf59d1ef6b90fdd0c5a255ddd665c2b3bf71a183f1d3cbbbaf633cdf",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/86/868d5a0edf59d1ef6b90fdd0c5a255ddd665c2b3bf71a183f1d3cbbbaf633cdf.tap"
+    },
+    {
+      "path": "track-a/repository/ARCHIVE_GRAVE1_EVIDENCE/RecipeDataSystem.diff",
+      "bytes": 2728,
+      "sha256": "86e89fd8f983e8b81af52faaaf341d6c64c7d46b849c5757e2aeec6adb10bff4",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/86/86e89fd8f983e8b81af52faaaf341d6c64c7d46b849c5757e2aeec6adb10bff4.diff"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/HostCoreSourceAuthority.js.diff",
+      "bytes": 988,
+      "sha256": "15522d6dda953163b7d7ff961396c2858e5be05f6a012c899f8a891c8ca60e0d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/15/15522d6dda953163b7d7ff961396c2858e5be05f6a012c899f8a891c8ca60e0d.diff"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/RecipeDataSystem.js.diff",
+      "bytes": 1669,
+      "sha256": "6b398979882b42618e3e4988bb108abc8057a49a3416ea839e92b18f9be20532",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/6b/6b398979882b42618e3e4988bb108abc8057a49a3416ea839e92b18f9be20532.diff"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/blueprintTranslationLayer_HC003F.json.diff",
+      "bytes": 5456,
+      "sha256": "c20b390eb42de0006ca42bd4a041823de1e9b5b1f08595b6f5858edaa242f49a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/c2/c20b390eb42de0006ca42bd4a041823de1e9b5b1f08595b6f5858edaa242f49a.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION40_EVIDENCE/GameRuntime.js.diff",
+      "bytes": 543,
+      "sha256": "ef44a58503bfec14e048ddd23bba58ad0ff017c2e3a2b9c5bec222810c0d0707",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ef/ef44a58503bfec14e048ddd23bba58ad0ff017c2e3a2b9c5bec222810c0d0707.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION40_EVIDENCE/QuickLookInspectorSystem.js.diff",
+      "bytes": 6069,
+      "sha256": "149e20a74f4a009ab79d8649811343c1874516e6ac492117ed6a2971248b67b2",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/14/149e20a74f4a009ab79d8649811343c1874516e6ac492117ed6a2971248b67b2.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION40_EVIDENCE/WorldObjectCensusSystem.js.diff",
+      "bytes": 2957,
+      "sha256": "6e2aac7217e2af00ad8c1d5ade893680de056082c31c0f8ef99684b1d8226bad",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/6e/6e2aac7217e2af00ad8c1d5ade893680de056082c31c0f8ef99684b1d8226bad.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION41_EVIDENCE/CoreArrangementLabels.js.diff",
+      "bytes": 2692,
+      "sha256": "22c657f0680b9b84ef4cd4bb18774952defd072eeb9e3eab6ecc1b6dde82df36",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/22/22c657f0680b9b84ef4cd4bb18774952defd072eeb9e3eab6ecc1b6dde82df36.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION41_EVIDENCE/QuickLookInspectorSystem.js.diff",
+      "bytes": 3498,
+      "sha256": "19f3fbeee1df14e80e691d0af14cf90ac5836374486e7bec1578fd2e5e9a3b84",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/19/19f3fbeee1df14e80e691d0af14cf90ac5836374486e7bec1578fd2e5e9a3b84.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION42_EVIDENCE/CoreEmbodimentSystem.js.diff",
+      "bytes": 796,
+      "sha256": "e343d24fde5d0778ae96a90f6aac1810a16837fbc28dc5627525b626018149bc",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e3/e343d24fde5d0778ae96a90f6aac1810a16837fbc28dc5627525b626018149bc.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION42_EVIDENCE/CoreVerbPhysicalizationSystem.js.diff",
+      "bytes": 634,
+      "sha256": "a1d5ab95725108042973ae97f44f74fa446f6c3e024651ef417992933ad70fc7",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a1/a1d5ab95725108042973ae97f44f74fa446f6c3e024651ef417992933ad70fc7.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION42_EVIDENCE/CoreVisualPalette.js.diff",
+      "bytes": 468,
+      "sha256": "a72394f9f0c85d5b8509361ce85b7d7f3c46255acb4c0d26401b2e2b23928389",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a7/a72394f9f0c85d5b8509361ce85b7d7f3c46255acb4c0d26401b2e2b23928389.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION42_EVIDENCE/CoreWorkReadability.js.diff",
+      "bytes": 3555,
+      "sha256": "b07d976749e6b289526261084e9bed7a1dd73e8b353c63cf4ae69d3face62db6",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b0/b07d976749e6b289526261084e9bed7a1dd73e8b353c63cf4ae69d3face62db6.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION42_EVIDENCE/GameRuntime.js.diff",
+      "bytes": 505,
+      "sha256": "608f315e5b2f69d88986eff110452a919719cfcaed1ad1fd9bb68a98ec4425d3",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/60/608f315e5b2f69d88986eff110452a919719cfcaed1ad1fd9bb68a98ec4425d3.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION43_EVIDENCE/CombThresholdFoundationSystem.js.diff",
+      "bytes": 2667,
+      "sha256": "e751533dab510c6f7edc92e002fcc2ae1406475525d3e9686c5d8fa194aeb148",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e7/e751533dab510c6f7edc92e002fcc2ae1406475525d3e9686c5d8fa194aeb148.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION43_EVIDENCE/CoreEmbodimentSystem.js.diff",
+      "bytes": 1526,
+      "sha256": "824327b47c306d4ed82a108951da253bd9fae7edc7fab9d62a067ace449c96e8",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/82/824327b47c306d4ed82a108951da253bd9fae7edc7fab9d62a067ace449c96e8.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION43_EVIDENCE/CoreVisualPalette.js.diff",
+      "bytes": 1521,
+      "sha256": "b433d9136249749ec88bd925f723a215897e236d04730339fc865c8ea9a33fff",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b4/b433d9136249749ec88bd925f723a215897e236d04730339fc865c8ea9a33fff.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION43_EVIDENCE/HubChamberFoundationSystem.js.diff",
+      "bytes": 2839,
+      "sha256": "e5f445a8aeb064c002a34b820a7adf5c787d7038827754e7a69e4e371c25a825",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e5/e5f445a8aeb064c002a34b820a7adf5c787d7038827754e7a69e4e371c25a825.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION43_EVIDENCE/QuickLookInspectorSystem.js.diff",
+      "bytes": 937,
+      "sha256": "bb73ad69b954ff45dfda2b1212e7b11fe532e0690a28b694409be6ed5a302657",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/bb/bb73ad69b954ff45dfda2b1212e7b11fe532e0690a28b694409be6ed5a302657.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION44_EVIDENCE/CoreArrangementLabels.js.diff",
+      "bytes": 4642,
+      "sha256": "483ea3f2cfaa0771741231f396c299b30219aea8d1303eda4d768994c8063d05",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/48/483ea3f2cfaa0771741231f396c299b30219aea8d1303eda4d768994c8063d05.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION44_EVIDENCE/CoreEarnedEvolution.js.diff",
+      "bytes": 1277,
+      "sha256": "b81aed0285316e4fc5b5c33e79d6394ae92e7306d0b100d73e0d789c4d8bb495",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b8/b81aed0285316e4fc5b5c33e79d6394ae92e7306d0b100d73e0d789c4d8bb495.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION44_EVIDENCE/CoreGrowthSystem.js.diff",
+      "bytes": 2203,
+      "sha256": "f9f0c9e33223fb2308df62fcebae240beb1790600c42886b4336ddfd263d53ff",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/f9/f9f0c9e33223fb2308df62fcebae240beb1790600c42886b4336ddfd263d53ff.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION44_EVIDENCE/CoreRadialPerformanceSystem.js.diff",
+      "bytes": 1185,
+      "sha256": "e1128cc3796dd8451effad0e7d873a6531aee6086958c248c769fe9b6f609881",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e1/e1128cc3796dd8451effad0e7d873a6531aee6086958c248c769fe9b6f609881.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION45_EVIDENCE/CoreArrangementLabels.js.diff",
+      "bytes": 1360,
+      "sha256": "3d36696c64108edf73857b53aab268f8ecafe3a24fe3308434463d32760f86e2",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/3d/3d36696c64108edf73857b53aab268f8ecafe3a24fe3308434463d32760f86e2.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION45_EVIDENCE/CoreEarnedEvolution.js.diff",
+      "bytes": 1133,
+      "sha256": "53bf5707c164d7e3762a394a79bf070a71023a595fdabfbbc66d15833336006d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/53/53bf5707c164d7e3762a394a79bf070a71023a595fdabfbbc66d15833336006d.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION45_EVIDENCE/CoreEmbodimentSystem.js.diff",
+      "bytes": 743,
+      "sha256": "cad62a2ff6e9e8e446ef985ba0370c638a98f4af52bd780c0d7d0158cce7eab1",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ca/cad62a2ff6e9e8e446ef985ba0370c638a98f4af52bd780c0d7d0158cce7eab1.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION45_EVIDENCE/CoreGrowthSystem.js.diff",
+      "bytes": 5444,
+      "sha256": "18f4d7a3ae5c09240f9936c1d9660866c76da435c4a1a332ab3911de520ccd25",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/18/18f4d7a3ae5c09240f9936c1d9660866c76da435c4a1a332ab3911de520ccd25.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION46_EVIDENCE/CoreArrangementLabels.js.diff",
+      "bytes": 2988,
+      "sha256": "4e490af8157dce37281ab9ebc9569dea676fb24ff05d4bb23e27393df71ba120",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/4e/4e490af8157dce37281ab9ebc9569dea676fb24ff05d4bb23e27393df71ba120.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION46_EVIDENCE/CoreGrowthSystem.js.diff",
+      "bytes": 1057,
+      "sha256": "b06aedd2d2f548ac3e2e22834c7ea623dfacd79d140893b978d41308c0d3ef83",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b0/b06aedd2d2f548ac3e2e22834c7ea623dfacd79d140893b978d41308c0d3ef83.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION48_EVIDENCE/CoreArrangementLabels.js.diff",
+      "bytes": 2688,
+      "sha256": "ac924baae44edbc1331277806da634d23e5a198f63133f7cb4d19d40d9fbd752",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ac/ac924baae44edbc1331277806da634d23e5a198f63133f7cb4d19d40d9fbd752.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION48_EVIDENCE/GraveMemoryRouteSystem.js.diff",
+      "bytes": 4504,
+      "sha256": "644a75033d9ffdcd03ac077368b268fd98129db89e47682f37650f74f5d3f3fd",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/64/644a75033d9ffdcd03ac077368b268fd98129db89e47682f37650f74f5d3f3fd.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION48_EVIDENCE/GraveRecoveryCoupling.js.diff",
+      "bytes": 1249,
+      "sha256": "a04b7b7851530b8818f812f72d6492e54b94255b3498daaa3c9a593cf49155e2",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a0/a04b7b7851530b8818f812f72d6492e54b94255b3498daaa3c9a593cf49155e2.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION50_EVIDENCE/CoreArrangementLabels.js.diff",
+      "bytes": 4287,
+      "sha256": "9bc856e463381700089dcbca7ecff04d69695fb7aade18ca3d2e01ad33efedfb",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/9b/9bc856e463381700089dcbca7ecff04d69695fb7aade18ca3d2e01ad33efedfb.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION50_EVIDENCE/GraveMemoryRouteSystem.js.diff",
+      "bytes": 2842,
+      "sha256": "48e2e7d11d5a44e1b5b15a034c5685f8978a1c73a9526ef83f053b4b07f7f11e",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/48/48e2e7d11d5a44e1b5b15a034c5685f8978a1c73a9526ef83f053b4b07f7f11e.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION54_EVIDENCE/GuidePromptSystem.diff",
+      "bytes": 471,
+      "sha256": "6fb05d43067001106cd7af417c349a315f408d7ce74a91504bab7d6d384b1cb0",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/6f/6fb05d43067001106cd7af417c349a315f408d7ce74a91504bab7d6d384b1cb0.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION54_EVIDENCE/HubInvestigationGameplaySystem.diff",
+      "bytes": 7940,
+      "sha256": "03162c86ee37ee9733bdced47de77eff22dd537218913bf5e25d4c24d2420be9",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/03/03162c86ee37ee9733bdced47de77eff22dd537218913bf5e25d4c24d2420be9.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION54_EVIDENCE/PlaytestHudSystem.diff",
+      "bytes": 4881,
+      "sha256": "9696511cd46cc4f075a36300fa66a1dd905b62976c8d305701eb60d7bc0f1727",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/96/9696511cd46cc4f075a36300fa66a1dd905b62976c8d305701eb60d7bc0f1727.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION55_EVIDENCE/HubChamberFoundationSystem.diff",
+      "bytes": 1928,
+      "sha256": "682f38ee8354f5d9698f7f60813dad52b54ba3d38dfb0d53ce038248dcf8f34e",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/68/682f38ee8354f5d9698f7f60813dad52b54ba3d38dfb0d53ce038248dcf8f34e.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION55_EVIDENCE/HubInvestigationGameplaySystem.diff",
+      "bytes": 1713,
+      "sha256": "460562a3d0378bb64ee8c04e2c71322e6bf0de12ab4e6ce8160c070a0e466a16",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/46/460562a3d0378bb64ee8c04e2c71322e6bf0de12ab4e6ce8160c070a0e466a16.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION55_EVIDENCE/LocalCellBoundaryMorphSystem.diff",
+      "bytes": 1169,
+      "sha256": "8d57c6f5dc7cfa0e87901df7adbd0c61e925a898e5d9e50d204f0d73cb310f5d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/8d/8d57c6f5dc7cfa0e87901df7adbd0c61e925a898e5d9e50d204f0d73cb310f5d.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION55_EVIDENCE/OpeningPacingSystem.diff",
+      "bytes": 3330,
+      "sha256": "3998178693ea3e87bb076766c471b736a5590493d0e77fa80f0160402d5263f0",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/39/3998178693ea3e87bb076766c471b736a5590493d0e77fa80f0160402d5263f0.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION55_EVIDENCE/PlaytestHudSystem.diff",
+      "bytes": 1163,
+      "sha256": "06fa429eab7abda6c9379420297080f0cd1a96e6829e50e099afd87447055805",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/06/06fa429eab7abda6c9379420297080f0cd1a96e6829e50e099afd87447055805.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION56_EVIDENCE/LocalCellBoundaryMorphSystem.diff",
+      "bytes": 974,
+      "sha256": "cdc69a72e13e6109992fc10d43e8e09d181fe062aebdfdeb04e5b23d92f3ac6d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/cd/cdc69a72e13e6109992fc10d43e8e09d181fe062aebdfdeb04e5b23d92f3ac6d.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION57_EVIDENCE/HubInvestigationGameplaySystem.diff",
+      "bytes": 4348,
+      "sha256": "0c25834d897a1e8c6e82831c146592640cec562e080c02a94f50e8687db49f59",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/0c/0c25834d897a1e8c6e82831c146592640cec562e080c02a94f50e8687db49f59.diff"
+    },
+    {
+      "path": "track-a/repository/CONNECTION59_EVIDENCE/source.diff",
+      "bytes": 2476,
+      "sha256": "2fdcff3e2e41b2a66294caba3f3a0e5c4efe800897eb60c5d7be22c648a6da20",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/2f/2fdcff3e2e41b2a66294caba3f3a0e5c4efe800897eb60c5d7be22c648a6da20.diff"
+    },
+    {
+      "path": "track-a/repository/CORE_READ1_EVIDENCE/source.diff",
+      "bytes": 1923,
+      "sha256": "df6aabf09e5b13426c4ec717335e4260361a55c2e223c751f2ef2bd7539dfc6d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/df/df6aabf09e5b13426c4ec717335e4260361a55c2e223c751f2ef2bd7539dfc6d.diff"
+    },
+    {
+      "path": "track-a/repository/HOST_CAUSE1_EVIDENCE/GameRuntime.js.diff",
+      "bytes": 2157,
+      "sha256": "64c7c01363aa5a95940d28026445c07b8cf06a2f2897316eef8d5cd9b2ac3432",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/64/64c7c01363aa5a95940d28026445c07b8cf06a2f2897316eef8d5cd9b2ac3432.diff"
+    },
+    {
+      "path": "track-a/repository/HOST_CAUSE1_EVIDENCE/HOST_ALPHA_WOUNDED_NURSERY.json.diff",
+      "bytes": 993,
+      "sha256": "a7bece2ad19a7c967078de62b9a84fce55a42f12241fb6421fd47d248fce97cb",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a7/a7bece2ad19a7c967078de62b9a84fce55a42f12241fb6421fd47d248fce97cb.diff"
+    },
+    {
+      "path": "track-a/repository/HOST_CAUSE1_EVIDENCE/HostConditionSystem.js.diff",
+      "bytes": 5465,
+      "sha256": "dd171ac45ebe56a62095b664cbdf852138fed4b7d83897cd9bb4d95bed49d07d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/dd/dd171ac45ebe56a62095b664cbdf852138fed4b7d83897cd9bb4d95bed49d07d.diff"
+    },
+    {
+      "path": "track-a/repository/HOST_CAUSE1_EVIDENCE/VascularRhythmRouteSystem.js.diff",
+      "bytes": 4315,
+      "sha256": "ce58d664716cd289fba44abe6ef0d7c749aa6aefd9624bc9457b45967cc4def2",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ce/ce58d664716cd289fba44abe6ef0d7c749aa6aefd9624bc9457b45967cc4def2.diff"
+    },
+    {
+      "path": "track-a/repository/HOST_TRACE1_EVIDENCE/SessionTelemetrySystem.diff",
+      "bytes": 5571,
+      "sha256": "6550eae306364f6c85d4cc55063be3911e37b6c4af375b23ff46aa0e6b9b8589",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/65/6550eae306364f6c85d4cc55063be3911e37b6c4af375b23ff46aa0e6b9b8589.diff"
+    },
+    {
+      "path": "track-a/repository/PAIRED_DEMAND2_EVIDENCE/CoreRadialPerformanceSystem.diff",
+      "bytes": 3423,
+      "sha256": "83a11b9c9991b9bba60efbafa266ccfc4be30b2f5ea0d062267ee4d39482dd29",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/83/83a11b9c9991b9bba60efbafa266ccfc4be30b2f5ea0d062267ee4d39482dd29.diff"
+    },
+    {
+      "path": "track-a/repository/PAIRED_DEMAND2_EVIDENCE/PlaytestHudSystem.diff",
+      "bytes": 6779,
+      "sha256": "5b4ad1c4e0ee3516c422217e3cc1978ec376d47b5a1052c5a718b05bc20c3f6a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/5b/5b4ad1c4e0ee3516c422217e3cc1978ec376d47b5a1052c5a718b05bc20c3f6a.diff"
+    },
+    {
+      "path": "track-a/repository/SILT_II1_EVIDENCE/SOURCE_CHANGE.diff",
+      "bytes": 6615,
+      "sha256": "4897511e322eec8149d832cda3d03de43cda9b08617a8b13b810bc1115f7d9e4",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/48/4897511e322eec8149d832cda3d03de43cda9b08617a8b13b810bc1115f7d9e4.diff"
+    },
+    {
+      "path": "track-a/repository/SILT_MODE1_EVIDENCE/source.diff",
+      "bytes": 2369,
+      "sha256": "b26dab5e02a04311cf7228a4aa243400720b3217f908c4b7020a1af18c6306d4",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b2/b26dab5e02a04311cf7228a4aa243400720b3217f908c4b7020a1af18c6306d4.diff"
+    },
+    {
+      "path": "track-a/repository/SILT_VIS1_EVIDENCE/SOURCE_CHANGE.diff",
+      "bytes": 1474,
+      "sha256": "2abbc16c6db56524624f1788e384363d1452653e05b22f26657cf07bc084cc08",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/2a/2abbc16c6db56524624f1788e384363d1452653e05b22f26657cf07bc084cc08.diff"
+    },
+    {
+      "path": "track-a/repository/VASCULAR_II1_EVIDENCE/SOURCE_CHANGE.diff",
+      "bytes": 10103,
+      "sha256": "861f2ff5035b20d8fff2cee6d23d747dbed07ea0557fb8bf8ffe4dd5a103e41b",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/86/861f2ff5035b20d8fff2cee6d23d747dbed07ea0557fb8bf8ffe4dd5a103e41b.diff"
+    },
+    {
+      "path": "track-a/evidence/PI02-P1-promotion-manifest.json",
+      "bytes": 2908,
+      "sha256": "8dff1537eb2acb764ff03d8f432cee4a7a20f785c0dd2f8c1f5f978c5ef7ec98",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/8d/8dff1537eb2acb764ff03d8f432cee4a7a20f785c0dd2f8c1f5f978c5ef7ec98.json"
+    },
+    {
+      "path": "track-a/evidence/PI02-P1.md",
+      "bytes": 4937,
+      "sha256": "728da3db387d3ae01e09e7921d23b053f08680583a09dca9bf58d9f5ef0da2d7",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/72/728da3db387d3ae01e09e7921d23b053f08680583a09dca9bf58d9f5ef0da2d7.md"
+    },
+    {
+      "path": "track-a/evidence/browser/B02.json",
+      "bytes": 4411,
+      "sha256": "c6890c7a12a0cf863d242285eea6b4a750249acd4e22d593609912ec2a7325c1",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/c6/c6890c7a12a0cf863d242285eea6b4a750249acd4e22d593609912ec2a7325c1.json"
+    },
+    {
+      "path": "track-a/evidence/browser/B02.log",
+      "bytes": 26,
+      "sha256": "39df7dec61bf688ea21f0deced7b017543a3dcf8befe1bf29d11230836ed1e9c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/39/39df7dec61bf688ea21f0deced7b017543a3dcf8befe1bf29d11230836ed1e9c.log"
+    },
+    {
+      "path": "track-a/evidence/browser/C01.json",
+      "bytes": 12471,
+      "sha256": "ee3062d7901cdb56c076c3c17f9b8d64b75036298ae22c89ce0bd9f382f2dc6c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ee/ee3062d7901cdb56c076c3c17f9b8d64b75036298ae22c89ce0bd9f382f2dc6c.json"
+    },
+    {
+      "path": "track-a/evidence/browser/C01.log",
+      "bytes": 26,
+      "sha256": "0b9f95a820322f6890e22d2650aff61f678259588ebfa404091c0e921b30f631",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/0b/0b9f95a820322f6890e22d2650aff61f678259588ebfa404091c0e921b30f631.log"
+    },
+    {
+      "path": "track-a/evidence/browser/lifecycle-deep-swap.json",
+      "bytes": 752148,
+      "sha256": "0410766234f093fc931c66646e5b54383f0982aa25ae091e64782a0ddd6921ad",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/04/0410766234f093fc931c66646e5b54383f0982aa25ae091e64782a0ddd6921ad.json"
+    },
+    {
+      "path": "track-a/evidence/browser/lifecycle-deep.json",
+      "bytes": 752746,
+      "sha256": "4a8efb6aff056a5ae72508eef98d2f41f97250eac5339a455199cd8919aa572b",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/4a/4a8efb6aff056a5ae72508eef98d2f41f97250eac5339a455199cd8919aa572b.json"
+    },
+    {
+      "path": "track-a/evidence/browser/lifecycle-neutral.json",
+      "bytes": 753207,
+      "sha256": "7e17ba06c31b5632b42abafcc7923ab730443f154a5098af733c0add4a54d457",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/7e/7e17ba06c31b5632b42abafcc7923ab730443f154a5098af733c0add4a54d457.json"
+    },
+    {
+      "path": "track-a/evidence/browser/lifecycle.json",
+      "bytes": 556,
+      "sha256": "dda62f8a2a89c82b931170de7cc3b7c7b13735210751fda9d70a0b64b74c0b34",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/dd/dda62f8a2a89c82b931170de7cc3b7c7b13735210751fda9d70a0b64b74c0b34.json"
+    },
+    {
+      "path": "track-a/evidence/browser/lifecycle.log",
+      "bytes": 565,
+      "sha256": "fae110efae9413af3d892fa6dad0018f739326d3b48b11e27da364c271927ca5",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/fa/fae110efae9413af3d892fa6dad0018f739326d3b48b11e27da364c271927ca5.log"
+    },
+    {
+      "path": "track-a/evidence/browser/runs.json",
+      "bytes": 534,
+      "sha256": "d254396407ed685cc73fcc05cfe5001fa9a678ec4df5ea19a34f81ca097ddf10",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/d2/d254396407ed685cc73fcc05cfe5001fa9a678ec4df5ea19a34f81ca097ddf10.json"
+    },
+    {
+      "path": "track-a/evidence/checkC63HubRouteAccess.log",
+      "bytes": 47,
+      "sha256": "cdae77e57e4e7c66bff2273e8df2735a00e9ef654d744353e424fb5adcb9b500",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/cd/cdae77e57e4e7c66bff2273e8df2735a00e9ef654d744353e424fb5adcb9b500.log"
+    },
+    {
+      "path": "track-a/evidence/clean-baseline-smokeLS1E1.log",
+      "bytes": 772,
+      "sha256": "9927ba7f2d7eaa1733fc4522b63b041ddaafd2adcc5b49d117697141428531ee",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/99/9927ba7f2d7eaa1733fc4522b63b041ddaafd2adcc5b49d117697141428531ee.log"
+    },
+    {
+      "path": "track-a/evidence/clean-baseline-smokeLS1E2.log",
+      "bytes": 174867,
+      "sha256": "51988abd4dcd53f8634342bdd2095456fb2b4c684e54b59a10819ea4faa9265a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/51/51988abd4dcd53f8634342bdd2095456fb2b4c684e54b59a10819ea4faa9265a.log"
+    },
+    {
+      "path": "track-a/evidence/preflight.json",
+      "bytes": 36919,
+      "sha256": "6f2f161e0f18dc2b65835c8d235bc50116b1dbc2e96580c377200393a3c8c801",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/6f/6f2f161e0f18dc2b65835c8d235bc50116b1dbc2e96580c377200393a3c8c801.json"
+    },
+    {
+      "path": "track-a/evidence/production-build.log",
+      "bytes": 1104,
+      "sha256": "44117076faeabaf3ac0fc0d2e4fcf6acf5d8afaafead3f0fb13ef13c02715b83",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/44/44117076faeabaf3ac0fc0d2e4fcf6acf5d8afaafead3f0fb13ef13c02715b83.log"
+    },
+    {
+      "path": "track-a/evidence/promotion-gate.json",
+      "bytes": 8575,
+      "sha256": "c8c083af2673fb0b14eba33945869daca95f218e7154103f20619f91307404ff",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/c8/c8c083af2673fb0b14eba33945869daca95f218e7154103f20619f91307404ff.json"
+    },
+    {
+      "path": "track-a/evidence/protected-before-promotion.json",
+      "bytes": 35751,
+      "sha256": "a4e182f550fd193df1172f43d24d025d5c899e35933cb53fdc22a53a896d93a3",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a4/a4e182f550fd193df1172f43d24d025d5c899e35933cb53fdc22a53a896d93a3.json"
+    },
+    {
+      "path": "track-a/evidence/protected-verification.json",
+      "bytes": 4650,
+      "sha256": "1f8214a92f12a234c5a819fc7aceb08a18e49ec2353065130768888e83c7079c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/1f/1f8214a92f12a234c5a819fc7aceb08a18e49ec2353065130768888e83c7079c.json"
+    },
+    {
+      "path": "track-a/evidence/regression-results.json",
+      "bytes": 3423,
+      "sha256": "3d6f2bda49f4e234760f1f975aad0a74252bf7768a1d31843353a9a0e2530b59",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/3d/3d6f2bda49f4e234760f1f975aad0a74252bf7768a1d31843353a9a0e2530b59.json"
+    },
+    {
+      "path": "track-a/evidence/smokeHC031U21RelationshipIntentLatch.log",
+      "bytes": 108,
+      "sha256": "22d301e10261e52c00143487a3a0e06fc79722746fbef672956c5ad35139ca98",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/22/22d301e10261e52c00143487a3a0e06fc79722746fbef672956c5ad35139ca98.log"
+    },
+    {
+      "path": "track-a/evidence/smokeHC031W1StabilizedAimLocalContact.log",
+      "bytes": 390,
+      "sha256": "cc83bb85f9d62906d1181666edf51ac5a51d8cb2adebf15b04225214dc86a39f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/cc/cc83bb85f9d62906d1181666edf51ac5a51d8cb2adebf15b04225214dc86a39f.log"
+    },
+    {
+      "path": "track-a/evidence/smokeLS1E1.log",
+      "bytes": 772,
+      "sha256": "8842f5e5d501f0f67713a319859b6e02ea06d205b511cf6038f014a08ad43e19",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/88/8842f5e5d501f0f67713a319859b6e02ea06d205b511cf6038f014a08ad43e19.log"
+    },
+    {
+      "path": "track-a/evidence/smokeLS1E2.log",
+      "bytes": 174867,
+      "sha256": "51988abd4dcd53f8634342bdd2095456fb2b4c684e54b59a10819ea4faa9265a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/51/51988abd4dcd53f8634342bdd2095456fb2b4c684e54b59a10819ea4faa9265a.log"
+    },
+    {
+      "path": "track-a/evidence/validateHC016QTenderCompanion.log",
+      "bytes": 129,
+      "sha256": "a3d63cefc5ecdbffd9038a58aecfc879124afbed499e721c19357bc15c20fc74",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a3/a3d63cefc5ecdbffd9038a58aecfc879124afbed499e721c19357bc15c20fc74.log"
+    },
+    {
+      "path": "track-a/evidence/validateHC031C2FragmentFieldCapture.log",
+      "bytes": 66,
+      "sha256": "36b18524ea0339a73e3484a5e69fc2b3bc93afa9027ec87894a4153ca7dd7067",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/36/36b18524ea0339a73e3484a5e69fc2b3bc93afa9027ec87894a4153ca7dd7067.log"
+    },
+    {
+      "path": "track-a/evidence/validateHC031DRuptureConsequence.log",
+      "bytes": 32,
+      "sha256": "e4c3dd6fc302013a0cc280644ec8e0b631336e140de427013b0c3de02f888b84",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e4/e4c3dd6fc302013a0cc280644ec8e0b631336e140de427013b0c3de02f888b84.log"
+    },
+    {
+      "path": "track-a/evidence/validateLS1BLivingSiltMaterialCycle.log",
+      "bytes": 237,
+      "sha256": "a0c529c7c7c783ab23aa312758f93580dc4f101ed2a0401bebc3f629c6c1ec56",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a0/a0c529c7c7c783ab23aa312758f93580dc4f101ed2a0401bebc3f629c6c1ec56.log"
+    },
+    {
+      "path": "track-a/evidence/validateRecipeDataLoad.log",
+      "bytes": 59,
+      "sha256": "e5f0154cb2e9239573e92c431133f83c94de5fad606b5f4cf1009195f8b53e09",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e5/e5f0154cb2e9239573e92c431133f83c94de5fad606b5f4cf1009195f8b53e09.log"
+    },
+    {
+      "path": "track-a/evidence/verifyWave1CoreProfiles.log",
+      "bytes": 730,
+      "sha256": "49369b3b4a423e468773c09bd20327fabe86da5a62d6acb9de2baf49e1dcab19",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/49/49369b3b4a423e468773c09bd20327fabe86da5a62d6acb9de2baf49e1dcab19.log"
+    },
+    {
+      "path": "track-a/repository/APPLY_ARCHIVE_GRAVE1.mjs",
+      "bytes": 3401,
+      "sha256": "3f76185cb5846fa8a92e9d4cc70dd1876e8488c12ce697f31ca7517dfd365cc4",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/3f/3f76185cb5846fa8a92e9d4cc70dd1876e8488c12ce697f31ca7517dfd365cc4.mjs"
+    },
+    {
+      "path": "track-a/repository/ARCHIVE_GRAVE1_EVIDENCE/ARCHIVE_GRAVE1_TEST.mjs",
+      "bytes": 4132,
+      "sha256": "6eeebfa89c06b19f434f146f84eb61accec89551fd59be304813a1496b9f770f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/6e/6eeebfa89c06b19f434f146f84eb61accec89551fd59be304813a1496b9f770f.mjs"
+    },
+    {
+      "path": "track-a/repository/ARCHIVE_GRAVE1_EVIDENCE/LOCKED_SOURCE_HASHES.json",
+      "bytes": 18450,
+      "sha256": "b8a1ab259a86909ac13ce8d7b629da4677ca26b1a16f94a2a8e238d249e30a6f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b8/b8a1ab259a86909ac13ce8d7b629da4677ca26b1a16f94a2a8e238d249e30a6f.json"
+    },
+    {
+      "path": "track-a/repository/ARCHIVE_GRAVE1_EVIDENCE/after.json",
+      "bytes": 15686,
+      "sha256": "b37aa7f1f03da14d7bfae02903dc351b6b49e6628c3ac5b6365c0ee74ec97129",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b3/b37aa7f1f03da14d7bfae02903dc351b6b49e6628c3ac5b6365c0ee74ec97129.json"
+    },
+    {
+      "path": "track-a/repository/ARCHIVE_GRAVE1_EVIDENCE/before.json",
+      "bytes": 3557,
+      "sha256": "b7be331fad375eaa4f98356a8c2de7d3a38f150dee5953586838bed2f54989cf",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b7/b7be331fad375eaa4f98356a8c2de7d3a38f150dee5953586838bed2f54989cf.json"
+    },
+    {
+      "path": "track-a/repository/ARCHIVE_GRAVE1_EVIDENCE/browser.cjs",
+      "bytes": 2410,
+      "sha256": "52f7dd5f62716093f7bb114e7ee05f9498f2d94d945173ed1a9f1f2bd68b2036",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/52/52f7dd5f62716093f7bb114e7ee05f9498f2d94d945173ed1a9f1f2bd68b2036.cjs"
+    },
+    {
+      "path": "track-a/repository/ARCHIVE_GRAVE1_EVIDENCE/browser.json",
+      "bytes": 3132,
+      "sha256": "2f2524ba6270d113d80ce803efe2d7c65aa8d25ee05fab24b97ed043032ac806",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/2f/2f2524ba6270d113d80ce803efe2d7c65aa8d25ee05fab24b97ed043032ac806.json"
+    },
+    {
+      "path": "track-a/repository/ARCHIVE_GRAVE1_EVIDENCE/build.log",
+      "bytes": 1279,
+      "sha256": "2ef67b064ffcb8104d573f48bdc40d4d60a343effa9bebd8cccdb6669e8826b1",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/2e/2ef67b064ffcb8104d573f48bdc40d4d60a343effa9bebd8cccdb6669e8826b1.log"
+    },
+    {
+      "path": "track-a/repository/ARCHIVE_GRAVE1_EVIDENCE/contracts.json",
+      "bytes": 1946,
+      "sha256": "56fa4bbff1644093e167c6a3e82086e6679c594b768acc61f1f11cc28986d023",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/56/56fa4bbff1644093e167c6a3e82086e6679c594b768acc61f1f11cc28986d023.json"
+    },
+    {
+      "path": "track-a/repository/ARCHIVE_GRAVE1_EVIDENCE/installer.json",
+      "bytes": 257,
+      "sha256": "878c30af7d04d3a3edc6f9b131af65ccf6973eef5a8667b5ee15f5c427a95594",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/87/878c30af7d04d3a3edc6f9b131af65ccf6973eef5a8667b5ee15f5c427a95594.json"
+    },
+    {
+      "path": "track-a/repository/ARCHIVE_GRAVE1_EVIDENCE/installer_test.py",
+      "bytes": 1510,
+      "sha256": "a3c785bb4d83054cf124ff20a4f822330861a9b5b6fdf37a539586bccafc89a2",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a3/a3c785bb4d83054cf124ff20a4f822330861a9b5b6fdf37a539586bccafc89a2.py"
+    },
+    {
+      "path": "track-a/repository/ARCHIVE_GRAVE1_MANIFEST.json",
+      "bytes": 333,
+      "sha256": "8ce2f84712a5e5b2e4485662cb44c86e6fee1b87fb7e43b1dd52f2804955c4f4",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/8c/8ce2f84712a5e5b2e4485662cb44c86e6fee1b87fb7e43b1dd52f2804955c4f4.json"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/AUTHORITY1_TEST.mjs",
+      "bytes": 2941,
+      "sha256": "23735b9e8b0c52cb58b16660ad670a0ee0eb2a6799cd5d3d5fc5a547b3747c7c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/23/23735b9e8b0c52cb58b16660ad670a0ee0eb2a6799cd5d3d5fc5a547b3747c7c.mjs"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/AUTHORITY1_VALIDATE.mjs",
+      "bytes": 884,
+      "sha256": "15c24fef2932bf2068a838cf360ad735c590fb16ae70769a9e5c17978958bfd8",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/15/15c24fef2932bf2068a838cf360ad735c590fb16ae70769a9e5c17978958bfd8.mjs"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/LOCKED_GAMEPLAY_HASHES.json",
+      "bytes": 18112,
+      "sha256": "8ba272f4fe3a48ef99f8536d0b2f685b2195926d9f59c910acd51dd72893b2e4",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/8b/8ba272f4fe3a48ef99f8536d0b2f685b2195926d9f59c910acd51dd72893b2e4.json"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/after.json",
+      "bytes": 3557,
+      "sha256": "b7be331fad375eaa4f98356a8c2de7d3a38f150dee5953586838bed2f54989cf",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b7/b7be331fad375eaa4f98356a8c2de7d3a38f150dee5953586838bed2f54989cf.json"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/before.json",
+      "bytes": 3557,
+      "sha256": "b7be331fad375eaa4f98356a8c2de7d3a38f150dee5953586838bed2f54989cf",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b7/b7be331fad375eaa4f98356a8c2de7d3a38f150dee5953586838bed2f54989cf.json"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/browser.cjs",
+      "bytes": 2565,
+      "sha256": "ac060f584337b24713c03d9d3656f5c9d397a4f5037ca6519168916181a8c148",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ac/ac060f584337b24713c03d9d3656f5c9d397a4f5037ca6519168916181a8c148.cjs"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/browser.json",
+      "bytes": 7529,
+      "sha256": "f0500221582265c39030a9b0e2bb7950fa8a6ca08a86a85a008c30d4fd3c6c48",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/f0/f0500221582265c39030a9b0e2bb7950fa8a6ca08a86a85a008c30d4fd3c6c48.json"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/build.log",
+      "bytes": 1071,
+      "sha256": "f83d76cd7ba1fcd03a1bebe685183b2dd56bc6812b4709075626492e00943793",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/f8/f83d76cd7ba1fcd03a1bebe685183b2dd56bc6812b4709075626492e00943793.log"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/contracts.json",
+      "bytes": 1432,
+      "sha256": "db58b60e62b095b8581dfb9e86ccf554d1255b974bf4a5cb4f1d7aaf69e88534",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/db/db58b60e62b095b8581dfb9e86ccf554d1255b974bf4a5cb4f1d7aaf69e88534.json"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/installer.json",
+      "bytes": 451,
+      "sha256": "40b8e7455bda5e6de8207662eecb9d32f0a30b21c7115b740748027f4241909c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/40/40b8e7455bda5e6de8207662eecb9d32f0a30b21c7115b740748027f4241909c.json"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_EVIDENCE/installer_test.py",
+      "bytes": 1925,
+      "sha256": "e38051d56d8bf69c40b8954b3ee3477c4c23273eaaff81cc71475f937b6a9b8f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e3/e38051d56d8bf69c40b8954b3ee3477c4c23273eaaff81cc71475f937b6a9b8f.py"
+    },
+    {
+      "path": "track-a/repository/AUTHORITY1_MANIFEST.json",
+      "bytes": 788,
+      "sha256": "eb0f47e300ca1e51a7d7bdb1dc10d5592c84c819fb485ead8debe31129ec54e4",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/eb/eb0f47e300ca1e51a7d7bdb1dc10d5592c84c819fb485ead8debe31129ec54e4.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT0_Hierarchy_and_Preflight/BLOB_BUILD_PATH_HIERARCHY_v1.md",
+      "bytes": 12530,
+      "sha256": "e6b30fc371f6bd601c4d6f77eae2a8006e46fadedb19900ac580b323451b0f11",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e6/e6b30fc371f6bd601c4d6f77eae2a8006e46fadedb19900ac580b323451b0f11.md"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT0_Hierarchy_and_Preflight/BOT0_RAW_RESULTS.json",
+      "bytes": 18776,
+      "sha256": "c6aeef49200209c206e0c79c1bf6c41b3d4135ff7f42b74a53e59471f1bd503c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/c6/c6aeef49200209c206e0c79c1bf6c41b3d4135ff7f42b74a53e59471f1bd503c.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT0_Hierarchy_and_Preflight/BOT0_SOURCE_PREFLIGHT_RESULTS.md",
+      "bytes": 2242,
+      "sha256": "bdc86fe56157825d9556ccd33cd653ee498823b38dec4e5d33ae86fd5e743cac",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/bd/bdc86fe56157825d9556ccd33cd653ee498823b38dec4e5d33ae86fd5e743cac.md"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT0_Hierarchy_and_Preflight/BOT0_TO_BOT4_TEST_MATRIX.md",
+      "bytes": 5937,
+      "sha256": "650887b9d64081d224c218e711cab42aa37702bee6a58d474e7cfc3918c035fd",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/65/650887b9d64081d224c218e711cab42aa37702bee6a58d474e7cfc3918c035fd.md"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT0_Hierarchy_and_Preflight/README_START_HERE.md",
+      "bytes": 1285,
+      "sha256": "da71e61bb957e881a91a8a742daca0d9d1bf4972ba26a32e65bece96c9c5a43f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/da/da71e61bb957e881a91a8a742daca0d9d1bf4972ba26a32e65bece96c9c5a43f.md"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT0_Hierarchy_and_Preflight/scripts/botC0E3ConvergencePreflight.mjs",
+      "bytes": 7734,
+      "sha256": "e4874374f431249b6b934855315ecfd7f92093495c1713edf0cc5725636d3053",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e4/e4874374f431249b6b934855315ecfd7f92093495c1713edf0cc5725636d3053.mjs"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT1B_Field_Audit_20261028/BOT1C_WATCHER_ACCEPTANCE_PASS_BOX.md",
+      "bytes": 2690,
+      "sha256": "b94e32eb94a5560c8158905231a144e5a9365ac623e621e27aa18e220c25356c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b9/b94e32eb94a5560c8158905231a144e5a9365ac623e621e27aa18e220c25356c.md"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT1C_WATCHER_DELTA/MANIFEST.json",
+      "bytes": 1590,
+      "sha256": "8f26f3cb987986aa31b1cd2865a0be2c69e43406775ad6058fbcdaa2fd00e7b4",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/8f/8f26f3cb987986aa31b1cd2865a0be2c69e43406775ad6058fbcdaa2fd00e7b4.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT1D3_PERCEPTION_TEST/MANIFEST.json",
+      "bytes": 1620,
+      "sha256": "75c2520fb829a551d7e0093fa7cc6dd12f8fb7d7f54d5becdbd91c6160a2fb6d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/75/75c2520fb829a551d7e0093fa7cc6dd12f8fb7d7f54d5becdbd91c6160a2fb6d.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT1D3_PERCEPTION_TEST/docs/TESTED_EVIDENCE.md",
+      "bytes": 1098,
+      "sha256": "1eb9fd919c044824d3889efe76b63be1380c1ae092e71145fd02078459e96be2",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/1e/1eb9fd919c044824d3889efe76b63be1380c1ae092e71145fd02078459e96be2.md"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT1D3_Perception_Acquisition_20261028/BLOB_BOT1D3_PERCEPTION_TEST/MANIFEST.json",
+      "bytes": 1620,
+      "sha256": "75c2520fb829a551d7e0093fa7cc6dd12f8fb7d7f54d5becdbd91c6160a2fb6d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/75/75c2520fb829a551d7e0093fa7cc6dd12f8fb7d7f54d5becdbd91c6160a2fb6d.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT1D_FOLD_DELTA/MANIFEST.json",
+      "bytes": 1096,
+      "sha256": "aee585664f79d108004acd79fcbf4372e40d508c207d5dcd26b58f92768c3128",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ae/aee585664f79d108004acd79fcbf4372e40d508c207d5dcd26b58f92768c3128.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT1_REAL_INPUT_HARNESS/MANIFEST.json",
+      "bytes": 1088,
+      "sha256": "e36851e04c48c89e84ee6c366fc13ef852882a4baa65843a59173ff041417b8b",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e3/e36851e04c48c89e84ee6c366fc13ef852882a4baa65843a59173ff041417b8b.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT1_REAL_INPUT_HARNESS/TEST_REPORT.md",
+      "bytes": 1631,
+      "sha256": "ac1d2b3ee3f8133054fa90468eaf30530b029d0ea04d44caa977e1888b95ac2f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ac/ac1d2b3ee3f8133054fa90468eaf30530b029d0ea04d44caa977e1888b95ac2f.md"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT_SERIES1/MANIFEST.json",
+      "bytes": 8309,
+      "sha256": "d9df0428fe727140878920dd2102daa1027b646b2d785ceb5d62075adaefd8bb",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/d9/d9df0428fe727140878920dd2102daa1027b646b2d785ceb5d62075adaefd8bb.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT_SERIES1/RESULTS.md",
+      "bytes": 2090,
+      "sha256": "d7c42e9795b9ee6080888c6e7eacb7774f76a3fb5b478347a224eead57ca67e5",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/d7/d7c42e9795b9ee6080888c6e7eacb7774f76a3fb5b478347a224eead57ca67e5.md"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT_SERIES1/SILT1_EVIDENCE.json",
+      "bytes": 15490,
+      "sha256": "928e7723cb9b777349e40357c5c6681ceb8f48655a37fdca6b3fa5dfcb2e37b2",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/92/928e7723cb9b777349e40357c5c6681ceb8f48655a37fdca6b3fa5dfcb2e37b2.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT_SERIES1/SILT1_MANIFEST.json",
+      "bytes": 672,
+      "sha256": "592a3fc8131b540dd3709159fecce0f5ae822736d125150ef512e38ecd1e4d93",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/59/592a3fc8131b540dd3709159fecce0f5ae822736d125150ef512e38ecd1e4d93.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT_SERIES1/STEERING1_EVIDENCE.json",
+      "bytes": 26734,
+      "sha256": "457e4c71a1f16b1a514dd659785796fc2d6966a3cf20745db28f4658fe6a0c1a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/45/457e4c71a1f16b1a514dd659785796fc2d6966a3cf20745db28f4658fe6a0c1a.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT_SERIES1/STEERING1_MANIFEST.json",
+      "bytes": 649,
+      "sha256": "ebe0362e5dc7c88d01befd2fb60cc0c152e6852e3520b0c3b7ba658c2461432f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/eb/ebe0362e5dc7c88d01befd2fb60cc0c152e6852e3520b0c3b7ba658c2461432f.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT_SERIES1/TIMING1_EVIDENCE.json",
+      "bytes": 28254,
+      "sha256": "3fb25ed13c1009724ed6eb361d4eb58d4f9b23362b46861d096124697b4d9767",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/3f/3fb25ed13c1009724ed6eb361d4eb58d4f9b23362b46861d096124697b4d9767.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT_SERIES1/TIMING1_MANIFEST.json",
+      "bytes": 1581,
+      "sha256": "becf433296ea85af3fc6bd14dae76659e276c2671854b9b391b8463c136d4880",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/be/becf433296ea85af3fc6bd14dae76659e276c2671854b9b391b8463c136d4880.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_BOT_SERIES1/reports/latest.json",
+      "bytes": 222,
+      "sha256": "d9ff0aa4d3f02be0cd226c8d141c8c2381b772b13002add7a2ce8ad3c62b6bea",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/d9/d9ff0aa4d3f02be0cd226c8d141c8c2381b772b13002add7a2ce8ad3c62b6bea.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0C_VIS1A_DELTA/MANIFEST.json",
+      "bytes": 770,
+      "sha256": "99b330c597ba86e092ae8f3d8774639912393b7d386562ae348117ccfc2b1287",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/99/99b330c597ba86e092ae8f3d8774639912393b7d386562ae348117ccfc2b1287.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0C_VIS1B_DELTA/MANIFEST.json",
+      "bytes": 755,
+      "sha256": "9009063beb12f1f6229f1ab8b6845ff0e5857b0142b937d68a5216890881c56d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/90/9009063beb12f1f6229f1ab8b6845ff0e5857b0142b937d68a5216890881c56d.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0D1A_DELTA/MANIFEST.json",
+      "bytes": 819,
+      "sha256": "ace5d14a8565ccdbfbc99f91fe67c1262041a6d1cfe957c590761cca6a80627e",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ac/ace5d14a8565ccdbfbc99f91fe67c1262041a6d1cfe957c590761cca6a80627e.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0D1B_DELTA/MANIFEST.json",
+      "bytes": 1241,
+      "sha256": "733f447c13a221ee06612de37ec353e55055e675d8954e8d1eb77e0931175561",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/73/733f447c13a221ee06612de37ec353e55055e675d8954e8d1eb77e0931175561.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0D1C_DELTA/MANIFEST.json",
+      "bytes": 2026,
+      "sha256": "17c349b1aa71702e90ed7e4845ef16f8b83233ba53a5e51c14ae6d31fd10bf52",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/17/17c349b1aa71702e90ed7e4845ef16f8b83233ba53a5e51c14ae6d31fd10bf52.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0D2_DELTA/MANIFEST.json",
+      "bytes": 1795,
+      "sha256": "9e7fdc94212ad474efcf7854fa44c85f2da0f8a1b03af4e2d610d96517216254",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/9e/9e7fdc94212ad474efcf7854fa44c85f2da0f8a1b03af4e2d610d96517216254.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0D3A_DELTA/MANIFEST.json",
+      "bytes": 525,
+      "sha256": "71fa1758fce5d90ecbeb05d7a444e19c95c7a90c175aa476182de730cb6551d1",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/71/71fa1758fce5d90ecbeb05d7a444e19c95c7a90c175aa476182de730cb6551d1.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0D3B_DELTA/MANIFEST.json",
+      "bytes": 1218,
+      "sha256": "39022e216beebe1f9ec4c23bcecd5c546307c6ccbf491cdc8260c95cff1e5155",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/39/39022e216beebe1f9ec4c23bcecd5c546307c6ccbf491cdc8260c95cff1e5155.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0D3C_DELTA/MANIFEST.json",
+      "bytes": 697,
+      "sha256": "5e092f2e5c792d1c6da54d4fdf9b2acec6ee77d7f136d8dcbd909f5cecd00721",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/5e/5e092f2e5c792d1c6da54d4fdf9b2acec6ee77d7f136d8dcbd909f5cecd00721.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0D4_MOB1_DELTA/MANIFEST.json",
+      "bytes": 935,
+      "sha256": "afe9295fb9c3080d41d39edd660e2f3d72aa02678da14bb6099a5970a2c3acfc",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/af/afe9295fb9c3080d41d39edd660e2f3d72aa02678da14bb6099a5970a2c3acfc.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0D4_OBS1_DELTA/MANIFEST.json",
+      "bytes": 971,
+      "sha256": "e346c5ff3b5609434b86417bfc74a7ad55c6cd345c69802b546cef65422b7b62",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e3/e346c5ff3b5609434b86417bfc74a7ad55c6cd345c69802b546cef65422b7b62.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0E1_COMPOUND_DELTA/MANIFEST.json",
+      "bytes": 2668,
+      "sha256": "32ffab873f7b28824e6b65dc7bd47785c5b973700ddad4c33302efb87dcdd5b9",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/32/32ffab873f7b28824e6b65dc7bd47785c5b973700ddad4c33302efb87dcdd5b9.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0E1_COMPOUND_DELTA/TEST_REPORT.md",
+      "bytes": 718,
+      "sha256": "1be10330dfbd21f76c6d1c53019357622ae4f33d91cba0127bac8e84477009c1",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/1b/1be10330dfbd21f76c6d1c53019357622ae4f33d91cba0127bac8e84477009c1.md"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0E2B_CONVERGENCE_DELTA/MANIFEST.json",
+      "bytes": 2175,
+      "sha256": "b683f3ea27575389a05f0028bded252aebf35b70b3e66f34c6a4c029e1d92a21",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b6/b683f3ea27575389a05f0028bded252aebf35b70b3e66f34c6a4c029e1d92a21.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0E2B_CONVERGENCE_DELTA/TEST_REPORT.md",
+      "bytes": 486,
+      "sha256": "b9c2415b5b043a35e9e7af9b9902b2d80c9032708920ac2a124ad042be2c5e2c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b9/b9c2415b5b043a35e9e7af9b9902b2d80c9032708920ac2a124ad042be2c5e2c.md"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0E2_COMPOUND_DELTA/MANIFEST.json",
+      "bytes": 2298,
+      "sha256": "92fe0dd3b66f85e487587caaa4c6bad0b92aef22879e1cfa9cd6513ce1391993",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/92/92fe0dd3b66f85e487587caaa4c6bad0b92aef22879e1cfa9cd6513ce1391993.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0E2_COMPOUND_DELTA/TEST_REPORT.md",
+      "bytes": 490,
+      "sha256": "3d537a60206954bda63e691f3073535e6b135183c7a327a1c4ba25b1b3b6b4e9",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/3d/3d537a60206954bda63e691f3073535e6b135183c7a327a1c4ba25b1b3b6b4e9.md"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0E3_LANGUAGE_DELTA/MANIFEST.json",
+      "bytes": 880,
+      "sha256": "d4566ff9cedbba9ddaa98a7cc6bfe63aee7f4d70432c68d0db54b908bae6c80b",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/d4/d4566ff9cedbba9ddaa98a7cc6bfe63aee7f4d70432c68d0db54b908bae6c80b.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0E3_LIVING_CIRCUIT_DELTA/MANIFEST.json",
+      "bytes": 2094,
+      "sha256": "33ce14fab8c660ae11ea93a5734e8b7ccb718448c122b45fa9b04a304b148166",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/33/33ce14fab8c660ae11ea93a5734e8b7ccb718448c122b45fa9b04a304b148166.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_C0E3_LIVING_CIRCUIT_DELTA/TEST_REPORT.md",
+      "bytes": 669,
+      "sha256": "7ce481805147872fb7fed91728c0176ee66337f35ae531f599178b9ded4c36e6",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/7c/7ce481805147872fb7fed91728c0176ee66337f35ae531f599178b9ded4c36e6.md"
+    },
+    {
+      "path": "track-a/repository/BLOB_CONNECTION10_BOT_COVERAGE_DELTA/CONNECTION10_MANIFEST.json",
+      "bytes": 1145,
+      "sha256": "888401dbf6cdaf119d0461ae29312983b0aae245b69bbde32c4e854d50a9a2a4",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/88/888401dbf6cdaf119d0461ae29312983b0aae245b69bbde32c4e854d50a9a2a4.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_CONNECTION10_BOT_COVERAGE_DELTA/CONNECTION10_REPORT.md",
+      "bytes": 7101,
+      "sha256": "4db8374766eeab434fc1aa45294d2b988d3c29d4b0b982f0b6c5ea611e5df27d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/4d/4db8374766eeab434fc1aa45294d2b988d3c29d4b0b982f0b6c5ea611e5df27d.md"
+    },
+    {
+      "path": "track-a/repository/BLOB_CONNECTION10_BOT_COVERAGE_DELTA/EVIDENCE/attribution.json",
+      "bytes": 15436,
+      "sha256": "979f013a7d41895cfd114a4478d1be91768f761c22a83a755845bdbf341c2985",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/97/979f013a7d41895cfd114a4478d1be91768f761c22a83a755845bdbf341c2985.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_CONNECTION10_BOT_COVERAGE_DELTA/EVIDENCE/attribution.mjs",
+      "bytes": 7181,
+      "sha256": "518aa0f5ce9079e71ad6a7b99de5c31acd588f0df522020db88be21e87907522",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/51/518aa0f5ce9079e71ad6a7b99de5c31acd588f0df522020db88be21e87907522.mjs"
+    },
+    {
+      "path": "track-a/repository/BLOB_CONNECTION10_BOT_COVERAGE_DELTA/EVIDENCE/chain-browser.json",
+      "bytes": 101164,
+      "sha256": "4a72f852162cf61fa013e5031786febb5939c5fff355e9be1c94d2a561cca0aa",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/4a/4a72f852162cf61fa013e5031786febb5939c5fff355e9be1c94d2a561cca0aa.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_CONNECTION10_BOT_COVERAGE_DELTA/EVIDENCE/chain-browser.mjs",
+      "bytes": 3857,
+      "sha256": "5df172777116963e3d6251f01736f0cdd09f6b9071503c45bfc33b62f501d587",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/5d/5df172777116963e3d6251f01736f0cdd09f6b9071503c45bfc33b62f501d587.mjs"
+    },
+    {
+      "path": "track-a/repository/BLOB_CONNECTION10_BOT_COVERAGE_DELTA/EVIDENCE/installer.json",
+      "bytes": 381,
+      "sha256": "b63fc0374a6cf53a27d96ae97ba012bf489632956e41bc0b8986120a9648cb30",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b6/b63fc0374a6cf53a27d96ae97ba012bf489632956e41bc0b8986120a9648cb30.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_CONNECTION10_BOT_COVERAGE_DELTA/EVIDENCE/runner-controls.json",
+      "bytes": 397,
+      "sha256": "8f34092698d92dd2a961bb890d826045ecb6c6bff8c973c4f16a7ac9b62ce486",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/8f/8f34092698d92dd2a961bb890d826045ecb6c6bff8c973c4f16a7ac9b62ce486.json"
+    },
+    {
+      "path": "track-a/repository/BLOB_GSL4E2A_SOURCE_VERIFICATION_DELTA/GSL4E2A_COLLECT.ps1",
+      "bytes": 1545,
+      "sha256": "b8913e8a977885a0a23cf581b1249e7f59d2dff720e434bdcbc41cf9b0afd724",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b8/b8913e8a977885a0a23cf581b1249e7f59d2dff720e434bdcbc41cf9b0afd724.ps1"
+    },
+    {
+      "path": "track-a/repository/BLOB_GSL4E2A_SOURCE_VERIFICATION_DELTA/README.txt",
+      "bytes": 552,
+      "sha256": "73d13683ab2d0be13b8b044f4e3429ec93e536d6172234e7fd4cc110c20b1bbf",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/73/73d13683ab2d0be13b8b044f4e3429ec93e536d6172234e7fd4cc110c20b1bbf.txt"
+    },
+    {
+      "path": "track-a/repository/BLOB_GUIDE0_WITNESS_DELTA/MANIFEST.json",
+      "bytes": 885,
+      "sha256": "7a437fe15b848d5b33b9b390e85c85755694c7a13b239c79602dba5b6db3bfa4",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/7a/7a437fe15b848d5b33b9b390e85c85755694c7a13b239c79602dba5b6db3bfa4.json"
+    },
+    {
+      "path": "track-a/repository/BOT1B_RESULTS/BOT1B_EVIDENCE.json",
+      "bytes": 7251,
+      "sha256": "e2ceb926cc90ecc507839e94a83d31acfbc986b5abfba13cc1059e52bf5ff132",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e2/e2ceb926cc90ecc507839e94a83d31acfbc986b5abfba13cc1059e52bf5ff132.json"
+    },
+    {
+      "path": "track-a/repository/BOT1B_RESULTS/BOT1B_EVIDENCE.md",
+      "bytes": 966,
+      "sha256": "f2329edb7392ac0d731921ca59ab37bb16265ff6625505decbcca16952d93e64",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/f2/f2329edb7392ac0d731921ca59ab37bb16265ff6625505decbcca16952d93e64.md"
+    },
+    {
+      "path": "track-a/repository/BOT1B_RESULTS/BOT1_20261028T043130Z_first_slice_reader_s11/REC1.json",
+      "bytes": 99823,
+      "sha256": "128451a63794b322d6968722092e9d8773353a0f1bea34638a72c3cfb09afcbe",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/12/128451a63794b322d6968722092e9d8773353a0f1bea34638a72c3cfb09afcbe.json"
+    },
+    {
+      "path": "track-a/repository/BOT1B_RESULTS/BOT1_20261028T043130Z_first_slice_reader_s11/RUN.json",
+      "bytes": 185649,
+      "sha256": "86bb0ca65c509365cb661a9765045a23287e92b382ff64db2d1eb20d7910290c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/86/86bb0ca65c509365cb661a9765045a23287e92b382ff64db2d1eb20d7910290c.json"
+    },
+    {
+      "path": "track-a/repository/BOT1B_RESULTS/BOT1_RUN_INDEX.json",
+      "bytes": 482,
+      "sha256": "3c1c6d622fa518e52bc44f3359cbf13eb5f9120ce975cb46a616be36fc787c48",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/3c/3c1c6d622fa518e52bc44f3359cbf13eb5f9120ce975cb46a616be36fc787c48.json"
+    },
+    {
+      "path": "track-a/repository/BOT1C_RESULTS/BOT1C_20261028T051939Z_absorb_control/REC1.json",
+      "bytes": 70066,
+      "sha256": "389f8d2854adce3108e05d465cac2d034bf1f4e11e3c10d73fc1e5e47e5a4621",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/38/389f8d2854adce3108e05d465cac2d034bf1f4e11e3c10d73fc1e5e47e5a4621.json"
+    },
+    {
+      "path": "track-a/repository/BOT1C_RESULTS/BOT1C_20261028T051939Z_absorb_control/RUN.json",
+      "bytes": 9439,
+      "sha256": "9abc8f15eb12cb454dc8145046a68ada5d0ec1b60e0c8a307dbbdd3c10bb35de",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/9a/9abc8f15eb12cb454dc8145046a68ada5d0ec1b60e0c8a307dbbdd3c10bb35de.json"
+    },
+    {
+      "path": "track-a/repository/BOT1C_RESULTS/BOT1C_20261028T051939Z_no_input/REC1.json",
+      "bytes": 62817,
+      "sha256": "2a768cb97ec07a025a02d47ca8340ad79112858c3d38e454dd2e4edd64d73dfc",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/2a/2a768cb97ec07a025a02d47ca8340ad79112858c3d38e454dd2e4edd64d73dfc.json"
+    },
+    {
+      "path": "track-a/repository/BOT1C_RESULTS/BOT1C_20261028T051939Z_no_input/RUN.json",
+      "bytes": 11953,
+      "sha256": "6c0adfe28703316942c7d31ed2effd0686decdea796c4767e38eb6799caf0a36",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/6c/6c0adfe28703316942c7d31ed2effd0686decdea796c4767e38eb6799caf0a36.json"
+    },
+    {
+      "path": "track-a/repository/BOT1C_RESULTS/BOT1C_20261028T051939Z_scan_pulse/REC1.json",
+      "bytes": 78603,
+      "sha256": "401237d4b1aaa33809e62be309820d7b795c4871ee8faa629953a540ef063254",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/40/401237d4b1aaa33809e62be309820d7b795c4871ee8faa629953a540ef063254.json"
+    },
+    {
+      "path": "track-a/repository/BOT1C_RESULTS/BOT1C_20261028T051939Z_scan_pulse/RUN.json",
+      "bytes": 7423,
+      "sha256": "f71de135611a93e164fb403f8b9efbd773e21f2a0e13ff570dbd1eed03136227",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/f7/f71de135611a93e164fb403f8b9efbd773e21f2a0e13ff570dbd1eed03136227.json"
+    },
+    {
+      "path": "track-a/repository/BOT1C_RESULTS/BOT1C_20261028T051939Z_stationary_pulse/REC1.json",
+      "bytes": 83549,
+      "sha256": "f8bb8234c3ba63434b8c10b973ed65c8e6802c302bbc2f91f0d729342ee496e2",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/f8/f8bb8234c3ba63434b8c10b973ed65c8e6802c302bbc2f91f0d729342ee496e2.json"
+    },
+    {
+      "path": "track-a/repository/BOT1C_RESULTS/BOT1C_20261028T051939Z_stationary_pulse/RUN.json",
+      "bytes": 9245,
+      "sha256": "46e828c008487e393fbb47c3ee999bb66f8f7852586d638682c0b33768c28706",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/46/46e828c008487e393fbb47c3ee999bb66f8f7852586d638682c0b33768c28706.json"
+    },
+    {
+      "path": "track-a/repository/BOT1C_RESULTS/BOT1C_RUN_INDEX.json",
+      "bytes": 879,
+      "sha256": "b8b5c291a35549f8b93e87e99017911f1dd609e098106bc937b738d7024b3812",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b8/b8b5c291a35549f8b93e87e99017911f1dd609e098106bc937b738d7024b3812.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RERUN/BOT1D10A_20261101T023854Z_run01_golden/D10A_EVIDENCE.json",
+      "bytes": 2822,
+      "sha256": "73f6672beaf70df69597a801a8668271620461b5be33d95f24c06d2f0b8fe03d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/73/73f6672beaf70df69597a801a8668271620461b5be33d95f24c06d2f0b8fe03d.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RERUN/BOT1D10A_20261101T024023Z_run02_guided/D10A_EVIDENCE.json",
+      "bytes": 4861,
+      "sha256": "8799adbcc6ac993a10e37bb59cf8e926d80b26eff7be75c622b925da985336b9",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/87/8799adbcc6ac993a10e37bb59cf8e926d80b26eff7be75c622b925da985336b9.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RERUN/BOT1D10A_20261101T024129Z_run03_recovery/D10A_EVIDENCE.json",
+      "bytes": 21850,
+      "sha256": "7834e2d408e14385f450b096dfc8edb27c557278328cb8b226510d4a3a4c7eb6",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/78/7834e2d408e14385f450b096dfc8edb27c557278328cb8b226510d4a3a4c7eb6.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RERUN/BOT1D10A_20261101T024235Z_run04_recovery_control/D10A_EVIDENCE.json",
+      "bytes": 4494,
+      "sha256": "84b52132e394459a7c222402ecd38d0f6a348f646a3544f0bece8e9c6e8799c3",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/84/84b52132e394459a7c222402ecd38d0f6a348f646a3544f0bece8e9c6e8799c3.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RERUN/BOT1D10A_EVIDENCE.json",
+      "bytes": 39289,
+      "sha256": "12ae7ea07addd7e5e63320ac39e445a97e014aad365a143838f2e28f10beec2f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/12/12ae7ea07addd7e5e63320ac39e445a97e014aad365a143838f2e28f10beec2f.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RERUN/BOT1D10A_EVIDENCE.md",
+      "bytes": 1274,
+      "sha256": "9aadf28b035d9e393080a342f9f6dba50f1f7ec748d122eb9d8b69c727ab7ca8",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/9a/9aadf28b035d9e393080a342f9f6dba50f1f7ec748d122eb9d8b69c727ab7ca8.md"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RESULTS/BOT1D10A_20261101T022823Z_run01_golden/REC1.json",
+      "bytes": 377809,
+      "sha256": "fdf37af978c2308cf3c35b1b248e0172934ee056d761aa4bd1d9cc807387262f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/fd/fdf37af978c2308cf3c35b1b248e0172934ee056d761aa4bd1d9cc807387262f.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RESULTS/BOT1D10A_20261101T022823Z_run01_golden/REC1_CHECKPOINT_0045s.json",
+      "bytes": 364267,
+      "sha256": "86ec46addc16379768e24b4e8a4273e1ec2d9cc5d0608b3dcdc2739237dd3394",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/86/86ec46addc16379768e24b4e8a4273e1ec2d9cc5d0608b3dcdc2739237dd3394.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RESULTS/BOT1D10A_20261101T022823Z_run01_golden/RUN.json",
+      "bytes": 10963,
+      "sha256": "c3cbde12aba3e9e2ef1c91f5b9815d5f3b3b5d203728674a829511ca953b8ba8",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/c3/c3cbde12aba3e9e2ef1c91f5b9815d5f3b3b5d203728674a829511ca953b8ba8.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RESULTS/BOT1D10A_20261101T022917Z_run02_guided/REC1.json",
+      "bytes": 343045,
+      "sha256": "e6e944bdd455f46362e8568560aa064bbca301958c3c612e4c880dbdac56e0b1",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e6/e6e944bdd455f46362e8568560aa064bbca301958c3c612e4c880dbdac56e0b1.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RESULTS/BOT1D10A_20261101T022917Z_run02_guided/RUN.json",
+      "bytes": 10829,
+      "sha256": "3fc12ec861c53228fd990b2791c4033e85cc7f52f10dc6d9ce11538deabf25b4",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/3f/3fc12ec861c53228fd990b2791c4033e85cc7f52f10dc6d9ce11538deabf25b4.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RESULTS/BOT1D10A_20261101T023003Z_run03_recovery_control/REC1.json",
+      "bytes": 622741,
+      "sha256": "3914d53ddf596c16a2458b9b800837b759a078e26bf3ace163ab39ef84f28763",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/39/3914d53ddf596c16a2458b9b800837b759a078e26bf3ace163ab39ef84f28763.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RESULTS/BOT1D10A_20261101T023003Z_run03_recovery_control/REC1_CHECKPOINT_0074s.json",
+      "bytes": 593475,
+      "sha256": "f501630b9122d022e4add4b44cf6e52c66af81dfbcbcb03cb2f2bef812230c41",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/f5/f501630b9122d022e4add4b44cf6e52c66af81dfbcbcb03cb2f2bef812230c41.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RESULTS/BOT1D10A_20261101T023003Z_run03_recovery_control/RUN.json",
+      "bytes": 40834,
+      "sha256": "6be9076ae3b6a07dd5d17accaee6542d3ea9da6ef882eb6e9b724dc14334a96f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/6b/6be9076ae3b6a07dd5d17accaee6542d3ea9da6ef882eb6e9b724dc14334a96f.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RESULTS/BOT1D10A_20261101T023757Z_run01_golden/RUN.json",
+      "bytes": 3721,
+      "sha256": "08e9bf461e9445e2d5c7741c7078b9974d350f84572c43a01cd595af01c0cb88",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/08/08e9bf461e9445e2d5c7741c7078b9974d350f84572c43a01cd595af01c0cb88.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RESULTS/BOT1D10A_20261101T023819Z_run02_guided/RUN.json",
+      "bytes": 1464,
+      "sha256": "61836f42558cee1d69a11f0941873e5751fccd0c9108b28a683560c6072e45fc",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/61/61836f42558cee1d69a11f0941873e5751fccd0c9108b28a683560c6072e45fc.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RESULTS/BOT1D10A_20261101T023825Z_run03_recovery/RUN.json",
+      "bytes": 1467,
+      "sha256": "065554aad26847c3f46b34515a99f7a134d2666e5c7fc81f87b2e5ec5f2c7c14",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/06/065554aad26847c3f46b34515a99f7a134d2666e5c7fc81f87b2e5ec5f2c7c14.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10A_RESULTS/BOT1D10A_RUN_INDEX.json",
+      "bytes": 879,
+      "sha256": "5252cc8d84c0722ccd2b2d2f2f5733a772fe1b36fc22edee140a2208e0dda221",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/52/5252cc8d84c0722ccd2b2d2f2f5733a772fe1b36fc22edee140a2208e0dda221.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10B_RESULTS/BOT1D10B_EVIDENCE.json",
+      "bytes": 5057,
+      "sha256": "df86795db948ccbda4f6d3de44d43c72417f2df401a995b7c80d6f1ff49a3571",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/df/df86795db948ccbda4f6d3de44d43c72417f2df401a995b7c80d6f1ff49a3571.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10B_RESULTS/BOT1D10B_EVIDENCE.md",
+      "bytes": 1420,
+      "sha256": "7970a303bbc423d1af1cc2d244383615e528f04f834afcf286e97f4f8aa35b78",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/79/7970a303bbc423d1af1cc2d244383615e528f04f834afcf286e97f4f8aa35b78.md"
+    },
+    {
+      "path": "track-a/repository/BOT1D10B_RESULTS/BOT1D10B_RUN_PLAN.json",
+      "bytes": 672,
+      "sha256": "7134c9d13979f9a389dd09ecd6eb8ee27ec99f90b25397da2f1595fdf6bea639",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/71/7134c9d13979f9a389dd09ecd6eb8ee27ec99f90b25397da2f1595fdf6bea639.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10B_RESULTS/round01/BOT1D10A_RUN_INDEX.json",
+      "bytes": 644,
+      "sha256": "8d7da9b9ce52972becaa93b3256232193b1ad4d64a7bb194e29401ea48305b78",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/8d/8d7da9b9ce52972becaa93b3256232193b1ad4d64a7bb194e29401ea48305b78.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10B_RESULTS/round02/BOT1D10A_RUN_INDEX.json",
+      "bytes": 644,
+      "sha256": "645deac1ec8600690f0a8d9918347834a3b994aab7015f5c8ffb9e5d49be70cc",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/64/645deac1ec8600690f0a8d9918347834a3b994aab7015f5c8ffb9e5d49be70cc.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D10B_RESULTS/round03/BOT1D10A_RUN_INDEX.json",
+      "bytes": 644,
+      "sha256": "0020c4ed296eab6efb4d8a35d79fb05aaada92d1fbb86341026e1a2b650b0e64",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/00/0020c4ed296eab6efb4d8a35d79fb05aaada92d1fbb86341026e1a2b650b0e64.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11A_RESULTS/BOT1D11A_20261101T035535Z_01_baseline/REC1.json",
+      "bytes": 275993,
+      "sha256": "9688eb8cb5d6ec13fe68c0e28c141cdf5c71556c70f3e6d81e7c0f8bde3bfcd2",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/96/9688eb8cb5d6ec13fe68c0e28c141cdf5c71556c70f3e6d81e7c0f8bde3bfcd2.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11A_RESULTS/BOT1D11A_20261101T035535Z_01_baseline/RUN.json",
+      "bytes": 5667,
+      "sha256": "c97fa3fd9242924551f39bc2381a2fd69ae2923bedbf0e2b90b099814c9a9461",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/c9/c97fa3fd9242924551f39bc2381a2fd69ae2923bedbf0e2b90b099814c9a9461.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11A_RESULTS/BOT1D11A_20261101T035621Z_02_contact/REC1.json",
+      "bytes": 377576,
+      "sha256": "055528562e1b199359fa0a4ff485ed73b66f8eac58ef33762c54ef1c97cfe604",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/05/055528562e1b199359fa0a4ff485ed73b66f8eac58ef33762c54ef1c97cfe604.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11A_RESULTS/BOT1D11A_20261101T035621Z_02_contact/RUN.json",
+      "bytes": 6865,
+      "sha256": "674ba37af5cc87baba55e4c763477e00ee78d9a05c1def403615deac28ea70d9",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/67/674ba37af5cc87baba55e4c763477e00ee78d9a05c1def403615deac28ea70d9.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11A_RESULTS/BOT1D11A_20261101T035705Z_03_release_sweep/REC1.json",
+      "bytes": 438708,
+      "sha256": "4a92e668182d6c5e52e77a5f69dae948c78a18c5698db561f2ef9471495f8f89",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/4a/4a92e668182d6c5e52e77a5f69dae948c78a18c5698db561f2ef9471495f8f89.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11A_RESULTS/BOT1D11A_20261101T035705Z_03_release_sweep/RUN.json",
+      "bytes": 8629,
+      "sha256": "c60f523e48aed6c2237121e88519a7ac35ca1b9df8790bc9709c65ce152563f7",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/c6/c60f523e48aed6c2237121e88519a7ac35ca1b9df8790bc9709c65ce152563f7.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11A_RESULTS/BOT1D11A_20261101T035755Z_04_release_control/REC1.json",
+      "bytes": 448378,
+      "sha256": "0f6aa1b22972c93f033ea13041290a818e8fafc1b0e51d474abdf59fe3ea5351",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/0f/0f6aa1b22972c93f033ea13041290a818e8fafc1b0e51d474abdf59fe3ea5351.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11A_RESULTS/BOT1D11A_20261101T035755Z_04_release_control/RUN.json",
+      "bytes": 12494,
+      "sha256": "fc00ee0d643fca28b4f71c240f7031a8fcc6ea6c712f46609fbf458a33b1b821",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/fc/fc00ee0d643fca28b4f71c240f7031a8fcc6ea6c712f46609fbf458a33b1b821.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11A_RESULTS/BOT1D11A_AUDIT.json",
+      "bytes": 17912,
+      "sha256": "c8f11335dd673beb6d1a73c4e559c4c3a7835ac4aa80f5d5442cc8e4d0155a10",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/c8/c8f11335dd673beb6d1a73c4e559c4c3a7835ac4aa80f5d5442cc8e4d0155a10.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11A_RESULTS/BOT1D11A_AUDIT.md",
+      "bytes": 969,
+      "sha256": "18537d3e29ffd0bbec1612a67c94d6cd63027c7180daba7e89ce0419486a9c80",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/18/18537d3e29ffd0bbec1612a67c94d6cd63027c7180daba7e89ce0419486a9c80.md"
+    },
+    {
+      "path": "track-a/repository/BOT1D11A_RESULTS/BOT1D11A_RUN_INDEX.json",
+      "bytes": 1818,
+      "sha256": "de00c87d8eba7da68f978b8ab7edb4bed304f523f8e723c0db16405cf1e6489f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/de/de00c87d8eba7da68f978b8ab7edb4bed304f523f8e723c0db16405cf1e6489f.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11B_LIVE_RESULTS/BOT1D11B_20261101T044612Z_01_host_positive/REC1.json",
+      "bytes": 205766,
+      "sha256": "a0c4c937b4317a89a5be5cceb527a37958165ab46f79a23f8ffcbc057428ec93",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a0/a0c4c937b4317a89a5be5cceb527a37958165ab46f79a23f8ffcbc057428ec93.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11B_LIVE_RESULTS/BOT1D11B_20261101T044612Z_01_host_positive/RUN.json",
+      "bytes": 4328,
+      "sha256": "60ac47e794db9e530cc2c92f6dff45b1cc558c5c9f8c76ddd382479262e34293",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/60/60ac47e794db9e530cc2c92f6dff45b1cc558c5c9f8c76ddd382479262e34293.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11B_LIVE_RESULTS/BOT1D11B_20261101T044638Z_02_silt_short/REC1.json",
+      "bytes": 229135,
+      "sha256": "f9a7b10479ed404a386f471c8d16165b40c2e0642a6016a27cf7bcb8f653b373",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/f9/f9a7b10479ed404a386f471c8d16165b40c2e0642a6016a27cf7bcb8f653b373.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11B_LIVE_RESULTS/BOT1D11B_20261101T044638Z_02_silt_short/RUN.json",
+      "bytes": 4668,
+      "sha256": "a9038dd861f54c117d13da1ec7b214e5d0af40c3a71c14be991024519808a327",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a9/a9038dd861f54c117d13da1ec7b214e5d0af40c3a71c14be991024519808a327.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11B_LIVE_RESULTS/BOT1D11B_20261101T044704Z_03_silt_slow/REC1.json",
+      "bytes": 232542,
+      "sha256": "2189fefc8730a321a93b2e21f55e4bb2531416b90eb6a807942a14baaf699578",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/21/2189fefc8730a321a93b2e21f55e4bb2531416b90eb6a807942a14baaf699578.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11B_LIVE_RESULTS/BOT1D11B_20261101T044704Z_03_silt_slow/RUN.json",
+      "bytes": 5682,
+      "sha256": "cfb5efbeeb78053f16aef1393b68a840fdab24d5ea0906a0ac42149b5fee6d4a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/cf/cfb5efbeeb78053f16aef1393b68a840fdab24d5ea0906a0ac42149b5fee6d4a.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11B_LIVE_RESULTS/BOT1D11B_20261101T044728Z_04_silt_return/REC1.json",
+      "bytes": 231708,
+      "sha256": "56d9b273fdd75abf221ba5482faf5c7646d7b8a0471954d37ada2b710d9d665f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/56/56d9b273fdd75abf221ba5482faf5c7646d7b8a0471954d37ada2b710d9d665f.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11B_LIVE_RESULTS/BOT1D11B_20261101T044728Z_04_silt_return/RUN.json",
+      "bytes": 4669,
+      "sha256": "e1f024708f43d8449fcc651424af63dbee7e46a7e99a0d1abaad2824d35a1bf8",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e1/e1f024708f43d8449fcc651424af63dbee7e46a7e99a0d1abaad2824d35a1bf8.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11B_LIVE_RESULTS/BOT1D11B_LIVE_AUDIT.json",
+      "bytes": 4003,
+      "sha256": "aa982f4644c900e86d4a71cee20702c4942cfb22d9e753fe1dd985b311436155",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/aa/aa982f4644c900e86d4a71cee20702c4942cfb22d9e753fe1dd985b311436155.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11B_LIVE_RESULTS/BOT1D11B_LIVE_AUDIT.md",
+      "bytes": 915,
+      "sha256": "990f014b495dae8768c004d976a674964f8cfffb33edba299218eff6f8ade068",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/99/990f014b495dae8768c004d976a674964f8cfffb33edba299218eff6f8ade068.md"
+    },
+    {
+      "path": "track-a/repository/BOT1D11B_LIVE_RESULTS/BOT1D11B_RUN_INDEX.json",
+      "bytes": 1876,
+      "sha256": "ec0bfb3a8a1226dd8b0620f7511787d098ed8bc29590a884a7155f0da1a435cb",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ec/ec0bfb3a8a1226dd8b0620f7511787d098ed8bc29590a884a7155f0da1a435cb.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_20261102T030219Z_01_host_positive/D11C_TRACE.json",
+      "bytes": 181602,
+      "sha256": "db3e22fb8b5043a0845b8df60eaa13124afcf7e454a34025077e287ae058fe2b",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/db/db3e22fb8b5043a0845b8df60eaa13124afcf7e454a34025077e287ae058fe2b.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_20261102T030219Z_01_host_positive/REC1.json",
+      "bytes": 189720,
+      "sha256": "0ef70d7aa7577debdb898adfd0787cf2ada491508ad17640a94b5bbbd29f90d5",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/0e/0ef70d7aa7577debdb898adfd0787cf2ada491508ad17640a94b5bbbd29f90d5.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_20261102T030219Z_01_host_positive/RUN.json",
+      "bytes": 1502,
+      "sha256": "7cb00dd7c1b7e24f994b40b5b16bce00313e1cada6e0dd55a1c221b5db276608",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/7c/7cb00dd7c1b7e24f994b40b5b16bce00313e1cada6e0dd55a1c221b5db276608.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_20261102T030244Z_02_silt_natural/D11C_TRACE.json",
+      "bytes": 208928,
+      "sha256": "987e930007c5c9d19dbba26f6fdb36d2d67b6e5eff6cb7212c8795eda728b7e1",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/98/987e930007c5c9d19dbba26f6fdb36d2d67b6e5eff6cb7212c8795eda728b7e1.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_20261102T030244Z_02_silt_natural/REC1.json",
+      "bytes": 236061,
+      "sha256": "a916450d4015ca5ea2de074c31279d18de655d5e7528d3850a5f5a914b9c0fc0",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a9/a916450d4015ca5ea2de074c31279d18de655d5e7528d3850a5f5a914b9c0fc0.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_20261102T030244Z_02_silt_natural/RUN.json",
+      "bytes": 1882,
+      "sha256": "c9a49b4fd0e4b5cda236d8acee856f6b0cd69017f6361fb6d4c6ced458dfd603",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/c9/c9a49b4fd0e4b5cda236d8acee856f6b0cd69017f6361fb6d4c6ced458dfd603.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_20261102T030310Z_03_silt_controlled/D11C_TRACE.json",
+      "bytes": 152193,
+      "sha256": "9f0bc98053221014db48191f715236b507a36a4cd11cf1cc14356938324a2311",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/9f/9f0bc98053221014db48191f715236b507a36a4cd11cf1cc14356938324a2311.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_20261102T030310Z_03_silt_controlled/REC1.json",
+      "bytes": 194801,
+      "sha256": "db586ece4f452965d0f4dae0a039690c4e648a6d272e0f47ab50cdab88912e10",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/db/db586ece4f452965d0f4dae0a039690c4e648a6d272e0f47ab50cdab88912e10.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_20261102T030310Z_03_silt_controlled/RUN.json",
+      "bytes": 1398,
+      "sha256": "34438fc0faa38373a86ae88a4787f411a4cea9727fdd8bcc1404d6734d8cd416",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/34/34438fc0faa38373a86ae88a4787f411a4cea9727fdd8bcc1404d6734d8cd416.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_20261102T030332Z_04_silt_controlled_peel/D11C_TRACE.json",
+      "bytes": 227544,
+      "sha256": "d8a5f711427732be979ca36b39c53dc6bdfb1bb27efe402457fece434265479c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/d8/d8a5f711427732be979ca36b39c53dc6bdfb1bb27efe402457fece434265479c.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_20261102T030332Z_04_silt_controlled_peel/REC1.json",
+      "bytes": 227989,
+      "sha256": "a64ee8318649a8c8435ef2df5fb175d358ee16ba4996a4cc4454400319800d6e",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a6/a64ee8318649a8c8435ef2df5fb175d358ee16ba4996a4cc4454400319800d6e.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_20261102T030332Z_04_silt_controlled_peel/RUN.json",
+      "bytes": 1785,
+      "sha256": "6db3cb272028070edd743eb3737b0fb46560f2804405dd1afebcfb3d4fbdf6e3",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/6d/6db3cb272028070edd743eb3737b0fb46560f2804405dd1afebcfb3d4fbdf6e3.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_AUDIT.json",
+      "bytes": 13912,
+      "sha256": "10a7e3359c0c951685d8deec6439323310dc44501b91b74df9ec21b2ca17b119",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/10/10a7e3359c0c951685d8deec6439323310dc44501b91b74df9ec21b2ca17b119.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_AUDIT.md",
+      "bytes": 802,
+      "sha256": "4191616880f80a30ccf3cddb7d75e07f63e99c21314b97fb9f4cb4001c26c8a7",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/41/4191616880f80a30ccf3cddb7d75e07f63e99c21314b97fb9f4cb4001c26c8a7.md"
+    },
+    {
+      "path": "track-a/repository/BOT1D11C_RESULTS/BOT1D11C_RUN_INDEX.json",
+      "bytes": 1144,
+      "sha256": "203758d004e8fb91fd75c844e2d19db3d3767a751a820e78592a322b8ec227af",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/20/203758d004e8fb91fd75c844e2d19db3d3767a751a820e78592a322b8ec227af.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_20261102T033057Z_01_host_positive/D11C_TRACE.json",
+      "bytes": 176109,
+      "sha256": "98c557426f11188f5b17a030a1d97f5dcb29ed946f97679d2ba053be2eb1ccff",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/98/98c557426f11188f5b17a030a1d97f5dcb29ed946f97679d2ba053be2eb1ccff.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_20261102T033057Z_01_host_positive/REC1.json",
+      "bytes": 187432,
+      "sha256": "0aad5c4f00681a926f5e090427e02f6dce283d8aae4c346ccdc5cbd4eb57bfc8",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/0a/0aad5c4f00681a926f5e090427e02f6dce283d8aae4c346ccdc5cbd4eb57bfc8.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_20261102T033057Z_01_host_positive/RUN.json",
+      "bytes": 1502,
+      "sha256": "1211e4095a4c6a88c35252031575d6493dd18bd4f844a0965fedfc9cec235c49",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/12/1211e4095a4c6a88c35252031575d6493dd18bd4f844a0965fedfc9cec235c49.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_20261102T033124Z_02_silt_natural/D11C_TRACE.json",
+      "bytes": 247240,
+      "sha256": "0a751f8f7775594951454344706b75f6a38e25ff2a7f56fca94a6d12639dc7b9",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/0a/0a751f8f7775594951454344706b75f6a38e25ff2a7f56fca94a6d12639dc7b9.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_20261102T033124Z_02_silt_natural/REC1.json",
+      "bytes": 234631,
+      "sha256": "9f5fa25bb54d57246a956bda3a9697515c608e1e4d3e17cc92e50b265e157935",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/9f/9f5fa25bb54d57246a956bda3a9697515c608e1e4d3e17cc92e50b265e157935.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_20261102T033124Z_02_silt_natural/RUN.json",
+      "bytes": 1883,
+      "sha256": "e74f9d3ca162dfcbf81dfc8425591a3d02c9e9b4f1b8048dfabde006c4c2bda5",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e7/e74f9d3ca162dfcbf81dfc8425591a3d02c9e9b4f1b8048dfabde006c4c2bda5.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_20261102T033149Z_03_silt_controlled/D11C_TRACE.json",
+      "bytes": 163974,
+      "sha256": "fe2b2f7f8da9dbb847da0a0f9ed79ce098059755efd860aafe59f1f826ff2eef",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/fe/fe2b2f7f8da9dbb847da0a0f9ed79ce098059755efd860aafe59f1f826ff2eef.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_20261102T033149Z_03_silt_controlled/REC1.json",
+      "bytes": 195034,
+      "sha256": "c343d0e8e9083c432fc4cd2e7bf7e4c60245bea663199591f2e0f2d8dbc53582",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/c3/c343d0e8e9083c432fc4cd2e7bf7e4c60245bea663199591f2e0f2d8dbc53582.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_20261102T033149Z_03_silt_controlled/RUN.json",
+      "bytes": 1396,
+      "sha256": "1fcc1aea09a5f631c45e71c5baade24b949b6701a38850c66274062ef6967031",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/1f/1fcc1aea09a5f631c45e71c5baade24b949b6701a38850c66274062ef6967031.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_20261102T033210Z_04_silt_controlled_peel/D11C_TRACE.json",
+      "bytes": 234254,
+      "sha256": "dd7b4a896397545c181504ea5f89f6f60e0430a23b7a9fa7eea617c674ee93e6",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/dd/dd7b4a896397545c181504ea5f89f6f60e0430a23b7a9fa7eea617c674ee93e6.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_20261102T033210Z_04_silt_controlled_peel/REC1.json",
+      "bytes": 222151,
+      "sha256": "3ed7f45e0888e16eff6b17ad8a05194aad40f49d99fd1aa5b009efb637c65e6a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/3e/3ed7f45e0888e16eff6b17ad8a05194aad40f49d99fd1aa5b009efb637c65e6a.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_20261102T033210Z_04_silt_controlled_peel/RUN.json",
+      "bytes": 1785,
+      "sha256": "0490b07d1b9b6dfcf710a098535b05e623e5758000fc1ba6c974d3bc204dd421",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/04/0490b07d1b9b6dfcf710a098535b05e623e5758000fc1ba6c974d3bc204dd421.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_AUDIT.json",
+      "bytes": 15011,
+      "sha256": "47879adf2e6338236fdec537a2ed84ff70e1a5f5e0b91ec2d43d81c6c7045494",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/47/47879adf2e6338236fdec537a2ed84ff70e1a5f5e0b91ec2d43d81c6c7045494.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_AUDIT.md",
+      "bytes": 768,
+      "sha256": "8f77a1386d3dbfc1c7d48cb475767bef0cc6cd63f9585c8468503f4dd89cef69",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/8f/8f77a1386d3dbfc1c7d48cb475767bef0cc6cd63f9585c8468503f4dd89cef69.md"
+    },
+    {
+      "path": "track-a/repository/BOT1D11D_RESULTS/BOT1D11C_RUN_INDEX.json",
+      "bytes": 1145,
+      "sha256": "76b0319fe51845c86abc354be90aa7f37f7dce14b37886e64646a54dacac1475",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/76/76b0319fe51845c86abc354be90aa7f37f7dce14b37886e64646a54dacac1475.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035554Z_r01_01_host_positive/D11C_TRACE.json",
+      "bytes": 142404,
+      "sha256": "a2c9f2ec989d1f367245f014b3eef24e035c94e6d0903d7bfc79d43238593d5c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a2/a2c9f2ec989d1f367245f014b3eef24e035c94e6d0903d7bfc79d43238593d5c.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035554Z_r01_01_host_positive/REC1.json",
+      "bytes": 180824,
+      "sha256": "88a009b3857f95ff0b17f553eb8f4cc441208614b9fa9193c8dbb9350049ca61",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/88/88a009b3857f95ff0b17f553eb8f4cc441208614b9fa9193c8dbb9350049ca61.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035554Z_r01_01_host_positive/RUN.json",
+      "bytes": 1574,
+      "sha256": "562d950cce474cb18bb4c38d8e2dec87ef0b5be5f2ec06b0a82518ff70f129ee",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/56/562d950cce474cb18bb4c38d8e2dec87ef0b5be5f2ec06b0a82518ff70f129ee.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035622Z_r01_02_natural_reference/D11C_TRACE.json",
+      "bytes": 235344,
+      "sha256": "c29679c65c1e410e6f239a692433d7548a98ec7f0207ceeaf2ea41dd6ed4163a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/c2/c29679c65c1e410e6f239a692433d7548a98ec7f0207ceeaf2ea41dd6ed4163a.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035622Z_r01_02_natural_reference/REC1.json",
+      "bytes": 272865,
+      "sha256": "809337c6c4ec716ed236d830c59db68dfcd7889cc66c3915aa7bc623b55caffd",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/80/809337c6c4ec716ed236d830c59db68dfcd7889cc66c3915aa7bc623b55caffd.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035622Z_r01_02_natural_reference/RUN.json",
+      "bytes": 2348,
+      "sha256": "24cf97eee6eecb4e0cb0cc39fc0d7b15af288e3696ab105c3dd476d30863fec3",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/24/24cf97eee6eecb4e0cb0cc39fc0d7b15af288e3696ab105c3dd476d30863fec3.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035653Z_r01_03_natural_feather/D11C_TRACE.json",
+      "bytes": 259884,
+      "sha256": "7e062523f23fd5bb5090b12ad79c8d9d8f975a4f9597e262438a389b1c96a619",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/7e/7e062523f23fd5bb5090b12ad79c8d9d8f975a4f9597e262438a389b1c96a619.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035653Z_r01_03_natural_feather/REC1.json",
+      "bytes": 259248,
+      "sha256": "a25a767a0baa5bbafb7e0e46c78a5b1a28dd6b41b7db097604f73287ff3c18a9",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a2/a25a767a0baa5bbafb7e0e46c78a5b1a28dd6b41b7db097604f73287ff3c18a9.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035653Z_r01_03_natural_feather/RUN.json",
+      "bytes": 2349,
+      "sha256": "3fb63498a8385032972f6cc469c59e5bfdb3e5f1fb66c031eed53b348a0fd0b0",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/3f/3fb63498a8385032972f6cc469c59e5bfdb3e5f1fb66c031eed53b348a0fd0b0.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035721Z_r01_04_natural_brake/D11C_TRACE.json",
+      "bytes": 226720,
+      "sha256": "d722b9509945e840ef177bb8f65311d97969bc5a761ad6c0f2807815dbfb7bcd",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/d7/d722b9509945e840ef177bb8f65311d97969bc5a761ad6c0f2807815dbfb7bcd.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035721Z_r01_04_natural_brake/REC1.json",
+      "bytes": 250996,
+      "sha256": "b3731de0bbcb5166c8db741a15932b98b7f1c43e8dfc476803c37e202f0c1383",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b3/b3731de0bbcb5166c8db741a15932b98b7f1c43e8dfc476803c37e202f0c1383.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035721Z_r01_04_natural_brake/RUN.json",
+      "bytes": 2163,
+      "sha256": "05b75586a4210e98402a747e19afa1f15b0f757908a8d575fc1425389ccf8a37",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/05/05b75586a4210e98402a747e19afa1f15b0f757908a8d575fc1425389ccf8a37.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035747Z_r01_05_away_control/D11C_TRACE.json",
+      "bytes": 150350,
+      "sha256": "368c02f38a7f682b0cd055417c03508afc45e3d003c69f15536eafba4d07adbd",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/36/368c02f38a7f682b0cd055417c03508afc45e3d003c69f15536eafba4d07adbd.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035747Z_r01_05_away_control/REC1.json",
+      "bytes": 212308,
+      "sha256": "39274c21a494eae10e9356a761e79ea8b03fabaa9be5be5403de764769043129",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/39/39274c21a494eae10e9356a761e79ea8b03fabaa9be5be5403de764769043129.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_20261102T035747Z_r01_05_away_control/RUN.json",
+      "bytes": 1573,
+      "sha256": "d8bf9c455bea0ba963e0e5d426d232269e8807a9506ee3f41dd8dbf1bb5ee31f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/d8/d8bf9c455bea0ba963e0e5d426d232269e8807a9506ee3f41dd8dbf1bb5ee31f.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_AUDIT.json",
+      "bytes": 6769,
+      "sha256": "4f8fab8d194c1d4f01855b4ee1156abf4ec6d539f72b845606a911ea0d96ca83",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/4f/4f8fab8d194c1d4f01855b4ee1156abf4ec6d539f72b845606a911ea0d96ca83.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_AUDIT.md",
+      "bytes": 1107,
+      "sha256": "e4d1677bae276403a53f6c6fa57ee56ea9222524e2dd6551e8d34a4153b17660",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e4/e4d1677bae276403a53f6c6fa57ee56ea9222524e2dd6551e8d34a4153b17660.md"
+    },
+    {
+      "path": "track-a/repository/BOT1D11E_RESULTS/BOT1D11E_RUN_INDEX.json",
+      "bytes": 1753,
+      "sha256": "9442bbbdb872584aaba0ec44272075a2b352a1219064a6c9e9e1dbc24f12fdba",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/94/9442bbbdb872584aaba0ec44272075a2b352a1219064a6c9e9e1dbc24f12fdba.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T041938Z_r01_01_host_positive/D11C_TRACE.json",
+      "bytes": 289002,
+      "sha256": "32c92b3909348dd2b09517de9cbda57e5b502c53f9261bde09b9c3f389d76f89",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/32/32c92b3909348dd2b09517de9cbda57e5b502c53f9261bde09b9c3f389d76f89.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T041938Z_r01_01_host_positive/REC1.json",
+      "bytes": 182154,
+      "sha256": "42bbc31b9549c42ce71b213712878971fe13e5c6392276caa8f057306090d7e8",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/42/42bbc31b9549c42ce71b213712878971fe13e5c6392276caa8f057306090d7e8.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T041938Z_r01_01_host_positive/RUN.json",
+      "bytes": 1642,
+      "sha256": "c5c2238a311829f876bff3e2c1d34b2e0307526130b4e26ff8497bcc7c2297fc",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/c5/c5c2238a311829f876bff3e2c1d34b2e0307526130b4e26ff8497bcc7c2297fc.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042006Z_r01_02_natural_reference/D11C_TRACE.json",
+      "bytes": 564640,
+      "sha256": "a1f579177253904f2ee66db6223e677aa0474d53695180212b2568e5bc3c44a5",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a1/a1f579177253904f2ee66db6223e677aa0474d53695180212b2568e5bc3c44a5.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042006Z_r01_02_natural_reference/REC1.json",
+      "bytes": 288608,
+      "sha256": "2ee1a67c3428d59442cb2cd50977c11bf1a9963daf30112e4afd5b45fadbdbc4",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/2e/2ee1a67c3428d59442cb2cd50977c11bf1a9963daf30112e4afd5b45fadbdbc4.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042006Z_r01_02_natural_reference/RUN.json",
+      "bytes": 2418,
+      "sha256": "9da0084dfde915835192a07f3fad8ba8f92a7526b0cfb890217dfcdad7b752bf",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/9d/9da0084dfde915835192a07f3fad8ba8f92a7526b0cfb890217dfcdad7b752bf.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042038Z_r01_03_natural_feather/D11C_TRACE.json",
+      "bytes": 447527,
+      "sha256": "afa16c8ae61ceca08944b14f6f37bf672b624e504b0514b678df6fa864730cb0",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/af/afa16c8ae61ceca08944b14f6f37bf672b624e504b0514b678df6fa864730cb0.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042038Z_r01_03_natural_feather/REC1.json",
+      "bytes": 259044,
+      "sha256": "b40af9936631d57c95380a69531d40282cef5021ab6f4ecc523e916dbde1c07d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b4/b40af9936631d57c95380a69531d40282cef5021ab6f4ecc523e916dbde1c07d.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042038Z_r01_03_natural_feather/RUN.json",
+      "bytes": 2418,
+      "sha256": "2b7c8b370200c2c18bc8f17ee738f11a84641fe3643f9cc0f12bdc2fc40f5c92",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/2b/2b7c8b370200c2c18bc8f17ee738f11a84641fe3643f9cc0f12bdc2fc40f5c92.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042104Z_r01_04_natural_brake/D11C_TRACE.json",
+      "bytes": 419261,
+      "sha256": "94fe20a0e1329aca4b17c10191ffecf179a4b0eed8568cd2b7bbc888845db590",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/94/94fe20a0e1329aca4b17c10191ffecf179a4b0eed8568cd2b7bbc888845db590.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042104Z_r01_04_natural_brake/REC1.json",
+      "bytes": 250755,
+      "sha256": "dad2c5aa58b2bd9841f7059f885e73a6b45f7b2ca237862d592eda317b5c2da8",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/da/dad2c5aa58b2bd9841f7059f885e73a6b45f7b2ca237862d592eda317b5c2da8.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042104Z_r01_04_natural_brake/RUN.json",
+      "bytes": 2231,
+      "sha256": "4f996e23a284dc222314b671a4623047f86dc8c5b27805e1685f2cfaa953eb73",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/4f/4f996e23a284dc222314b671a4623047f86dc8c5b27805e1685f2cfaa953eb73.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042131Z_r01_05_away_control/D11C_TRACE.json",
+      "bytes": 280963,
+      "sha256": "5755740874cdff09857b04da064874410e77246dd3970aa7b769004cde6fec89",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/57/5755740874cdff09857b04da064874410e77246dd3970aa7b769004cde6fec89.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042131Z_r01_05_away_control/REC1.json",
+      "bytes": 226554,
+      "sha256": "0330de88b63b8e00ccb30249064ec326909009c0d1d4a0623d816ff433ff3c05",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/03/0330de88b63b8e00ccb30249064ec326909009c0d1d4a0623d816ff433ff3c05.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042131Z_r01_05_away_control/RUN.json",
+      "bytes": 1641,
+      "sha256": "8d8efdc7ae9d3ca1e49432c0f8663a95a802a63de9855172c3cd9d8004a3597a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/8d/8d8efdc7ae9d3ca1e49432c0f8663a95a802a63de9855172c3cd9d8004a3597a.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042158Z_r02_06_natural_brake/D11C_TRACE.json",
+      "bytes": 383561,
+      "sha256": "d3e4c70444d0d0f5a27078d2a08a71c2de3afc52f414dfe7b470e7ff1363400f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/d3/d3e4c70444d0d0f5a27078d2a08a71c2de3afc52f414dfe7b470e7ff1363400f.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042158Z_r02_06_natural_brake/REC1.json",
+      "bytes": 250510,
+      "sha256": "a0e01221c5f4363f2410208724be9567e10e8398b7f599dd9bb87fcd55f755b0",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a0/a0e01221c5f4363f2410208724be9567e10e8398b7f599dd9bb87fcd55f755b0.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042158Z_r02_06_natural_brake/RUN.json",
+      "bytes": 2231,
+      "sha256": "278e59ce41d2ed58b8f3b70a09ae6b24fc8e44552d371ba1bfc670149c34f384",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/27/278e59ce41d2ed58b8f3b70a09ae6b24fc8e44552d371ba1bfc670149c34f384.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042225Z_r02_07_natural_feather/D11C_TRACE.json",
+      "bytes": 437883,
+      "sha256": "94ab4e6c996cc40e94883a0d7341723cc68b3634de8fa1967be9a2a081b98c2a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/94/94ab4e6c996cc40e94883a0d7341723cc68b3634de8fa1967be9a2a081b98c2a.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042225Z_r02_07_natural_feather/REC1.json",
+      "bytes": 266134,
+      "sha256": "9dbec708d419d7e7e022db8acdd50bf21d69857cd2a4e020733adb4981535e36",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/9d/9dbec708d419d7e7e022db8acdd50bf21d69857cd2a4e020733adb4981535e36.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042225Z_r02_07_natural_feather/RUN.json",
+      "bytes": 2416,
+      "sha256": "f14ea7cb48fc8e1641274ffff7066b36d06fe933355ab7a094f8cece96ea3097",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/f1/f14ea7cb48fc8e1641274ffff7066b36d06fe933355ab7a094f8cece96ea3097.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042253Z_r02_08_natural_reference/D11C_TRACE.json",
+      "bytes": 468457,
+      "sha256": "f64c834ebf4121bb34342fa55214e0aad00f5779db02dabd9b46d652a51d2981",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/f6/f64c834ebf4121bb34342fa55214e0aad00f5779db02dabd9b46d652a51d2981.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042253Z_r02_08_natural_reference/REC1.json",
+      "bytes": 269611,
+      "sha256": "4576f980228f8d83938622bf88d59a614e09f58bf246d41f3d0ba0c2765cedd7",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/45/4576f980228f8d83938622bf88d59a614e09f58bf246d41f3d0ba0c2765cedd7.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042253Z_r02_08_natural_reference/RUN.json",
+      "bytes": 2418,
+      "sha256": "04fc8ce656e2d70b15be61d401811ef66e405c39c67ebe7a7c5492c3dc5eb9da",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/04/04fc8ce656e2d70b15be61d401811ef66e405c39c67ebe7a7c5492c3dc5eb9da.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042321Z_r03_09_natural_reference/D11C_TRACE.json",
+      "bytes": 487986,
+      "sha256": "fd01451167ee991bc957bbfe7d170344e16de9688d4be815e5bdafcb6e8aead6",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/fd/fd01451167ee991bc957bbfe7d170344e16de9688d4be815e5bdafcb6e8aead6.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042321Z_r03_09_natural_reference/REC1.json",
+      "bytes": 276222,
+      "sha256": "cdbc521e57622b109183eaaf3a3dce5749d146ec2619ab1ea7176cd2fe5bdc85",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/cd/cdbc521e57622b109183eaaf3a3dce5749d146ec2619ab1ea7176cd2fe5bdc85.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042321Z_r03_09_natural_reference/RUN.json",
+      "bytes": 2415,
+      "sha256": "4b52f82d9c72cb7361cde6d4fe8eb21ca940b046708828013e286d85f84e7158",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/4b/4b52f82d9c72cb7361cde6d4fe8eb21ca940b046708828013e286d85f84e7158.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042348Z_r03_10_natural_feather/D11C_TRACE.json",
+      "bytes": 483168,
+      "sha256": "02fc02093c2a7ff8a2d612e0b3e72fcd0de86b1225f6c32feb961644f5a7a978",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/02/02fc02093c2a7ff8a2d612e0b3e72fcd0de86b1225f6c32feb961644f5a7a978.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042348Z_r03_10_natural_feather/REC1.json",
+      "bytes": 263665,
+      "sha256": "f188a93b7197a4821ad7f0a1ca7c9d6b1a6ff37ab96c89d923fa88baba63c9da",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/f1/f188a93b7197a4821ad7f0a1ca7c9d6b1a6ff37ab96c89d923fa88baba63c9da.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042348Z_r03_10_natural_feather/RUN.json",
+      "bytes": 2418,
+      "sha256": "b75e35b19461062f6bfeef95d898fe513b550b086717b6d8184f1853fb418ee1",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b7/b75e35b19461062f6bfeef95d898fe513b550b086717b6d8184f1853fb418ee1.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042416Z_r03_11_natural_brake/D11C_TRACE.json",
+      "bytes": 427304,
+      "sha256": "a7dc15b956935f4336d5e75ef65c269b2814045ca709f5d25523783db59f1b9c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a7/a7dc15b956935f4336d5e75ef65c269b2814045ca709f5d25523783db59f1b9c.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042416Z_r03_11_natural_brake/REC1.json",
+      "bytes": 251043,
+      "sha256": "b223ea82508984f9901f099e9032798c21b529477c34d2d5dc68d59e16b3367d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b2/b223ea82508984f9901f099e9032798c21b529477c34d2d5dc68d59e16b3367d.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_20261102T042416Z_r03_11_natural_brake/RUN.json",
+      "bytes": 2231,
+      "sha256": "0bd43bacf64ddaec2b9ac81f3aaeef26332f721a1c7b82a63ea4be513ca8525b",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/0b/0bd43bacf64ddaec2b9ac81f3aaeef26332f721a1c7b82a63ea4be513ca8525b.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_AUDIT.json",
+      "bytes": 10970,
+      "sha256": "0bd14c445db296122280e5d7a5c9b355cb6f7916bbd3afb5b157c9b4e7315804",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/0b/0bd14c445db296122280e5d7a5c9b355cb6f7916bbd3afb5b157c9b4e7315804.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11F_RESULTS/BOT1D11F_RUN_INDEX.json",
+      "bytes": 3375,
+      "sha256": "fe7838ee3c0353767282af9234b45f0d2220682d12e81e0385f48c87d630a159",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/fe/fe7838ee3c0353767282af9234b45f0d2220682d12e81e0385f48c87d630a159.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050541Z_r01_01_host_positive/D11C_TRACE.json",
+      "bytes": 359291,
+      "sha256": "9cd46bef6d8399ad5fc661171357cdfbf717223fc808652b720c4652d8f3ae72",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/9c/9cd46bef6d8399ad5fc661171357cdfbf717223fc808652b720c4652d8f3ae72.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050541Z_r01_01_host_positive/REC1.json",
+      "bytes": 204106,
+      "sha256": "2996d6b667619ced874a8c17af6a4d0de8e9d55c145dbd58d066ee70f318e151",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/29/2996d6b667619ced874a8c17af6a4d0de8e9d55c145dbd58d066ee70f318e151.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050541Z_r01_01_host_positive/RUN.json",
+      "bytes": 1642,
+      "sha256": "2190842facbb602f41270d654f9bc9d3503116131fcc73808cf06b8b60bdf56f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/21/2190842facbb602f41270d654f9bc9d3503116131fcc73808cf06b8b60bdf56f.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050606Z_r01_02_natural_reference/D11C_TRACE.json",
+      "bytes": 608053,
+      "sha256": "9861240115e052fc41deeb54a4e73e645e30a970f5d0ccd5018d879a321b2279",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/98/9861240115e052fc41deeb54a4e73e645e30a970f5d0ccd5018d879a321b2279.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050606Z_r01_02_natural_reference/REC1.json",
+      "bytes": 271440,
+      "sha256": "a806136874ac29901d546b752304ce4a696aaa4ad5039940344dc19800fa7f04",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a8/a806136874ac29901d546b752304ce4a696aaa4ad5039940344dc19800fa7f04.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050606Z_r01_02_natural_reference/RUN.json",
+      "bytes": 2418,
+      "sha256": "debe9490d19ba4533519cbcc4382e67bc9dab4eb8980d60ff9c13419a8eb51eb",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/de/debe9490d19ba4533519cbcc4382e67bc9dab4eb8980d60ff9c13419a8eb51eb.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050634Z_r01_03_natural_feather/D11C_TRACE.json",
+      "bytes": 638061,
+      "sha256": "b557e5e5d4d14b9ee249939bd14e986e48768973f46791aeae6cefba822fe66f",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b5/b557e5e5d4d14b9ee249939bd14e986e48768973f46791aeae6cefba822fe66f.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050634Z_r01_03_natural_feather/REC1.json",
+      "bytes": 261838,
+      "sha256": "236df43836ded528cc6aec01dc422a00f93a21d694fd1ea3ba9468183e636326",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/23/236df43836ded528cc6aec01dc422a00f93a21d694fd1ea3ba9468183e636326.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050634Z_r01_03_natural_feather/RUN.json",
+      "bytes": 2418,
+      "sha256": "763f723592483c7efa8c963199453606dde9500632316e30d67a0f3ac5f237e2",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/76/763f723592483c7efa8c963199453606dde9500632316e30d67a0f3ac5f237e2.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050658Z_r01_04_natural_brake/D11C_TRACE.json",
+      "bytes": 568837,
+      "sha256": "cecb2b98c65eea4783a0d2df8947004e6df6704eddee75e6fcbdafcfd6c97acc",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ce/cecb2b98c65eea4783a0d2df8947004e6df6704eddee75e6fcbdafcfd6c97acc.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050658Z_r01_04_natural_brake/REC1.json",
+      "bytes": 251832,
+      "sha256": "78682ee64263474b844f08b2dbed29cc52dea8f0623b37530010ab834d2abeb7",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/78/78682ee64263474b844f08b2dbed29cc52dea8f0623b37530010ab834d2abeb7.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050658Z_r01_04_natural_brake/RUN.json",
+      "bytes": 2233,
+      "sha256": "39db6badada3523a17566ed8eabf8d191d0e4e6c1153ae5eaa94efb014c6fe1a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/39/39db6badada3523a17566ed8eabf8d191d0e4e6c1153ae5eaa94efb014c6fe1a.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050724Z_r01_05_away_control/D11C_TRACE.json",
+      "bytes": 406243,
+      "sha256": "5651fdb705eb8368256ca55074bebbe0294515f19d85bb43fb1130ba6a431a3e",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/56/5651fdb705eb8368256ca55074bebbe0294515f19d85bb43fb1130ba6a431a3e.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050724Z_r01_05_away_control/REC1.json",
+      "bytes": 219200,
+      "sha256": "277f3cdc2a60c4421cae142128d311d0ad2fdf8e28193ae9483d721d25a6c600",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/27/277f3cdc2a60c4421cae142128d311d0ad2fdf8e28193ae9483d721d25a6c600.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050724Z_r01_05_away_control/RUN.json",
+      "bytes": 1641,
+      "sha256": "7bf08ae696f51db47a62882e3be0f2af0371640e6a187797219b2fa9f06dcf2a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/7b/7bf08ae696f51db47a62882e3be0f2af0371640e6a187797219b2fa9f06dcf2a.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050746Z_r02_06_natural_brake/D11C_TRACE.json",
+      "bytes": 581111,
+      "sha256": "5977ce451aca256e6aa75f36018f96725ed8425c5e9dee4b95a261c00695fefc",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/59/5977ce451aca256e6aa75f36018f96725ed8425c5e9dee4b95a261c00695fefc.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050746Z_r02_06_natural_brake/REC1.json",
+      "bytes": 252291,
+      "sha256": "0de397a3b6334c944077c0b74d1dcc03d3072f99ecad36604744f3557fa047f4",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/0d/0de397a3b6334c944077c0b74d1dcc03d3072f99ecad36604744f3557fa047f4.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050746Z_r02_06_natural_brake/RUN.json",
+      "bytes": 2233,
+      "sha256": "7895c0bbd6dbbfd04f15e07dfcd6532ed91dbfc82f23f8eb3cf49a9c953c3fef",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/78/7895c0bbd6dbbfd04f15e07dfcd6532ed91dbfc82f23f8eb3cf49a9c953c3fef.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050810Z_r02_07_natural_feather/D11C_TRACE.json",
+      "bytes": 626078,
+      "sha256": "7b69817d9fc11bf1f2e77045ee30355d6d159d28675943d39981ea4eb6afd343",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/7b/7b69817d9fc11bf1f2e77045ee30355d6d159d28675943d39981ea4eb6afd343.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050810Z_r02_07_natural_feather/REC1.json",
+      "bytes": 256764,
+      "sha256": "b9faed662fa9a83c44e8a25af4a3c6a6f1b903306118bbda075b4b1d93b34487",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b9/b9faed662fa9a83c44e8a25af4a3c6a6f1b903306118bbda075b4b1d93b34487.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050810Z_r02_07_natural_feather/RUN.json",
+      "bytes": 2418,
+      "sha256": "5dc3b277021e0750c935a000e7ecff72ea7b648cc68d4e40473d3078bfac8557",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/5d/5dc3b277021e0750c935a000e7ecff72ea7b648cc68d4e40473d3078bfac8557.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050836Z_r02_08_natural_reference/D11C_TRACE.json",
+      "bytes": 649272,
+      "sha256": "2c8a437459e903faf4bb7fea18b7997ec5cac2a920ff47d41d52a51c3521b0c6",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/2c/2c8a437459e903faf4bb7fea18b7997ec5cac2a920ff47d41d52a51c3521b0c6.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050836Z_r02_08_natural_reference/REC1.json",
+      "bytes": 268768,
+      "sha256": "2d236fa4c6ae9e459c5d61a3a941e8e453e491d9d64cbac4cbe8adb6e57e7355",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/2d/2d236fa4c6ae9e459c5d61a3a941e8e453e491d9d64cbac4cbe8adb6e57e7355.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050836Z_r02_08_natural_reference/RUN.json",
+      "bytes": 2418,
+      "sha256": "f801e00aa9e46e13d00629a7a28aa8967c95140223eadd09b4ab82d98a1b4a3a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/f8/f801e00aa9e46e13d00629a7a28aa8967c95140223eadd09b4ab82d98a1b4a3a.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050903Z_r03_09_natural_reference/D11C_TRACE.json",
+      "bytes": 622146,
+      "sha256": "327572b40f8a5146cd2d25d75e0fa33f87c2a17b245c22099230aec5ef82f6cd",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/32/327572b40f8a5146cd2d25d75e0fa33f87c2a17b245c22099230aec5ef82f6cd.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050903Z_r03_09_natural_reference/REC1.json",
+      "bytes": 268774,
+      "sha256": "3acdf634511a306bb7c41b2fcf8fc82821a81bf043a6c0e1dbf4db846f17038c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/3a/3acdf634511a306bb7c41b2fcf8fc82821a81bf043a6c0e1dbf4db846f17038c.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050903Z_r03_09_natural_reference/RUN.json",
+      "bytes": 2418,
+      "sha256": "4a9ff48b2c30242aafe81572de293eefa431144b29eb4a28192ea7a38a337e97",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/4a/4a9ff48b2c30242aafe81572de293eefa431144b29eb4a28192ea7a38a337e97.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050928Z_r03_10_natural_feather/D11C_TRACE.json",
+      "bytes": 597746,
+      "sha256": "2432fc44d509de48933f9ec259d79822e647754e61313d456b699b16c5352bad",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/24/2432fc44d509de48933f9ec259d79822e647754e61313d456b699b16c5352bad.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050928Z_r03_10_natural_feather/REC1.json",
+      "bytes": 266516,
+      "sha256": "8b25677a0e7b96dd9a6c447e26d1c535b5cd9d1d67a2f2e21bcc85d0af2030a6",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/8b/8b25677a0e7b96dd9a6c447e26d1c535b5cd9d1d67a2f2e21bcc85d0af2030a6.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050928Z_r03_10_natural_feather/RUN.json",
+      "bytes": 2418,
+      "sha256": "0c862ea6a29972578b9c04405decf2beaf9e8e202e58bb484b63a07f1c47f3a0",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/0c/0c862ea6a29972578b9c04405decf2beaf9e8e202e58bb484b63a07f1c47f3a0.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050954Z_r03_11_natural_brake/D11C_TRACE.json",
+      "bytes": 582581,
+      "sha256": "23387dc128225b6b4e097d6bcaff380a4075bb1869c1efb24179036b7f406c4a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/23/23387dc128225b6b4e097d6bcaff380a4075bb1869c1efb24179036b7f406c4a.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050954Z_r03_11_natural_brake/REC1.json",
+      "bytes": 252160,
+      "sha256": "0fa4d4577cc386f9124c0cc7db9ec5305bd554d4e29662ef06ebd7c3976dda84",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/0f/0fa4d4577cc386f9124c0cc7db9ec5305bd554d4e29662ef06ebd7c3976dda84.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_20261102T050954Z_r03_11_natural_brake/RUN.json",
+      "bytes": 2233,
+      "sha256": "c5d3b288f9d8cfe9414b6cfdde49238eccefd4fcfa6763651229bc03af4c50e2",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/c5/c5d3b288f9d8cfe9414b6cfdde49238eccefd4fcfa6763651229bc03af4c50e2.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_AUDIT.json",
+      "bytes": 10785,
+      "sha256": "12589c9e3610eca233b6b688acd287a60e27f7847bc8dae446c14025f1352750",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/12/12589c9e3610eca233b6b688acd287a60e27f7847bc8dae446c14025f1352750.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11G_REBASE_RESULTS/BOT1D11F_RUN_INDEX.json",
+      "bytes": 3380,
+      "sha256": "15c7cc2da7fd85394e37db5b12fd7d41b12d2941f2080955195b37fad56f6286",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/15/15c7cc2da7fd85394e37db5b12fd7d41b12d2941f2080955195b37fad56f6286.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224738Z_r01_01_host_positive/D11C_TRACE.json",
+      "bytes": 597808,
+      "sha256": "646939985a951f8ababe2d943e37b38fba72f38dec7b38b9cab8fab3c3c7da62",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/64/646939985a951f8ababe2d943e37b38fba72f38dec7b38b9cab8fab3c3c7da62.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224738Z_r01_01_host_positive/REC1.json",
+      "bytes": 201675,
+      "sha256": "582ddcfd79bd0306c078b4c0ff00cd257d2d24dcb360ccc02a5c610277f85e64",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/58/582ddcfd79bd0306c078b4c0ff00cd257d2d24dcb360ccc02a5c610277f85e64.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224738Z_r01_01_host_positive/RUN.json",
+      "bytes": 1642,
+      "sha256": "47d5d45c09bfd0d489d17f0064a233ef6f53b26d02d366ad67281061c9fe43f1",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/47/47d5d45c09bfd0d489d17f0064a233ef6f53b26d02d366ad67281061c9fe43f1.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224804Z_r01_02_natural_reference/D11C_TRACE.json",
+      "bytes": 1084475,
+      "sha256": "754ba670c97219fc5732ba70479df6c9382af75cdabce842591e0a3ffd8d2e98",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/75/754ba670c97219fc5732ba70479df6c9382af75cdabce842591e0a3ffd8d2e98.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224804Z_r01_02_natural_reference/REC1.json",
+      "bytes": 282993,
+      "sha256": "234274322636a4584524440c5bc6c2de0f1b6b552f2533fc19ae18f03f43859b",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/23/234274322636a4584524440c5bc6c2de0f1b6b552f2533fc19ae18f03f43859b.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224804Z_r01_02_natural_reference/RUN.json",
+      "bytes": 2418,
+      "sha256": "394cc7ebf58a3fc407bba43f3995a3c910e09d4b80f5da793f54f9728925f2ba",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/39/394cc7ebf58a3fc407bba43f3995a3c910e09d4b80f5da793f54f9728925f2ba.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224832Z_r01_03_natural_feather/D11C_TRACE.json",
+      "bytes": 895838,
+      "sha256": "6a165d38ab8133b1b5e7790b0682eda95a1aa7d8a302a59ff777b80f6b9160d8",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/6a/6a165d38ab8133b1b5e7790b0682eda95a1aa7d8a302a59ff777b80f6b9160d8.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224832Z_r01_03_natural_feather/REC1.json",
+      "bytes": 270230,
+      "sha256": "252310ecc04f1ae961abb750be65aa52dcc960f631a99addad4a9ffc615ca889",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/25/252310ecc04f1ae961abb750be65aa52dcc960f631a99addad4a9ffc615ca889.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224832Z_r01_03_natural_feather/RUN.json",
+      "bytes": 2418,
+      "sha256": "cd156029a2d12eb9b9a47f7e8035da2ef4fb13638cd7dcb0bce8f3f3ecb61c78",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/cd/cd156029a2d12eb9b9a47f7e8035da2ef4fb13638cd7dcb0bce8f3f3ecb61c78.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224901Z_r01_04_natural_brake/D11C_TRACE.json",
+      "bytes": 820771,
+      "sha256": "9a75a6e5aa0da3060d1fe97743d2e6de67f4783e0928f8876e1ddc87b9eecb75",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/9a/9a75a6e5aa0da3060d1fe97743d2e6de67f4783e0928f8876e1ddc87b9eecb75.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224901Z_r01_04_natural_brake/REC1.json",
+      "bytes": 258437,
+      "sha256": "0f680ee40fbcb045615855e19ab579a583738522853734eaa81c786dbd993a58",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/0f/0f680ee40fbcb045615855e19ab579a583738522853734eaa81c786dbd993a58.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224901Z_r01_04_natural_brake/RUN.json",
+      "bytes": 2233,
+      "sha256": "ffd0167620d626111cd604ce5a3b3c47a39a8dfcd594ac1b5e98ae9961cfb510",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ff/ffd0167620d626111cd604ce5a3b3c47a39a8dfcd594ac1b5e98ae9961cfb510.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224929Z_r01_05_away_control/D11C_TRACE.json",
+      "bytes": 809568,
+      "sha256": "f5fbe4e66d73d81c37296928e457ad8affffc7b761214e4799fc9b820c1c194b",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/f5/f5fbe4e66d73d81c37296928e457ad8affffc7b761214e4799fc9b820c1c194b.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224929Z_r01_05_away_control/REC1.json",
+      "bytes": 231974,
+      "sha256": "12c4f9cc6057d19d03a9694ef61329382128a86e86a676609a26a32ed682f4d6",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/12/12c4f9cc6057d19d03a9694ef61329382128a86e86a676609a26a32ed682f4d6.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224929Z_r01_05_away_control/RUN.json",
+      "bytes": 1643,
+      "sha256": "172869963ddaa0b73c4e8583a1289d428e30560d17cdfea91461a1b9b64b027e",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/17/172869963ddaa0b73c4e8583a1289d428e30560d17cdfea91461a1b9b64b027e.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224952Z_r02_06_natural_brake/D11C_TRACE.json",
+      "bytes": 1015810,
+      "sha256": "0eecbfc56f18026a4d2a88d379e364d306710e518f9a557d3dca5ff5045a6bc8",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/0e/0eecbfc56f18026a4d2a88d379e364d306710e518f9a557d3dca5ff5045a6bc8.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224952Z_r02_06_natural_brake/REC1.json",
+      "bytes": 264622,
+      "sha256": "8986f2412b6ed6dc9eb6370f47b3d99a00acb878a8d2b63af5d9080524222980",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/89/8986f2412b6ed6dc9eb6370f47b3d99a00acb878a8d2b63af5d9080524222980.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T224952Z_r02_06_natural_brake/RUN.json",
+      "bytes": 2233,
+      "sha256": "81da5902d680b6c88f2c9e1bea5dbbe57679ee6a4a08ff36876dfa4b5ccbb70c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/81/81da5902d680b6c88f2c9e1bea5dbbe57679ee6a4a08ff36876dfa4b5ccbb70c.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T225016Z_r02_07_natural_feather/D11C_TRACE.json",
+      "bytes": 1007517,
+      "sha256": "80c0e8eb3d731f50d1664515e1d771dd6791f7fa0ea38a36f9692ce94e339c5c",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/80/80c0e8eb3d731f50d1664515e1d771dd6791f7fa0ea38a36f9692ce94e339c5c.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T225016Z_r02_07_natural_feather/REC1.json",
+      "bytes": 273519,
+      "sha256": "4026f8b2198edf7b18cf1e6fb2e3840dbd329cf792fbd9a9dfa077d666a1eed9",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/40/4026f8b2198edf7b18cf1e6fb2e3840dbd329cf792fbd9a9dfa077d666a1eed9.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T225016Z_r02_07_natural_feather/RUN.json",
+      "bytes": 2418,
+      "sha256": "2139bcea7d3b5c61645c60d961d7cebdad48b11d36640ea371138b5aa2424b69",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/21/2139bcea7d3b5c61645c60d961d7cebdad48b11d36640ea371138b5aa2424b69.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T225041Z_r02_08_natural_reference/D11C_TRACE.json",
+      "bytes": 1108211,
+      "sha256": "7b163c2f22240fc7e68590d24328a9d9f94732e8bcf927d536311bc9367adb55",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/7b/7b163c2f22240fc7e68590d24328a9d9f94732e8bcf927d536311bc9367adb55.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T225041Z_r02_08_natural_reference/REC1.json",
+      "bytes": 280539,
+      "sha256": "5b7d51cf303780b99c21900dd32e850e39d9556d954fcafd4ce567f58bfbbce3",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/5b/5b7d51cf303780b99c21900dd32e850e39d9556d954fcafd4ce567f58bfbbce3.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T225041Z_r02_08_natural_reference/RUN.json",
+      "bytes": 2418,
+      "sha256": "5a391dbec65b6053fcc3cf29319b6593c93001b598e35c73c0b9d438adf8af2e",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/5a/5a391dbec65b6053fcc3cf29319b6593c93001b598e35c73c0b9d438adf8af2e.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T225107Z_r03_09_natural_reference/REC1.json",
+      "bytes": 282012,
+      "sha256": "045a5f80d3e487d3705267f4c88f44be0dfa309ae2663e88ec4a818be8753841",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/04/045a5f80d3e487d3705267f4c88f44be0dfa309ae2663e88ec4a818be8753841.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T225107Z_r03_09_natural_reference/RUN.json",
+      "bytes": 2418,
+      "sha256": "73deb4c7454001326e338af1b8f19627c944eb3148606f60572cd88dd493a32d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/73/73deb4c7454001326e338af1b8f19627c944eb3148606f60572cd88dd493a32d.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T225133Z_r03_10_natural_feather/REC1.json",
+      "bytes": 277234,
+      "sha256": "215cebe22388f6d6b99d6e330e61861df416e8ddc844f8f57c878b96c0362ab5",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/21/215cebe22388f6d6b99d6e330e61861df416e8ddc844f8f57c878b96c0362ab5.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T225133Z_r03_10_natural_feather/RUN.json",
+      "bytes": 2418,
+      "sha256": "53d12340783d70a84ba33ce54e271e9e0b73519eaf9dee04d5a2673100554c8a",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/53/53d12340783d70a84ba33ce54e271e9e0b73519eaf9dee04d5a2673100554c8a.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T225159Z_r03_11_natural_brake/REC1.json",
+      "bytes": 269153,
+      "sha256": "93391873fe9ada61cb0f96ffee74c0bd96d5a454b085ab873f443761587173fe",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/93/93391873fe9ada61cb0f96ffee74c0bd96d5a454b085ab873f443761587173fe.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_20261102T225159Z_r03_11_natural_brake/RUN.json",
+      "bytes": 2233,
+      "sha256": "4ab307f862316a305ea6c26bb66f6fc1f75a8529cefcae3168423ef12d13f577",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/4a/4ab307f862316a305ea6c26bb66f6fc1f75a8529cefcae3168423ef12d13f577.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_AUDIT.json",
+      "bytes": 10784,
+      "sha256": "e1de513327df9e3e0869766aacd61fb40c59e0c78f10126864c9b2f004f58424",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e1/e1de513327df9e3e0869766aacd61fb40c59e0c78f10126864c9b2f004f58424.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11F_RUN_INDEX.json",
+      "bytes": 3381,
+      "sha256": "53ffc3de641acd2dd52b837920f5eadf85ea888206d5a2a4b7b4a34a8638aabf",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/53/53ffc3de641acd2dd52b837920f5eadf85ea888206d5a2a4b7b4a34a8638aabf.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11H_RESULTS/BOT1D11H_AUDIT.json",
+      "bytes": 13117,
+      "sha256": "1b7ef079b4135f673879dc4ae12339973473dd37b30a37081588a0f9e6c766c7",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/1b/1b7ef079b4135f673879dc4ae12339973473dd37b30a37081588a0f9e6c766c7.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11I_RESULTS/BOT1D11F_AUDIT.json",
+      "bytes": 13831,
+      "sha256": "a4976df67c9f376a8c0dd5e952fc87678f5a04ad45414fda2fd2be220b62d310",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a4/a4976df67c9f376a8c0dd5e952fc87678f5a04ad45414fda2fd2be220b62d310.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11I_RESULTS/BOT1D11H_AUDIT.json",
+      "bytes": 16900,
+      "sha256": "b90f0035097c7f18f646afdf203b8731d456f1cebea1aff1df9a0f5d5f4a3b5d",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/b9/b90f0035097c7f18f646afdf203b8731d456f1cebea1aff1df9a0f5d5f4a3b5d.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11I_RESULTS/BOT1D11I_20261102T231702Z_r01_01_host_positive_baseline/RUN.json",
+      "bytes": 1533,
+      "sha256": "9a376cd68d9593af5d12a33971cd3d8c89c46edc7197aa69a512cfc1c7855ee2",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/9a/9a376cd68d9593af5d12a33971cd3d8c89c46edc7197aa69a512cfc1c7855ee2.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11I_RESULTS/BOT1D11I_20261102T231730Z_r01_02_away_control_baseline/RUN.json",
+      "bytes": 1532,
+      "sha256": "e422457f86c87ed29c977f815f8a01c36f6b3f5b662c76ab9aa03d175aacdfeb",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/e4/e422457f86c87ed29c977f815f8a01c36f6b3f5b662c76ab9aa03d175aacdfeb.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D11I_RESULTS/BOT1D11I_20261102T231755Z_r01_03_natural_reference_baseline/RUN.json",
+      "bytes": 2308,
+      "sha256": "495f5e53bbeab9436046f0c09022a9175407756e2c8dc707f23a454592aeab01",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/49/495f5e53bbeab9436046f0c09022a9175407756e2c8dc707f23a454592aeab01.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D4_RESULTS/BOT1D4_RUN_INDEX.json",
+      "bytes": 471,
+      "sha256": "ec46c429dce537ebfe7b035ee9d3e9a1e2c9f96f53b49bd6e0bb53fa75b64d77",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/ec/ec46c429dce537ebfe7b035ee9d3e9a1e2c9f96f53b49bd6e0bb53fa75b64d77.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D5_HUMAN_RESULTS/BOT1D5_EVIDENCE.json",
+      "bytes": 147,
+      "sha256": "a68153f907d24cb35b4a46f752bfbcb403a4874f0cb16bd3b2c5f9146b49a4b3",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/a6/a68153f907d24cb35b4a46f752bfbcb403a4874f0cb16bd3b2c5f9146b49a4b3.json"
+    },
+    {
+      "path": "track-a/repository/BOT1D_RESULTS/BOT1D_RUN_INDEX.json",
+      "bytes": 249,
+      "sha256": "544a71b3dde34d9d968cdf820f63f0e1bb22e0ff7632cff9cc236c9733f87044",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/54/544a71b3dde34d9d968cdf820f63f0e1bb22e0ff7632cff9cc236c9733f87044.json"
+    },
+    {
+      "path": "track-a/repository/C62_RESULTS/status.txt",
+      "bytes": 12,
+      "sha256": "bde294368bfed77c2cddf8cec271d398aee9cdbab3b26e1059281bd33adb0120",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/bd/bde294368bfed77c2cddf8cec271d398aee9cdbab3b26e1059281bd33adb0120.txt"
+    },
+    {
+      "path": "track-a/repository/C62_SOURCE_DIFF_RESULTS/status.txt",
+      "bytes": 12,
+      "sha256": "85acfd2e79dd47df07d214334642196301332f72d792b52068cdfd8898755409",
+      "archive": "BLOB-PARALLEL-CONVERGENCE-WAVE-02--01.zip",
+      "readable": "readable/85/85acfd2e79dd47df07d214334642196301332f72d792b52068cdfd8898755409.txt"
+    }
+  ],
+  "publishedReadablePathCount": 399,
+  "exclusions": [],
+  "exclusionCounts": {},
+  "availability": "local-prepared"
+}

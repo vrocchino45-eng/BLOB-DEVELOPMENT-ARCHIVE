@@ -1,0 +1,117 @@
+✖ mounted ingress, two consecutive settlements, load change, unload, interruption and matched free control (1251.8557ms)
+✔ unsupported contact (708.1402ms)
+✔ incorrect material generation (737.2279ms)
+✔ mount mismatch (698.0228ms)
+✔ invalid normal (657.7437ms)
+✔ stale interval (624.819ms)
+✖ duplicate settlement (997.1698ms)
+✖ removed support (655.4938ms)
+✔ load outside the authorized direction (560.3359ms)
+✔ unsupported load magnitude (605.1138ms)
+✖ interruption during settlement (557.6624ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 7
+ℹ fail 4
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10612.6687
+
+✖ failing tests:
+
+test at scripts\testW15SiltNormalSupport.mjs:125:1
+✖ mounted ingress, two consecutive settlements, load change, unload, interruption and matched free control (1251.8557ms)
+  AssertionError [ERR_ASSERTION]: {"reason":"unsupported-contact"}
+  + actual - expected
+  
+  + 'unsupported-contact'
+  - 'settled'
+  
+      at verify (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:97:10)
+      at file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:134:12
+      at Array.map (<anonymous>)
+      at TestContext.<anonymous> (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:133:42)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.start (node:internal/test_runner/test:1015:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'unsupported-contact',
+    expected: 'settled',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at scripts\testW15SiltNormalSupport.mjs:222:1
+✖ duplicate settlement (997.1698ms)
+  AssertionError [ERR_ASSERTION]: {"reason":"unsupported-contact"}
+  + actual - expected
+  
+  + 'unsupported-contact'
+  - 'settled'
+  
+      at verify (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:97:10)
+      at TestContext.<anonymous> (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:225:19)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'unsupported-contact',
+    expected: 'settled',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at scripts\testW15SiltNormalSupport.mjs:235:1
+✖ removed support (655.4938ms)
+  AssertionError [ERR_ASSERTION]: {"reason":"unsupported-contact"}
+  + actual - expected
+  
+  + 'unsupported-contact'
+  - 'settled'
+  
+      at verify (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:97:10)
+      at TestContext.<anonymous> (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:237:3)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'unsupported-contact',
+    expected: 'settled',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at scripts\testW15SiltNormalSupport.mjs:251:1
+✖ interruption during settlement (557.6624ms)
+  AssertionError [ERR_ASSERTION]: {"reason":"unsupported-contact"}
+  + actual - expected
+  
+  + 'unsupported-contact'
+  - 'settled'
+  
+      at verify (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:97:10)
+      at TestContext.<anonymous> (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:253:3)
+      at Test.runInAsyncScope (node:async_hooks:228:14)
+      at Test.run (node:internal/test_runner/test:1118:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+      at Test.postRun (node:internal/test_runner/test:1247:19)
+      at Test.run (node:internal/test_runner/test:1175:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:787:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: 'unsupported-contact',
+    expected: 'settled',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

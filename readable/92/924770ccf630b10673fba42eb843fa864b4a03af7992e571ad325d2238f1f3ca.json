@@ -1,0 +1,32 @@
+{
+  "label": "production-build",
+  "args": [
+    "node_modules/vite/bin/vite.js",
+    "build",
+    "--outDir",
+    "E:\\BLOB-CH03-P1\\evidence\\dist-verified"
+  ],
+  "exit": 0,
+  "signal": null,
+  "files": 541,
+  "unchangedStaticFiles": 536,
+  "generatedScripts": [
+    {
+      "path": "assets/ChemistryDebugPanel-CLxc9Y0b.js",
+      "sha256": "485ae9dbde47c4e84360cdc468af06151fdb397fdbe46da2ca6b75e732d8e268"
+    },
+    {
+      "path": "assets/index-BYQeXmn-.js",
+      "sha256": "a780568cb322816deee56d4e9dc8b5d7b9970d88e769543515af0a09cbae752c"
+    },
+    {
+      "path": "assets/RecipeDebugOverlay-D-EE6lyq.js",
+      "sha256": "20adeee479e776fb71149979a44399543d595381d14368188beef1be2cfd421d"
+    },
+    {
+      "path": "assets/RuntimeDiagnosticSummary-DAeLP2Sg.js",
+      "sha256": "bc62d50f18111b6eca99614050a04d62007160f390d4f48a1d890bc036d9037f"
+    }
+  ],
+  "matchedCH02ScriptRoles": true
+}

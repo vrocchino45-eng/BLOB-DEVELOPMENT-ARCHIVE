@@ -1,0 +1,54 @@
+{
+  "base": "f6d2ef390a62fabe2331cd2d8744dc5e8460b3a5",
+  "samples": 720,
+  "accepted": 354,
+  "blocked": 180,
+  "matchedReceiverSamples": 354,
+  "eligibleImmediateDebitMatches": 354,
+  "divergedHistorySteps": 342,
+  "overloadHistoryDifferences": 0,
+  "runs": [
+    {
+      "zone": "membrane",
+      "framesPerBatch": 1,
+      "baselineDebit": 0.0046585632839868385,
+      "candidateDebit": 0.004657951595966492,
+      "matchedReceiverSamples": 59
+    },
+    {
+      "zone": "membrane",
+      "framesPerBatch": 4,
+      "baselineDebit": 0.0046585632839868385,
+      "candidateDebit": 0.004657951595966492,
+      "matchedReceiverSamples": 59
+    },
+    {
+      "zone": "inner_body",
+      "framesPerBatch": 1,
+      "baselineDebit": 0.0054772078618386955,
+      "candidateDebit": 0.005476233062706393,
+      "matchedReceiverSamples": 59
+    },
+    {
+      "zone": "inner_body",
+      "framesPerBatch": 4,
+      "baselineDebit": 0.0054772078618386955,
+      "candidateDebit": 0.005476233062706393,
+      "matchedReceiverSamples": 59
+    },
+    {
+      "zone": "deep_core",
+      "framesPerBatch": 1,
+      "baselineDebit": 0.006266088772365008,
+      "candidateDebit": 0.006264656466796192,
+      "matchedReceiverSamples": 59
+    },
+    {
+      "zone": "deep_core",
+      "framesPerBatch": 4,
+      "baselineDebit": 0.006266088772365008,
+      "candidateDebit": 0.006264656466796192,
+      "matchedReceiverSamples": 59
+    }
+  ]
+}

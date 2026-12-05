@@ -1,0 +1,107 @@
+{
+  "version": 14,
+  "parentEvidence": "6cb116943138ff9cb52d37af51c9c9f700fa0b58",
+  "evidenceOnly": true,
+  "candidates": {
+    "pi08": {
+      "candidate": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "parent": "97f1fdd92867f580909584f640d9326d762bef35",
+      "tree": "ab9340800d90122741388f950661fd56be8c2edc",
+      "sourceSHA256": {
+        "scripts/testPI08NativeAttachment.mjs": "22458753d614ae982b54e48625a82d5c9e53633e82cf150c335371d91e14af8b",
+        "src/contact/SiltTrajectoryMemory.js": "64b7c08db64efabbf57365c8859d6f017090113164298f77a839eb2682aeafb2",
+        "src/routes/SiltPressureRouteSystem.js": "cc7ada9605d5f9746a75e272eed06753190b6a0a249d3ad152e77f1d163b5156"
+      }
+    },
+    "fl-i02": {
+      "candidate": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+      "parent": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+      "tree": "3742893d1e57ea1a3d00e62f6cb9738bca14c9d3",
+      "sourceSHA256": {
+        "scripts/testFLI02NativeEnergySettlement.mjs": "498ba98896cf2f5172f9232bab748c3a2a8d3d8fe7819b668a377fa3e3b97af9",
+        "src/world/RegionalTerritoryExpansion.js": "1daf11c5422bc7227a2a92ad23d2f4bd224ba17f603b712af61b12891bbb7bac"
+      }
+    }
+  },
+  "verdicts": {
+    "PI08": "OBSERVATION_PASS_MOUNTED_DUAL_SUPPORT_BLOCKED",
+    "FLI02": "SPECIFICATION_ONLY_BOUNDED_ADMISSIONS_PRESERVED"
+  },
+  "documents": [
+    {
+      "path": "DIRECTOR-AUTHORIZATION.json",
+      "bytes": 5390,
+      "sha256": "4621d6cb31ac07b34e1017983515fea9255501a5dbd683e35ab4061ee23d3f2f"
+    },
+    {
+      "path": "OWNERSHIP-AND-BLOCKERS.md",
+      "bytes": 2079,
+      "sha256": "09e1d4c25e6a5fac4e9bc12523476d3579fd25da13b2a3b1f533581e997286f7"
+    },
+    {
+      "path": "PRESERVATION.json",
+      "bytes": 2544,
+      "sha256": "0bf52b62dc6c74f925f28c2c0598d21c95388411663e92b528b8e88d0a7f4ca1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1561,
+      "sha256": "551b6146e898b1b6f7dbd64c9e6d75d3bc6786cfb748faa04438d1849cf9a89c"
+    },
+    {
+      "path": "REGRESSIONS.json",
+      "bytes": 1277,
+      "sha256": "4a0d6a0d902f8deda86488205e3a5fec1d6e21c27bc1eb4e046c87d1abf3f6f9"
+    },
+    {
+      "path": "fl-i02/ACCEPTANCE-MATRIX.md",
+      "bytes": 4255,
+      "sha256": "492d89a75ad99349997fb8df785563de3ab15f454da8ed9f238af6d670c1b37e"
+    },
+    {
+      "path": "fl-i02/REGULATOR-SPEC.md",
+      "bytes": 8117,
+      "sha256": "8c635a6f493d0176e51885fc460e55abdfb2c0707b60b31c2f8a117c2b6286cb"
+    },
+    {
+      "path": "pi08/CIRCULATION-AUDIT.md",
+      "bytes": 7387,
+      "sha256": "3ddcdb3eab6d5b4dd766c58c80f16877da04cc7a83b1e0454cd5bd66f2558d30"
+    },
+    {
+      "path": "pi08/CIRCULATION-RESULTS.json",
+      "bytes": 33923,
+      "sha256": "6cb8c95ab81acdf9a76cd66f60ccb955e289d7115e717921aad9a9f0dc3d60d6"
+    },
+    {
+      "path": "pi08/CIRCULATION-TRACE.json.gz",
+      "bytes": 2708370,
+      "sha256": "9799c182f0e7ad4f9ebc0c6014bac5a9ea08cfbcb938020f73ab396f5312bc06"
+    },
+    {
+      "path": "pi08/FOCUSED.tap",
+      "bytes": 57522,
+      "sha256": "93cce9f4dc42c82f5793d90cd34b8b895b8ab4e350d3abeb2922c500758f8dde"
+    },
+    {
+      "path": "pi08/FROZEN-OBSERVATION.json",
+      "bytes": 2830,
+      "sha256": "cd39099316c90a7c57b089877644861a32ec29a8e3faa2edf253e73589c2e575"
+    },
+    {
+      "path": "pi08/FROZEN-OBSERVATION.json.sha256",
+      "bytes": 65,
+      "sha256": "1501f2193daaa86fe6a5d80b3562192b06f2d77aa1bcc7b4ddf6789a0544f466"
+    },
+    {
+      "path": "pi08/OBSERVATION.tap",
+      "bytes": 497,
+      "sha256": "fa1a8432dc0c037048ae37da44e72a3bcfdca0a471773195ba04e76cc45d6898"
+    },
+    {
+      "path": "pi08/observe-circulation.mjs",
+      "bytes": 10280,
+      "sha256": "ef766f7a171ba61e84f90108ed20d888f7b08eff6f8ef57ae96657236aa8172b"
+    }
+  ]
+}

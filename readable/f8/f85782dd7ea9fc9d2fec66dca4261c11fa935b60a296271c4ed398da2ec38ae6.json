@@ -1,0 +1,112 @@
+{
+  "base": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+  "parent": "8a15b59530733fdccc61118b4d8f14174f49566a",
+  "checkout": "E:/BLOB-PARALLEL-CONVERGENCE-WAVE-03/repository",
+  "files": [
+    {
+      "path": "BLOB_BOT_SERIES1/director/compose.mjs",
+      "sha256": "be5a68c17b0aa3fba0554e80388a58d310c32318dba878e2d6d19261d732fd74",
+      "bytes": 13544,
+      "operation": "add"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/run.mjs",
+      "sha256": "bb9da15aa856f34f49ea673a6c712ff15701b4e0878b98615bf8f567d7e259ff",
+      "bytes": 16949,
+      "operation": "add"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/scenario-contract.mjs",
+      "sha256": "a8ecfb8f891fa43a1e3bf012e245966024b94a242559e9878a9f47d2a3073c04",
+      "bytes": 5798,
+      "operation": "add"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/scenario-contract.test.mjs",
+      "sha256": "f34b4fdc8bd1e37bbe7704005695bd021123d087d907a793e621662fccef4487",
+      "bytes": 2355,
+      "operation": "add"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/scenarios/balanced.json",
+      "sha256": "0c93cebf1978fd9d6739372d4fc2a0e67140873c2db5979692f05d71f35edd23",
+      "bytes": 2178,
+      "operation": "add"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/scenarios/deep.json",
+      "sha256": "024e64b0b14a8904c182146dd0b4171e1fc5688a6cb90c5ba1a689888542aa16",
+      "bytes": 2174,
+      "operation": "add"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/scenarios/membrane.json",
+      "sha256": "7c7cdce6315de129044811b15ae60bbf86b7d2e3e5aa44e84267e0e32a63cc46",
+      "bytes": 2175,
+      "operation": "add"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/shelf-stage.mjs",
+      "sha256": "18bc63e891da919c03f58c479c4f770c3b52aefdd7aadcef5449a52a62d0f73f",
+      "bytes": 6931,
+      "operation": "add"
+    },
+    {
+      "path": "BLOB_BOT_SERIES1/director/shelf-tape.mjs",
+      "sha256": "82b4271911c2cb7f056c154444af0e9309b2f3e07573780ff87c21bb7810ca54",
+      "bytes": 4531,
+      "operation": "add"
+    },
+    {
+      "path": "docs/director/DL-EXP-002.md",
+      "sha256": "18c905324de63d3e61123eb3537818c06d24907c4bfb053f67b6841906aaa908",
+      "bytes": 1901,
+      "operation": "add"
+    },
+    {
+      "path": "docs/director/DL02-C1.md",
+      "sha256": "9e49ec28dd77a98a5403c35a3521975be81d846751fd9e61d0b0727d07dfd63c",
+      "bytes": 1581,
+      "operation": "add"
+    },
+    {
+      "path": "docs/director/DS02-C1.md",
+      "sha256": "0f25e6a00c683ba9437bbff409b7223728199f9bda69f2e275c5420742d636a3",
+      "bytes": 1713,
+      "operation": "add"
+    },
+    {
+      "path": "docs/director/MASTER_WORKFLOW_DECISIONS_v1.1-W03.md",
+      "sha256": "10e724824f82bb077b5d9a98f97b04e5d5a90280214b98ed4cbd34d91a40b010",
+      "bytes": 1006,
+      "operation": "add"
+    },
+    {
+      "path": "docs/director/NV02-C1.md",
+      "sha256": "db33cb1ed7792c2341e2cc55b3011671d0dd7ad2a653c0396a0e959cc0240064",
+      "bytes": 1093,
+      "operation": "add"
+    },
+    {
+      "path": "docs/director/PI03_DEPENDENCIES.md",
+      "sha256": "d4c80867c3b98a37b3005f3e71f78fea2a23e1c4e2a8fa079b6374f1e0569aa2",
+      "bytes": 1682,
+      "operation": "add"
+    },
+    {
+      "path": "docs/director/PS02-C1.md",
+      "sha256": "eed23af3437ebc72dfd4c9f8cbf2d05e8d2001cdf078f9cab87051763281adb0",
+      "bytes": 1104,
+      "operation": "add"
+    }
+  ],
+  "patchSHA256": "08a6af10c12a5bd45da02e8353bc64b098d6a49ec32b126308222b5cebbc76a3",
+  "patchApplyCheckPassed": true,
+  "publishedCheckoutClean": true,
+  "trackedProductionModifications": 0,
+  "committedLocally": false,
+  "pushed": false,
+  "regressionPath": "regressions/results.json",
+  "productionFilesByteIdenticalToPI02P1": 541,
+  "protectedCheckouts": 10
+}

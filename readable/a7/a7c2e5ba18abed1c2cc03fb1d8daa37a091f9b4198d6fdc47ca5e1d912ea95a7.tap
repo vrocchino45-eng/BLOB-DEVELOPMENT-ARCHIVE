@@ -1,0 +1,196 @@
+TAP version 13
+# Subtest: The opt-in InputSystem latches calibrated RT, preserves B Cancel and requires release on reconnect
+ok 1 - The opt-in InputSystem latches calibrated RT, preserves B Cancel and requires release on reconnect
+  ---
+  duration_ms: 88.041
+  type: 'test'
+  ...
+# Subtest: Near World input is opt-in, edge-triggered and leaves modal controls and held Flow intact
+ok 2 - Near World input is opt-in, edge-triggered and leaves modal controls and held Flow intact
+  ---
+  duration_ms: 63.11
+  type: 'test'
+  ...
+# Subtest: Near World preserves the gameplay sightline, clears authored walls and suspends during inspection
+ok 3 - Near World preserves the gameplay sightline, clears authored walls and suspends during inspection
+  ---
+  duration_ms: 52.925
+  type: 'test'
+  ...
+# Subtest: Far and Near views produce identical receiver samples and retained site state for the same held action
+ok 4 - Far and Near views produce identical receiver samples and retained site state for the same held action
+  ---
+  duration_ms: 1403.1753
+  type: 'test'
+  ...
+# Subtest: The crown only reaches the authored disc from its exposed face and rejects obstruction
+ok 5 - The crown only reaches the authored disc from its exposed face and rejects obstruction
+  ---
+  duration_ms: 257.4233
+  type: 'test'
+  ...
+# Subtest: S01 blocked Shelf geometry stops before the nearest hit while the physical tip stays extended
+ok 6 - S01 blocked Shelf geometry stops before the nearest hit while the physical tip stays extended
+  ---
+  duration_ms: 1077.9578
+  type: 'test'
+  ...
+# Subtest: S01 angled obstructions clear every visible crown vertex in Far and Near World
+ok 7 - S01 angled obstructions clear every visible crown vertex in Far and Near World
+  ---
+  duration_ms: 1140.8082
+  type: 'test'
+  ...
+# Subtest: S01 rendering preserves blocked and accepted state, reserve, receiver and telemetry across context exits
+ok 8 - S01 rendering preserves blocked and accepted state, reserve, receiver and telemetry across context exits
+  ---
+  duration_ms: 3775.4507
+  type: 'test'
+  ...
+# Subtest: The territory owner rejects forged, stale, duplicate and post-handoff samples
+ok 9 - The territory owner rejects forged, stale, duplicate and post-handoff samples
+  ---
+  duration_ms: 152.3604
+  type: 'test'
+  ...
+# Subtest: Accepted current bounds strain and pressure, preserves mass and progression, then recovers
+ok 10 - Accepted current bounds strain and pressure, preserves mass and progression, then recovers
+  ---
+  duration_ms: 598.7026
+  type: 'test'
+  ...
+# Subtest: Catch-up substeps match fixed steps and Core arrangements matter across 3, 6 and 12
+ok 11 - Catch-up substeps match fixed steps and Core arrangements matter across 3, 6 and 12
+  ---
+  duration_ms: 1116.7909
+  type: 'test'
+  ...
+# Subtest: A continuous approach from the Silt entry fits the authored movement envelope
+ok 12 - A continuous approach from the Silt entry fits the authored movement envelope
+  ---
+  duration_ms: 48.1705
+  type: 'test'
+  ...
+# Subtest: A normal mounted Silt approach acquires the same visible patch and delivers current
+ok 13 - A normal mounted Silt approach acquires the same visible patch and delivers current
+  ---
+  duration_ms: 1346.9893
+  type: 'test'
+  ...
+# Subtest: Off-axis world movement reaches the same Shelf approach with Far and Near framing
+ok 14 - Off-axis world movement reaches the same Shelf approach with Far and Near framing
+  ---
+  duration_ms: 1206.9245
+  type: 'test'
+  ...
+# Subtest: Shelf touch is distinct from delivery and each accepted sample drives the visual circuit
+ok 15 - Shelf touch is distinct from delivery and each accepted sample drives the visual circuit
+  ---
+  duration_ms: 64.5025
+  type: 'test'
+  ...
+# Subtest: Release, obstruction, retarget, and Core Work clear live Flow cues on the first sample
+ok 16 - Release, obstruction, retarget, and Core Work clear live Flow cues on the first sample
+  ---
+  duration_ms: 395.9572
+  type: 'test'
+  ...
+# Subtest: The Shelf retains its owner-derived collar mark after an actual route unmount and remount
+ok 17 - The Shelf retains its owner-derived collar mark after an actual route unmount and remount
+  ---
+  duration_ms: 541.4192
+  type: 'test'
+  ...
+# Subtest: The mounted Silt route still reads pressure, opens the ribs, accepts the packet and readies return
+ok 18 - The mounted Silt route still reads pressure, opens the ribs, accepts the packet and readies return
+  ---
+  duration_ms: 747.8006
+  type: 'test'
+  ...
+# Subtest: The existing Silt seat accepts and extracts one gripped identity without changing mass
+ok 19 - The existing Silt seat accepts and extracts one gripped identity without changing mass
+  ---
+  duration_ms: 205.8267
+  type: 'test'
+  ...
+# Subtest: Optional labels and exports use the owner result and distinguish live delivery from history
+ok 20 - Optional labels and exports use the owner result and distinguish live delivery from history
+  ---
+  duration_ms: 504.7245
+  type: 'test'
+  ...
+# Subtest: Flow labels explain selection, range, alignment, obstruction and receiver-confirmed delivery
+ok 21 - Flow labels explain selection, range, alignment, obstruction and receiver-confirmed delivery
+  ---
+  duration_ms: 315.3497
+  type: 'test'
+  ...
+# Subtest: Session exports deduplicate Flow transitions while retaining frame, substep and receiver identity
+ok 22 - Session exports deduplicate Flow transitions while retaining frame, substep and receiver identity
+  ---
+  duration_ms: 365.7138
+  type: 'test'
+  ...
+# Subtest: projection preserves owner bytes and separates unconfirmed candidates and retained history
+ok 23 - projection preserves owner bytes and separates unconfirmed candidates and retained history
+  ---
+  duration_ms: 39.5188
+  type: 'test'
+  ...
+# Subtest: ordinary RT remains Absorb and the Flow publication stays absent
+ok 24 - ordinary RT remains Absorb and the Flow publication stays absent
+  ---
+  duration_ms: 924.9639
+  type: 'test'
+  ...
+# Subtest: real Flow publishes only the current receiver-confirmed sample and retains its history
+ok 25 - real Flow publishes only the current receiver-confirmed sample and retains its history
+  ---
+  duration_ms: 1559.8104
+  type: 'test'
+  ...
+# Subtest: material acquisition, launch, actual contact, remount and retrieval keep their distinct truth
+ok 26 - material acquisition, launch, actual contact, remount and retrieval keep their distinct truth
+  ---
+  duration_ms: 2013.8374
+  type: 'test'
+  ...
+# Subtest: inspection and Core Work suppress live world information while retaining layout
+ok 27 - inspection and Core Work suppress live world information while retaining layout
+  ---
+  duration_ms: 241.507
+  type: 'test'
+  ...
+# Subtest: current authoritative projection is the displayed delivery and leaves gameplay fields unchanged
+ok 28 - current authoritative projection is the displayed delivery and leaves gameplay fields unchanged
+  ---
+  duration_ms: 46.1234
+  type: 'test'
+  ...
+# Subtest: missing or stale projection uses only the fresh owner sample
+ok 29 - missing or stale projection uses only the fresh owner sample
+  ---
+  duration_ms: 4.9194
+  type: 'test'
+  ...
+# Subtest: prior step, earlier action and remount cannot display historical flow as current
+ok 30 - prior step, earlier action and remount cannot display historical flow as current
+  ---
+  duration_ms: 8.0794
+  type: 'test'
+  ...
+# Subtest: labels, menu, inspection, Core Work and release retain their existing presentation gates
+ok 31 - labels, menu, inspection, Core Work and release retain their existing presentation gates
+  ---
+  duration_ms: 16.7042
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 17492.9592

@@ -1,0 +1,102 @@
+TAP version 13
+# Subtest: B01 mounted tissue terminals settle an independently accounted closed path
+not ok 1 - B01 mounted tissue terminals settle an independently accounted closed path
+  ---
+  duration_ms: 485.6397
+  type: 'test'
+  location: 'E:\\BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V10\\fl-i02\\scripts\\testFLI02NativeEnergySettlement.mjs:95:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly deep-equal:
+    + actual - expected
+    
+      [
+    +   -2.4499999999999997,
+    +   -0.7200000000000001,
+    +   -5.799999999999999
+    -   -2.45,
+    -   -0.72,
+    -   -5.8
+      ]
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected:
+    0: -2.45
+    1: -0.72
+    2: -5.8
+  actual:
+    0: -2.4499999999999997
+    1: -0.7200000000000001
+    2: -5.799999999999999
+  operator: 'deepStrictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V10/fl-i02/scripts/testFLI02NativeEnergySettlement.mjs:101:12)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.start (node:internal/test_runner/test:1015:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+  ...
+# Subtest: B02 direction, port order and incorrect native interval fail closed
+ok 2 - B02 direction, port order and incorrect native interval fail closed
+  ---
+  duration_ms: 160.9192
+  type: 'test'
+  ...
+# Subtest: B03 identity, carrier mismatch and a physically displaced terminal reject
+ok 3 - B03 identity, carrier mismatch and a physically displaced terminal reject
+  ---
+  duration_ms: 221.9723
+  type: 'test'
+  ...
+# Subtest: B04 insufficient source energy has no partial debit or receiver change
+ok 4 - B04 insufficient source energy has no partial debit or receiver change
+  ---
+  duration_ms: 120.5293
+  type: 'test'
+  ...
+# Subtest: B05 insufficient receiver allowance has no source debit, acceptance or loss
+ok 5 - B05 insufficient receiver allowance has no source debit, acceptance or loss
+  ---
+  duration_ms: 100.8505
+  type: 'test'
+  ...
+# Subtest: B06 open interlock interrupts prepared transfer and requires a new native interval
+ok 6 - B06 open interlock interrupts prepared transfer and requires a new native interval
+  ---
+  duration_ms: 110.1701
+  type: 'test'
+  ...
+# Subtest: B07 host, cell, frame, mount and stale offer reject across remount
+ok 7 - B07 host, cell, frame, mount and stale offer reject across remount
+  ---
+  duration_ms: 127.5521
+  type: 'test'
+  ...
+# Subtest: B08 duplicate prepare, forged copy, repeated settlement and reopen cannot double credit
+ok 8 - B08 duplicate prepare, forged copy, repeated settlement and reopen cannot double credit
+  ---
+  duration_ms: 110.8003
+  type: 'test'
+  ...
+# Subtest: B09 geometry and world-context changes veto an already prepared offer atomically
+ok 9 - B09 geometry and world-context changes veto an already prepared offer atomically
+  ---
+  duration_ms: 118.6523
+  type: 'test'
+  ...
+# Subtest: B10 physical settlement leaves actual F1 delivery, imprint and physiological reserve matched
+ok 10 - B10 physical settlement leaves actual F1 delivery, imprint and physiological reserve matched
+  ---
+  duration_ms: 278.3104
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 9
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4585.3597

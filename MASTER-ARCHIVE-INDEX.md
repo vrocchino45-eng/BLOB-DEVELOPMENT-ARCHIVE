@@ -5,66 +5,66 @@ An archive records evidence. Read the pinned implementation, tests and Director 
 
 Source census: Immediate E drive roots with project name or recognized checkpoint family, all descendants without linked traversal.
 
-[Machine index](MASTER-ARCHIVE-INDEX.json) · [Retrieval and verification](RESTORE.md) · [GitHub releases](https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE/releases)
+[Machine index](MASTER-ARCHIVE-INDEX.json) · [Retrieval and verification](RESTORE.md) · [GitHub releases](https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE/releases) · [Coverage and exclusions](NOT-PUBLISHED.md)
 
 | Original directory | Evidence and integration status | ZIP and readable paths |
 | --- | --- | --- |
-| BLOB-AR05-W15 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-CC01-A1 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-CC01-I1 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-CC01-I2 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-CC01-I3 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-CH02-P1 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-CH03-I1 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-CH03-P1 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
+| BLOB-AR05-W15 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-AR05-W15/MANIFEST.json) / [examples](checkpoints/BLOB-AR05-W15/README.md) |
+| BLOB-CC01-A1 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-CC01-A1/MANIFEST.json) / [examples](checkpoints/BLOB-CC01-A1/README.md) |
+| BLOB-CC01-I1 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-CC01-I1/MANIFEST.json) / [examples](checkpoints/BLOB-CC01-I1/README.md) |
+| BLOB-CC01-I2 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-CC01-I2/MANIFEST.json) / [examples](checkpoints/BLOB-CC01-I2/README.md) |
+| BLOB-CC01-I3 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-CC01-I3/MANIFEST.json) / [examples](checkpoints/BLOB-CC01-I3/README.md) |
+| BLOB-CH02-P1 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-CH02-P1/MANIFEST.json) / [examples](checkpoints/BLOB-CH02-P1/README.md) |
+| BLOB-CH03-I1 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-CH03-I1/MANIFEST.json) / [examples](checkpoints/BLOB-CH03-I1/README.md) |
+| BLOB-CH03-P1 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-CH03-P1/MANIFEST.json) / [examples](checkpoints/BLOB-CH03-P1/README.md) |
 | BLOB-DEV04A-C3-PRESERVATION-20261204 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-DEV04A-C3-RESTORE-VERIFY-20261204 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-DIRECTOR-EVIDENCE-PUBLICATION | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-FR01-A1 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
+| BLOB-DEV04A-C3-RESTORE-VERIFY-20261204 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-DEV04A-C3-RESTORE-VERIFY-20261204/MANIFEST.json) / [examples](checkpoints/BLOB-DEV04A-C3-RESTORE-VERIFY-20261204/README.md) |
+| BLOB-DIRECTOR-EVIDENCE-PUBLICATION | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-DIRECTOR-EVIDENCE-PUBLICATION/MANIFEST.json) / [examples](checkpoints/BLOB-DIRECTOR-EVIDENCE-PUBLICATION/README.md) |
+| BLOB-FR01-A1 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-FR01-A1/MANIFEST.json) / [examples](checkpoints/BLOB-FR01-A1/README.md) |
 | BLOB-GIT01 | Recovery copy is evidence, not a source promotion. | [files, ZIP map, exclusions](checkpoints/BLOB-GIT01/MANIFEST.json) / [examples](checkpoints/BLOB-GIT01/README.md) |
 | BLOB-MF01-AUDIT | Audit and lab outcomes remain under their original evidence classifications. | [files, ZIP map, exclusions](checkpoints/BLOB-MF01-AUDIT/MANIFEST.json) / [examples](checkpoints/BLOB-MF01-AUDIT/README.md) |
-| BLOB-PARALLEL-AUDIT-WAVE-01 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-CONVERGENCE-WAVE-02 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-CONVERGENCE-WAVE-03 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-CONVERGENCE-WAVE-04 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-CONVERGENCE-WAVE-05 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-CONVERGENCE-WAVE-06 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-07 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-08 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-09 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-10 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-11 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-12 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-13 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-14 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-CONTINUATION | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V10 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V11 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V12 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V13 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V14 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V15 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V16 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V17 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
+| BLOB-PARALLEL-AUDIT-WAVE-01 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-AUDIT-WAVE-01/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-AUDIT-WAVE-01/README.md) |
+| BLOB-PARALLEL-CONVERGENCE-WAVE-02 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-CONVERGENCE-WAVE-02/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-CONVERGENCE-WAVE-02/README.md) |
+| BLOB-PARALLEL-CONVERGENCE-WAVE-03 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-CONVERGENCE-WAVE-03/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-CONVERGENCE-WAVE-03/README.md) |
+| BLOB-PARALLEL-CONVERGENCE-WAVE-04 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-CONVERGENCE-WAVE-04/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-CONVERGENCE-WAVE-04/README.md) |
+| BLOB-PARALLEL-CONVERGENCE-WAVE-05 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-CONVERGENCE-WAVE-05/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-CONVERGENCE-WAVE-05/README.md) |
+| BLOB-PARALLEL-CONVERGENCE-WAVE-06 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-CONVERGENCE-WAVE-06/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-CONVERGENCE-WAVE-06/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-07 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-07/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-07/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-08 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-08/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-08/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-09 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-10 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-11 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-11/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-11/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-12 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-12/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-12/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-13 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-13/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-13/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-14 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-14/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-14/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-CONTINUATION | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-CONTINUATION/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-CONTINUATION/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V10 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V10/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V10/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V11 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V11/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V11/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V12 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V12/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V12/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V13 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V13/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V13/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V14 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V14/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V14/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V15 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V15/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V15/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V16 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V16/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V16/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V17 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V17/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V17/README.md) |
 | BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V18 | Not a production integration. Separate bounded native evidence in qualification-final. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V18/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V18/README.md) |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V3 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V4 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V5 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V6 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V8 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V9 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PI01-A1 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB-PI02-I1 | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V3 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V3/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V3/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V4 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V4/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V4/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V5 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V5/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V5/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V6 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V6/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V6/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V8 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V8/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V8/README.md) |
+| BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V9 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V9/MANIFEST.json) / [examples](checkpoints/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V9/README.md) |
+| BLOB-PI01-A1 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PI01-A1/MANIFEST.json) / [examples](checkpoints/BLOB-PI01-A1/README.md) |
+| BLOB-PI02-I1 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB-PI02-I1/MANIFEST.json) / [examples](checkpoints/BLOB-PI02-I1/README.md) |
 | BLOB-W15-DEV01 | Bounded controller-equivalent test only. Director human acceptance not claimed. | [files, ZIP map, exclusions](checkpoints/BLOB-W15-DEV01/MANIFEST.json) / [examples](checkpoints/BLOB-W15-DEV01/README.md) |
 | BLOB-W15-MF02 | Dry preflight qualification only. | [files, ZIP map, exclusions](checkpoints/BLOB-W15-MF02/MANIFEST.json) / [examples](checkpoints/BLOB-W15-MF02/README.md) |
 | BLOB-W15-MF03 | MF-03 bounded first-rib qualified. E03 physical input rejection qualified; downstream independence failed. | [files, ZIP map, exclusions](checkpoints/BLOB-W15-MF03/MANIFEST.json) / [examples](checkpoints/BLOB-W15-MF03/README.md) |
-| BLOB-W15-V18-RESTART | Accepted evidence only. Standalone experimental runs are distinct. | Indexed; publication pending |
-| BLOB_C1_CORE_GUIDE_SOURCE_RECONSTRUCTION_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB_C1B_GAMEPLAY_SILHOUETTE_LOCK_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB_C1C_CANONICAL_TENDRIL_RESOLUTION_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB_C2_SURFACE_WAKE_CANONICAL_RECONSTRUCTION_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB_C3_GUIDE_THRESHOLD_CANONICAL_RECONSTRUCTION_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB_C3_GUIDE_THRESHOLD_CONTINUOUS_TISSUE_TOPOLOGY_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
-| BLOB_HC-031W1_54b792d5-5bf8-4942-b1ab-c0c675dbcc8d.json | Unresolved. Directory name and archive do not qualify a function. | Indexed; publication pending |
+| BLOB-W15-V18-RESTART | Accepted evidence only. Standalone experimental runs are distinct. | [files, ZIP map, exclusions](checkpoints/BLOB-W15-V18-RESTART/MANIFEST.json) / [examples](checkpoints/BLOB-W15-V18-RESTART/README.md) |
+| BLOB_C1_CORE_GUIDE_SOURCE_RECONSTRUCTION_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Empty directory |
+| BLOB_C1B_GAMEPLAY_SILHOUETTE_LOCK_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Empty directory |
+| BLOB_C1C_CANONICAL_TENDRIL_RESOLUTION_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Empty directory |
+| BLOB_C2_SURFACE_WAKE_CANONICAL_RECONSTRUCTION_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Empty directory |
+| BLOB_C3_GUIDE_THRESHOLD_CANONICAL_RECONSTRUCTION_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Empty directory |
+| BLOB_C3_GUIDE_THRESHOLD_CONTINUOUS_TISSUE_TOPOLOGY_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Empty directory |
+| BLOB_HC-031W1_54b792d5-5bf8-4942-b1ab-c0c675dbcc8d.json | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_HC-031W1_54b792d5-5bf8-4942-b1ab-c0c675dbcc8d.json/MANIFEST.json) / [examples](checkpoints/BLOB_HC-031W1_54b792d5-5bf8-4942-b1ab-c0c675dbcc8d.json/README.md) |

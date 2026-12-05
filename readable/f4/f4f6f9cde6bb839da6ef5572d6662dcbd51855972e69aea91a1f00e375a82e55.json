@@ -1,0 +1,55 @@
+{
+  "nativeReference": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+  "labReference": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+  "state": "prospective; calibrated ownership and implementation both require approval",
+  "currentCalibratedSettlementOwner": null,
+  "proposedOwner": "existing RegionalTerritoryExpansion, one Silt instance and one test-only path",
+  "files": [
+    {
+      "path": "src/world/RegionalTerritoryExpansion.js",
+      "change": "Explicit mounted-test-only commissioning on the existing owner, opposed port validation using its two authored site instances, one transactional interval and readback. Separate from acceptFlow."
+    },
+    {
+      "path": "scripts/testFLI02NativeEnergySettlement.mjs",
+      "change": "New mounted single-path test with independent measurements/checks across authored source, receiver allowance and calibrated losses."
+    }
+  ],
+  "readOnly": [
+    "src/world/RegionalTerritoryDefinitions.js",
+    "src/interaction/SiltFlowContract.js",
+    "src/player/CoreFlowSystem.js",
+    "src/player/CoreRadialPerformanceSystem.js",
+    "src/routes/SiltPressureRouteSystem.js",
+    "src/core/GameRuntime.js"
+  ],
+  "dependencies": [
+    {
+      "id": "B-D1",
+      "status": "verified normalized boundary",
+      "description": "Core crown and Shelf have valid normalized contact, acceptance, imprint and physiological reserve debit. Neither is calibrated."
+    },
+    {
+      "id": "B-D2",
+      "status": "Director decision required",
+      "description": "Use fixed Silt tissue anchors silt_catchment_bowl and silt_porosity_shelf (distinct tissue-facing fixture port; F1 disc unchanged), with authored fixture port signatures and owner-confirmed native contact. Existing link presentation supplies no calibrated path."
+    },
+    {
+      "id": "B-D3",
+      "status": "calibration blocker",
+      "description": "Declare independent source budget, receiver allowance, carrier coordinate scale and dimensional transfer/loss law. Approve the loss observation method and residual tolerance."
+    },
+    {
+      "id": "B-D4",
+      "status": "Director decision required",
+      "description": "Approve one opt-in existing-owner transaction and all-or-nothing interval policy. Stop if Core, mobile material, remount persistence, cross-owner source, or extra runtime source is required."
+    }
+  ],
+  "forbidden": [
+    "energy conversion from reserve, Flow, pressure, imprint or Q",
+    "new energy manager or persistent storage system",
+    "new chemistry or Host credit",
+    "competing owners",
+    "attachment or structural coupling"
+  ],
+  "trackADependency": false
+}

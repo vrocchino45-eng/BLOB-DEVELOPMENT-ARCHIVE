@@ -1,0 +1,317 @@
+{
+  "baseline": "8a15b59530733fdccc61118b4d8f14174f49566a",
+  "candidate": "E:\\BLOB-PI02-I1\\repository",
+  "release": {
+    "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+    "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+    "mountSequence": 1,
+    "unitId": "silt-grain-01",
+    "generation": 0,
+    "frame": 223,
+    "substep": 0,
+    "chargeSequence": 1,
+    "charge01": 0.5070921985815612,
+    "intendedTargetId": null,
+    "actualRecipientId": null,
+    "releaseDirection": [
+      -0.6084806950256562,
+      0.19950186722152663,
+      -0.7680821888028774
+    ],
+    "releasePosition": [
+      1.1769,
+      -0.4202,
+      -12.2272
+    ],
+    "releaseVelocity": [
+      -0.5161,
+      0.1692,
+      -0.6515
+    ],
+    "releaseDecisionSequence": 6,
+    "receipt": {
+      "schemaVersion": 1,
+      "id": "CELL_SILT_PRESSURE_ROUTE_001:silt-trajectory:6",
+      "sequence": 1,
+      "kind": "silt_material_disturbance_observed",
+      "sourceCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "sourceSystem": "SiltPressureRouteSystem",
+      "sourceReceiptSequence": 6,
+      "subjectId": "silt-grain-01",
+      "simulationSeconds": 3.717,
+      "origin": [
+        1.1769,
+        -0.4202,
+        -12.2272
+      ],
+      "releaseVelocity": [
+        -0.5161,
+        0.1692,
+        -0.6515
+      ],
+      "effectType": "observed_only",
+      "targetCellId": null,
+      "materialTransfer": false,
+      "routeCredit": false,
+      "worldConsequence": false
+    },
+    "reserveBefore": 0.8897931709677427,
+    "reserveAfter": 0.8885431709677427,
+    "firstDelta": [
+      -0.00849314517224431,
+      0.0027857011275467247,
+      -0.010724643044740745
+    ],
+    "mass": 8
+  },
+  "vectors": [
+    {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "frame": 223,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 0.5070921985815612,
+      "intendedTargetId": null,
+      "actualRecipientId": null,
+      "releaseDirection": [
+        -0.6084806950256562,
+        0.19950186722152663,
+        -0.7680821888028774
+      ],
+      "releasePosition": [
+        1.1769,
+        -0.4202,
+        -12.2272
+      ],
+      "releaseVelocity": [
+        -0.5161,
+        0.1692,
+        -0.6515
+      ],
+      "releaseDecisionSequence": 6,
+      "speed": 0.8481981490194375
+    },
+    {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "frame": 223,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 0.5070921985815612,
+      "intendedTargetId": null,
+      "actualRecipientId": null,
+      "releaseDirection": [
+        0.6084806950256562,
+        0.19950186722152663,
+        -0.7680821888028774
+      ],
+      "releasePosition": [
+        1.1769,
+        -0.4202,
+        -12.2272
+      ],
+      "releaseVelocity": [
+        0.5161,
+        0.1692,
+        -0.6515
+      ],
+      "releaseDecisionSequence": 6,
+      "speed": 0.8481981490194375
+    },
+    {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "frame": 201,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 0.11702127659574461,
+      "intendedTargetId": null,
+      "actualRecipientId": null,
+      "releaseDirection": [
+        -0.6084806950256562,
+        0.19950186722152663,
+        -0.7680821888028774
+      ],
+      "releasePosition": [
+        1.1769,
+        -0.4202,
+        -12.2272
+      ],
+      "releaseVelocity": [
+        -0.3765,
+        0.1235,
+        -0.4753
+      ],
+      "releaseDecisionSequence": 6,
+      "speed": 0.6188009292171434
+    },
+    {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "frame": 263,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 1,
+      "intendedTargetId": null,
+      "actualRecipientId": null,
+      "releaseDirection": [
+        -0.6084806950256562,
+        0.19950186722152663,
+        -0.7680821888028774
+      ],
+      "releasePosition": [
+        1.1769,
+        -0.4202,
+        -12.2272
+      ],
+      "releaseVelocity": [
+        -0.6925,
+        0.227,
+        -0.8741
+      ],
+      "releaseDecisionSequence": 6,
+      "speed": 1.1380404474358545
+    }
+  ],
+  "reserve": {
+    "directed": {
+      "peak": 1.08,
+      "age": 0,
+      "debit": 0.0012499999999999734,
+      "launch": {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+        "mountSequence": 1,
+        "unitId": "silt-grain-01",
+        "generation": 0,
+        "frame": 270,
+        "substep": 0,
+        "chargeSequence": 1,
+        "charge01": 1,
+        "intendedTargetId": null,
+        "actualRecipientId": null,
+        "releaseDirection": [
+          -0.6084806950256562,
+          0.19950186722152663,
+          -0.7680821888028774
+        ],
+        "releasePosition": [
+          1.1769,
+          -0.4202,
+          -12.2272
+        ],
+        "releaseVelocity": [
+          -0.6925,
+          0.227,
+          -0.8741
+        ],
+        "releaseDecisionSequence": 6
+      }
+    },
+    "native": {
+      "peak": 1.08,
+      "age": 0,
+      "debit": 0.0012499999999999734,
+      "launch": null
+    }
+  },
+  "receiptBaselineParity": true,
+  "regression": {
+    "directed": {
+      "tests": 11,
+      "pass": 11,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "buildExit": 0,
+    "maintained": {
+      "tests": 245,
+      "pass": 245,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "supplemental": 9,
+    "lifecycle": 102,
+    "crossReplayParity": "PASS",
+    "c01": 18,
+    "b02": {
+      "passed": 1,
+      "failed": 0
+    },
+    "reproduced": [
+      {
+        "name": "smokeLS1E1",
+        "signature": "Cannot read properties of undefined (reading 'observe')",
+        "baselineExit": 1,
+        "candidateExit": 1
+      },
+      {
+        "name": "smokeLS1E2",
+        "signature": "ERR_UNSUPPORTED_RESOLVE_REQUEST",
+        "baselineExit": 1,
+        "candidateExit": 1
+      }
+    ]
+  },
+  "build": {
+    "fileCount": 541,
+    "byteIdenticalToBaseline": 536
+  },
+  "protected": {
+    "baseline": "8a15b59530733fdccc61118b4d8f14174f49566a",
+    "protectedCheckouts": [
+      "E:\\BLOB-CC01-I3\\repository",
+      "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-HOST-CORE",
+      "E:\\BLOB-CH03-P1\\repository",
+      "E:\\BLOB-CC01-I2\\repository",
+      "E:\\BLOB-CC01-I1\\repository",
+      "E:\\BLOB-CH02-P1\\repository",
+      "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-CH01-P1\\repository",
+      "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-WC01-P1\\repository",
+      "E:\\BLOB-CH03-I1\\repository"
+    ],
+    "allIndexesAndRefsMatch": true,
+    "playableVisibleEntries": 90,
+    "fileHashesVerified": [
+      {
+        "ref": "E:/BLOB-PI01-A1/evidence/remote-publication-manifest.json",
+        "match": true
+      },
+      {
+        "ref": "E:/BLOB-PI01-A1/evidence/PI01-A1-summary.json",
+        "match": true
+      },
+      {
+        "ref": "E:/BLOB-PI01-A1/evidence/PI01-A1.md",
+        "match": true
+      },
+      {
+        "ref": "E:/BLOB-FR01-A1/evidence/flow-git-reconciliation.json",
+        "match": true
+      },
+      {
+        "ref": "E:/BLOB-FR01-A1/evidence/verification.json",
+        "match": true
+      },
+      {
+        "ref": "E:\\BLOB-CC01-I3\\evidence\\promotion-manifest.json",
+        "match": true
+      }
+    ]
+  }
+}

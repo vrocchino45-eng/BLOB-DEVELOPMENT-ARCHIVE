@@ -1,0 +1,35 @@
+# Native lifecycle-aware removal
+
+**Disposition** · The frozen revised trial passed at exact test-only candidate `d0cd9a02b439529c68bbcc0c870038d079c33342`, on byte-identical v16 runtime and authored content. The original v16 late-removal case is still a failed qualification witness. The exact same original trace and assertion reproduced in the complete suite. There is no complete general placement/UX admission. [Preserved v16 case](../../v16/pi08/QUALIFICATION.md) · [Bounded support acceptance](PASSIVE-SUPPORT-ADMISSION.json)
+
+## Lifecycle and legal window
+
+`src/routes/SiltLivingMaterialCycle.js::advance` ages unheld settled units and pairs two at the authored minimum settled age of **5.00 Ts** from `public/data/routes/siltPressureRouteCircuit_HC012A.json`. The age floor can be exceeded when a qualifying partner is unavailable. Growth resets the phase age, with the same grain identity and generation until the normal later returning→reservoir transition. The route evaluates its existing grip candidate before advancing ecology for the step. `SiltPressureRouteSystem.readWaitingPocketAuthorization` requires a compatible settled individual of the authenticated generation in environment custody. After growth it retires that witness without repositioning the grain. `SiltGripAuthority.tryGrip` requires the unchanged 2.2 Lw limit and an actual eligible LT+A selection; aiming and route candidate filtering remain necessary.
+
+| Timing witness | Observed native result |
+| --- | --- |
+| Directed release | Frame 1927, grain 01 generation 0 in environment custody, settled phase age 2.1125 Ts. |
+| First pocket mouth crossing and range witness | Frame 1934 at 0.0875 Ts after release, measured 1.174012 Lw. This is the first conditional opportunity from the unchanged fixture station; it precedes the first reaction and does not attest an actual button-edge commit. |
+| Earliest measured sample meeting the support budget | First wall reaction at frame 1951, then the 104th consecutive contained sample at frame 2054 (1.5875 Ts after release; settled age 3.7000 Ts). This is the earliest point that satisfies the preregistered supported-wait condition. |
+| Last continuous stationary v16 witness | Frame 2111 (2.3000 Ts after release) still settled, 1.271926 Lw from the Core. The older subsequent travel attempt was outside the observed continuous range record. |
+| Native retirement boundary in the unheld v16 comparison | Transition at frame 2158, 2.8875 Ts after release. Frame 2157 is the conservative last fully settled boundary of that trace. Final formerly attempted removal found the grain growing and **2.384952 Lw** away. This is a timing bound, not a claim that a last-frame aim/press was witnessed. |
+| Loss of containment and motion after lifecycle change | The old stationary sample at frame 2111 retained the grain at the actual pocket wall. After phase growth the route retired the active pocket witness and the native free trajectory moved away, without changing Q or generation. The failed late removal no longer had a selected grip candidate. |
+
+The v16 comparison measured **161 supported contained samples** against **17 unsupported samples**, with independently resolved passive reaction and unchanged Q8/Host receipts. The separate v16 interruption/recovery remains a positive bounded witness at **1.049903 Lw**. Neither continued physical containment nor an estimate of the age floor alone assures grip eligibility or practical reach.
+
+## Single revised trial
+
+- Waited the frozen **128 native intervals** after the same directed release and accumulated **105 consecutive contained samples** from wall reaction through the wait.
+- Fed a fixed standard gamepad axis `[0, -0.55]` into the native input mapping for **16 intervals / 0.200 Ts**. The existing `PlayerMovementController` executed after the route owner at every sample. Core travel was **0.169677 Lw**, reducing measured range from **1.271722 to 1.112092 Lw**; a fresh aim sample put the Core at **1.096268 Lw**.
+- LT+A committed exactly once at frame **2073**, **1.825 Ts** after release. Grain 01 was still settled at phase age **3.925 Ts** at the preceding aim/range sample. Grip acquisition happened **1.0625 Ts** before the original unheld retirement frame, as a comparison, and transferred the same individual from environment to exclusive grip custody. Q8, mass, origin, generation and Host receipts matched. One custody-history increment and one trajectory reacquisition were recorded. There was no added launch or material receipt.
+- Full controller-driven access remains unverified. The inherited harness scripts mount, initial approach/carry and camera aiming. It exercises standard pad mapping, native movement physics and actual grip only over the measured final approach. The first harness run lacked the real constructor's startup-cell recipe and aborted before any movement or removal attempt. Corrected wiring uses the same authored startup recipe as GameRuntime and live Silt tuning; the physical schedule and its hash remained frozen. Both abort and complete suite are recorded.
+
+[Full measurements and outcome](REMOVAL-TRACES.json.gz) · [Frozen protocol](FROZEN-REMOVAL.json) · [Preserved complete-suite result](REMOVAL-COMMITTED.tap)
+
+## Mounted dual-support assessment
+
+The revised trial establishes a narrow one-grain removal window. A pocket witness stays distinct from a Shelf ingress witness. Existing handling has a single held grain and each Shelf-directed charge is bound to its live grip and generation. The nearest archived Shelf-directed first flight was about **0.20 Ts**, and the observed Shelf contact episode was **0.45 Ts**. The prior full charge alone takes **0.80 Ts**. Even immediate reacquisition would require longer than that combined observed flight-plus-contact opportunity, before allowing any second flight or synchronized valid inputs. Actual PI08 first-step support is stricter because both independently authenticated ingress stamps must be current predecessors of the same step. A faster valid full setup, legitimate longer flight or timing alignment was not demonstrated.
+
+No source-grounded two-grain configuration can be frozen from these measurements. The Director can review a future coordinated launch or full-route access witness without modifying the v17 outcome. Existing dual qualification still requires four consecutive **12.5 ms** steps, minimum **50 ms**, **5.732°** normal-sweep bound, exact reaction accounting and matched free controls. No new dual run occurred. [Prior independent ingress timing](../../v14/pi08/CIRCULATION-AUDIT.md)
+
+To reproduce the full suite, use the exact v16 runtime checkout with the published test patch. Point `BLOB_PI08_POCKET_SPEC` to the exact [v16 pocket spec](../../v16/pi08/FROZEN-POCKET.json) and `BLOB_PI08_REMOVAL_SPEC` to [the v17 spec](FROZEN-REMOVAL.json), with the adjacent hash files. Use `node --test scripts/testPI08WaitingSite.mjs`. Expected overall result is three passed and the preserved v16 late-removal failure.

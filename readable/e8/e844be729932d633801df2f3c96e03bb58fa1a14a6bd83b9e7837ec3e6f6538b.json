@@ -1,0 +1,241 @@
+{
+  "source": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+  "test": "scripts/testPI04SiltPairMomentum.mjs",
+  "counts": {
+    "tests": 15,
+    "pass": 15,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0
+  },
+  "caseNames": [
+    "relative sweep rejects approaching near miss, actual overlap, separating motion and exact tangent",
+    "scoped trajectory owner commits both equal participants and records the immediate invariant",
+    "scoped trajectory owner commits both one-to-three participants and records the immediate invariant",
+    "pair participant insert order and equal microstep catch-up produce identical motion and one delivery",
+    "initial overlap, dormant, parked, seated and unrelated identities cannot transfer momentum",
+    "wrong Host, cell, mount, generation, invalid step and unsupported transform fail closed",
+    "unsupported impulse speed rejects both results before either changes",
+    "native PI03 wins before or inside the tie window and remains authoritative on residual travel",
+    "continuous contact stays latched and native separation later permits a genuine new contact",
+    "disabled and invalid fixture names supply no pair option or gameplay publication",
+    "mounted equal fixture measures actual native-drive boundaries and retrieves both grains",
+    "mounted one-to-three fixture measures actual native-drive boundaries and retrieves both grains",
+    "mounted corridor near miss delivers no paired or fixed surface effect",
+    "ordinary free and fixed-surface traces match the exact admitted IN01 owner",
+    "mounted native attraction separates the same release pair and then drives a second measured ingress"
+  ],
+  "rawTAPSHA256": "07e088ece13a4a036eaf9d42b2c638397a2f8d4c833b3c542556b6c32f26c05e",
+  "classification": "mounted native identity and directed release; PI04 incoming motion staged separately; no attachment",
+  "mountedReportSHA256": "132bc9431d69442a2594c4c1dc7e89e8a3339e4139f0210c58bef9adcf717090",
+  "witness": {
+    "endpoints": [
+      {
+        "id": "silt-grain-01",
+        "scope": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 223,
+          "substep": 0,
+          "generation": 0
+        },
+        "release": 1,
+        "position": [
+          2.7238,
+          -0.8497,
+          -12.9267
+        ],
+        "velocity": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "silt-grain-02",
+        "scope": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 558,
+          "substep": 0,
+          "generation": 0
+        },
+        "release": 3,
+        "position": [
+          3.0438,
+          -0.8497,
+          -12.9267
+        ],
+        "velocity": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "directedReleases": [
+      {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+        "mountSequence": 1,
+        "unitId": "silt-grain-01",
+        "generation": 0,
+        "frame": 223,
+        "substep": 0,
+        "chargeSequence": 1,
+        "charge01": 0.5070921985815612,
+        "intendedTargetId": null,
+        "actualRecipientId": null,
+        "releaseDirection": [
+          0,
+          0.999999995,
+          -9.999999949994454e-05
+        ],
+        "releasePosition": [
+          1.1769,
+          -0.4202,
+          -12.2272
+        ],
+        "releaseVelocity": [
+          0,
+          0.8482,
+          -0.0001
+        ],
+        "releaseDecisionSequence": 6
+      },
+      {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+        "mountSequence": 1,
+        "unitId": "silt-grain-02",
+        "generation": 0,
+        "frame": 558,
+        "substep": 0,
+        "chargeSequence": 2,
+        "charge01": 0.5070921985815612,
+        "intendedTargetId": null,
+        "actualRecipientId": null,
+        "releaseDirection": [
+          1,
+          0,
+          -2.220446049250313e-16
+        ],
+        "releasePosition": [
+          1.2101,
+          -0.32,
+          -12.2137
+        ],
+        "releaseVelocity": [
+          0.8482,
+          0,
+          0
+        ],
+        "releaseDecisionSequence": 8
+      }
+    ],
+    "selectedCustody": [
+      {
+        "id": "silt-grain-01",
+        "originRegion": "silt",
+        "originSignature": "silt_accumulation_connection",
+        "mass": 1,
+        "composition": {
+          "silt": 1
+        },
+        "owner": "environment",
+        "representation": "individual",
+        "historySequence": 2
+      },
+      {
+        "id": "silt-grain-02",
+        "originRegion": "silt",
+        "originSignature": "silt_accumulation_connection",
+        "mass": 1,
+        "composition": {
+          "silt": 1
+        },
+        "owner": "environment",
+        "representation": "individual",
+        "historySequence": 2
+      }
+    ],
+    "inventoryQ": 8,
+    "authoredStaging": "Native control-based releases; observed owner initial positions and velocities staged. No output seeded.",
+    "receiptParityAfterRelease": true,
+    "retrievals": [
+      {
+        "id": "silt-grain-01",
+        "owner": "grip then environment",
+        "fresh": 5,
+        "release": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "unitId": "silt-grain-01",
+          "generation": 0,
+          "frame": 622,
+          "substep": 0,
+          "chargeSequence": 3,
+          "charge01": 0.5070921985815612,
+          "intendedTargetId": null,
+          "actualRecipientId": null,
+          "releaseDirection": [
+            -1,
+            0,
+            -2.220446049250313e-16
+          ],
+          "releasePosition": [
+            2.9197,
+            -0.8474,
+            -12.9584
+          ],
+          "releaseVelocity": [
+            -0.8482,
+            0,
+            0
+          ],
+          "releaseDecisionSequence": 10
+        }
+      },
+      {
+        "id": "silt-grain-02",
+        "owner": "grip then environment",
+        "fresh": 6,
+        "release": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "unitId": "silt-grain-02",
+          "generation": 0,
+          "frame": 675,
+          "substep": 0,
+          "chargeSequence": 4,
+          "charge01": 0.5070921985815612,
+          "intendedTargetId": null,
+          "actualRecipientId": null,
+          "releaseDirection": [
+            1,
+            0,
+            -2.220446049250313e-16
+          ],
+          "releasePosition": [
+            2.9264,
+            -0.7782,
+            -12.7773
+          ],
+          "releaseVelocity": [
+            0.8482,
+            0,
+            0
+          ],
+          "releaseDecisionSequence": 12
+        }
+      }
+    ],
+    "continuedConstraintMeasured": false
+  }
+}

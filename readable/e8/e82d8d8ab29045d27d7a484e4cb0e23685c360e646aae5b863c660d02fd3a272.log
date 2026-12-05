@@ -1,0 +1,18 @@
+node:fs:440
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open 'E:\E:\BLOB-CH02-P1\repository\src\main.js'
+    at Object.readFileSync (node:fs:440:20)
+    at read (file:///E:/BLOB-CH02-P1/repository/scripts/validateHC024C2RetainedAnatomyManipulation.mjs:5:31)
+    at file:///E:/BLOB-CH02-P1/repository/scripts/validateHC024C2RetainedAnatomyManipulation.mjs:9:14
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'E:\\E:\\BLOB-CH02-P1\\repository\\src\\main.js'
+}
+
+Node.js v24.14.0

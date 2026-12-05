@@ -1,0 +1,159 @@
+{
+  "nativeReference": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+  "labReference": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+  "pinnedLabCases": 8,
+  "productionChanges": 0,
+  "nativeExecution": "not run; future qualification requires Director approval",
+  "source": "Wave 15 v4 attachment fixture with v8 support admission; preserve exact PI08 isolated register",
+  "proposed": [
+    {
+      "id": "A01",
+      "case": "Valid connection establishment",
+      "criterion": "Fresh two-endpoint release, same scope, compatible anchor and qualified support. One link ID, unchanged initial pose/velocity, no work or credit.",
+      "labCaseOrdinals": [
+        1,
+        5
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "A02",
+      "case": "Persistent connection across consecutive native intervals",
+      "criterion": "Four distinct 12.5 ms physical settlements and one connection after temporary handling releases. All four share original ordered scope.",
+      "labCaseOrdinals": [
+        1,
+        7
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "A03",
+      "case": "Bounded tensile and compressive loading",
+      "criterion": "Approved signs and force vectors, bilateral reaction from accepted solver outputs, load envelope and separate continued v8 support on grain 01.",
+      "labCaseOrdinals": [
+        2,
+        4
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "A04",
+      "case": "Independently measured axial reaction and displacement",
+      "criterion": "Check separate per-end impulses from trial to accepted velocity, equal/opposite link contribution, both accepted displacements and scoped support correction. Compare matched unlinked arm.",
+      "labCaseOrdinals": [
+        2
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "A05",
+      "case": "Signed mechanical work accounting",
+      "criterion": "Check endpoint displacements, external work, separate link and boundary work, drive and discrete terms, endpoint kinetic energy, residual bounds and no loss claim without a witness.",
+      "labCaseOrdinals": [
+        2,
+        7
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "A06",
+      "case": "Interruption and disconnection",
+      "criterion": "Explicit detach, confirmed support removal, unmount, context change during prepare, and grip/seat conflict. One atomic detach and native exit continuity.",
+      "labCaseOrdinals": [
+        3,
+        4,
+        8
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "A07",
+      "case": "Stale endpoint identity",
+      "criterion": "Wrong grain, changed live generation, custody version or release sequence rejects before either trajectory changes.",
+      "labCaseOrdinals": [
+        5,
+        8
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "A08",
+      "case": "Invalid mount or boundary",
+      "criterion": "Wrong Host, cell, mount, surface ID, authored normal or invalid rigid transform creates no link/settlement. Re-entry cannot replay it.",
+      "labCaseOrdinals": [
+        5,
+        6
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "A09",
+      "case": "Unsupported or incompatible endpoints",
+      "criterion": "Dormant or held/parked/seated endpoints, invalid patch, prior impact, unqualified support, incompatible geometry/relative velocity or nonfinite values reject.",
+      "labCaseOrdinals": [
+        5,
+        6
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "A10",
+      "case": "Duplicate establishment or settlement",
+      "criterion": "Replay establishment, stale/skipped/nonfinite interval and duplicate per-step requests. Assert exactly one owner advance on an ordinary fallback and zero extra settlement.",
+      "labCaseOrdinals": [
+        6,
+        7
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "A11",
+      "case": "Overload",
+      "criterion": "Cross the frozen measured link-reaction limit. Disconnect before the unsupported step can change either endpoint or perform work. No fracture work claim.",
+      "labCaseOrdinals": [
+        4
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    },
+    {
+      "id": "A12",
+      "case": "Exactly-once recovery",
+      "criterion": "Normal grip/release reacquires original identities only; each recovery witness recorded once. Repeat or foreign recovery refuses. Q8 and C2/progression parity.",
+      "labCaseOrdinals": [
+        3,
+        8
+      ],
+      "status": "PROPOSED_UNEXECUTED"
+    }
+  ],
+  "priorNativeRegister": {
+    "referenceEvidence": "51afa3697f20893406c686208e519fa19f1d3af1",
+    "path": "EVIDENCE/director/wave-15/v4/ATTACHMENT-FIXTURE.json",
+    "unchangedRejectedCaseDefinitions": [
+      "unsupported-contact",
+      "stale-identity",
+      "invalid-support-direction",
+      "mount-mismatch",
+      "interruption",
+      "duplicate-settlement",
+      "overload",
+      "regrip or seat conflict",
+      "unqualified support",
+      "unaccountable work",
+      "partial recovery"
+    ],
+    "stillRequiredInNativeCases": {
+      "unsupported-contact": "A09",
+      "stale-identity": "A07",
+      "invalid-support-direction": "A08",
+      "mount-mismatch": "A08",
+      "interruption": "A06",
+      "duplicate-settlement": "A10",
+      "overload": "A11",
+      "regrip or seat conflict": "A06/A09",
+      "unqualified support": "A09",
+      "unaccountable work": "A05",
+      "partial recovery": "A12"
+    }
+  }
+}

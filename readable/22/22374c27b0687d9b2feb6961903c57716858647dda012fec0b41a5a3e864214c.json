@@ -1,0 +1,1904 @@
+{
+  "reproduced": [
+    {
+      "name": "validateHC016FGraveRoundtrip",
+      "exit": 1,
+      "status": "reproduced_ch02_p1_exception"
+    },
+    {
+      "name": "validateHC031A1GraveIIOctaveResonance",
+      "exit": 1,
+      "status": "reproduced_ch02_p1_exception"
+    },
+    {
+      "name": "validateHC031BGraveIIResonanceGameplay",
+      "exit": 1,
+      "status": "reproduced_ch02_p1_exception"
+    },
+    {
+      "name": "validateHC024C1CoreWorkReadability",
+      "exit": 1,
+      "status": "reproduced_ch02_p1_exception"
+    },
+    {
+      "name": "validateHC024C2RetainedAnatomyManipulation",
+      "exit": 1,
+      "status": "reproduced_ch02_p1_exception"
+    }
+  ],
+  "inheritedNotRerun": {
+    "newFailureCount": 0,
+    "legacyNode": {
+      "status": "re-executed on I1 and reproduced",
+      "script": "scripts/testC0CVis1AThree.mjs",
+      "reason": "fixture omits initialized Silt accent in applySiltPressureAnatomy"
+    },
+    "standalone": {
+      "status": "carried from recorded E1 and C1 comparison, not rerun in I1",
+      "count": 245,
+      "entries": [
+        {
+          "key": "audit:undefined-methods",
+          "path": "scripts/auditUndefinedThisMethods.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:comb-threshold-foundation",
+          "path": "scripts/validateCombThresholdFoundationHC013A.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:blueprint-translation",
+          "path": "scripts/validateBlueprintTranslationLayer.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:prompt-lock",
+          "path": "scripts/validateOpeningObjectivePromptLock.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:playtest-hud",
+          "path": "scripts/validateDebugHiddenPlaytestMode.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:first-minute-visual-polish",
+          "path": "scripts/validateFirstMinuteVisualReadabilityPolish.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:gold-candidate",
+          "path": "scripts/validateOpeningSliceGoldCandidate.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-route-plan",
+          "path": "scripts/validateGraveRouteRuntimePlanning.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-route-recipe-pack",
+          "path": "scripts/validateGraveRouteRecipePack.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-visual-composer",
+          "path": "scripts/validateGraveRouteVisualComposerSupport.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-morph-prototype",
+          "path": "scripts/validateGraveRouteMorphPrototype.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-arrival-readability",
+          "path": "scripts/validateGraveArrivalReadability.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-read-loop",
+          "path": "scripts/validateGraveReadBeforeAbsorbLoop.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-loop-stability",
+          "path": "scripts/validateGraveLoopStabilityAndExitReadiness.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-exit-readiness",
+          "path": "scripts/validateGraveExitReadinessPrototype.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-route-continuity",
+          "path": "scripts/validateGraveRouteContinuityPlanning.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-scar-memory-seam-recipe-pack",
+          "path": "scripts/validateGraveScarMemorySeamRecipePack.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-scar-memory-seam-visual-composer",
+          "path": "scripts/validateGraveScarMemorySeamVisualComposerSupport.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-scar-memory-seam-arrival-planning",
+          "path": "scripts/validateGraveScarMemorySeamArrivalPlanning.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-scar-memory-seam-runtime-arrival",
+          "path": "scripts/validateGraveScarMemorySeamRuntimeArrival.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-scar-memory-seam-first-read-loop",
+          "path": "scripts/validateGraveScarMemorySeamFirstReadLoop.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-seam-continuity-micro-exit",
+          "path": "scripts/validateGraveSeamContinuityMicroExit.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-bed-post-seam-response",
+          "path": "scripts/validateGraveBedPostSeamResponse.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:signal-chorus-unblock",
+          "path": "scripts/validateSignalChorusUnblock.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:signal-chorus-runtime-handoff",
+          "path": "scripts/validateSignalChorusRuntimeHandoff.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:bloom-residue-runtime-handoff",
+          "path": "scripts/validateBloomResidueRuntimeHandoff.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:controller-pulse-input",
+          "path": "scripts/validateControllerPulseInputReliability.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:bloom-runtime-readout",
+          "path": "scripts/validateBloomRuntimeReadoutHC004QD.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:full-debug-screenshot",
+          "path": "scripts/validateFullDebugScreenshotDiagnostics.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:bloom-grave-composition-handoff",
+          "path": "scripts/validateBloomGraveCompositionHandoffHC004QF.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-post-seam-ownership",
+          "path": "scripts/validateGravePostSeamOwnershipHC004QG.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-phase-ownership",
+          "path": "scripts/validateGraveRoutePhaseOwnershipHC004QH.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-initial-loop-ownership",
+          "path": "scripts/validateGraveInitialLoopOwnershipHC004QI.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-context-button-handoff",
+          "path": "scripts/validateGraveContextButtonTransferHandoffHC004QJ.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-route-lock",
+          "path": "scripts/validateGraveRouteLockHC004R.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-return-continuity",
+          "path": "scripts/validateGraveReturnContinuityHC005A.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:signal-chorus-return-state",
+          "path": "scripts/validateSignalChorusReturnStateHC005B.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:signal-chorus-return-readability",
+          "path": "scripts/validateSignalChorusReturnReadabilityAndCameraRelativeMovementHC005C.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:signal-chorus-next-route-pressure",
+          "path": "scripts/validateSignalChorusNextRoutePressureHC005D.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:signal-chorus-visual-identity",
+          "path": "scripts/validateSignalChorusVisualIdentityHC006A.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:signal-chorus-layered-interaction",
+          "path": "scripts/validateSignalChorusLayeredInteractionHC006B.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031p",
+          "path": "scripts/validateHC031PFirstHostDestinationCommitment.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031n",
+          "path": "scripts/validateHC031NFirstPhysicalLanguageValidation.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031f1a",
+          "path": "scripts/validateHC031F1ASurfaceTruthPullReadability.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc023b",
+          "path": "scripts/validateHC023BSurfaceLivingStates.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc023a-platform",
+          "path": "scripts/validateHC023APlatformAudit.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:silt-pressure-playable",
+          "path": "scripts/validateSiltPressurePlayableRouteHC012A.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:vascular-return-consequence",
+          "path": "scripts/validateVascularConsequenceHubReturnHC011B.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:vascular-rhythm-playable",
+          "path": "scripts/validateVascularPostReadRecoveryRepairHC011A1.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:three-route-runtime-contract",
+          "path": "scripts/validateThreeRouteRuntimeContractHC010G.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-landmark-visual-lock",
+          "path": "scripts/validateGraveLandmarkAnatomyVisualLockHC010F.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-visual-consequence",
+          "path": "scripts/validateGraveToHubVisualConsequenceReadabilityHC010E.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-approach-boundary",
+          "path": "scripts/validateGraveApproachBoundaryRepairHC010D.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-ownership-screen-truth",
+          "path": "scripts/validateGraveOwnershipScreenTruthHC010C.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-memory-safe-transfer",
+          "path": "scripts/validateGraveMemorySafeTransferImprintHC010B.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:grave-memory-route-preview",
+          "path": "scripts/validateGraveMemoryRoutePreviewHC010A.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:render-truth-readability",
+          "path": "scripts/validateRenderTruthLivingSliceReadabilityHC009G.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:transition-continuity-prewarm",
+          "path": "scripts/validateTransitionContinuityRuntimePrewarmHC009F.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:signal-chorus-inspection-camera",
+          "path": "scripts/validateSignalChorusInspectionCameraHC006C.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:foundational-interaction-inspection",
+          "path": "scripts/validateFoundationalInteractionInspectionHC006D.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:surface-wake-retrofit",
+          "path": "scripts/validateSurfaceWakeLayeredInteractionHC006E.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:surface-wake-ownership-handoff",
+          "path": "scripts/validateSurfaceWakeOwnershipHandoffHC006EA.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:persistent-tight-camera",
+          "path": "scripts/validatePersistentTightCameraHC006EB.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:guide-threshold-retrofit",
+          "path": "scripts/validateGuideThresholdLayeredInteractionHC006F.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:guide-threshold-lock",
+          "path": "scripts/validateGuideThresholdTraversalLockHC006G.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:source-rebaseline",
+          "path": "scripts/validateHostCoreSourceRebaselineHC006H.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:guide-threshold-release-settle",
+          "path": "scripts/validateGuideThresholdReleaseSettleHandoffHC006HA.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:first-slice-ownership",
+          "path": "scripts/validateFirstSliceRuntimeOwnershipRebindHC006I.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:guide-threshold-response-settle-arm",
+          "path": "scripts/validateGuideThresholdResponseSettleArmHC006IA.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hub-foundation",
+          "path": "scripts/validateHubChamberFoundationHC006J.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hub-presentation-lock",
+          "path": "scripts/validateHubPresentationOwnershipLockHC006JA.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:status-page-hub-lock",
+          "path": "scripts/validateStatusPageHubLockHC006K.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hub-departure-prerequisite",
+          "path": "scripts/validateHubDeparturePrerequisiteHC006KA.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:status-page-completion-commit",
+          "path": "scripts/validateStatusPageCompletionCommitHC006KB.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hub-completion-propagation",
+          "path": "scripts/validateHubCompletionStatePropagationHC006KC.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hub-post-commit-presentation",
+          "path": "scripts/validateHubPostCommitPresentationSyncHC006KD.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:guide-threshold-gameplay-fill",
+          "path": "scripts/validateGuideThresholdGameplayFillHC007B.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hub-investigation-gameplay",
+          "path": "scripts/validateHubInvestigationGameplayHC007C.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:first-slice-gameplay-cohesion",
+          "path": "scripts/validateFirstSliceGameplayCohesionHC007D.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:live-feel-tuning",
+          "path": "scripts/validateLiveFeelTuningHC007E.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:surface-wake-ecological-causality",
+          "path": "scripts/validateSurfaceWakeEcologicalCausalityHC008B.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:surface-wake-visual-embodiment",
+          "path": "scripts/validateSurfaceWakeVisualEmbodimentHC008C.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:surface-wake-readability-verticality",
+          "path": "scripts/validateSurfaceWakeReadabilityVerticalityHC008D.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:vertical-readability-hub-latch",
+          "path": "scripts/validateVerticalReadabilityHubLatchHC008E.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hub-latch-volumetric-convergence",
+          "path": "scripts/validateHubLatchVolumetricConvergenceHC008F.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hub-spatial-authority",
+          "path": "scripts/validateHubSpatialAuthorityConvergenceHC008G.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:first-slice-runtime-rebaseline",
+          "path": "scripts/validateFirstSliceRuntimeRebaselineHC009A.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:compatibility-archive-data",
+          "path": "scripts/validateCompatibilityArchiveDataHC009A.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:core-embodiment-volumetric-motion",
+          "path": "scripts/validateCoreEmbodimentVolumetricMotionHC009B.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:living-nursery-circuit",
+          "path": "scripts/validateLivingNurseryCircuitHC009C.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:first-visible-growth-cross-room",
+          "path": "scripts/validateFirstVisibleGrowthCrossRoomHC009D.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:first-minute-agency-slice-lock",
+          "path": "scripts/validateFirstMinuteAgencySliceLockHC009E.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:silt-return-consequence",
+          "path": "scripts/validateSiltReturnConsequenceHC012B.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:three-route-hub-convergence",
+          "path": "scripts/validateThreeRouteHubConvergenceHC012C.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:comb-threshold-playable",
+          "path": "scripts/validateCombThresholdPlayableHC013B.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:transition-performance-consolidation",
+          "path": "scripts/validateTransitionPerformanceConsolidationHC013D.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:aperture-fields-arrival",
+          "path": "scripts/validateApertureFieldsArrivalBoundaryHC014A.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:aperture-arrival-feel-scale",
+          "path": "scripts/validateApertureArrivalFeelScaleLockHC014B.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:progression-readability",
+          "path": "scripts/validateHubCombApertureProgressionReadabilityHC014C.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:aperture-seal-reachability",
+          "path": "scripts/validateApertureSealReachabilityHC014D.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:comb-endpoint-separation",
+          "path": "scripts/validateCombEndpointSeparationHC014F.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:comb-sequential-read-order",
+          "path": "scripts/validateCombSequentialReadOrderHC014G.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:comb-terminal-reachability",
+          "path": "scripts/validateCombTerminalReachabilityHC014H.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:comb-final-membrane-recovery",
+          "path": "scripts/validateCombFinalMembraneCoherenceRecoveryHC014I.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:aperture-arrival-orientation",
+          "path": "scripts/validateApertureArrivalOrientationHC014J.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc014k",
+          "path": "scripts/validateApertureEnvironmentalCompositionAndDebugJumpHC014K.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:signal-plain-first-ecology",
+          "path": "scripts/validateSignalPlainFirstEcologyHC015A.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:signal-plain-readability",
+          "path": "scripts/validateSignalPlainReadabilityHC015B.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:signal-plain-play-space",
+          "path": "scripts/validateSignalPlainPlaySpaceHC015C.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:player-perception",
+          "path": "scripts/validatePlayerPerceptionHC015F.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc023c",
+          "path": "scripts/validateHC023CGuideLivingStateContinuity.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc023d",
+          "path": "scripts/validateHC023DHubLivingStateMemoryEcho.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc023d-hotfix1",
+          "path": "scripts/validateHC023DHotfix1DynamicDebugRestore.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024a",
+          "path": "scripts/validateHC024ACoreInspection.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024b",
+          "path": "scripts/validateHC024BGuideCoreWorkView.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024c",
+          "path": "scripts/validateHC024CPhysicalCorePieceManipulation.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024c1",
+          "path": "scripts/validateHC024C1CoreWorkReadability.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024c2",
+          "path": "scripts/validateHC024C2RetainedAnatomyManipulation.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024d0",
+          "path": "scripts/validateHC024D0CoreWorkQuickTestbed.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024d0b",
+          "path": "scripts/validateHC024D0BTargetOwnedAAndGuideHone.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024d0a",
+          "path": "scripts/validateHC024D0AButtonContextOwnership.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024d0b1",
+          "path": "scripts/validateHC024D0B1GuideHonePrecision.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024d0c",
+          "path": "scripts/validateHC024D0CIntentionalCoreWorkEntry.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024d1",
+          "path": "scripts/validateHC024D1BodyTopologyChemistry.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024d2",
+          "path": "scripts/validateHC024D2TopologyVisualReadability.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024d3",
+          "path": "scripts/validateHC024D3TelemetryPatternPop.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc024e",
+          "path": "scripts/validateHC024EHostChemistryResponse.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc025a",
+          "path": "scripts/validateHC025AContactLanguage.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc025b",
+          "path": "scripts/validateHC025BChemistryDrivenAttachment.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc025c",
+          "path": "scripts/validateHC025CContactSurfaceCoverageLock.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc026a",
+          "path": "scripts/validateHC026AHubCoreSpatialMirror.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc026a1",
+          "path": "scripts/validateHC026A1HubMacroSpatialExaggeration.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc026b",
+          "path": "scripts/validateHC026BReturnTraversalRefindHub.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc026c",
+          "path": "scripts/validateHC026CSpatialMemoryLandmarks.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc026c1",
+          "path": "scripts/validateHC026C1LandmarkContinuity.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027a",
+          "path": "scripts/validateHC027AEventAnchoredHostSound.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027b",
+          "path": "scripts/validateHC027BTriadicCoreEngine.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027c",
+          "path": "scripts/validateHC027CRadialPerformanceLaw.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027c1",
+          "path": "scripts/validateHC027C1PlaytestAudioReliability.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027d",
+          "path": "scripts/validateHC027DCoreSensoryExpression.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027d1",
+          "path": "scripts/validateHC027D1AudioReferenceDynamicRange.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027e",
+          "path": "scripts/validateHC027EConsequenceRhythm.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027f",
+          "path": "scripts/validateHC027FHostAnswerMemoryTraversalInquiry.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027g",
+          "path": "scripts/validateHC027GHostMaterialReplyGrammar.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027g1",
+          "path": "scripts/validateHC027G1EightMinuteTestPlatformHarness.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027h",
+          "path": "scripts/validateHC027HTraversalIntentionArchitecture.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027i",
+          "path": "scripts/validateHC027IEmbodiedVerbAffordance.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027j",
+          "path": "scripts/validateHC027JPersistentLocalConsequence.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027j1",
+          "path": "scripts/validateHC027J1VerbHierarchyPulseReachability.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027j2",
+          "path": "scripts/validateHC027J2VerbPowerCostPhysiology.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027k",
+          "path": "scripts/validateHC027KConsequenceCreatesNextQuestion.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027k1",
+          "path": "scripts/validateHC027K1PlaytestInputInstrumentation.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027k1-hotfix2",
+          "path": "scripts/validateHC027K1Hotfix2PlaytestHudReadability.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027l",
+          "path": "scripts/validateHC027LFirstEightMinuteRhythmLock.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc027l1",
+          "path": "scripts/validateHC027L1RhythmCompressionGrammarReinforcement.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028a",
+          "path": "scripts/validateHC028AStructuredSessionTelemetry.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028a1",
+          "path": "scripts/validateHC028A1TelemetryCalibrationConfusionDetection.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028b1",
+          "path": "scripts/validateHC028B1TransitionResolutionConvergenceReachability.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028c",
+          "path": "scripts/validateHC028CVascularWorldRhythmGrammar.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028c1",
+          "path": "scripts/validateHC028C1PhaseArchitectureReadability.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028c2",
+          "path": "scripts/validateHC028C2GyroPhaseAccentGrammar.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028d",
+          "path": "scripts/validateHC028DCoreWorldResonance.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028d1",
+          "path": "scripts/validateHC028D1VerbEngineCoupling.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028d2",
+          "path": "scripts/validateHC028D2DeliberateCommitmentGrammar.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028e",
+          "path": "scripts/validateHC028ERegionalCompositionTriad.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028f",
+          "path": "scripts/validateHC028FAllBuiltRegionCompositionEmbodiment.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028f1",
+          "path": "scripts/validateHC028F1HubDeliberateRouteCommit.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028g",
+          "path": "scripts/validateHC028GVerbVisualLiftFieldReadability.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028h",
+          "path": "scripts/validateHC028HCoreTopologyResonanceIntegration.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028h1",
+          "path": "scripts/validateHC028H1TopologyConditionedEnvironmentalHandling.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028h2",
+          "path": "scripts/validateHC028H2TopologyConditionedVerbCharacter.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028i",
+          "path": "scripts/validateHC028IEcologyResonanceFoundation.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028i1",
+          "path": "scripts/validateHC028I1CombReentryReturnArming.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028j",
+          "path": "scripts/validateHC028JEntityRelationshipGrammar.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028k",
+          "path": "scripts/validateHC028KReciprocalEcologicalMemory.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028l",
+          "path": "scripts/validateHC028LReciprocalEcologicalBehavior.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028l1",
+          "path": "scripts/validateHC028L1StartupScopeHotfix.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028m",
+          "path": "scripts/validateHC028MReciprocalEcologyLocalMatterCoupling.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028m1",
+          "path": "scripts/validateHC028M1EcologicalConsequenceReadability.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028n",
+          "path": "scripts/validateHC028NEcologicalResidueLocalHostMemory.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028o",
+          "path": "scripts/validateHC028OResidueRecognition.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028p",
+          "path": "scripts/validateHC028PEcologicalCrossInfluence.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028q",
+          "path": "scripts/validateHC028QThirdOrganismProof.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc028r",
+          "path": "scripts/validateHC028RRegionalEcologyDistribution.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc029a",
+          "path": "scripts/validateHC029ARelationshipTargetingIntentionalFocus.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc029b",
+          "path": "scripts/validateHC029BRelationshipEffectOwnership.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc029c",
+          "path": "scripts/validateHC029CVerbCompositionGrammar.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc030a",
+          "path": "scripts/validateHC030AReactiveStateGrammar.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc030b",
+          "path": "scripts/validateHC030BResponsePersonality.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc030b1",
+          "path": "scripts/validateHC030B1VisualHierarchyCompression.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031a",
+          "path": "scripts/validateHC031AReturnRegionEngine.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031a1",
+          "path": "scripts/validateHC031A1GraveIIOctaveResonance.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031b",
+          "path": "scripts/validateHC031BGraveIIResonanceGameplay.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031c",
+          "path": "scripts/validateHC031CRuptureHarvestV1.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031c1",
+          "path": "scripts/validateHC031C1FragmentHarvestHandoff.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031e",
+          "path": "scripts/validateHC031ETendrilSurfaceContact.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031e1",
+          "path": "scripts/validateHC031E1SuctionContactReadability.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031e2",
+          "path": "scripts/validateHC031E2UnifiedTendrilLanguage.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031f1",
+          "path": "scripts/validateHC031F1AttachedPullPrototype.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031f1b",
+          "path": "scripts/validateHC031F1BCrawlableSurfaceAuthority.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031g",
+          "path": "scripts/validateHC031GStabilizedProjection.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031h",
+          "path": "scripts/validateHC031HPlantedContactSupportAssimilation.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031h1",
+          "path": "scripts/validateHC031H1UnifiedPhysicalContactAuthority.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031h2",
+          "path": "scripts/validateHC031H2AnchorCarriedSurfaceIdentity.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031h3",
+          "path": "scripts/validateHC031H3BraceContinuity.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031i",
+          "path": "scripts/validateHC031IHostContactEcologyContinuation.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031i1",
+          "path": "scripts/validateHC031I1ContactEcologyEntryVisualLock.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031i2",
+          "path": "scripts/validateHC031I2EntrySequenceResidueCoherenceLock.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031i3",
+          "path": "scripts/validateHC031I3ResidueAttemptConfirmationLock.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031i4",
+          "path": "scripts/validateHC031I4ResidueContactBridgeLock.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031j",
+          "path": "scripts/validateHC031JContactVerbSymbolGrammarLock.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031j1",
+          "path": "scripts/validateHC031J1SurfaceDetachmentHandoff.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031k-hf1",
+          "path": "scripts/validateHC031KHF1ContactLockClosure.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031k1",
+          "path": "scripts/validateHC031K1SurfaceFreeMomentumHandoff.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031l",
+          "path": "scripts/validateHC031LMovementVerbPhysicalGrammar.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031m",
+          "path": "scripts/validateHC031MTargetingAttentionOwnership.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031n1",
+          "path": "scripts/validateHC031N1PhysicalLanguageCausalContinuity.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031n2",
+          "path": "scripts/validateHC031N2ReacquireClosure.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031o",
+          "path": "scripts/validateHC031OHostContinuation.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031o1",
+          "path": "scripts/validateHC031O1HostContinuationDirectionalRead.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031p1",
+          "path": "scripts/validateHC031P1FirstDestinationCommitmentUnblock.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031p1-hf1",
+          "path": "scripts/validateHC031P1HF1DestinationCommitLatch.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031q",
+          "path": "scripts/validateHC031QReturnConsequenceCanonicalization.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031r",
+          "path": "scripts/validateHC031RVascularRelationshipCurrentization.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031s",
+          "path": "scripts/validateHC031SSiltPressureRelationshipCurrentization.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031t",
+          "path": "scripts/validateHC031TOpenTerritoryAdjacentHostProof.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031t1",
+          "path": "scripts/validateHC031T1AdjacentTerritoryAccessDetachmentTruth.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031t3",
+          "path": "scripts/validateHC031T3MembraneRidgeWorldRelease.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031t2",
+          "path": "scripts/validateHC031T2CanonicalApertureWorldAnchor.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031t4",
+          "path": "scripts/validateHC031T4GatheringGroundAttentionHandoff.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031t5",
+          "path": "scripts/validateHC031T5RidgeTraceCanonicalGatheringGround.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031t6",
+          "path": "scripts/validateHC031T6AdjacentTerritoryRuntimeMount.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031u",
+          "path": "scripts/validateHC031UGatheringGroundAlivePass1.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "smoke:hc031u",
+          "path": "scripts/smokeHC031UGatheringGroundEncounters.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031u2",
+          "path": "scripts/validateHC031U2PersistentLivingEcology.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "smoke:hc031u2",
+          "path": "scripts/smokeHC031U2PersistentEcology.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031w",
+          "path": "scripts/validateHC031WControllerTargetingSurfaceAudit.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "smoke:hc031w",
+          "path": "scripts/smokeHC031WControllerTargetingSurfaceAudit.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validate:hc031w1",
+          "path": "scripts/validateHC031W1StabilizedAimLocalContact.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validateHC016IApertureBoundaryMigration",
+          "path": "scripts/validateHC016IApertureBoundaryMigration.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validateC0C4Vascular",
+          "path": "scripts/validateC0C4Vascular.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validateLS1E1",
+          "path": "scripts/validateLS1E1.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "validateLS1E2",
+          "path": "scripts/validateLS1E2.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "smokeLS1E1",
+          "path": "scripts/smokeLS1E1.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        },
+        {
+          "key": "smokeLS1E2",
+          "path": "scripts/smokeLS1E2.mjs",
+          "candidateExit": 1,
+          "e1Exit": 1,
+          "knownSame": true
+        }
+      ]
+    },
+    "botQuick": {
+      "status": "carried from recorded E1 and C1 comparison, not rerun in I1",
+      "count": 8,
+      "ids": [
+        "V01",
+        "E01",
+        "S02",
+        "T01",
+        "U01",
+        "X01",
+        "AB01",
+        "AE01"
+      ]
+    },
+    "u02": {
+      "status": "carried from recorded E1 and C1 comparison, not rerun in I1",
+      "stage": "vascular_route",
+      "location": "review-fix-browser.mjs:21:14",
+      "error": "TimeoutError: page.waitForFunction: Timeout 30000ms exceeded."
+    },
+    "missingPackageTargets": [
+      {
+        "file": "scripts/validateSignalPlainEmbodiedReadabilityHC015F.mjs",
+        "key": "validate:signal-plain-embodied-readability",
+        "reason": "package script target absent",
+        "status": "confirmed absent in I1"
+      },
+      {
+        "file": "scripts/validateHC031KSurfaceContactIntentLock.mjs",
+        "key": "validate:hc031k",
+        "reason": "package script target absent",
+        "status": "confirmed absent in I1"
+      }
+    ],
+    "archivedScenarios": {
+      "status": "not run in I1, outside designated browser replays",
+      "count": 25,
+      "cases": [
+        {
+          "id": "B01",
+          "name": "Host cycle and real telemetry download"
+        },
+        {
+          "id": "B03",
+          "name": "Regional goals, six-phase, Hub and reserve arc"
+        },
+        {
+          "id": "W03",
+          "name": "Live coherence/current and mode boundaries"
+        },
+        {
+          "id": "W05",
+          "name": "Live continuous current particle contribution and lifecycle"
+        },
+        {
+          "id": "L02",
+          "name": "Live input, territory remount and Core Work Pulse isolation"
+        },
+        {
+          "id": "K01",
+          "name": "Player-input Core placement to Vascular and reserve"
+        },
+        {
+          "id": "R02",
+          "name": "Live Silt visibility across late warmup success and failure"
+        },
+        {
+          "id": "V02",
+          "name": "Live confirmed fold wave and spatial audio alignment"
+        },
+        {
+          "id": "J02",
+          "name": "Silt foreground sightline live browser"
+        },
+        {
+          "id": "J04",
+          "name": "Stabilize contact condition live browser"
+        },
+        {
+          "id": "J06",
+          "name": "Confirmed arrival audio live browser"
+        },
+        {
+          "id": "J08",
+          "name": "Absorb progress feedback live browser"
+        },
+        {
+          "id": "E02",
+          "name": "Live Grave memory echo anatomy and spatial reply"
+        },
+        {
+          "id": "F02",
+          "name": "Live Grave II result to applied Silt relief and localized reply"
+        },
+        {
+          "id": "N02",
+          "name": "Live chemistry context across debug mounts and actual commitments"
+        },
+        {
+          "id": "Q02",
+          "name": "Live Surface material input, targeting, recovery and remount"
+        },
+        {
+          "id": "S03",
+          "name": "Core repair control URL, live input and opening continuation"
+        },
+        {
+          "id": "S04",
+          "name": "Core repair trial URL, live input and opening continuation"
+        },
+        {
+          "id": "S05",
+          "name": "Trial-enabled inspection, Core Work, held exits and handoff"
+        },
+        {
+          "id": "T02",
+          "name": "Live labels, Guide selection/hold/place, shortcuts and region remounts"
+        },
+        {
+          "id": "Z02",
+          "name": "Fresh Surface input to actual nourishment, mature Core and continuous Guide handoff"
+        },
+        {
+          "id": "AB02",
+          "name": "Actual Grave recoil and held recovery with earned Core history, inspection and unmount"
+        },
+        {
+          "id": "AB03",
+          "name": "Actual Surface growth, Grave safe transfer and boundary return unlock revisit recovery"
+        },
+        {
+          "id": "AC02",
+          "name": "Actual earned Grave and Vascular returns, idle recovery and independent local repair"
+        },
+        {
+          "id": "AC03",
+          "name": "Actual earned regional triad, Integrated Core and Silt Membrane consumer connection"
+        }
+      ]
+    }
+  },
+  "newMaterialFailures": [],
+  "unexecuted": [
+    "Physical controller Experience pass",
+    "Historical assertions behind the five known setup failures"
+  ],
+  "note": "Real Grave II resolution, authenticated C2, and Silt return behavior were exercised by the maintained and focused gates."
+}

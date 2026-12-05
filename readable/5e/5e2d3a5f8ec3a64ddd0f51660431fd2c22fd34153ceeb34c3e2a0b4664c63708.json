@@ -1,0 +1,70 @@
+{
+  "branch": "integration/ch02-p1",
+  "parent": "f6d2ef390a62fabe2331cd2d8744dc5e8460b3a5",
+  "commit": "a38e7401d9f929a96f17bfee84cde7e303fd3456",
+  "tree": "458359485ad093ff69a14944df245dfbc59be406",
+  "checkout": "E:\\BLOB-CH02-P1\\repository",
+  "message": "feat(ch02): diminish retention as the Silt Shelf fills",
+  "files": [
+    {
+      "path": "src/world/RegionalTerritoryExpansion.js",
+      "change": "modify",
+      "beforeSha256": "b655726d7a456ee65fab4b0544004f278d3466fa7d467d43d5c04aae2643102b",
+      "afterSha256": "d9d4011fbfa788a4fccb34f464f291de77bd3f26770de691a29636ee841b6497",
+      "rawGitBlob": "e885b939350978bd4ab64cf2f9f3c666576c6bd3",
+      "bytes": 34691
+    },
+    {
+      "path": "scripts/testCH02SiltShelfConsequence.mjs",
+      "change": "add",
+      "beforeSha256": null,
+      "afterSha256": "13654e281f300c779feaf10702df43f4a8ece82d01e107af10f680d0881b0086",
+      "rawGitBlob": "8da9039326cf62aa2def202efaca817be819ccba",
+      "bytes": 14134
+    }
+  ],
+  "changedFiles": [
+    "A\tscripts/testCH02SiltShelfConsequence.mjs",
+    "M\tsrc/world/RegionalTerritoryExpansion.js"
+  ],
+  "patchSha256": "12b0e05d5d8094f2318c94ff29884d5a046abf92141592fd8135b526ba855972",
+  "integrationManifestSha256": "0dedc35727b88c3a28e7a90ab08a207461ae18b9db453ac94752ffdc129ea17a",
+  "verification": {
+    "maintained": 181,
+    "focusedIncluded": 11,
+    "supplemental": 9,
+    "mountedHub": 18,
+    "shelf": 720,
+    "matchedReceiverPressureAndDebit": 354,
+    "blockedShelf": 180,
+    "imprintHistoryDivergences": 342,
+    "vascular": 986,
+    "receipt": 18,
+    "buildFiles": 541,
+    "identicalStaticFiles": 536
+  },
+  "exceptions": "baseline-exceptions.json",
+  "protectedState": {
+    "head": "f6d2ef390a62fabe2331cd2d8744dc5e8460b3a5",
+    "parent": "e574d8b7f8c65b1ef20b6abed3425a760e9201ce",
+    "tree": "29aadd540939f5467a0f21a3d38f34ec3b674c5b",
+    "clean": true,
+    "checkoutIndex": "4f03ff04b4bcd881a00e112b26df2158c11c0dd7b2e6a660d01ab9f3dbdfb04c",
+    "promotionHash": "02546326692a1fd335794cfdbbdb3d7e96f1c3ff222a1ff962777420dd335a77",
+    "sourceHashes": 3,
+    "wc01Hashes": 9,
+    "protected": 9,
+    "refCounts": [
+      63,
+      3,
+      7,
+      2
+    ],
+    "main": "0bf8ec000d5a8ce0b322713a0dca08f52de25050",
+    "connection61": "26e8cda5e8237252a822cba271849076252da1da"
+  },
+  "committedBlobsAndCheckoutBytesMatchCH02I1": true,
+  "postCommitClean": true,
+  "pushed": false,
+  "merged": false
+}

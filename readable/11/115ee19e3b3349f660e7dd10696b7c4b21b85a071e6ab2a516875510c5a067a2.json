@@ -1,0 +1,40 @@
+{
+  "version": 17,
+  "base": "10d251e4d766f7e84f2fe6e58bbe54045ae8d442",
+  "priorEvidence": "4dc5ab3ae2d68df7a428606fdf0894dfd6bdbf76",
+  "allowedTest": "scripts/testPI08WaitingSite.mjs",
+  "initial": {
+    "scenario": "Use unchanged v16 startup(t, 'supported') including mounting, native acquisition in settled phase, fixture-bounded carry, and native aimed directed release. Keep the same specimen and frozen geometry.",
+    "grain": "silt-grain-01",
+    "generation": 0,
+    "phase": "settled",
+    "expectedReleaseFrame": 1927,
+    "expectedMouthFrame": 1934,
+    "expectedFirstReactionInterval": 24
+  },
+  "clock": {
+    "stepTs": 0.0125,
+    "authoredMinimumSettledAgeTs": 5,
+    "observedV16RetirementFrame": 2158,
+    "observationIntervals": 128,
+    "controllerApproachIntervals": 16,
+    "aimAndGripIntervals": 3,
+    "maximumRevisedExitInterval": 147
+  },
+  "controller": {
+    "leftStick": [
+      0,
+      -0.55
+    ],
+    "camera": "Use existing fixture aiming toward native grain mesh at approach activation and before grip. Standard gamepad mapping and InputSystem produce forward axes, PlayerMovementController executes after route in its registered native slot. Zero direct Core position writes from the end of v16 startup through successful removal.",
+    "setupLimitation": "Fixture scripts the initial mounting, preparation/carry and camera aim. This protocol exercises the final controller-equivalent approach and native grips, but cannot establish full player route, live camera navigation or UX."
+  },
+  "measure": {
+    "requiredContinuousContainedReactionIntervals": 104,
+    "gripRangeLw": 2.2,
+    "minMeasuredControllerTravelLw": 0.005,
+    "motionRecord": "Record individual Core pose deltas, frame.input axes, reach, phase, generation, custody and cumulative travel; preserve actual occupancy/reaction stamps separately.",
+    "ownership": "Preserve environment custody before authentic in-range settled-phase LT+A, then exclusive grip custody and trajectory handoff once. Check exactly one material custody sequence increase and one route reacquisition, total Q8 and Host receipt count/digest identical from release onward.",
+    "failure": "Single fixed attempt, no retry or timing sweep and no new dual-support execution. Keep the exact v16 late-removal scenario and assertion as a reproducible failing witness."
+  }
+}

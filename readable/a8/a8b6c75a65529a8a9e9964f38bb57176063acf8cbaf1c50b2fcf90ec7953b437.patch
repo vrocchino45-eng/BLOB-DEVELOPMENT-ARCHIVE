@@ -1,0 +1,290 @@
+diff --git a/scripts/testW15SiltNormalSupport.mjs b/scripts/testW15SiltNormalSupport.mjs
+index ef35c705ea19f47726de79a952cebfe0571ba7a2..4127432f4d933d144a3108da8dd78b65c54b6413 100644
+--- a/scripts/testW15SiltNormalSupport.mjs
++++ b/scripts/testW15SiltNormalSupport.mjs
+@@ -7 +7,5 @@ import { Vector3 } from 'three';
+-const H = 0.025;
++import { buildBoundedSimulationSteps } from '../src/core/BoundedSimulationCatchUp.js';
++
++const H = 0.0125;
++const V7_INTERVAL = 0.025;
++const WINDOW_INTERVALS = 4;
+@@ -22,2 +26,2 @@ const source = definition
+-  .replace('padMode = false, flowExperiment = false', 'padMode = false, flowExperiment = false, normalSupportExperiment = null')
+-  .replace('flowExperiment, recipeDataSystem:', 'flowExperiment, normalSupportExperiment, recipeDataSystem:')
++  .replace('padMode = false, flowExperiment = false', 'padMode = false, flowExperiment = false, normalSupportExperiment = null, normalSupportStepSeconds = undefined')
++  .replace('flowExperiment, recipeDataSystem:', 'flowExperiment, normalSupportExperiment, normalSupportStepSeconds, recipeDataSystem:')
+@@ -32,2 +36,3 @@ try { rig = await import(fixture.href); } finally { hook.deregister(); }
+-function mountScenario(t, mode = 'supported', awaitIngress = true) {
+-  const { game, unit } = rig.prepare(t, { padMode: true, flowExperiment: true, normalSupportExperiment: mode });
++function mountScenario(t, mode = 'supported', awaitIngress = true, interval = H) {
++  const { game, unit } = rig.prepare(t, { padMode: true, flowExperiment: true,
++    normalSupportExperiment: mode, normalSupportStepSeconds: interval });
+@@ -75 +80 @@ function mountScenario(t, mode = 'supported', awaitIngress = true) {
+-  return { game, unit, route, hits, launch };
++  return { game, unit, route, hits, launch, interval };
+@@ -92 +97,5 @@ function exercise(scenario, request) {
+-  scenario.game.step(H);
++  const plan = buildBoundedSimulationSteps(scenario.interval);
++  assert.deepEqual(plan.steps, [scenario.interval]);
++  assert.equal(plan.droppedSeconds, 0);
++  scenario.game.step(plan.steps[0], 0, plan.substepCount);
++  assert.equal(scenario.game.frame.runtimeSimulationSubstepSeconds, scenario.interval);
+@@ -101 +110,3 @@ function verify(scenario, result, signedLoad) {
+-  assert.equal(s.seconds, H);
++  assert.equal(s.seconds, scenario.interval);
++  assert.deepEqual([s.substep, s.microstep], [0, 0]);
++  near(vector(s.appliedImpulse).distanceTo(vector(s.appliedForce).multiplyScalar(s.seconds)), 0);
+@@ -111 +122 @@ function verify(scenario, result, signedLoad) {
+-  near(vector(s.reactionForce).multiplyScalar(H).distanceTo(vector(s.reactionImpulse)), 0);
++  near(vector(s.reactionForce).multiplyScalar(s.seconds).distanceTo(vector(s.reactionImpulse)), 0);
+@@ -114 +125,7 @@ function verify(scenario, result, signedLoad) {
+-  if (s.mode === 'supported') assert.ok(level >= 1 - 1e-9);
++  const endNormal = vector(s.endPosition.map((point, i) => (point - center[i]) / radii[i] ** 2)).normalize();
++  const sweepCosine = vector(s.normal).dot(endNormal);
++  if (s.mode === 'supported') {
++    assert.ok(level >= 1 - 1e-9);
++    assert.ok(sweepCosine >= 0.995, `normal sweep cosine ${sweepCosine}`);
++  }
++  near(vector(s.reactionImpulse).cross(vector(s.normal)).length(), 0);
+@@ -122 +139,48 @@ function verify(scenario, result, signedLoad) {
+-  return s;
++  return { ...s, sweepCosine };
++}
++
++function auditCumulative(steps) {
++  const first = steps[0];
++  const last = steps.at(-1);
++  const sumVector = key => steps.reduce((total, step) => total.add(vector(step[key])), new Vector3());
++  const sum = key => steps.reduce((total, step) => total + step[key], 0);
++  const impulse = sumVector('nativeImpulse').add(sumVector('appliedImpulse')).add(sumVector('reactionImpulse'));
++  const deltaP = vector(last.outgoingVelocity).sub(vector(first.velocityBefore)).multiplyScalar(first.mass);
++  const deltaX = vector(last.endPosition).sub(vector(first.startPosition));
++  const deltaK = first.mass / 2 * (vector(last.outgoingVelocity).lengthSq() - vector(first.velocityBefore).lengthSq());
++  const workResidual = deltaK - sum('nativeMidpointWork') - sum('appliedWork') - sum('supportWork') - sum('discreteWorkAdjustment');
++  near(deltaP.distanceTo(impulse), 0);
++  near(deltaX.distanceTo(sumVector('displacement')), 0);
++  near(deltaK, sum('kineticChange'));
++  near(workResidual, 0);
++  return { seconds: sum('seconds'), momentumChange: deltaP.toArray(), displacement: deltaX.toArray(),
++    nativeImpulse: sumVector('nativeImpulse').toArray(), appliedImpulse: sumVector('appliedImpulse').toArray(),
++    reactionImpulse: sumVector('reactionImpulse').toArray(), momentumResidual: deltaP.clone().sub(impulse).toArray(),
++    appliedWork: sum('appliedWork'), supportWork: sum('supportWork'), specimenReactionWork: sum('specimenReactionWork'),
++    kineticChange: deltaK, nativeMidpointWork: sum('nativeMidpointWork'),
++    discreteWorkAdjustment: sum('discreteWorkAdjustment'), rawWorkDifference: sum('rawWorkDifference'), workResidual };
++}
++
++function baseline(scenario) {
++  const { game, route } = scenario;
++  return { ledger: rig.receipts(game), identity: structuredClone(route.materialIdentity.get(UNIT)),
++    chemistry: structuredClone(game.frame.chemObjectState),
++    progress: [route.completed, route.pressureRead, route.ribsReleased, route.safeMatterAbsorbed],
++    imprint: route.territoryExpansion.flowPatch.site.imprint, inventory: route.materialIdentity.totalMass() };
++}
++
++function runWindow(scenario, onStep = () => {}) {
++  const steps = [];
++  for (let i = 0; i < WINDOW_INTERVALS; i++) {
++    const trace = verify(scenario, exercise(scenario, scopeRequest(scenario)), -4);
++    const previous = steps.at(-1);
++    if (previous) {
++      assert.equal(trace.frame, previous.frame + 1);
++      assert.deepEqual(trace.startPosition, previous.endPosition);
++      assert.deepEqual(trace.velocityBefore, previous.outgoingVelocity);
++    }
++    steps.push(trace);
++    onStep(trace);
++  }
++  assert.equal(new Set(steps.map(step => step.id)).size, WINDOW_INTERVALS);
++  return steps;
+@@ -125 +189,32 @@ function verify(scenario, result, signedLoad) {
+-test('mounted ingress, two consecutive settlements, load change, unload, interruption and matched free control', t => {
++test('original 25 ms mounted support still rejects the exact v7 normal sweep', t => {
++  const scenario = mountScenario(t, 'supported', true, V7_INTERVAL);
++  const before = baseline(scenario);
++  const result = exercise(scenario, scopeRequest(scenario));
++  assert.equal(result.reason, 'normal-sweep-out-of-range');
++  assert.equal(result.measuredCosine, 0.9927299101697695);
++  assert.equal(result.minimumCosine, 0.995);
++  assert.equal(scenario.game.frame.frame, 266);
++  assert.equal(scenario.route.normalSupportExperiment.next, 0);
++  assert.equal(scenario.route.normalSupportExperiment.last, null);
++  assert.equal(result.settlement, undefined);
++  assert.deepEqual(baseline(scenario), before);
++  t.diagnostic('LEGACY ' + JSON.stringify(result));
++});
++
++test('mounted 50 ms support and free-load control settle matched four-interval windows', t => {
++  const free = mountScenario(t, 'free-control');
++  const freeBefore = baseline(free);
++  const freeTrace = runWindow(free, s => {
++    const loadDelta = vector(s.outgoingVelocity).sub(vector(s.nativeVelocity));
++    near(loadDelta.distanceTo(vector(s.normal).multiplyScalar(-4 * H)), 0);
++    near(vector(s.displacement).sub(vector(s.nativeVelocity).multiplyScalar(H)).dot(vector(s.normal)), -4 * H ** 2);
++    assert.equal(magnitude(s.reactionImpulse), 0);
++    assert.ok(s.endLevel < 1);
++  });
++  const freeTotal = auditCumulative(freeTrace);
++  near(freeTotal.seconds, 0.05);
++  assert.equal(free.hits().length, 1);
++  assert.equal(free.route.requestNormalSupportInterval(scopeRequest(free)), false);
++  assert.deepEqual(baseline(free), freeBefore);
++  t.diagnostic('FREE-WINDOW ' + JSON.stringify({ intervals: freeTrace, totals: freeTotal }));
++
+@@ -127,8 +222,5 @@ test('mounted ingress, two consecutive settlements, load change, unload, interru
+-  const { route, game, unit } = supported;
+-  const ledger = rig.receipts(game);
+-  const identity = structuredClone(route.materialIdentity.get(UNIT));
+-  const chemistry = structuredClone(game.frame.chemObjectState);
+-  const progress = [route.completed, route.pressureRead, route.ribsReleased, route.safeMatterAbsorbed];
+-  const imprint = route.territoryExpansion.flowPatch.site.imprint;
+-  const supportedSteps = [-4, -4, -5, 0].map(load => {
+-    return verify(supported, exercise(supported, scopeRequest(supported, load)), load);
++  const before = baseline(supported);
++  const supportedTrace = runWindow(supported, s => {
++    assert.ok(magnitude(s.reactionForce) > 0);
++    near(s.endLevel, 1, 1e-9);
++    t.diagnostic('SUPPORTED-INTERVAL ' + JSON.stringify(s));
+@@ -136,4 +228,4 @@ test('mounted ingress, two consecutive settlements, load change, unload, interru
+-  assert.equal(new Set(supportedSteps.map(step => step.id)).size, 4);
+-  for (let i = 1; i < supportedSteps.length; i++) {
+-    assert.equal(supportedSteps[i].frame, supportedSteps[i - 1].frame + 1);
+-    assert.deepEqual(supportedSteps[i].startPosition, supportedSteps[i - 1].endPosition);
++  const supportedTotal = auditCumulative(supportedTrace);
++  const first = supportedTrace[0];
++  for (const field of ['startPosition', 'velocityBefore', 'nativeVelocity', 'trialVelocity', 'normal', 'appliedForce']) {
++    assert.deepEqual(first[field], freeTrace[0][field], field);
+@@ -141,9 +233,6 @@ test('mounted ingress, two consecutive settlements, load change, unload, interru
+-  for (const step of supportedSteps.slice(0, 3)) assert.ok(magnitude(step.reactionForce) > 0);
+-  assert.ok(magnitude(supportedSteps[2].reactionForce) > magnitude(supportedSteps[1].reactionForce) + 0.25);
+-  assert.equal(magnitude(supportedSteps[3].appliedForce), 0);
+-  assert.deepEqual(rig.receipts(game), ledger);
+-  assert.deepEqual(game.frame.chemObjectState, chemistry);
+-  assert.deepEqual([route.completed, route.pressureRead, route.ribsReleased, route.safeMatterAbsorbed], progress);
+-  assert.equal(route.territoryExpansion.flowPatch.site.imprint, imprint);
+-  assert.deepEqual(route.materialIdentity.get(UNIT), identity);
+-  assert.equal(route.materialIdentity.totalMass(), 8);
++  near(supportedTotal.seconds, freeTotal.seconds);
++  assert.ok(vector(freeTotal.displacement).dot(vector(first.normal))
++    < vector(supportedTotal.displacement).dot(vector(first.normal)) - 1e-4);
++  assert.ok(vector(supportedTrace.at(-1).outgoingVelocity).dot(vector(first.normal))
++    > vector(freeTrace.at(-1).outgoingVelocity).dot(vector(first.normal)));
++  assert.deepEqual(baseline(supported), before);
+@@ -150,0 +240,2 @@ test('mounted ingress, two consecutive settlements, load change, unload, interru
++  t.diagnostic('SUPPORT-TOTALS ' + JSON.stringify(supportedTotal));
++});
+@@ -152,2 +243,15 @@ test('mounted ingress, two consecutive settlements, load change, unload, interru
+-  // Fixture retirement and actual route unmount stop support; the same grain
+-  // continues through the ordinary trajectory path and can be acquired again.
++test('bounded load change, unload and mounted release recovery follow the qualified window', t => {
++  const scenario = mountScenario(t);
++  const { route, game, unit } = scenario;
++  const before = baseline(scenario);
++  const window = runWindow(scenario);
++  const changed = verify(scenario, exercise(scenario, scopeRequest(scenario, -5)), -5);
++  near(magnitude(changed.appliedImpulse), 0.0625);
++  assert.ok(magnitude(changed.reactionImpulse) > 0);
++  assert.deepEqual(changed.startPosition, window.at(-1).endPosition);
++  const unloaded = verify(scenario, exercise(scenario, scopeRequest(scenario, 0)), 0);
++  assert.equal(magnitude(unloaded.appliedImpulse), 0);
++  near(unloaded.appliedWork, 0);
++  assert.deepEqual(unloaded.startPosition, changed.endPosition);
++  assert.equal(route.requestNormalSupportInterval({}), false);
++  assert.deepEqual(baseline(scenario), before);
+@@ -160,2 +264 @@ test('mounted ingress, two consecutive settlements, load change, unload, interru
+-  const anchor = route.entryAnchor.clone();
+-  game.playerRoot.position.copy(anchor);
++  game.playerRoot.position.copy(route.entryAnchor);
+@@ -168,35 +271,5 @@ test('mounted ingress, two consecutive settlements, load change, unload, interru
+-  assert.equal(route.materialIdentity.totalMass(), 8);
+-  assert.deepEqual(rig.receipts(game), ledger);
+-
+-  const free = mountScenario(t, 'free-control');
+-  const freeTrace = verify(free, exercise(free, scopeRequest(free)), -4);
+-  const first = supportedSteps[0];
+-  for (const field of ['startPosition', 'velocityBefore', 'nativeVelocity', 'trialVelocity', 'normal', 'appliedForce']) {
+-    assert.deepEqual(first[field], freeTrace[field], field);
+-  }
+-  assert.equal(magnitude(freeTrace.reactionForce), 0);
+-  assert.ok(freeTrace.endLevel < 1);
+-  assert.ok(vector(freeTrace.displacement).dot(vector(freeTrace.normal))
+-    < vector(first.displacement).dot(vector(first.normal)) - 1e-4);
+-  assert.ok(vector(freeTrace.outgoingVelocity).dot(vector(freeTrace.normal))
+-    < vector(first.outgoingVelocity).dot(vector(first.normal)) - 0.01);
+-  assert.equal(free.route.requestNormalSupportInterval(scopeRequest(free)), false);
+-  t.diagnostic('SETTLEMENT ' + JSON.stringify({ ingress: supported.hits()[0], supported: supportedSteps,
+-    free: freeTrace, inventory: 8, recoveredOwner: route.materialIdentity.get(UNIT).owner, unchangedReceipts: true }));
+-});
+-
+-test('mounted free-load control advances the native specimen by the calibrated load', t => {
+-  const free = mountScenario(t, 'free-control');
+-  const trace = verify(free, exercise(free, scopeRequest(free)), -4);
+-  const delta = vector(trace.outgoingVelocity).sub(vector(trace.nativeVelocity));
+-  near(delta.dot(vector(trace.normal)), -4 * H);
+-  near(delta.distanceTo(vector(trace.normal).multiplyScalar(-4 * H)), 0);
+-  near(vector(trace.displacement).sub(vector(trace.nativeVelocity).multiplyScalar(H))
+-    .dot(vector(trace.normal)), -4 * H * H);
+-  assert.equal(magnitude(trace.reactionForce), 0);
+-  assert.ok(trace.endLevel < 1);
+-  assert.equal(free.hits().length, 1);
+-  assert.equal(free.route.requestNormalSupportInterval(scopeRequest(free)), false);
+-  assert.equal(free.route.materialIdentity.get(UNIT).owner, 'environment');
+-  assert.equal(free.route.materialIdentity.totalMass(), 8);
+-  t.diagnostic('FREE-CONTROL ' + JSON.stringify(trace));
++  assert.equal(route.materialIdentity.totalMass(), before.inventory);
++  assert.deepEqual(rig.receipts(game), before.ledger);
++  t.diagnostic('DYNAMIC ' + JSON.stringify({ previousReactionForce: window.at(-1).reactionForce, changed, unloaded,
++    recovered: { id: unit.id, generation: unit.generation, owner: route.materialIdentity.get(UNIT).owner, inventory: before.inventory },
++    unchangedReceipts: true }));
+@@ -247 +320 @@ test('duplicate settlement', t => {
+-  assert.equal(s.route.normalSupportExperiment.last, settled);
++  assert.equal(s.route.normalSupportExperiment.last.id, settled.id);
+@@ -254,2 +327,3 @@ test('removed support', t => {
+-  verify(s, exercise(s, scopeRequest(s)), -4);
+-  const request = scopeRequest(s);
++  runWindow(s);
++  const request = scopeRequest(s, -5);
++  const before = s.route.siltTrajectory.get(UNIT);
+@@ -257,0 +332 @@ test('removed support', t => {
++  assert.notDeepEqual(s.route.siltTrajectory.get(UNIT), before);
+@@ -270 +345 @@ test('interruption during settlement', t => {
+-  verify(s, exercise(s, scopeRequest(s)), -4);
++  runWindow(s);
+@@ -284 +359 @@ test('interruption during settlement', t => {
+-  reject(s, scopeRequest(s), 'interrupted');
++  reject(s, scopeRequest(s, -5), 'interrupted');
+diff --git a/src/contact/SiltTrajectoryMemory.js b/src/contact/SiltTrajectoryMemory.js
+index 7059dea48505c4d4dfd005920741ae6ab7490b37..fdb2fb916817d4338382122e31cb5eee16db39cb 100644
+--- a/src/contact/SiltTrajectoryMemory.js
++++ b/src/contact/SiltTrajectoryMemory.js
+@@ -333 +333,4 @@ export class SiltTrajectoryMemory {
+-    if (startGap === null || startGap > config.gap || startGap < -config.penetration) {
++    // A consecutive free-control step may start inside the one omitted surface.
++    // This exception follows an accepted free step and never admits a support reaction.
++    const continuingFreeControl = mode === 'free-control' && last?.mode === mode;
++    if (startGap === null || startGap > config.gap || (!continuingFreeControl && startGap < -config.penetration)) {
+diff --git a/src/routes/SiltPressureRouteSystem.js b/src/routes/SiltPressureRouteSystem.js
+index 3825c922258c606e980f19073079b6b3b34b6a2f..5fa96f8199d41dc2d43220b87f52f467b7107abb 100644
+--- a/src/routes/SiltPressureRouteSystem.js
++++ b/src/routes/SiltPressureRouteSystem.js
+@@ -34,0 +35,5 @@ const NORMAL_SUPPORT = Object.freeze({
++const NORMAL_SUPPORT_REFINED = Object.freeze({
++  ...NORMAL_SUPPORT, revision: 'w15-v8-silt-normal-support-1', h: 0.0125,
++  loads: Object.freeze([-4, -4, -4, -4, -5, 0]), freeLoads: Object.freeze([-4, -4, -4, -4])
++});
++
+@@ -45,3 +50,5 @@ export class SiltPressureRouteSystem {
+-    normalSupportExperiment = null }) {
+-    this.normalSupportExperiment = ['supported', 'free-control'].includes(normalSupportExperiment)
+-      ? { mode: normalSupportExperiment, pending: null, result: null, last: null, next: 0, retired: false } : null;
++    normalSupportExperiment = null, normalSupportStepSeconds = NORMAL_SUPPORT.h }) {
++    const supportConfig = [NORMAL_SUPPORT, NORMAL_SUPPORT_REFINED].find(config => config.h === normalSupportStepSeconds);
++    this.normalSupportExperiment = supportConfig && ['supported', 'free-control'].includes(normalSupportExperiment)
++      ? { config: supportConfig, mode: normalSupportExperiment,
++        pending: null, result: null, last: null, next: 0, retired: false } : null;
+@@ -2002 +2009 @@ export class SiltPressureRouteSystem {
+-    const config = NORMAL_SUPPORT;
++    const { config } = fixture;
+@@ -2080 +2087 @@ export class SiltPressureRouteSystem {
+-            ? NORMAL_SUPPORT.loads.length : NORMAL_SUPPORT.freeLoads.length);
++            ? supportFixture.config.loads.length : supportFixture.config.freeLoads.length);

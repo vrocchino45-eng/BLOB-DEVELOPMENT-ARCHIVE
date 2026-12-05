@@ -1,0 +1,58 @@
+{
+  "freshRegulatorLabs": {
+    "tests": 16,
+    "pass": 16,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "quickRunNode": "v24.14.0",
+  "rawTAPSHA256": "f9a987736c1b5dc8adc7777808a5ead388992c8bb0f298005a9b269582006f8c",
+  "traceSHA256": "7015305fa65c4376643842307ced767497ee0904dd9c02c0e13bab20909a37d6",
+  "independentPostRunAccountAudit": {
+    "measuredIntervals": 77,
+    "intervalsWithSettlement": 56,
+    "intervalsWithNoEnergyChange": 21,
+    "maxFloatResidualE": 2.7755575615628914e-17,
+    "integerResidualQ": 0
+  },
+  "carriedForwardOnExactCandidate": {
+    "PI08": {
+      "focusedV14": 13,
+      "neutralV14Intervals": 9600,
+      "v8Support": 13,
+      "original25msRejectionPreserved": true,
+      "pinned": 107,
+      "separatePI04": 15,
+      "browserSeconds": 90,
+      "preparedCrossings": [
+        "Surface \u2192 Scar",
+        "Scar \u2192 Hub"
+      ],
+      "buildOutputFiles": 541,
+      "details": "../v14/REGRESSIONS.json"
+    },
+    "FLI02": {
+      "twoExactAdmissionsVerified": true,
+      "freshRuntimeExecution": false,
+      "details": "../v13/fl-i02/BOUNDED-ADMISSION.json"
+    }
+  },
+  "tooling": {
+    "issue": "v14 receipt schema stores confirmed tip as publishedCommit; inherited verifier first looked for confirmedRemoteCommit.",
+    "disposition": "Preflight verifier checks the receipt and live ls-remote separately after correcting that field reference. No qualification execution occurred until compatible source and preflight passed."
+  },
+  "mechanicalRuntimeAndGeometryChanges": [],
+  "runtimeOrCandidateTestSourceChanges": [],
+  "notExecuted": [
+    "New mounted waiting-site, supported and matched unsupported arms.",
+    "Any native energy-regulator, physical conversion or cross-track machine operation."
+  ],
+  "historicalCarryForward": [
+    "CI10",
+    "PF11",
+    "LS1E1",
+    "LS1E2"
+  ]
+}

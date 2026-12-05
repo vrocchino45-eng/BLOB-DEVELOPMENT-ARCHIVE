@@ -1,0 +1,22 @@
+{
+  "status": "COMPATIBLE",
+  "source": "94629eb53393b90115da6b73ba50e270b71dfafe",
+  "v14ContractSHA256": "8c635a6f493d0176e51885fc460e55abdfb2c0707b60b31c2f8a117c2b6286cb",
+  "v14AcceptanceSHA256": "492d89a75ad99349997fb8df785563de3ab15f454da8ed9f238af6d670c1b37e",
+  "intervalTs": "0.0125",
+  "ratingEPerTs": "1.000",
+  "capacityE": "0.200",
+  "interruptionTs": "0.100",
+  "interruptionIntervals": 8,
+  "chargedBeforeOutageE": "0.100",
+  "lossModel": "ideal zero",
+  "sourceMarksE": [
+    "0.000000",
+    "0.012500",
+    "0.025000"
+  ],
+  "toleranceE": "1e-10",
+  "v14CapacityDisposition": "0.075 E* was a provisional test target. v15 approves 0.200 E* for this new isolated fixture only.",
+  "sourceBoundary": "Uses FL-I02 accepted-delivery magnitudes as separate synthetic input marks. Source driver begins at the isolated port; its budget is not the existing mounted FL-I02 upstream capacity.",
+  "fixtureSHA256": "882e77618aa96762c34dc480315fb9faf2340a7c0d169122b3750fcff8ffe14c"
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "v6 pre-execution protocol for existing ingress and regression only",
+  "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "parentEvidence": "50e8f5cd8f3a772c56c3fb910e9707b7ce645b80",
+  "method": "Unmodified mounted PI03 output compared byte-derived fieldwise with v5. Independently recompute ellipsoid surface, outward normal and velocity projection.",
+  "tolerances": {
+    "ellipsoidResidual": 1e-10,
+    "normalVectorError": 1e-10,
+    "inwardSpeedLwPerTs": 1e-10
+  },
+  "nativeSupportRunsAuthorized": 0,
+  "nativeSupportAcceptanceTolerance": "Await Director-approved calibration and measurement protocol. The tolerances here apply to ingress alone.",
+  "browserHarnessSHA256": "fbf32eb656e0ec1233063dd6464eff38e624665d654375a57b9ad0d119c81533",
+  "browserPinned": {
+    "seconds": 90,
+    "strictMaxStationarySeconds": 1,
+    "mode": "original fixed-step movement and staged crossing witnesses"
+  },
+  "preExecutionPlan": {
+    "measurementSHA256": "d1c31f2521c452f4532092065fcb56176e749cba6e9d5d06b17a57f46ddb2533",
+    "browserHarnessSHA256": "fbf32eb656e0ec1233063dd6464eff38e624665d654375a57b9ad0d119c81533",
+    "node": "v24.14.0",
+    "expectedEntries": 107,
+    "supportRuns": 0
+  }
+}

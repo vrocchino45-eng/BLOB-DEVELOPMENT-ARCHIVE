@@ -1,0 +1,33 @@
+{
+  "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+  "test": "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs",
+  "counts": {
+    "tests": 9,
+    "pass": 9,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0
+  },
+  "caseNames": [
+    "one supported series path exactly retains the FL-I01 comparison at 1.0 and 1.6 qF/Ts",
+    "two paths in parallel share drive and settle their summed transfer once",
+    "branch interruption and reconnection leave the other branch valid without catch-up",
+    "interface mismatch isolates one branch and increasing resistance reduces its matched current",
+    "capacity limiting shortens the shared interval and splits delivery in current proportion",
+    "source energy and receiver energy are distinct bounded credits",
+    "empty source, equal potential and reverse direction remain zero transfer",
+    "invalid geometry, interfaces, nonfinite intervals and duplicate specimen IDs reject atomically",
+    "repeat evaluation, shared owner reopening and partitioned time preserve settlement"
+  ],
+  "rawTAPSHA256": "d94075600c76eae1b5367f97fa51e637a0d27f5d77d2ee34535233780c4c3bfb",
+  "sourceFileSHA256": {
+    "BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-fixtures.mjs": "490d7c1ea1763ac8a429a9c6d418ba513934648c48654672ce390730a714f5b0",
+    "BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-pathway.mjs": "87ca4f13841e5012e7af6ed82b6e45648e4da7801198cdea2f40dfc22f2e962e",
+    "BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-pathway.test.mjs": "074a6c4066ecebd476a73f95bdace14d8a4d6323ba9780de1c45435bdb5de8bf",
+    "BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-witness.mjs": "8f39c40a6c01e0a8385e9d4247ec5239715c12ce314dc5cc3f5d7e33ae6dcc25",
+    "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-fixtures.mjs": "c132c919d5cb0de0e101d43f91fc3aa36a13894ce878d439ee2c92f5e437dfa9",
+    "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.mjs": "0b6b6e5da906717a159f47b663022348498f19a7b377bf4ee83909cc5df55fd6",
+    "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs": "028c378559bf522ab386d15596a71eccf895f291f8bbf9ad2c287a78d6d8b23f"
+  },
+  "classification": "fresh isolated lab replay"
+}

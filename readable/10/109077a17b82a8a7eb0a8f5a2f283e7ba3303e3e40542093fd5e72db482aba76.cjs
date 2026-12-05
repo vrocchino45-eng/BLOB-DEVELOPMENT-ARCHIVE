@@ -1,0 +1,20 @@
+const q={"root":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11","e":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11/evidence","work":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11/in02","prom":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11/governing","pub":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11/publication","physics":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11/pi05","uip":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11/ui04","uic":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11/ui04-on-in02","ci":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11/ci06","w10":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10","old":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09","base":"18491dcdd608d5e06868a7da573de106ba25647d","prior":"462f1278ea069b41b4c0216335f4bb9363ee38af","tools":"85b2b2732321646d0b9eed9fc159b72b87dff790","ev10":"c1a2cc3cde583a46ee3f3d135f637f6a60edc716","evProm":"6af248e189942b9cace5123ee4f0c54ec9fa736b","ui04":"d2236ace722f9d3449035c0125bc5d493c983934","ui03":"c68944ae723976273d5f2577c4d6c48d529c7362","ui3":"133c979aa0fd420eeede40d51df55c7bda668663","pi04":"18c891838a1e8710e32c550b936341e42466cbe1","browsers":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-07/browser-cache","repo":"vrocchino45-eng/BLOB-HOST-CORE","url":"https://github.com/vrocchino45-eng/BLOB-HOST-CORE.git"};
+const fs=require('node:fs'),p=require('node:path'),a=require('node:assert/strict');
+let s=fs.readFileSync(p.join(q.w10,'evidence','IN02-browser.mjs'),'utf8');
+const set=(key,val)=>{a.ok(s.includes(key),key);s=s.replace(key,val);};
+set("const admission=JSON.parse(await fs.readFile(path.join(root,'src/contact/siltPairAdmission.json')));",
+ "const admission=JSON.parse(await fs.readFile(path.join(root,'src/contact/siltPairAdmission.json')));\nconst restitution=JSON.parse(await fs.readFile(path.join(root,'src/contact/siltPairRestitutionAdmission.json')));");
+set("[['equal',false],['one-to-three',false],['equal',true],['disabled',false]]",
+ "[...['e0-equal','e05-equal','e1-equal','e0-one-to-three','e05-one-to-three','e1-one-to-three'].map(mode=>[mode,false]),['e1-one-to-three',true],['disabled',false],['legacy',false]]");
+set("origin+(mode==='disabled'?'/':'/?siltPair='+mode)",
+ "origin+(mode==='disabled'?'/':mode==='legacy'?'/?siltPair=equal&siltRestitution=e1-equal':'/?siltRestitution='+mode)");
+set("(owner.pairFixture?.id??'disabled')===mode",
+ "(owner.pairFixture?.id??'disabled')===(mode==='legacy'?'equal':mode==='disabled'?mode:'pi05:'+mode)");
+set("if(motion&&!miss&&mode!=='disabled')visual", "if(motion&&!miss&&mode!=='disabled'&&mode!=='legacy')visual");
+set('    const captures=[];', "    const trialSetup={corePhase:f.coreEngine?.phaseCount??null,coreTopology:f.spatialCoreChemistry?.topology?.id??null,\n      coreDistribution:f.spatialCoreChemistry?.topology?.distribution??null,reserve:r.coreRadialPerformanceSystem.reserve01,\n      clock:{frame:f.frame,simSeconds:f.runtimeSeconds,step:f.runtimeSimulationSubstepSeconds},camera:r.camera.position.toArray(),\n      mountSequence:f.firstSliceRuntimeMount.mountSequence,padTape:'Acquire with LT+A. Hold X for 48 steps. Commit with A. Release X and LT.'};\n    const captures=[];");
+set('releases,initial,events,timeline,retrievals,geometry,receiptParityAtContact',
+ 'releases,initial,events,timeline,retrievals,geometry,trialSetup,receiptParityAtContact');
+set('revision:2,commit:rev','revision:5,commit:rev');
+set(" assert.equal(event.fixture,mode);"," const fixture=mode==='legacy'?'equal':'pi05:'+mode;\n const e=mode==='legacy'?0:restitution.fixtures[fixture].restitution;\n assert.equal(event.fixture,fixture);\n assert.equal(event.restitution,mode==='legacy'?undefined:e);");
+set(' assert.ok(event.kineticEnergyAfter<event.kineticEnergyBefore);', " const [a,b]=event.units;\n const vn=(key)=>event.normal.reduce((sum,n,i)=>sum+(b[key][i]-a[key][i])*n,0);\n assert.ok(vn('incomingVelocity')<0);\n assert.ok(Math.abs(vn('outgoingVelocity')+e*vn('incomingVelocity'))<=1e-12);\n assert.ok(event.kineticEnergyAfter<=event.kineticEnergyBefore+1e-12);\n if(e===1)assert.ok(Math.abs(event.kineticEnergyAfter-event.kineticEnergyBefore)<1e-12);");
+fs.writeFileSync(p.join(q.e,'PI05-browser.mjs'),s,{flag:'wx'});

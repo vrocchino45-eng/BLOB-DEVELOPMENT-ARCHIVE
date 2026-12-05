@@ -1,0 +1,70 @@
+TAP version 13
+# Subtest: Hub fallback names only prepared spokes and preserves commit and Comb priority
+ok 1 - Hub fallback names only prepared spokes and preserves commit and Comb priority
+  ---
+  duration_ms: 74.8774
+  type: 'test'
+  ...
+# Subtest: Each Hub spoke displays distinct commit, approach, and unavailable guidance
+ok 2 - Each Hub spoke displays distinct commit, approach, and unavailable guidance
+  ---
+  duration_ms: 37.6612
+  type: 'test'
+  ...
+# Subtest: Grave entry, first return and revisit have identical owner traces with labels on and off
+ok 3 - Grave entry, first return and revisit have identical owner traces with labels on and off
+  ---
+  duration_ms: 66.5526
+  type: 'test'
+  ...
+# Subtest: Vascular entry, first return and revisit have identical owner traces with labels on and off
+ok 4 - Vascular entry, first return and revisit have identical owner traces with labels on and off
+  ---
+  duration_ms: 32.9877
+  type: 'test'
+  ...
+# Subtest: Silt entry, first return and revisit have identical owner traces with labels on and off
+ok 5 - Silt entry, first return and revisit have identical owner traces with labels on and off
+  ---
+  duration_ms: 31.1129
+  type: 'test'
+  ...
+# Subtest: C1 Status follows the actual Grave offer through the commit boundary
+ok 6 - C1 Status follows the actual Grave offer through the commit boundary
+  ---
+  duration_ms: 9.3174
+  type: 'test'
+  ...
+# Subtest: C1 Status follows the actual Vascular offer through the commit boundary
+ok 7 - C1 Status follows the actual Vascular offer through the commit boundary
+  ---
+  duration_ms: 5.899
+  type: 'test'
+  ...
+# Subtest: C1 Status follows the actual Silt offer through the commit boundary
+ok 8 - C1 Status follows the actual Silt offer through the commit boundary
+  ---
+  duration_ms: 3.7549
+  type: 'test'
+  ...
+# Subtest: C1 Status optional investigation is separate from preparation, approach and entry
+ok 9 - C1 Status optional investigation is separate from preparation, approach and entry
+  ---
+  duration_ms: 8.526
+  type: 'test'
+  ...
+# Subtest: C1 Status preserves inactive historical rows and withholds unplayable or unmatched offers
+ok 10 - C1 Status preserves inactive historical rows and withholds unplayable or unmatched offers
+  ---
+  duration_ms: 3.0903
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1456.9153

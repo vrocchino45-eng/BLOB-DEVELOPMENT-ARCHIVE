@@ -1,0 +1,48 @@
+{
+  "version": 14,
+  "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+  "sourceTree": "ab9340800d90122741388f950661fd56be8c2edc",
+  "inheritedPI08TestSHA256": "22458753d614ae982b54e48625a82d5c9e53633e82cf150c335371d91e14af8b",
+  "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+  "specimens": [
+    {
+      "id": "silt-grain-01",
+      "role": "No directed launch from the preceding ordinary release; observe actual native re-entry/generation."
+    },
+    {
+      "id": "silt-grain-02",
+      "role": "Use exact authenticated v12 directed launch to distinguish initial ingress from later recurrence."
+    }
+  ],
+  "initial": {
+    "authority": "Inherited v12 mounted setup and unchanged 02-first local handoff at first ingress. Fixture setup and bounded carry use harness Core poses; read-only observer has no live PlayerMovementController path proof.",
+    "directorEvidence": "../../v13/pi08/HANDLING-RESULTS.json",
+    "directedSpecimen": "silt-grain-02",
+    "releaseFrame": 1014,
+    "releaseSequence": 4,
+    "firstIngressFrame": 1026,
+    "coreLocal": [
+      -1.1,
+      -0.75,
+      -2.3
+    ],
+    "otherGripDistanceLw": 9.579740729189131,
+    "totalTrajectoryReleases": 2,
+    "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+    "cellId": "CELL_SILT_PRESSURE_ROUTE_001"
+  },
+  "clock": {
+    "stepTs": 0.0125,
+    "steps": 9600,
+    "durationTs": 120,
+    "selection": "One uninterrupted elapsed-time observation in the live owner step. 120 Ts spans multiple nominal 40 Ts phase traversals with additional allowance for LS1B release caps and paired settling. Durations of actual cycles are measured.",
+    "freeze": "8 Q, same mount, neutral mapped buttons, fixture Core station unchanged after origin, no search, reset, grip, launch, retention, support request or actuator after origin."
+  },
+  "criteria": {
+    "geometryEnvelope": "Existing test readiness uses signed normal gap in [-1e-7, 0.002] Lw and proximity 0.15 Lw to actual scoped ingress. First native support also requires consecutive fresh ingress, gen 0, same dynamic scope, then independent solver acceptance.",
+    "recurrence": "Re-entry after envelope exit is reported separately from repeated ingress records inside one continuous envelope. Repeated phase transitions with increased generation preserve ID and do not refresh old launch authorization.",
+    "reachable": "Within 2.2 Lw of unchanged measured Core pose, visible, eligible phase, env-owned individual and unseated; device aim dot also reported. This is an instantaneous fixture witness. Dynamic approach still needs native movement proof.",
+    "termination": "Exactly 9600 steps unless identity, custody, active owner clock, neutral inputs, frozen initial witness, Q8 or receipt invariants fail."
+  },
+  "observerSHA256": "ef766f7a171ba61e84f90108ed20d888f7b08eff6f8ef57ae96657236aa8172b"
+}

@@ -1,0 +1,647 @@
+{
+  "evidenceRevisions": {
+    "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4": 28,
+    "d58f41788746920821262d10dd7a7d14ccd85d45": 15
+  },
+  "IN06": {
+    "disposition": "awaiting-director",
+    "baseline": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+    "candidate": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+    "tooling": "286da835ab8ef6cfbcf5a58e7d2a68e8f3d39b56",
+    "evidence": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+    "tree": "1d50d2d8811fb5ae3d0830ea7629c7ad598d4e27",
+    "parents": [
+      "69da2320e3f1ebd1ba950ced696660ad3018cdd9",
+      "efba37044bb50b6c6b2435d5f367200248c8c81a"
+    ],
+    "patchSHA256": "01f7e1b89e3bbcab9ddd1a874e7f6aa0c16f0c32709c9f5de65219ce6681d8e3",
+    "reconstructedTreeMatches": true,
+    "files": [
+      {
+        "path": "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.mjs",
+        "sha256": "bc04f187990f71ac897be6bc3dea04ea402cdeb384c87e21a4982aee2b7f071b",
+        "blob": "541128d456c156f5359ffe6fca1e5f8c22144346",
+        "bytes": 4035
+      },
+      {
+        "path": "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-fixture.mjs",
+        "sha256": "900895796c560be18d79ad2358de2fcda103e4118268ea31aab338f511fab2c1",
+        "blob": "5cfcda8742ca475dee127a1b5b2c02c29b16ef2e",
+        "bytes": 758
+      },
+      {
+        "path": "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs",
+        "sha256": "8940272d4e9876d97db683b0c4778174cc0fd21bf0d9fb0b65bb236ce8599b9a",
+        "blob": "e9c205645e0e84f6dc584bd6a761fb8b5fe0dbd5",
+        "bytes": 4420
+      },
+      {
+        "path": "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.mjs",
+        "sha256": "0b6b6e5da906717a159f47b663022348498f19a7b377bf4ee83909cc5df55fd6",
+        "blob": "6f2d9a3761241e2deebdf8e6b6e5b046ea498233",
+        "bytes": 4373
+      },
+      {
+        "path": "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-fixtures.mjs",
+        "sha256": "c132c919d5cb0de0e101d43f91fc3aa36a13894ce878d439ee2c92f5e437dfa9",
+        "blob": "2368d1ee22044fc29435f05d83228e46330d8305",
+        "bytes": 941
+      },
+      {
+        "path": "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs",
+        "sha256": "028c378559bf522ab386d15596a71eccf895f291f8bbf9ad2c287a78d6d8b23f",
+        "blob": "da81df0c27e04d989b24d85a4f497197532e56df",
+        "bytes": 5010
+      }
+    ],
+    "unchanged": {
+      "src": "f6fea839ba7dcbc95add0a72862614164dab409a",
+      "public": "389835ac69b0e2ed64c5fc03b5c4a6e86d7c30ba",
+      "package.json": "a33adf9257e26c18e7fb7b3606372f287adbafb6",
+      "package-lock.json": "f90cb4467940e26a50e2636bd4d2ffddbce027a3",
+      "index.html": "9c0eaaf4635baa212dfa6da0e87d817dd6461a5f"
+    },
+    "sourceScope": "Six previously qualified experimental files only"
+  },
+  "hosted": {
+    "run": {
+      "id": 46307966548,
+      "attempt": 1,
+      "source": "356a662d714fb58449279ffc500a3299fc840b4e",
+      "branch": "candidate/w15-v3-qualification",
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46307966548"
+    },
+    "jobs": [
+      {
+        "name": "Published v2 fixtures on pinned Linux",
+        "id": 141487578175,
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46307966548/job/141487578175",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verify and run the byte-exact v2 fixtures",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "name": "native-cx02-replay",
+        "id": 141487578576,
+        "status": "completed",
+        "conclusion": "success",
+        "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46307966548/job/141487578576",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Provision exact IN05 host and pinned Chromium",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Replay the exact v2 CX02 staged browser cases",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ],
+    "archives": [
+      {
+        "name": "blob-w15v3-v2-fixtures",
+        "id": 15328054804,
+        "filename": "blob-w15v3-v2-fixtures-15328054804.zip",
+        "sha256": "6da194b0f8497594eb891bae1db4e1afdfdd66f67751238eeff4c0023905d617",
+        "bytes": 2921,
+        "expiresAt": "2026-12-13T20:42:13Z",
+        "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46307966548/artifacts/15328054804",
+        "listing": [
+          "cx02.tap",
+          "deterministic.json",
+          "fe-s01.tap",
+          "pi07-supported.tap",
+          "pins.json"
+        ],
+        "report": {
+          "verdict": "PASS",
+          "platform": "linux",
+          "node": "v24.14.0",
+          "runnerImage": "ubuntu24",
+          "imageVersion": "20261122.23.1",
+          "kernel": "7.0.0-1020-azure",
+          "authority": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+          "baseline": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+          "workflowRevision": "356a662d714fb58449279ffc500a3299fc840b4e",
+          "verifiedV2Files": 28,
+          "suites": [
+            {
+              "name": "cx02",
+              "passed": 6,
+              "failed": 0
+            },
+            {
+              "name": "pi07-supported",
+              "passed": 14,
+              "failed": 0
+            },
+            {
+              "name": "fe-s01",
+              "passed": 5,
+              "failed": 0
+            }
+          ],
+          "passed": 25
+        }
+      },
+      {
+        "name": "blob-w15v3-v2-cx02-browser",
+        "id": 15328039928,
+        "filename": "blob-w15v3-v2-cx02-browser-15328039928.zip",
+        "sha256": "d02329224f0350925fc73777e8311ec0c628b0936af84d31a2c0370e45bd0874",
+        "bytes": 6275697,
+        "expiresAt": "2026-12-13T20:43:18Z",
+        "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46307966548/artifacts/15328039928",
+        "listing": [
+          "browser.json",
+          "cx02-derive.log",
+          "chromium-pins.json",
+          "cx02-native/matched-lock-baseline.png",
+          "cx02-native/matched-lock-step-108.png",
+          "cx02-native/matched-lock-step-120.png",
+          "cx02-native/matched-lock-step-30.png",
+          "cx02-native/matched-lock-step-61.png",
+          "cx02-native/matched-native-baseline.png",
+          "cx02-native/matched-native-step-108.png",
+          "cx02-native/matched-native-step-120.png",
+          "cx02-native/matched-native-step-30.png",
+          "cx02-native/matched-native-step-61.png",
+          "cx02-native/neutral-flow-baseline.png",
+          "cx02-native/neutral-flow-step-108.png",
+          "cx02-native/neutral-flow-step-120.png",
+          "cx02-native/neutral-flow-step-30.png",
+          "cx02-native/neutral-flow-step-61.png",
+          "cx02-native/outward-correct-release-baseline.png",
+          "cx02-native/outward-correct-release-step-108.png",
+          "cx02-native/outward-correct-release-step-120.png",
+          "cx02-native/outward-correct-release-step-30.png",
+          "cx02-native/outward-correct-release-step-61.png",
+          "cx02-native/summary.json",
+          "cx02-native/vite-cache/deps/_metadata.json",
+          "cx02-native/vite-cache/deps/package.json",
+          "cx02-native/vite-cache/deps/three.js",
+          "cx02-replay.log",
+          "cx02-native/vite-cache/deps/three.js.map",
+          "pins.json"
+        ],
+        "report": {
+          "verdict": "PASS",
+          "platform": "linux",
+          "node": "v24.14.0",
+          "runnerImage": "ubuntu24",
+          "imageVersion": "20261122.23.1",
+          "kernel": "7.0.0-1020-azure",
+          "authority": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+          "baseline": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+          "workflowRevision": "356a662d714fb58449279ffc500a3299fc840b4e",
+          "verifiedV2Files": 28,
+          "chromium": "151.0.7922.34",
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "samples": 480,
+          "firstAlignmentLossStep": 19,
+          "alignmentBefore": 0.4503536630155043,
+          "alignmentAfter": 0.4103436850021247,
+          "nativePositive": 64,
+          "optInPositive": 38,
+          "suppressed": 46,
+          "acceptedOrDebitedDuringSuppression": 0,
+          "maxPositionDelta": 3.1415619118147115e-07
+        }
+      }
+    ],
+    "access": "GitHub Actions artifacts require GitHub access. Retention is 14 days; the checksummed ZIPs are archived locally."
+  },
+  "originalCI10ArchiveFilesVerified": 12,
+  "windowsFocused": {
+    "revision": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+    "originalFixtures": {
+      "path": "results/IN06-original-17.tap",
+      "passed": 17,
+      "failed": 0
+    },
+    "shelfRegression": {
+      "path": "results/Native-Shelf-regressions.tap",
+      "passed": 42,
+      "failed": 0
+    },
+    "classification": "fresh Windows automated tests on exact isolated IN06",
+    "publishedTranscriptLineEndings": "LF; raw Windows TAP originals archived locally",
+    "originalTranscripts": [
+      {
+        "name": "IN06-original-17.tap",
+        "sha256": "8c7b20beee3aecd308d0c6d7716bc5249e2115bbf55910f63d36be1b3136f458"
+      },
+      {
+        "name": "Native-Shelf-regressions.tap",
+        "sha256": "6884fa1659ef770f580be0a76ae317fbc2200b60a0a1a78119e429a3f77429da"
+      }
+    ]
+  },
+  "windowsBuild": {
+    "revision": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+    "firstFailure": {
+      "signature": "ETIMEDOUT",
+      "transformedModules": 186,
+      "originalLimitSeconds": 240
+    },
+    "intermediateAttempts": {
+      "stage": "before Vite",
+      "signature": "ENOENT",
+      "count": 2,
+      "authority": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4"
+    },
+    "successfulRetry": {
+      "elapsedSeconds": 38.6043337,
+      "productionOutputs": 541,
+      "manifestDifferences": 0,
+      "archiveDirectoryEntries": 543,
+      "nonBuildRecords": [
+        "build.log",
+        "summary.json"
+      ]
+    },
+    "windowsCopyManifest": [
+      {
+        "name": "initial-failure/production-build.log",
+        "sha256": "79fa70e56faf2e63b7d41798a7a003018e23db45c3e3da25de42185d33653616",
+        "bytes": 268
+      },
+      {
+        "name": "successful-retry/build.log",
+        "sha256": "1750f353440ace9efbaeb32539b6eb1d259e6f465b7fda3f6645d294f60fdf4b",
+        "bytes": 1237
+      },
+      {
+        "name": "successful-retry/byte-parity.json",
+        "sha256": "97574bb8719e3e98702c1ee9326218b42f24a127c0431768dad117c4bd95c383",
+        "bytes": 188
+      },
+      {
+        "name": "successful-retry/summary.json",
+        "sha256": "8aaa0e36e69537bdd0cfde1f90c4d7b1ea0e1c34c5513d9273d0bdf79d83949d",
+        "bytes": 120
+      }
+    ],
+    "baselineExceptions": [
+      [
+        "smokeLS1E1",
+        "Cannot read properties of undefined (reading 'observe')"
+      ],
+      [
+        "smokeLS1E2",
+        "ERR_UNSUPPORTED_RESOLVE_REQUEST"
+      ]
+    ],
+    "priorWindowsC01": 18,
+    "priorWindowsPreparedSilt": {
+      "passed": 10,
+      "total": 10
+    },
+    "originalCI10HostedZipsVerified": 12,
+    "correction": "The v2 prose used the archive directory count. The pinned build manifest and actual production output counts are both 541."
+  },
+  "PF11": {
+    "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+    "platform": "win32",
+    "node": "v24.14.0",
+    "verdict": "INCONCLUSIVE",
+    "wrapperSHA256": "fa88b115ec66cc97765f7bd892e5eff8ec60d5bcd1d7e59380a5e30145a55a7c",
+    "hookSHA256": "5e819e90fe01026196b3ae101d6f73214c043af48634cde2d7d3e52ff00b296a",
+    "pins": {
+      "outerSeconds": 270,
+      "scenarioSeconds": 240,
+      "assertions": 18,
+      "browser": "151.0.7922.34"
+    },
+    "successful": 4,
+    "results": [
+      {
+        "name": "a-cold",
+        "condition": "cold",
+        "exitCode": 0,
+        "wrapperError": null,
+        "verdict": "PASS",
+        "assertions": 18,
+        "timing": {
+          "vite": 3302.9030999999995,
+          "browser": 7196.8503,
+          "mainResponse": 2163.6886000000013,
+          "navigation": 19424.383700000006,
+          "appProbe": 3334.3747000000003,
+          "mountReady": 23303.187399999995,
+          "assertions": 1237.1174000000028
+        },
+        "stages": [
+          "script-start",
+          "vite-ready",
+          "browser-request",
+          "browser-ready",
+          "page-ready",
+          "navigation-start",
+          "main-fetch-start",
+          "main-response-received",
+          "network-idle",
+          "application-probe-ready",
+          "mount-replay-start",
+          "assertion-execution",
+          "assertion-results"
+        ],
+        "browser": "151.0.7922.34",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "wallMs": 144527.9639,
+        "timeoutObserved": false
+      },
+      {
+        "name": "a-warm",
+        "condition": "warm",
+        "exitCode": 0,
+        "wrapperError": null,
+        "verdict": "PASS",
+        "assertions": 18,
+        "timing": {
+          "vite": 2910.2803000000004,
+          "browser": 16140.640500000001,
+          "mainResponse": 1933.575300000004,
+          "navigation": 12965.752399999998,
+          "appProbe": 3153.9315999999963,
+          "mountReady": 22191.761,
+          "assertions": 777.3411999999953
+        },
+        "stages": [
+          "script-start",
+          "vite-ready",
+          "browser-request",
+          "browser-ready",
+          "page-ready",
+          "navigation-start",
+          "main-fetch-start",
+          "main-response-received",
+          "network-idle",
+          "application-probe-ready",
+          "mount-replay-start",
+          "assertion-execution",
+          "assertion-results"
+        ],
+        "browser": "151.0.7922.34",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "wallMs": 128604.39729999998,
+        "timeoutObserved": false
+      },
+      {
+        "name": "b-cold",
+        "condition": "cold",
+        "exitCode": 0,
+        "wrapperError": null,
+        "verdict": "PASS",
+        "assertions": 18,
+        "timing": {
+          "vite": 2337.2605999999996,
+          "browser": 12962.555800000002,
+          "mainResponse": 2491.631800000003,
+          "navigation": 17956.556299999997,
+          "appProbe": 3459.0736000000034,
+          "mountReady": 23055.943,
+          "assertions": 1186.6368999999977
+        },
+        "stages": [
+          "script-start",
+          "vite-ready",
+          "browser-request",
+          "browser-ready",
+          "page-ready",
+          "navigation-start",
+          "main-fetch-start",
+          "main-response-received",
+          "network-idle",
+          "application-probe-ready",
+          "mount-replay-start",
+          "assertion-execution",
+          "assertion-results"
+        ],
+        "browser": "151.0.7922.34",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "wallMs": 131525.0234,
+        "timeoutObserved": false
+      },
+      {
+        "name": "b-warm",
+        "condition": "warm",
+        "exitCode": 0,
+        "wrapperError": null,
+        "verdict": "PASS",
+        "assertions": 18,
+        "timing": {
+          "vite": 1991.0021999999994,
+          "browser": 4075.5074999999997,
+          "mainResponse": 2088.261200000001,
+          "navigation": 16076.452700000002,
+          "appProbe": 3918.368800000004,
+          "mountReady": 25760.981499999994,
+          "assertions": 1487.5513000000064
+        },
+        "stages": [
+          "script-start",
+          "vite-ready",
+          "browser-request",
+          "browser-ready",
+          "page-ready",
+          "navigation-start",
+          "main-fetch-start",
+          "main-response-received",
+          "network-idle",
+          "application-probe-ready",
+          "mount-replay-start",
+          "assertion-execution",
+          "assertion-results"
+        ],
+        "browser": "151.0.7922.34",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "wallMs": 134985.43470000004,
+        "timeoutObserved": false
+      }
+    ],
+    "earlierTimeout": {
+      "verdict": "FAIL",
+      "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+      "platform": "win32",
+      "headless": true,
+      "assertions": 0,
+      "timeoutSeconds": 240,
+      "playwright": "1.62.1",
+      "chromium": "151.0.7922.34",
+      "chromiumRevision": "1234",
+      "webGLRendererOnSameLaunchFlags": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "scope": "Staged C01 browser owner verification, separate from ordinary gameplay and deterministic hosted CI."
+    },
+    "interpretation": "Two paired cold/warm Vite-cache comparisons with identical browser and route. Warm runs follow their cold seed, so cache reuse and run order are confounded. Node stage boundaries do not measure Chromium/GPU time. Preserve the original incident as inconclusive.",
+    "originalWrapperSource": "d0985452c018af0cda3d7f6093aeb452e85c303f"
+  },
+  "PF11HistoricalRetry": {
+    "verdict": "PASS",
+    "source": "3d0f4eef0e9b7f216c953da31189e08ba979fb83",
+    "platform": "win32",
+    "headless": true,
+    "assertions": 18,
+    "timeoutSeconds": 240,
+    "playwright": "1.62.1",
+    "chromium": "151.0.7922.34",
+    "chromiumRevision": "1234",
+    "webGLRendererOnSameLaunchFlags": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "scope": "Staged C01 browser owner verification, separate from ordinary gameplay and deterministic hosted CI."
+  },
+  "authority": {
+    "source": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+    "human": {
+      "path": "../v2/HUMAN-QUALIFICATION.md",
+      "sha256": "e5dde27f819b37ec5259a46d9224726d7aaf6ba2d2ae3f56fb073f324984d332",
+      "durationMinutes": 23,
+      "recordingCapMinutes": 25,
+      "status": "awaiting Director scheduling and physical-controller evidence"
+    },
+    "architecture": {
+      "path": "../v2/ARCHITECTURE-RECOVERY.md",
+      "sha256": "a73efad058018b8a7960028c2dc1b8c994c96fb535c93d4d67f22b83bf4261f0",
+      "status": "missing originals remain unresolved",
+      "missing": [
+        "LP complete original sections and matrices",
+        "LE original laws and convergence source",
+        "UA01–UA06 consolidated originals",
+        "FE01–FE07 master definitions",
+        "MC01–MC09 planning and calibration",
+        "AIR01–AIR05 original sections",
+        "detailed CX-F01–CX-F35 decisions"
+      ],
+      "newlyRegistered": [],
+      "admission": "Require a retrievable original, version/hash, chain of provenance and approval. Preserve proposed, approved and implemented status independently."
+    }
+  },
+  "MP10": {
+    "stages": [
+      {
+        "name": "01-unconnected",
+        "sha256": "c2b9b6aabc1c9c4f1125362c10f6d6f1190050a0e2a4fb7ae1e935b79a678316",
+        "classification": "Native staged renderer"
+      },
+      {
+        "name": "02-contact",
+        "sha256": "1513de43bfb64e7f98039f67dc66604f555dda80bd6aeb466e2eb3bddc5470a9",
+        "classification": "Native staged renderer"
+      },
+      {
+        "name": "03-attachment",
+        "sha256": "a6be5278382384e6cc6b7c7972be151b5ba1fe4e4438b4a92cd8227fa8e15927",
+        "classification": "Isolated axial attachment schematic"
+      },
+      {
+        "name": "04-supported-load",
+        "sha256": "9ce63f528cecc9a7cd73b4cb4aab80528e8cd7a314b5df8a715d31d1a1afbdf4",
+        "classification": "Isolated axial attachment schematic"
+      },
+      {
+        "name": "05-energetic-connection",
+        "sha256": "57526bcc34861d9e0d5029a39074a458667993a45aa95871c34913e3648d34aa",
+        "classification": "Isolated FL-I02 ledger schematic"
+      },
+      {
+        "name": "06-flow-operation",
+        "sha256": "e5a2927ddb778238391916e91580561249222840e385c46996871c8a92ce4585",
+        "classification": "Native staged renderer"
+      },
+      {
+        "name": "07-interruption",
+        "sha256": "ad8a0faa8fd0d742f52e8a94c653ee411f29a56b82088fafadaac8e1fd6158d4",
+        "classification": "Isolated FL-I02 ledger schematic"
+      },
+      {
+        "name": "08-release",
+        "sha256": "db24efb767bb1f8f5b6003ecb2d5b8a43b67ef86056fd7fc8dbff49e15c6061f",
+        "classification": "Isolated axial attachment schematic"
+      }
+    ],
+    "verified": 8,
+    "physicalController": "pending Director scheduling",
+    "runSheetMinutes": 23,
+    "capMinutes": 25
+  }
+}

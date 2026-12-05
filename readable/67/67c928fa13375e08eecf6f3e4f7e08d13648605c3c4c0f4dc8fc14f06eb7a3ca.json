@@ -1,0 +1,312 @@
+{
+  "D01": {
+    "v8Source": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+    "fresh": {
+      "file": "support.tap",
+      "sha256": "7b04a684a5674492e2aa36faf249fa7bd895dad9e2b0030258904df0105fc450",
+      "counts": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      }
+    },
+    "original25msRejection": {
+      "reason": "normal-sweep-out-of-range",
+      "measuredCosine": 0.9927299101697695,
+      "minimumCosine": 0.995,
+      "startGap": 1.7040654475650442e-05,
+      "trialNormalTravel": 0.0028049913013379144,
+      "normal": [
+        -0.3733506108095129,
+        0.262167315771548,
+        0.889875058617391
+      ],
+      "endNormal": [
+        -0.36825118747704577,
+        0.3759632228935949,
+        0.8503191859256186
+      ]
+    },
+    "fullFromEntry": "blocked by missing route-contract owner and active mount"
+  },
+  "E01": {
+    "nativeSource": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
+    "nativeAndAdmitted": {
+      "file": "native-and-admitted.tap",
+      "sha256": "69faf8cf3ee72034cdf3824843728ebc8453ffcf254bd908a88ba9ef8d7c8eb3",
+      "counts": {
+        "tests": 17,
+        "pass": 17,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      }
+    },
+    "independentLaboratory": {
+      "file": "laboratory-regulator.tap",
+      "sha256": "84977d67476557b398e7a00fcdfd4b9a767106b3cdd64554a1b8763b9979d21a",
+      "counts": {
+        "tests": 16,
+        "pass": 16,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      }
+    },
+    "freshNativeTraceSHA256": "9b0790015b339f4dda95b346c3b234c1f4a4c4afaf84348e27dda2d3476eede4",
+    "maximumNativeAccountingResidual": 1.1102230246251565e-16,
+    "labTraceIntervals": 77,
+    "labTraceSHA256": "7015305fa65c4376643842307ced767497ee0904dd9c02c0e13bab20909a37d6",
+    "GPU": {
+      "offlineWebGL": {
+        "available": true,
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1070 Ti (0x00001B82) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+      },
+      "coldIN05": {
+        "verdict": "unavailable",
+        "error": "page.goto: Timeout 60000ms exceeded.",
+        "sha256": "9e1f6e3465d7f258b00d0f4e21349686ef28b4dee742275228c8a28294b54bd2"
+      },
+      "warmIN05": {
+        "verdict": "measured-limited-surface-only",
+        "error": null,
+        "sha256": "634a2f979789d91988fa1473d212759d4b836fd82b08a4973aed4348dc9e54ca",
+        "renderer": {
+          "drawingBuffer": [
+            960,
+            540
+          ],
+          "vendor": "Google Inc. (NVIDIA)",
+          "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1070 Ti (0x00001B82) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+          "visible": true,
+          "focused": true
+        },
+        "measuredRuns": [
+          {
+            "mode": "neutral",
+            "raf": {
+              "samples": 236,
+              "p50": 83.39999999999782,
+              "p95": 183.40000000000146,
+              "p99": 249.89999999999418,
+              "max": 283.3000000000029,
+              "source": "separate browser RAF observer"
+            },
+            "windowCount": 2,
+            "frames": 239
+          },
+          {
+            "mode": "ordinary-keyboard",
+            "raf": {
+              "samples": 277,
+              "p50": 100,
+              "p95": 150,
+              "p99": 216.6999999999971,
+              "max": 300,
+              "source": "separate browser RAF observer"
+            },
+            "windowCount": 1,
+            "frames": 281
+          }
+        ]
+      }
+    },
+    "representativeHeadroomQualified": false
+  },
+  "A01": {
+    "offlineRenders": [
+      {
+        "name": "C-101_r02",
+        "width": "1100",
+        "height": "780",
+        "viewBox": "0 0 1100 780",
+        "shapes": 41,
+        "texts": [
+          "C-101 r02 | Coordinated anatomical projections",
+          "D0 / Q unassigned / NTS / release none / proposed geometry",
+          "SIDE  X / Z",
+          "TOP  X / Y",
+          "FRONT  Y / Z",
+          "SECTION A-A  X=0",
+          "Axial cross-section + three illustrative components",
+          "Illustrative coordinates only. Hidden-line removal and circulation detail pending. Front view looks from +X.",
+          "Source: C-101 r01, C-201 r00; reviewer pending; physical dimensions and tolerances TBD."
+        ]
+      },
+      {
+        "name": "C-102_r01",
+        "width": "1400",
+        "height": "820",
+        "viewBox": "0 0 1400 820",
+        "shapes": 95,
+        "texts": [
+          "BLOB / CORE — ACT I GROWTH ELEVATIONS",
+          "C-102 r01 • D0 / Q unassigned • NTS • 2026-12-01 • no release",
+          "01  Primitive",
+          "Side / XZ",
+          "Front / YZ",
+          "02  Axis and roots",
+          "Side / XZ",
+          "Front / YZ",
+          "03  Tendrils and head",
+          "Side / XZ",
+          "Front / YZ",
+          "04  Crown and return",
+          "Side / XZ",
+          "Front / YZ",
+          "05  Coordinated target",
+          "Side / XZ",
+          "Front / YZ",
+          "Illustrative sequence only. No region gates, physical dimensions, functional unlocks or engine phase milestones assigned.",
+          "Source: 34_SHARED_GEOMETRY.json; C-102 r00; C-502 r00. Author: assistant; reviewer pending.",
+          "Teal: axial/circulation concept. Grey: locomotor structures. Gold: illustrative radial components. No hidden-line removal."
+        ]
+      },
+      {
+        "name": "C-201_r02",
+        "width": "1100",
+        "height": "760",
+        "viewBox": "0 0 1100 760",
+        "shapes": 19,
+        "texts": [
+          "C-201 r02 — Internal sections and circulation study",
+          "BLOB: HOST CORE | D0 / Q unassigned | NTS | Release none | 2026-12-01",
+          "A  Longitudinal X–Z plane (Y = 0)",
+          "Rear extension",
+          "Head",
+          "Crown outside this plane",
+          "Dashed: conceptual return curves",
+          "No flow direction assigned",
+          "B  Transverse Y–Z plane (X = 0)",
+          "Gold: component centers (not physical sizes)",
+          "Teal: axial and circulation intersections",
+          "Placement thresholds 0.28 / 0.58 are normalized",
+          "depth values, not physical shell radii.",
+          "Nucleus extent and engine coupling remain TBD.",
+          "Source: 34_SHARED_GEOMETRY.json • Author: assistant • Reviewer: pending",
+          "Conceptual geometry only; physical dimensions, tolerances and runtime mapping TBD."
+        ]
+      },
+      {
+        "name": "C-202_r02",
+        "width": "1100",
+        "height": "760",
+        "viewBox": "0 0 1100 760",
+        "shapes": 17,
+        "texts": [
+          "C-202 r02 — Anatomical assembly separation study",
+          "BLOB: HOST CORE | D0 / Q unassigned | NTS | Release none | 2026-12-01",
+          "Exploded schematic: translated projections, not assembly instructions",
+          "Locomotor assembly",
+          "Body / component centers",
+          "Axial / crown assembly",
+          "Circulation relationships",
+          "Engine and nucleus physical envelopes are not defined; no invented solids or joints.",
+          "Source: 34_SHARED_GEOMETRY.json • Author: assistant • Reviewer: pending",
+          "Conceptual geometry only; physical dimensions, tolerances and runtime mapping TBD."
+        ]
+      },
+      {
+        "name": "C-304_r01",
+        "width": "1100",
+        "height": "760",
+        "viewBox": "0 0 1100 760",
+        "shapes": 25,
+        "texts": [
+          "C-304 r01 — Engine / anatomy coordination schematic",
+          "BLOB: HOST CORE | D0 / Q unassigned | NTS | Release none | 2026-12-01",
+          "Logical slots only — no physical engine position or angular timing implied",
+          "3 phases",
+          "P",
+          "A",
+          "S",
+          "6 phases",
+          "P",
+          "A",
+          "S",
+          "P",
+          "A",
+          "S",
+          "12 phases",
+          "P",
+          "A",
+          "S",
+          "P",
+          "A",
+          "S",
+          "P",
+          "A",
+          "S",
+          "P",
+          "A",
+          "S",
+          "P = Pulse   A = Absorb   S = Stabilize (proposed logical labels)",
+          "Radial organization → coupling unresolved → axial transmission / circulation",
+          "No additional root function; no energy or mechanical settlement implied.",
+          "Act V: regrouping and continuity do not establish physical anatomy removal.",
+          "Source: 34_SHARED_GEOMETRY.json • Author: assistant • Reviewer: pending",
+          "Conceptual geometry only; physical dimensions, tolerances and runtime mapping TBD."
+        ]
+      },
+      {
+        "name": "C-401_r02",
+        "width": "1200",
+        "height": "780",
+        "viewBox": "0 0 1200 780",
+        "shapes": 25,
+        "texts": [
+          "BLOB / HOST CORE — Act I foundational connection studies",
+          "C-401 r02  |  D0  |  Q unassigned  |  NTS  |  no release",
+          "A — Locomotor roots / side projection",
+          "Root markers: geometric boundary only; articulation TBD.",
+          "B — Crown / front projection",
+          "Solid: reference open; dashed: proposed contracted.",
+          "Contraction does not establish a seal.",
+          "C — Axial and return / side projection",
+          "Projected loops overlap; junctions and flow direction TBD.",
+          "D — Independent external relationships",
+          "Mechanical",
+          "contact / support / attachment / traction",
+          "Conductive",
+          "eligibility / delivery / return / isolation",
+          "Recovery",
+          "separate interruption and requalification",
+          "Source: shared geometry v0.8A1; Act scope amendment. Later Act forms remain open."
+        ]
+      }
+    ],
+    "artifacts": [
+      {
+        "file": "C-101_r02.png",
+        "sha256": "c1882a0771093dbce7dc9234fdda447375f27d1d885a724155f31ae359678c44"
+      },
+      {
+        "file": "C-102_r01.png",
+        "sha256": "b7c8c7b5e2a58fb53a086ce2d20000dfd0364b349d2f0304064f60cd1532da99"
+      },
+      {
+        "file": "C-201_r02.png",
+        "sha256": "ca568daa35026aa2b88f49cf486ddf0be0e1c5ebe115a5446187ba6d931a6078"
+      },
+      {
+        "file": "C-202_r02.png",
+        "sha256": "613b4984187006d0e2e04b950aa49c59432bafd6a2015dffeb3de88b74e8212b"
+      },
+      {
+        "file": "C-304_r01.png",
+        "sha256": "6712b339d76fb596d2dc7ad860b42901b045222716b07ead6b304eb4357d1d99"
+      },
+      {
+        "file": "C-401_r02.png",
+        "sha256": "b465bc9dc5b05e286f2db20762c73795f81311c11c166a7b63251ac4d29516cb"
+      }
+    ],
+    "releasedGeometry": false
+  },
+  "archives": {
+    "recoveryCount": 91,
+    "preserveOldEvidence": true
+  }
+}

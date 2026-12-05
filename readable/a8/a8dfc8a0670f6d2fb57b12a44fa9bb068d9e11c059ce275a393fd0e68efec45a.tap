@@ -1,0 +1,208 @@
+TAP version 13
+# Subtest: relative sweep rejects approaching near miss, actual overlap, separating motion and exact tangent
+ok 1 - relative sweep rejects approaching near miss, actual overlap, separating motion and exact tangent
+  ---
+  duration_ms: 39.0577
+  type: 'test'
+  ...
+# Subtest: scoped trajectory owner commits both equal participants and records the immediate invariant
+ok 2 - scoped trajectory owner commits both equal participants and records the immediate invariant
+  ---
+  duration_ms: 94.014
+  type: 'test'
+  ...
+# Subtest: scoped trajectory owner commits both one-to-three participants and records the immediate invariant
+ok 3 - scoped trajectory owner commits both one-to-three participants and records the immediate invariant
+  ---
+  duration_ms: 14.3812
+  type: 'test'
+  ...
+# Subtest: pair participant insert order and equal microstep catch-up produce identical motion and one delivery
+ok 4 - pair participant insert order and equal microstep catch-up produce identical motion and one delivery
+  ---
+  duration_ms: 16.7004
+  type: 'test'
+  ...
+# Subtest: initial overlap, dormant, parked, seated and unrelated identities cannot transfer momentum
+ok 5 - initial overlap, dormant, parked, seated and unrelated identities cannot transfer momentum
+  ---
+  duration_ms: 9.9723
+  type: 'test'
+  ...
+# Subtest: wrong Host, cell, mount, generation, invalid step and unsupported transform fail closed
+ok 6 - wrong Host, cell, mount, generation, invalid step and unsupported transform fail closed
+  ---
+  duration_ms: 3.7031
+  type: 'test'
+  ...
+# Subtest: unsupported impulse speed rejects both results before either changes
+ok 7 - unsupported impulse speed rejects both results before either changes
+  ---
+  duration_ms: 4.4236
+  type: 'test'
+  ...
+# Subtest: native PI03 wins before or inside the tie window and remains authoritative on residual travel
+ok 8 - native PI03 wins before or inside the tie window and remains authoritative on residual travel
+  ---
+  duration_ms: 16.9201
+  type: 'test'
+  ...
+# Subtest: continuous contact stays latched and native separation later permits a genuine new contact
+ok 9 - continuous contact stays latched and native separation later permits a genuine new contact
+  ---
+  duration_ms: 50.3027
+  type: 'test'
+  ...
+# Subtest: disabled and invalid fixture names supply no pair option or gameplay publication
+ok 10 - disabled and invalid fixture names supply no pair option or gameplay publication
+  ---
+  duration_ms: 12.8963
+  type: 'test'
+  ...
+# Subtest: mounted equal fixture measures actual native-drive boundaries and retrieves both grains
+ok 11 - mounted equal fixture measures actual native-drive boundaries and retrieves both grains
+  ---
+  duration_ms: 6597.6693
+  type: 'test'
+  ...
+# Subtest: mounted one-to-three fixture measures actual native-drive boundaries and retrieves both grains
+ok 12 - mounted one-to-three fixture measures actual native-drive boundaries and retrieves both grains
+  ---
+  duration_ms: 8552.8664
+  type: 'test'
+  ...
+# Subtest: mounted corridor near miss delivers no paired or fixed surface effect
+ok 13 - mounted corridor near miss delivers no paired or fixed surface effect
+  ---
+  duration_ms: 6382.757
+  type: 'test'
+  ...
+# Subtest: ordinary free and fixed-surface traces match the exact admitted IN01 owner
+ok 14 - ordinary free and fixed-surface traces match the exact admitted IN01 owner
+  ---
+  duration_ms: 1116.2914
+  type: 'test'
+  ...
+# Subtest: mounted native attraction separates the same release pair and then drives a second measured ingress
+ok 15 - mounted native attraction separates the same release pair and then drives a second measured ingress
+  ---
+  duration_ms: 4597.4581
+  type: 'test'
+  ...
+# Subtest: analytical e0-equal
+ok 16 - analytical e0-equal
+  ---
+  duration_ms: 32.3502
+  type: 'test'
+  ...
+# Subtest: mounted e0-equal records genuine owner response and native retrieval
+ok 17 - mounted e0-equal records genuine owner response and native retrieval
+  ---
+  duration_ms: 6441.3611
+  type: 'test'
+  ...
+# Subtest: analytical e05-equal
+ok 18 - analytical e05-equal
+  ---
+  duration_ms: 5.359
+  type: 'test'
+  ...
+# Subtest: mounted e05-equal records genuine owner response and native retrieval
+ok 19 - mounted e05-equal records genuine owner response and native retrieval
+  ---
+  duration_ms: 7805.621
+  type: 'test'
+  ...
+# Subtest: analytical e1-equal
+ok 20 - analytical e1-equal
+  ---
+  duration_ms: 3.6978
+  type: 'test'
+  ...
+# Subtest: mounted e1-equal records genuine owner response and native retrieval
+ok 21 - mounted e1-equal records genuine owner response and native retrieval
+  ---
+  duration_ms: 6082.858
+  type: 'test'
+  ...
+# Subtest: analytical e0-one-to-three
+ok 22 - analytical e0-one-to-three
+  ---
+  duration_ms: 6.6583
+  type: 'test'
+  ...
+# Subtest: mounted e0-one-to-three records genuine owner response and native retrieval
+ok 23 - mounted e0-one-to-three records genuine owner response and native retrieval
+  ---
+  duration_ms: 4805.2078
+  type: 'test'
+  ...
+# Subtest: analytical e05-one-to-three
+ok 24 - analytical e05-one-to-three
+  ---
+  duration_ms: 3.9964
+  type: 'test'
+  ...
+# Subtest: mounted e05-one-to-three records genuine owner response and native retrieval
+ok 25 - mounted e05-one-to-three records genuine owner response and native retrieval
+  ---
+  duration_ms: 3350.5758
+  type: 'test'
+  ...
+# Subtest: analytical e1-one-to-three
+ok 26 - analytical e1-one-to-three
+  ---
+  duration_ms: 1.7015
+  type: 'test'
+  ...
+# Subtest: mounted e1-one-to-three records genuine owner response and native retrieval
+ok 27 - mounted e1-one-to-three records genuine owner response and native retrieval
+  ---
+  duration_ms: 2078.2582
+  type: 'test'
+  ...
+# Subtest: unknown, out-of-range, nonfinite and unapproved restitution inputs reject
+ok 28 - unknown, out-of-range, nonfinite and unapproved restitution inputs reject
+  ---
+  duration_ms: 1.1611
+  type: 'test'
+  ...
+# Subtest: unsupported elastic speed rejects both trajectory outputs and preserves native velocity
+ok 29 - unsupported elastic speed rejects both trajectory outputs and preserves native velocity
+  ---
+  duration_ms: 4.3827
+  type: 'test'
+  ...
+# Subtest: older mount and wrong generation cannot take an elastic impulse
+ok 30 - older mount and wrong generation cannot take an elastic impulse
+  ---
+  duration_ms: 3.0202
+  type: 'test'
+  ...
+# Subtest: earlier and tied fixed-surface contact still wins against the elastic response
+ok 31 - earlier and tied fixed-surface contact still wins against the elastic response
+  ---
+  duration_ms: 6.2136
+  type: 'test'
+  ...
+# Subtest: mounted restitution near miss does not create pair or fixed-surface events
+ok 32 - mounted restitution near miss does not create pair or fixed-surface events
+  ---
+  duration_ms: 1744.3995
+  type: 'test'
+  ...
+# Subtest: the owner suppresses persistent contact and rearms only after measured separation
+ok 33 - the owner suppresses persistent contact and rearms only after measured separation
+  ---
+  duration_ms: 33.0014
+  type: 'test'
+  ...
+1..33
+# tests 33
+# suites 0
+# pass 33
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 46815.353

@@ -1,0 +1,1070 @@
+{
+  "source": "982934a9d2ec076436297a2d67cadd1564f06a09",
+  "tree": "ab9340800d90122741388f950661fd56be8c2edc",
+  "sourceChanges": [],
+  "elapsedTs": 120,
+  "observedFixedIntervals": 9600,
+  "samples": 9601,
+  "traceSHA256": "9799c182f0e7ad4f9ebc0c6014bac5a9ea08cfbcb938020f73ab396f5312bc06",
+  "observerSHA256": "ef766f7a171ba61e84f90108ed20d888f7b08eff6f8ef57ae96657236aa8172b",
+  "protocolSHA256": "cd39099316c90a7c57b089877644861a32ec29a8e3faa2edf253e73589c2e575",
+  "commonIdentity": {
+    "host": "HOST_ALPHA_WOUNDED_NURSERY",
+    "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+    "mountSequence": 1,
+    "mountCount": 1,
+    "boundary": "SILT_ENTRY_SEDIMENT_SHELF_D11B"
+  },
+  "materialQ": 8,
+  "hostReceiptsUnchanged": true,
+  "chargeAndPlacement": {
+    "v13FrozenChargeTs": 0.8,
+    "rangeLw": 2.2,
+    "closestSecondDuringFirstContact": {
+      "frame": 1062,
+      "secondsAfterOrigin": 0.45,
+      "distanceLw": 9.502446552094167,
+      "specimenGeneration": 0,
+      "position": [
+        -3.94413948909117,
+        -0.8169502563384862,
+        -11.3665803203399
+      ]
+    },
+    "gripReachOnlyFromStation": true,
+    "legalNewHandlingScheduleEstablished": false
+  },
+  "dualQualification": {
+    "jointFreshGeneration0Steps": 0,
+    "jointGeometrySteps": 0,
+    "firstScopedGeometryWithSecondInRangeSteps": 0,
+    "qualifiedLoadedIntervals": 0,
+    "conditionalFixtureExecuted": false,
+    "status": "NOT_EXECUTED_NO_AUTHENTICATED_OVERLAP_OR_SECOND_HANDOFF"
+  },
+  "specimens": {
+    "silt-grain-01": {
+      "initial": {
+        "id": "silt-grain-01",
+        "generation": 0,
+        "phase": "settled",
+        "phaseAgeTs": 0.24999999999999997,
+        "custody": "environment",
+        "representation": "individual",
+        "custodySequence": 2,
+        "visible": true,
+        "seated": false,
+        "position": [
+          -3.343501964623388,
+          -0.7262910656841253,
+          -11.613300664085193
+        ],
+        "meshPosition": [
+          -3.343501964623388,
+          -0.7262910656841253,
+          -11.613300664085193
+        ],
+        "nativeAttractor": [
+          -4.46,
+          -1.88,
+          -10.4
+        ],
+        "positionAuthority": "trajectory",
+        "velocityLwPerTs": [
+          -1.4797183957944806,
+          -0.11589625324778156,
+          0.5255052998872339
+        ],
+        "velocityAuthority": "trajectory",
+        "localNormal": [
+          -0.17202216912173812,
+          0.04079184964180255,
+          -0.984248138597911
+        ],
+        "signedNormalGapLw": null,
+        "distanceFromCoreLw": 9.579740729189131,
+        "inGripRange": false,
+        "reachableByRangeAndPhase": false,
+        "aimDot": 0.9765891572053715,
+        "instantaneousGripFilter": false,
+        "launchSequence": null,
+        "launchSource": null,
+        "ingressFrame": null,
+        "ingressDeduplicationId": null,
+        "geometryAndAuthoredIngressEligible": false,
+        "freshIngress": false,
+        "generation0FirstSupportPrecondition": false
+      },
+      "terminal": {
+        "id": "silt-grain-01",
+        "generation": 2,
+        "phase": "settled",
+        "phaseAgeTs": 8.075000000000076,
+        "custody": "environment",
+        "representation": "individual",
+        "custodySequence": 2,
+        "visible": true,
+        "seated": false,
+        "position": [
+          -4.387729505147375,
+          -1.9328108062251002,
+          -10.380498149781971
+        ],
+        "meshPosition": [
+          -4.387729505147375,
+          -1.9328108062251002,
+          -10.380498149781971
+        ],
+        "nativeAttractor": [
+          -4.46,
+          -1.88,
+          -10.4
+        ],
+        "positionAuthority": "trajectory",
+        "velocityLwPerTs": [
+          0.027554799809533362,
+          0.045050025037583374,
+          -0.04273666295499071
+        ],
+        "velocityAuthority": "trajectory",
+        "localNormal": [
+          -0.10321168894269775,
+          -0.9179973102297868,
+          -0.38292073027778534
+        ],
+        "signedNormalGapLw": null,
+        "distanceFromCoreLw": 8.803559339890278,
+        "inGripRange": false,
+        "reachableByRangeAndPhase": false,
+        "aimDot": 0.9789287707948245,
+        "instantaneousGripFilter": false,
+        "launchSequence": null,
+        "launchSource": null,
+        "ingressFrame": null,
+        "ingressDeduplicationId": null,
+        "geometryAndAuthoredIngressEligible": false,
+        "freshIngress": false,
+        "generation0FirstSupportPrecondition": false
+      },
+      "phaseTransitions": [
+        {
+          "generation": 0,
+          "phase": "settled",
+          "frame": 1026,
+          "secondsAfterOrigin": 0,
+          "distFromCoreLw": 9.579740729189131
+        },
+        {
+          "generation": 0,
+          "phase": "growing",
+          "frame": 2300,
+          "secondsAfterOrigin": 15.925,
+          "distFromCoreLw": 8.841456129700944
+        },
+        {
+          "generation": 0,
+          "phase": "mature",
+          "frame": 3020,
+          "secondsAfterOrigin": 24.925,
+          "distFromCoreLw": 8.8418139614522
+        },
+        {
+          "generation": 0,
+          "phase": "returning",
+          "frame": 3580,
+          "secondsAfterOrigin": 31.925,
+          "distFromCoreLw": 8.841758433944142
+        },
+        {
+          "generation": 1,
+          "phase": "reservoir",
+          "frame": 4381,
+          "secondsAfterOrigin": 41.9375,
+          "distFromCoreLw": 10.447169710119022
+        },
+        {
+          "generation": 1,
+          "phase": "veins",
+          "frame": 4382,
+          "secondsAfterOrigin": 41.95,
+          "distFromCoreLw": 10.445960704430746
+        },
+        {
+          "generation": 1,
+          "phase": "garden_transit",
+          "frame": 4861,
+          "secondsAfterOrigin": 47.9375,
+          "distFromCoreLw": 13.491786733882467
+        },
+        {
+          "generation": 1,
+          "phase": "settled",
+          "frame": 5501,
+          "secondsAfterOrigin": 55.9375,
+          "distFromCoreLw": 9.621029587609291
+        },
+        {
+          "generation": 1,
+          "phase": "growing",
+          "frame": 6348,
+          "secondsAfterOrigin": 66.525,
+          "distFromCoreLw": 8.845245580900718
+        },
+        {
+          "generation": 1,
+          "phase": "mature",
+          "frame": 7068,
+          "secondsAfterOrigin": 75.525,
+          "distFromCoreLw": 8.841236321993266
+        },
+        {
+          "generation": 1,
+          "phase": "returning",
+          "frame": 7628,
+          "secondsAfterOrigin": 82.525,
+          "distFromCoreLw": 8.841777098320707
+        },
+        {
+          "generation": 2,
+          "phase": "reservoir",
+          "frame": 8429,
+          "secondsAfterOrigin": 92.53750000000001,
+          "distFromCoreLw": 10.44717003829367
+        },
+        {
+          "generation": 2,
+          "phase": "veins",
+          "frame": 8862,
+          "secondsAfterOrigin": 97.95,
+          "distFromCoreLw": 10.18268242667319
+        },
+        {
+          "generation": 2,
+          "phase": "garden_transit",
+          "frame": 9341,
+          "secondsAfterOrigin": 103.9375,
+          "distFromCoreLw": 13.475049270394377
+        },
+        {
+          "generation": 2,
+          "phase": "settled",
+          "frame": 9981,
+          "secondsAfterOrigin": 111.9375,
+          "distFromCoreLw": 9.620806070032398
+        }
+      ],
+      "mechanicallyScopedGeometryWindows": [],
+      "reachableByRangeAndPhaseWindows": [],
+      "aimAndGripFilterWindows": [],
+      "freshIngress": [],
+      "ownerIngressRecords": [],
+      "closestFromStation": {
+        "frame": 1516,
+        "secondsAfterOrigin": 6.125,
+        "distanceLw": 8.776852975996789,
+        "specimenGeneration": 0,
+        "position": [
+          -4.525479276460332,
+          -2.0085750396589734,
+          -10.282181954725907
+        ]
+      },
+      "closestGeneration0FromStation": {
+        "frame": 1516,
+        "secondsAfterOrigin": 6.125,
+        "distanceLw": 8.776852975996789,
+        "specimenGeneration": 0,
+        "position": [
+          -4.525479276460332,
+          -2.0085750396589734,
+          -10.282181954725907
+        ]
+      },
+      "ecologyReturnsToReservoir": [
+        {
+          "generation": 1,
+          "phase": "reservoir",
+          "frame": 4381,
+          "secondsAfterOrigin": 41.9375,
+          "distFromCoreLw": 10.447169710119022
+        },
+        {
+          "generation": 2,
+          "phase": "reservoir",
+          "frame": 8429,
+          "secondsAfterOrigin": 92.53750000000001,
+          "distFromCoreLw": 10.44717003829367
+        }
+      ]
+    },
+    "silt-grain-02": {
+      "initial": {
+        "id": "silt-grain-02",
+        "generation": 0,
+        "phase": "veins",
+        "phaseAgeTs": 0.24999999999999997,
+        "custody": "environment",
+        "representation": "individual",
+        "custodySequence": 2,
+        "visible": true,
+        "seated": false,
+        "position": [
+          -0.8504832625043807,
+          -0.7422582981879934,
+          -1.8260181373720088
+        ],
+        "meshPosition": [
+          -0.8504832625043807,
+          -0.7422582981879934,
+          -1.8260181373720088
+        ],
+        "nativeAttractor": [
+          1.3975802589248476,
+          -0.40354315550354475,
+          -12.29782015355771
+        ],
+        "positionAuthority": "trajectory",
+        "velocityLwPerTs": [
+          -0.598116657492588,
+          0.19306755736077613,
+          -0.26858877912395707
+        ],
+        "velocityAuthority": "trajectory",
+        "localNormal": [
+          -0.37031126195946035,
+          0.1352883724947721,
+          0.9190030606770077
+        ],
+        "signedNormalGapLw": 4.232714683249197e-07,
+        "distanceFromCoreLw": 0.5357026622462349,
+        "inGripRange": true,
+        "reachableByRangeAndPhase": true,
+        "aimDot": -0.7775587047340121,
+        "instantaneousGripFilter": false,
+        "launchSequence": 4,
+        "launchSource": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1014,
+          "substep": 0,
+          "generation": 0
+        },
+        "ingressFrame": 1026,
+        "ingressDeduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1026:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B",
+        "geometryAndAuthoredIngressEligible": true,
+        "freshIngress": true,
+        "generation0FirstSupportPrecondition": true
+      },
+      "terminal": {
+        "id": "silt-grain-02",
+        "generation": 2,
+        "phase": "settled",
+        "phaseAgeTs": 2.4750000000000014,
+        "custody": "environment",
+        "representation": "individual",
+        "custodySequence": 2,
+        "visible": true,
+        "seated": false,
+        "position": [
+          -6.187279598689977,
+          -1.5773298254747663,
+          -10.066618161498011
+        ],
+        "meshPosition": [
+          -6.187279598689977,
+          -1.5773298254747663,
+          -10.066618161498011
+        ],
+        "nativeAttractor": [
+          -6.116863471814778,
+          -1.88,
+          -9.697489917797485
+        ],
+        "positionAuthority": "trajectory",
+        "velocityLwPerTs": [
+          -0.7211766857686279,
+          -0.3357304446673041,
+          0.5560369600844304
+        ],
+        "velocityAuthority": "trajectory",
+        "localNormal": [
+          -0.1953499663272924,
+          -0.8512541249385593,
+          -0.48703675983544936
+        ],
+        "signedNormalGapLw": null,
+        "distanceFromCoreLw": 9.321225564370712,
+        "inGripRange": false,
+        "reachableByRangeAndPhase": false,
+        "aimDot": 0.980857536116,
+        "instantaneousGripFilter": false,
+        "launchSequence": 4,
+        "launchSource": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1014,
+          "substep": 0,
+          "generation": 0
+        },
+        "ingressFrame": 1051,
+        "ingressDeduplicationId": null,
+        "geometryAndAuthoredIngressEligible": false,
+        "freshIngress": false,
+        "generation0FirstSupportPrecondition": false
+      },
+      "phaseTransitions": [
+        {
+          "generation": 0,
+          "phase": "veins",
+          "frame": 1026,
+          "secondsAfterOrigin": 0,
+          "distFromCoreLw": 0.5357026622462349
+        },
+        {
+          "generation": 0,
+          "phase": "garden_transit",
+          "frame": 1486,
+          "secondsAfterOrigin": 5.75,
+          "distFromCoreLw": 10.302689506511934
+        },
+        {
+          "generation": 0,
+          "phase": "settled",
+          "frame": 2126,
+          "secondsAfterOrigin": 13.75,
+          "distFromCoreLw": 9.655146743223783
+        },
+        {
+          "generation": 0,
+          "phase": "growing",
+          "frame": 2748,
+          "secondsAfterOrigin": 21.525000000000002,
+          "distFromCoreLw": 8.97640719621867
+        },
+        {
+          "generation": 0,
+          "phase": "mature",
+          "frame": 3468,
+          "secondsAfterOrigin": 30.525000000000002,
+          "distFromCoreLw": 9.01014695828677
+        },
+        {
+          "generation": 0,
+          "phase": "returning",
+          "frame": 4028,
+          "secondsAfterOrigin": 37.525,
+          "distFromCoreLw": 9.009387633281719
+        },
+        {
+          "generation": 1,
+          "phase": "reservoir",
+          "frame": 4829,
+          "secondsAfterOrigin": 47.5375,
+          "distFromCoreLw": 10.44861487339323
+        },
+        {
+          "generation": 1,
+          "phase": "veins",
+          "frame": 4830,
+          "secondsAfterOrigin": 47.550000000000004,
+          "distFromCoreLw": 10.447131313454141
+        },
+        {
+          "generation": 1,
+          "phase": "garden_transit",
+          "frame": 5309,
+          "secondsAfterOrigin": 53.5375,
+          "distFromCoreLw": 13.516903572634545
+        },
+        {
+          "generation": 1,
+          "phase": "settled",
+          "frame": 5949,
+          "secondsAfterOrigin": 61.5375,
+          "distFromCoreLw": 9.604066966032018
+        },
+        {
+          "generation": 1,
+          "phase": "growing",
+          "frame": 6348,
+          "secondsAfterOrigin": 66.525,
+          "distFromCoreLw": 9.11926670559696
+        },
+        {
+          "generation": 1,
+          "phase": "mature",
+          "frame": 7068,
+          "secondsAfterOrigin": 75.525,
+          "distFromCoreLw": 9.013694060871702
+        },
+        {
+          "generation": 1,
+          "phase": "returning",
+          "frame": 7628,
+          "secondsAfterOrigin": 82.525,
+          "distFromCoreLw": 9.009014154965433
+        },
+        {
+          "generation": 2,
+          "phase": "reservoir",
+          "frame": 8429,
+          "secondsAfterOrigin": 92.53750000000001,
+          "distFromCoreLw": 10.448598292492893
+        },
+        {
+          "generation": 2,
+          "phase": "veins",
+          "frame": 9310,
+          "secondsAfterOrigin": 103.55000000000001,
+          "distFromCoreLw": 9.833009778188035
+        },
+        {
+          "generation": 2,
+          "phase": "garden_transit",
+          "frame": 9789,
+          "secondsAfterOrigin": 109.53750000000001,
+          "distFromCoreLw": 13.557601024906715
+        },
+        {
+          "generation": 2,
+          "phase": "settled",
+          "frame": 10429,
+          "secondsAfterOrigin": 117.53750000000001,
+          "distFromCoreLw": 9.603195878345721
+        }
+      ],
+      "mechanicallyScopedGeometryWindows": [
+        {
+          "firstStep": 0,
+          "lastStep": 36,
+          "firstFrame": 1026,
+          "lastFrame": 1062,
+          "measuredSpanTs": 0.45,
+          "samples": 37
+        }
+      ],
+      "reachableByRangeAndPhaseWindows": [
+        {
+          "firstStep": 0,
+          "lastStep": 143,
+          "firstFrame": 1026,
+          "lastFrame": 1169,
+          "measuredSpanTs": 1.7875,
+          "samples": 144
+        }
+      ],
+      "aimAndGripFilterWindows": [
+        {
+          "firstStep": 55,
+          "lastStep": 114,
+          "firstFrame": 1081,
+          "lastFrame": 1140,
+          "measuredSpanTs": 0.7375,
+          "samples": 60
+        }
+      ],
+      "freshIngress": [
+        {
+          "frame": 1026,
+          "substep": 0,
+          "secondsAfterOrigin": 0,
+          "generation": 0,
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1026:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "frame": 1027,
+          "substep": 0,
+          "secondsAfterOrigin": 0.0125,
+          "generation": 0,
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1027:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "frame": 1029,
+          "substep": 0,
+          "secondsAfterOrigin": 0.037500000000000006,
+          "generation": 0,
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1029:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "frame": 1031,
+          "substep": 0,
+          "secondsAfterOrigin": 0.0625,
+          "generation": 0,
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1031:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "frame": 1033,
+          "substep": 0,
+          "secondsAfterOrigin": 0.08750000000000001,
+          "generation": 0,
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1033:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "frame": 1035,
+          "substep": 0,
+          "secondsAfterOrigin": 0.1125,
+          "generation": 0,
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1035:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "frame": 1037,
+          "substep": 0,
+          "secondsAfterOrigin": 0.1375,
+          "generation": 0,
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1037:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "frame": 1038,
+          "substep": 0,
+          "secondsAfterOrigin": 0.15000000000000002,
+          "generation": 0,
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1038:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "frame": 1041,
+          "substep": 0,
+          "secondsAfterOrigin": 0.1875,
+          "generation": 0,
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1041:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "frame": 1043,
+          "substep": 0,
+          "secondsAfterOrigin": 0.21250000000000002,
+          "generation": 0,
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1043:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "frame": 1046,
+          "substep": 0,
+          "secondsAfterOrigin": 0.25,
+          "generation": 0,
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1046:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "frame": 1051,
+          "substep": 0,
+          "secondsAfterOrigin": 0.3125,
+          "generation": 0,
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1051:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        }
+      ],
+      "ownerIngressRecords": [
+        {
+          "unitId": "silt-grain-02",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1026,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 4,
+          "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "microstep": 0,
+          "contactPosition": [
+            -0.849984369402842,
+            -0.7424193384312238,
+            -1.8257942142452972
+          ],
+          "normal": [
+            -0.3701279760872773,
+            0.1325071775990653,
+            0.9194819896018984
+          ],
+          "incomingVelocity": [
+            -0.24687336904501334,
+            0.06732116743690912,
+            -1.1411569138275444
+          ],
+          "inwardSpeedRemoved": 0.9489779512498955,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1026:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "unitId": "silt-grain-02",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1027,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 4,
+          "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "microstep": 0,
+          "contactPosition": [
+            -0.8504949252930555,
+            -0.7422544887843527,
+            -1.8260238584454156
+          ],
+          "normal": [
+            -0.37031565561515134,
+            0.13535419439538982,
+            0.9189915980387935
+          ],
+          "incomingVelocity": [
+            -0.5911492842688689,
+            0.1930864305617061,
+            -0.2899828286275851
+          ],
+          "inwardSpeedRemoved": 0.021444890056459304,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1027:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "unitId": "silt-grain-02",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1029,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 4,
+          "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "microstep": 0,
+          "contactPosition": [
+            -0.8659601948009218,
+            -0.7371619778461618,
+            -1.8333568492058896
+          ],
+          "normal": [
+            -0.37449268061169105,
+            0.2217622367004965,
+            0.9003203555078951
+          ],
+          "incomingVelocity": [
+            -0.5850428117442956,
+            0.19595681621728991,
+            -0.313026239691408
+          ],
+          "inwardSpeedRemoved": 0.01927382269849154,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1029:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "unitId": "silt-grain-02",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1031,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 4,
+          "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "microstep": 0,
+          "contactPosition": [
+            -0.8803798187316842,
+            -0.7322553814974914,
+            -1.840892088238609
+          ],
+          "normal": [
+            -0.37569115234398404,
+            0.3011681659522164,
+            0.8764438908837391
+          ],
+          "incomingVelocity": [
+            -0.578065331875716,
+            0.20010194056499314,
+            -0.33837576491065885
+          ],
+          "inwardSpeedRemoved": 0.019129006873125576,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1031:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "unitId": "silt-grain-02",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1033,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 4,
+          "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "microstep": 0,
+          "contactPosition": [
+            -0.895946423382451,
+            -0.7267385606397118,
+            -1.8498792497695282
+          ],
+          "normal": [
+            -0.37397821418172117,
+            0.3844566854962205,
+            0.8439984314527551
+          ],
+          "incomingVelocity": [
+            -0.5709081654219945,
+            0.2056254718272023,
+            -0.3642623254357096
+          ],
+          "inwardSpeedRemoved": 0.01487552778650908,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1033:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "unitId": "silt-grain-02",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1035,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 4,
+          "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "microstep": 0,
+          "contactPosition": [
+            -0.9092662704937315,
+            -0.7218212145556437,
+            -1.8583578351452716
+          ],
+          "normal": [
+            -0.3701142693563806,
+            0.45249837686450517,
+            0.8113326361941696
+          ],
+          "incomingVelocity": [
+            -0.5619806008704757,
+            0.2109977425215262,
+            -0.39430902426922254
+          ],
+          "inwardSpeedRemoved": 0.016442604638797875,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1035:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "unitId": "silt-grain-02",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1037,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 4,
+          "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "microstep": 0,
+          "contactPosition": [
+            -0.92740216525901,
+            -0.7147744354199116,
+            -1.8712606626655612
+          ],
+          "normal": [
+            -0.3615300634079102,
+            0.5391294821344217,
+            0.7606808889052903
+          ],
+          "incomingVelocity": [
+            -0.553426988072874,
+            0.21796844358419917,
+            -0.42351822133195305
+          ],
+          "inwardSpeedRemoved": 0.00456850886954735,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1037:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "unitId": "silt-grain-02",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1038,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 4,
+          "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "microstep": 0,
+          "contactPosition": [
+            -0.9304235162194717,
+            -0.7135723279533307,
+            -1.8735694763985868
+          ],
+          "normal": [
+            -0.3598017273201082,
+            0.5526285024128503,
+            0.7517609030392554
+          ],
+          "incomingVelocity": [
+            -0.5477054041773063,
+            0.22016148188485765,
+            -0.4412989251137264
+          ],
+          "inwardSpeedRemoved": 0.013018417945172167,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1038:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "unitId": "silt-grain-02",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1041,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 4,
+          "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "microstep": 0,
+          "contactPosition": [
+            -0.9524679541663821,
+            -0.704364437410022,
+            -1.8921211245897256
+          ],
+          "normal": [
+            -0.3446337357400697,
+            0.6442075024892712,
+            0.682806181816172
+          ],
+          "incomingVelocity": [
+            -0.5300480752735441,
+            0.22636083416296784,
+            -0.4951998047325203
+          ],
+          "inwardSpeedRemoved": 0.00962969196465735,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1041:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "unitId": "silt-grain-02",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1043,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 4,
+          "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "microstep": 0,
+          "contactPosition": [
+            -0.9654066282857403,
+            -0.6986667362174838,
+            -1.9045189701696705
+          ],
+          "normal": [
+            -0.33425419122336925,
+            0.6912358127990296,
+            0.6406771314427232
+          ],
+          "incomingVelocity": [
+            -0.5182910196410644,
+            0.23176547869059577,
+            -0.5310165854998727
+          ],
+          "inwardSpeedRemoved": 0.006764638116658561,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1043:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "unitId": "silt-grain-02",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1046,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 4,
+          "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "microstep": 0,
+          "contactPosition": [
+            -0.9849500600225576,
+            -0.6896391500416296,
+            -1.9257405283758746
+          ],
+          "normal": [
+            -0.3173283067372158,
+            0.7529051665968691,
+            0.5765731140584273
+          ],
+          "incomingVelocity": [
+            -0.497667342360004,
+            0.23505374959545083,
+            -0.5901696454109479
+          ],
+          "inwardSpeedRemoved": 0.0053788327094560495,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1046:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        },
+        {
+          "unitId": "silt-grain-02",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1051,
+          "substep": 0,
+          "generation": 0,
+          "releaseSequence": 4,
+          "receiverId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+          "microstep": 0,
+          "contactPosition": [
+            -1.014106618418728,
+            -0.6752473009989006,
+            -1.9641291240968375
+          ],
+          "normal": [
+            -0.29113449854605494,
+            0.8255512421652343,
+            0.48343132947273487
+          ],
+          "incomingVelocity": [
+            -0.4605126166177999,
+            0.23634159900667406,
+            -0.6926065395707272
+          ],
+          "inwardSpeedRemoved": 0.0056444898777546215,
+          "response": "accepted-stop-inward",
+          "deduplicationId": "HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:1051:0:0:silt-grain-02:0:4:SILT_ENTRY_SEDIMENT_SHELF_D11B"
+        }
+      ],
+      "closestFromStation": {
+        "frame": 1076,
+        "secondsAfterOrigin": 0.625,
+        "distanceLw": 0.15493431293885004,
+        "specimenGeneration": 0,
+        "position": [
+          -1.1300653610416278,
+          -0.6006306552598901,
+          -2.271901703909662
+        ]
+      },
+      "closestGeneration0FromStation": {
+        "frame": 1076,
+        "secondsAfterOrigin": 0.625,
+        "distanceLw": 0.15493431293885004,
+        "specimenGeneration": 0,
+        "position": [
+          -1.1300653610416278,
+          -0.6006306552598901,
+          -2.271901703909662
+        ]
+      },
+      "ecologyReturnsToReservoir": [
+        {
+          "generation": 1,
+          "phase": "reservoir",
+          "frame": 4829,
+          "secondsAfterOrigin": 47.5375,
+          "distFromCoreLw": 10.44861487339323
+        },
+        {
+          "generation": 2,
+          "phase": "reservoir",
+          "frame": 8429,
+          "secondsAfterOrigin": 92.53750000000001,
+          "distFromCoreLw": 10.448598292492893
+        }
+      ]
+    }
+  }
+}

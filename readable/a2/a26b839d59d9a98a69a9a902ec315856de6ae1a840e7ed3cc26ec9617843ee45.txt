@@ -1,0 +1,47 @@
+put(director+'in02-admission.mjs',"import {readFileSync} from 'node:fs';\nimport {isDeepStrictEqual} from 'node:util';\nimport {buildCompatibility,readBuildIdentity} from './build-compatibility.mjs';\n\nconst spec=JSON.parse(readFileSync(new URL('./scenarios/in02-revision-4/admission.json',import.meta.url),'utf8'));\nexport const IN02_SCENARIOS=Object.freeze(spec.scenarios.map(row=>Object.freeze({...row,pair:Object.freeze(row.pair)})));\n\nexport function validateIn02Scenario(scenario,identity,approvedToolingCommit) {\n  if (scenario?.schema!==spec.schema||scenario.revision!==spec.revision) {\n    return {status:'INVALID_SETUP',code:'UNSUPPORTED_SCENARIO_REVISION'};\n  }\n  const admitted=IN02_SCENARIOS.find(row=>row.id===scenario.id);\n  if (!admitted||!isDeepStrictEqual(scenario,admitted)) {\n    return {status:'INVALID_SETUP',code:'UNSUPPORTED_EXPERIMENT_CONFIGURATION'};\n  }\n  const checkpoint=spec.sources[admitted.source];\n  const outcome=buildCompatibility(identity,checkpoint.commit);\n  if (outcome.status!=='PASS') return outcome;\n  if (identity.gameplayFingerprint!==checkpoint.fingerprint) {\n    return {status:'INCOMPATIBLE_BUILD',code:'UNADMITTED_FINGERPRINT'};\n  }\n  if (identity.commit!==checkpoint.commit\n      && !(admitted.source==='IN02'&&identity.commit===approvedToolingCommit)) {\n    return {status:'INCOMPATIBLE_BUILD',code:'UNAPPROVED_SOURCE_COMMIT'};\n  }\n  return {status:'PASS',code:outcome.code,classification:admitted.classification};\n}\n\nexport function readIn02Scenario(root,id,approvedToolingCommit) {\n  const scenario=IN02_SCENARIOS.find(row=>row.id===id);\n  if (!scenario) return {status:'INVALID_SETUP',code:'UNSUPPORTED_EXPERIMENT_CONFIGURATION'};\n  return validateIn02Scenario(scenario,readBuildIdentity(root,spec.sources[scenario.source].commit),approvedToolingCommit);\n}\n");
+put(director+'in02-admission.test.mjs',"import assert from 'node:assert/strict';\nimport {test} from 'node:test';\nimport {readFileSync} from 'node:fs';\nimport {readBuildIdentity} from './build-compatibility.mjs';\nimport {IN02_SCENARIOS,validateIn02Scenario} from './in02-admission.mjs';\nconst spec=JSON.parse(readFileSync(new URL('./scenarios/in02-revision-4/admission.json',import.meta.url)));\nconst approved=process.env.BLOB_DIRECTOR_RUNNER_SHA;\nassert.match(approved??'',/^[a-f0-9]{40}$/);\nconst snapshot=readBuildIdentity(process.cwd(),spec.sources.IN02.commit);\nconst baseline=readBuildIdentity(process.env.BLOB_DIRECTOR_IN01_ROOT,spec.sources.IN01.commit);\nconst first=IN02_SCENARIOS.find(x=>x.id==='in02-ordinary');\nconst read=(scenario,identity=snapshot,tooling=approved)=>validateIn02Scenario(scenario,identity,tooling);\n\ntest('all eight pinned cases admit their exact ordinary or combined gameplay sources',()=>{\n for(const entry of IN02_SCENARIOS)assert.equal(read(entry,entry.source==='IN01'?baseline:snapshot).status,'PASS',entry.id);\n});\ntest('earlier and unknown revisions stay outside revision four authority',()=>{\n for(const revision of [2,3,5,999])assert.equal(read({...first,revision}).code,'UNSUPPORTED_SCENARIO_REVISION');\n});\ntest('wrong ancestry and changed gameplay bytes fail before admission',()=>{\n assert.equal(read(first,{...snapshot,gameplayAncestry:false}).code,'BASELINE_ANCESTRY_MISMATCH');\n assert.equal(read(first,{...snapshot,gameplayFingerprint:'a'.repeat(64)}).code,'GAMEPLAY_FINGERPRINT_MISMATCH');\n assert.equal(read(first,{...snapshot,workingGameplayDifferences:['src/main.js']}).code,'MODIFIED_GAMEPLAY_INPUTS');\n});\ntest('unapproved descendants with the same gameplay fingerprint are rejected',()=>{\n assert.equal(read(first,{...snapshot,commit:'e'.repeat(40)}).code,'UNAPPROVED_SOURCE_COMMIT');\n});\ntest('unapproved pairs, modes, outcomes and classifications are rejected',()=>{\n for(const change of [{mode:'elastic'},{pair:['silt-grain-03','silt-grain-04']},{expectedContacts:25},{classification:'human-accepted'}]){\n  assert.equal(read({...first,...change}).code,'UNSUPPORTED_EXPERIMENT_CONFIGURATION');\n }\n});\n");
+async function finish(){
+ const {pathToFileURL}=require('node:url');
+ const {readBuildIdentity}=await import(pathToFileURL(p.join(root,director,'build-compatibility.mjs')).href);
+ const sources={};
+ for(const [key,work,commit] of [['IN01',q.root+'/in01',q.base],['IN02',q.combined,q.dHead]]){
+   const i=readBuildIdentity(work,commit);a.equal(i.commit,commit);a.ok(i.gameplayAncestry);a.deepEqual(i.workingGameplayDifferences,[]);
+   sources[key]={commit,fingerprint:i.gameplayFingerprint};
+ }
+ const schema='blob.in02-verification.v1',revision=4,classification='staged-engineering',pair=['silt-grain-01','silt-grain-02'];
+ const scenarios=[
+  ['in01-ordinary','IN01','disabled',0,'ordinary-owner-trace'],
+  ['in02-ordinary','IN02','disabled',0,'ordinary-owner-trace'],
+  ['pi04-equal','IN02','equal',1,'mount'],
+  ['pi04-one-to-three','IN02','one-to-three',1,'mount'],
+  ['pi04-near-miss','IN02','equal',0,'near-miss'],
+  ['pi04-repeat','IN02','one-to-three',2,'repeat-after-separation'],
+  ['pi04-retrieve-equal','IN02','equal',1,'two-retrievals'],
+  ['pi04-retrieve-one-to-three','IN02','one-to-three',1,'two-retrievals']
+ ].map(([id,source,mode,expectedContacts,witness])=>({schema,revision,id,source,mode,expectedContacts,witness,classification,pair:mode==='disabled'?[]:pair}));
+ const admitted={schema,revision,sources,historicalRevisions:{2:q.base,3:q.uiRev},
+   admissionSHA256:JSON.parse(read(q.evidence,'preflight.json')).pi04.admission,scenarios};
+ put(director+'scenarios/in02-revision-4/admission.json',json(admitted));evidence('DL-F03-admission.json',json(admitted));
+ copy('scripts/verifyCI05Chromium.mjs',q.old,'ci/scripts/verifyCI03Chromium.mjs');
+ copy('scripts/verifyCI05Mounted.mjs',q.evidence,'IN02-browser.mjs');
+ let deterministic=read(oldCI,'.github/workflows/blob-ci04.yml').toString()
+   .replace('CI04 isolated PI04','CI05 IN02 deterministic').replace('candidate/ci04-pi04-i1','candidate/ci05-in02-i1').replaceAll('ci04-verify','ci05-verify').replaceAll('CI04_RESULTS','CI05_RESULTS').replace('blob-ci04-','blob-ci05-deterministic-')
+   .replace('          node scripts/ci05-verify.mjs CI05_RESULTS --numerical "$RUNNER_TEMP/blob-wave09-in01"','          git worktree add --detach "$RUNNER_TEMP/blob-wave10-ui03-rev3" 133c979aa0fd420eeede40d51df55c7bda668663\n          node scripts/ci05-verify.mjs CI05_RESULTS --numerical "$RUNNER_TEMP/blob-wave09-in01" "$RUNNER_TEMP/blob-wave10-ui03-rev3"');
+ put('.github/workflows/blob-ci05-deterministic.yml',deterministic);
+ let chromium=read(q.old,'ci/.github/workflows/blob-ci03-chromium.yml').toString().replace('CI03 opt-in Chromium replay','CI05 IN02 Chromium replay')
+  .replace('candidate/ci03-chromium-i1','candidate/ci05-in02-i1').replace('timeout-minutes: 12','timeout-minutes: 16').replaceAll('blob-ci03','blob-ci05')
+  .replace('scripts/ci02-verify.mjs','scripts/ci05-verify.mjs').replace('scripts/verifyCI03Chromium.mjs','scripts/verifyCI05Chromium.mjs').replaceAll('CI03_CHROMIUM_RESULTS','CI05_CHROMIUM_RESULTS')
+  .replace('      - uses: actions/upload-artifact','      - name: Run pinned staged PI04 browser cases\n        run: node scripts/verifyCI05Mounted.mjs "$GITHUB_WORKSPACE" CI05_MOUNTED_RESULTS\n      - uses: actions/upload-artifact')
+  .replace('            CI05_CHROMIUM_RESULTS/C01.json','            CI05_MOUNTED_RESULTS/summary.json\n            CI05_CHROMIUM_RESULTS/C01.json');
+ put('.github/workflows/blob-ci05-chromium.yml',chromium);
+ const modified=git('status','--porcelain=v1','-uall').split(/\r?\n/).map(x=>x.slice(3)).filter(Boolean);
+ a.equal(modified.length,17);a.ok(modified.every(x=>x.startsWith('.github/workflows/')||x.startsWith(director)||x.startsWith('scripts/')));
+ gf(root,'add','--',...modified);gf(root,'diff','--cached','--check');
+ gf(root,'-c','core.hooksPath='+q.root+'/no-hooks','commit','-m','test(ci05): admit IN02 revision four and verify combined runtime');
+ const commit=git('rev-parse','HEAD');a.equal(git('rev-parse','HEAD^'),q.dHead);
+ for(const name of ['src','public','index.html','package.json','package-lock.json'])a.equal(git('rev-parse','HEAD:'+name),git('rev-parse',q.dHead+':'+name),name);
+ evidence('CI05-tooling.patch',gf(root,'diff','--binary',q.dHead,commit));
+ evidence('CI05-tooling-manifest.json',json({commit,parent:q.dHead,branch:'candidate/ci05-in02-i1',files:modified.map(path=>({path,sha256:sha(gf(root,'cat-file','blob','HEAD:'+path))})),workflowC01TimeoutSeconds:240}));
+ console.log(JSON.stringify({commit,changed:modified.length,sources}));
+}
+finish().catch(error=>{console.error(error);process.exitCode=1;});

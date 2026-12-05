@@ -1,0 +1,229 @@
+{
+  "run": {
+    "id": 46307966548,
+    "attempt": 1,
+    "source": "356a662d714fb58449279ffc500a3299fc840b4e",
+    "branch": "candidate/w15-v3-qualification",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46307966548"
+  },
+  "jobs": [
+    {
+      "name": "Published v2 fixtures on pinned Linux",
+      "id": 141487578175,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46307966548/job/141487578175",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Verify and run the byte-exact v2 fixtures",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "name": "native-cx02-replay",
+      "id": 141487578576,
+      "status": "completed",
+      "conclusion": "success",
+      "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46307966548/job/141487578576",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Provision exact IN05 host and pinned Chromium",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Replay the exact v2 CX02 staged browser cases",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "archives": [
+    {
+      "name": "blob-w15v3-v2-fixtures",
+      "id": 15328054804,
+      "filename": "blob-w15v3-v2-fixtures-15328054804.zip",
+      "sha256": "6da194b0f8497594eb891bae1db4e1afdfdd66f67751238eeff4c0023905d617",
+      "bytes": 2921,
+      "expiresAt": "2026-12-13T20:42:13Z",
+      "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46307966548/artifacts/15328054804",
+      "listing": [
+        "cx02.tap",
+        "deterministic.json",
+        "fe-s01.tap",
+        "pi07-supported.tap",
+        "pins.json"
+      ],
+      "report": {
+        "verdict": "PASS",
+        "platform": "linux",
+        "node": "v24.14.0",
+        "runnerImage": "ubuntu24",
+        "imageVersion": "20261122.23.1",
+        "kernel": "7.0.0-1020-azure",
+        "authority": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+        "baseline": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+        "workflowRevision": "356a662d714fb58449279ffc500a3299fc840b4e",
+        "verifiedV2Files": 28,
+        "suites": [
+          {
+            "name": "cx02",
+            "passed": 6,
+            "failed": 0
+          },
+          {
+            "name": "pi07-supported",
+            "passed": 14,
+            "failed": 0
+          },
+          {
+            "name": "fe-s01",
+            "passed": 5,
+            "failed": 0
+          }
+        ],
+        "passed": 25
+      }
+    },
+    {
+      "name": "blob-w15v3-v2-cx02-browser",
+      "id": 15328039928,
+      "filename": "blob-w15v3-v2-cx02-browser-15328039928.zip",
+      "sha256": "d02329224f0350925fc73777e8311ec0c628b0936af84d31a2c0370e45bd0874",
+      "bytes": 6275697,
+      "expiresAt": "2026-12-13T20:43:18Z",
+      "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46307966548/artifacts/15328039928",
+      "listing": [
+        "browser.json",
+        "cx02-derive.log",
+        "chromium-pins.json",
+        "cx02-native/matched-lock-baseline.png",
+        "cx02-native/matched-lock-step-108.png",
+        "cx02-native/matched-lock-step-120.png",
+        "cx02-native/matched-lock-step-30.png",
+        "cx02-native/matched-lock-step-61.png",
+        "cx02-native/matched-native-baseline.png",
+        "cx02-native/matched-native-step-108.png",
+        "cx02-native/matched-native-step-120.png",
+        "cx02-native/matched-native-step-30.png",
+        "cx02-native/matched-native-step-61.png",
+        "cx02-native/neutral-flow-baseline.png",
+        "cx02-native/neutral-flow-step-108.png",
+        "cx02-native/neutral-flow-step-120.png",
+        "cx02-native/neutral-flow-step-30.png",
+        "cx02-native/neutral-flow-step-61.png",
+        "cx02-native/outward-correct-release-baseline.png",
+        "cx02-native/outward-correct-release-step-108.png",
+        "cx02-native/outward-correct-release-step-120.png",
+        "cx02-native/outward-correct-release-step-30.png",
+        "cx02-native/outward-correct-release-step-61.png",
+        "cx02-native/summary.json",
+        "cx02-native/vite-cache/deps/_metadata.json",
+        "cx02-native/vite-cache/deps/package.json",
+        "cx02-native/vite-cache/deps/three.js",
+        "cx02-replay.log",
+        "cx02-native/vite-cache/deps/three.js.map",
+        "pins.json"
+      ],
+      "report": {
+        "verdict": "PASS",
+        "platform": "linux",
+        "node": "v24.14.0",
+        "runnerImage": "ubuntu24",
+        "imageVersion": "20261122.23.1",
+        "kernel": "7.0.0-1020-azure",
+        "authority": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+        "baseline": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+        "workflowRevision": "356a662d714fb58449279ffc500a3299fc840b4e",
+        "verifiedV2Files": 28,
+        "chromium": "151.0.7922.34",
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "samples": 480,
+        "firstAlignmentLossStep": 19,
+        "alignmentBefore": 0.4503536630155043,
+        "alignmentAfter": 0.4103436850021247,
+        "nativePositive": 64,
+        "optInPositive": 38,
+        "suppressed": 46,
+        "acceptedOrDebitedDuringSuppression": 0,
+        "maxPositionDelta": 3.1415619118147115e-7
+      }
+    }
+  ],
+  "access": "GitHub Actions artifacts require GitHub access. Retention is 14 days; the checksummed ZIPs are archived locally."
+}

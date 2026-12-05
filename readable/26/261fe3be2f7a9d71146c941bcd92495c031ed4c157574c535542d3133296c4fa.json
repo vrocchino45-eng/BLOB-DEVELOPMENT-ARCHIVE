@@ -1,0 +1,36 @@
+{
+  "run": 46307966548,
+  "workflowRevision": "356a662d714fb58449279ffc500a3299fc840b4e",
+  "jobs": [
+    {
+      "id": 141487578175,
+      "name": "Published v2 fixtures on pinned Linux",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 141487578576,
+      "name": "native-cx02-replay",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 15328054804,
+      "name": "blob-w15v3-v2-fixtures",
+      "sha256": "6da194b0f8497594eb891bae1db4e1afdfdd66f67751238eeff4c0023905d617",
+      "bytes": 2921,
+      "expired": false,
+      "revision": "356a662d714fb58449279ffc500a3299fc840b4e"
+    },
+    {
+      "id": 15328039928,
+      "name": "blob-w15v3-v2-cx02-browser",
+      "sha256": "d02329224f0350925fc73777e8311ec0c628b0936af84d31a2c0370e45bd0874",
+      "bytes": 6275697,
+      "expired": false,
+      "revision": "356a662d714fb58449279ffc500a3299fc840b4e"
+    }
+  ]
+}

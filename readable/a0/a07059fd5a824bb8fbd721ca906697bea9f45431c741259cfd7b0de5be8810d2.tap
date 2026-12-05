@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: maps exact substep, consequence and decoded presentation marker
+ok 1 - maps exact substep, consequence and decoded presentation marker
+  ---
+  duration_ms: 14.2641
+  type: 'test'
+  ...
+# Subtest: reports presentation delay and matched-frame gaps without fabricating success
+ok 2 - reports presentation delay and matched-frame gaps without fabricating success
+  ---
+  duration_ms: 2.0833
+  type: 'test'
+  ...
+# Subtest: version one definitions validate on compatible Director ancestry
+ok 3 - version one definitions validate on compatible Director ancestry
+  ---
+  duration_ms: 121.1814
+  type: 'test'
+  ...
+# Subtest: wrong build is incompatible
+ok 4 - wrong build is incompatible
+  ---
+  duration_ms: 2.1302
+  type: 'test'
+  ...
+# Subtest: malformed documents fail before setup
+ok 5 - malformed documents fail before setup
+  ---
+  duration_ms: 57.5374
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7940.7232

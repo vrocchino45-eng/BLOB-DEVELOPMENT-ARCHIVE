@@ -1,0 +1,82 @@
+TAP version 13
+# Subtest: connected series debits and delivers once, with separate bulk and interface loss
+ok 1 - connected series debits and delivers once, with separate bulk and interface loss
+  ---
+  duration_ms: 33.9445
+  type: 'test'
+  ...
+# Subtest: a conductivity-only material comparison changes throughput and maintains energy attribution
+ok 2 - a conductivity-only material comparison changes throughput and maintains energy attribution
+  ---
+  duration_ms: 3.8854
+  type: 'test'
+  ...
+# Subtest: each interrupted interface blocks transfer and recontact never catches up open time
+ok 3 - each interrupted interface blocks transfer and recontact never catches up open time
+  ---
+  duration_ms: 3.4763
+  type: 'test'
+  ...
+# Subtest: mismatched ports isolate a geometrically connected representation
+ok 4 - mismatched ports isolate a geometrically connected representation
+  ---
+  duration_ms: 2.1909
+  type: 'test'
+  ...
+# Subtest: quantity capacity limits accepted interval and saturates exactly once
+ok 5 - quantity capacity limits accepted interval and saturates exactly once
+  ---
+  duration_ms: 2.6101
+  type: 'test'
+  ...
+# Subtest: energy capacity limits delivery independently of quantity capacity
+ok 6 - energy capacity limits delivery independently of quantity capacity
+  ---
+  duration_ms: 3.3248
+  type: 'test'
+  ...
+# Subtest: empty and budget-limited source debits never reach past available supply
+ok 7 - empty and budget-limited source debits never reach past available supply
+  ---
+  duration_ms: 6.113
+  type: 'test'
+  ...
+# Subtest: equal potential and a reverse out-of-scope drive cannot create transfer
+ok 8 - equal potential and a reverse out-of-scope drive cannot create transfer
+  ---
+  duration_ms: 2.3271
+  type: 'test'
+  ...
+# Subtest: invalid properties and duplicate identities cannot construct an owner
+ok 9 - invalid properties and duplicate identities cannot construct an owner
+  ---
+  duration_ms: 7.6498
+  type: 'test'
+  ...
+# Subtest: invalid, stale and skipped samples leave the owner and budgets unchanged
+ok 10 - invalid, stale and skipped samples leave the owner and budgets unchanged
+  ---
+  duration_ms: 10.619
+  type: 'test'
+  ...
+# Subtest: repeatable evaluation and partitioned time preserve the settled budget
+ok 11 - repeatable evaluation and partitioned time preserve the settled budget
+  ---
+  duration_ms: 2.3069
+  type: 'test'
+  ...
+# Subtest: fixture and result are isolated from caller mutation or ordinary gameplay globals
+ok 12 - fixture and result are isolated from caller mutation or ordinary gameplay globals
+  ---
+  duration_ms: 1.6319
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 909.7837

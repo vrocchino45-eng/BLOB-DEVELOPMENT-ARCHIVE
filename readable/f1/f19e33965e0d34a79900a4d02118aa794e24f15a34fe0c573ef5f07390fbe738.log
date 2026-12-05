@@ -1,0 +1,184 @@
+TAP version 13
+# Subtest: Deep Memory Knot redirects 0.00225 of earned trace capacity and leaves the full trace intact
+ok 1 - Deep Memory Knot redirects 0.00225 of earned trace capacity and leaves the full trace intact
+  ---
+  duration_ms: 960.0147
+  type: 'test'
+  ...
+# Subtest: Inner and membrane Grave placements keep native recovery at the same radial counts
+ok 2 - Inner and membrane Grave placements keep native recovery at the same radial counts
+  ---
+  duration_ms: 711.0113
+  type: 'test'
+  ...
+# Subtest: The redirected amount follows the authored trace rate and clips to remaining recoil
+ok 3 - The redirected amount follows the authored trace rate and clips to remaining recoil
+  ---
+  duration_ms: 318.9883
+  type: 'test'
+  ...
+# Subtest: Before Grave II resolution, recoil and trace follow the native authored rates
+ok 4 - Before Grave II resolution, recoil and trace follow the native authored rates
+  ---
+  duration_ms: 87.1681
+  type: 'test'
+  ...
+# Subtest: A completed resonance publication without an authentic Host resolution stays neutral
+ok 5 - A completed resonance publication without an authentic Host resolution stays neutral
+  ---
+  duration_ms: 136.4978
+  type: 'test'
+  ...
+# Subtest: Native fallback for unearned Grave
+ok 6 - Native fallback for unearned Grave
+  ---
+  duration_ms: 170.0377
+  type: 'test'
+  ...
+# Subtest: Native fallback for already full trace required
+ok 7 - Native fallback for already full trace required
+  ---
+  duration_ms: 148.3803
+  type: 'test'
+  ...
+# Subtest: Native fallback for unsafe recoil before native settling
+ok 8 - Native fallback for unsafe recoil before native settling
+  ---
+  duration_ms: 130.6231
+  type: 'test'
+  ...
+# Subtest: Native fallback for released Stabilize
+ok 9 - Native fallback for released Stabilize
+  ---
+  duration_ms: 139.0671
+  type: 'test'
+  ...
+# Subtest: Native fallback for outside authored range
+ok 10 - Native fallback for outside authored range
+  ---
+  duration_ms: 144.464
+  type: 'test'
+  ...
+# Subtest: Native fallback for unread residue
+ok 11 - Native fallback for unread residue
+  ---
+  duration_ms: 147.9635
+  type: 'test'
+  ...
+# Subtest: Native fallback for unsettled residue
+ok 12 - Native fallback for unsettled residue
+  ---
+  duration_ms: 145.1884
+  type: 'test'
+  ...
+# Subtest: Native fallback for return fold pending
+ok 13 - Native fallback for return fold pending
+  ---
+  duration_ms: 181.0216
+  type: 'test'
+  ...
+# Subtest: Native fallback for foreign resolution
+ok 14 - Native fallback for foreign resolution
+  ---
+  duration_ms: 145.3136
+  type: 'test'
+  ...
+# Subtest: Native fallback for forming topology
+ok 15 - Native fallback for forming topology
+  ---
+  duration_ms: 119.7413
+  type: 'test'
+  ...
+# Subtest: Native fallback for debug-seeded Core
+ok 16 - Native fallback for debug-seeded Core
+  ---
+  duration_ms: 108.3946
+  type: 'test'
+  ...
+# Subtest: Native fallback for inspection
+ok 17 - Native fallback for inspection
+  ---
+  duration_ms: 122.5355
+  type: 'test'
+  ...
+# Subtest: Native fallback for Core Work
+ok 18 - Native fallback for Core Work
+  ---
+  duration_ms: 166.9438
+  type: 'test'
+  ...
+# Subtest: Native fallback for status page
+ok 19 - Native fallback for status page
+  ---
+  duration_ms: 153.2297
+  type: 'test'
+  ...
+# Subtest: Native fallback for transition in progress
+ok 20 - Native fallback for transition in progress
+  ---
+  duration_ms: 141.2021
+  type: 'test'
+  ...
+# Subtest: A prior sample with invalid sampledFrame cannot authorize extra settling
+ok 21 - A prior sample with invalid sampledFrame cannot authorize extra settling
+  ---
+  duration_ms: 141.1248
+  type: 'test'
+  ...
+# Subtest: A prior sample with invalid sampledSubstep cannot authorize extra settling
+ok 22 - A prior sample with invalid sampledSubstep cannot authorize extra settling
+  ---
+  duration_ms: 146.817
+  type: 'test'
+  ...
+# Subtest: A prior sample with invalid hostId cannot authorize extra settling
+ok 23 - A prior sample with invalid hostId cannot authorize extra settling
+  ---
+  duration_ms: 161.3787
+  type: 'test'
+  ...
+# Subtest: A prior sample with invalid cellId cannot authorize extra settling
+ok 24 - A prior sample with invalid cellId cannot authorize extra settling
+  ---
+  duration_ms: 161.0271
+  type: 'test'
+  ...
+# Subtest: A prior sample with invalid mountSequence cannot authorize extra settling
+ok 25 - A prior sample with invalid mountSequence cannot authorize extra settling
+  ---
+  duration_ms: 131.0887
+  type: 'test'
+  ...
+# Subtest: A prior sample with invalid debugAnatomy cannot authorize extra settling
+ok 26 - A prior sample with invalid debugAnatomy cannot authorize extra settling
+  ---
+  duration_ms: 124.6469
+  type: 'test'
+  ...
+# Subtest: Leaving and returning preserves the receipt and requires a fresh mounted prior sample
+ok 27 - Leaving and returning preserves the receipt and requires a fresh mounted prior sample
+  ---
+  duration_ms: 187.4871
+  type: 'test'
+  ...
+# Subtest: Fixed and catch-up steps deliver the same recoil, integrity and reserve results
+ok 28 - Fixed and catch-up steps deliver the same recoil, integrity and reserve results
+  ---
+  duration_ms: 268.4703
+  type: 'test'
+  ...
+# Subtest: The accepted Grave II outcome still reaches Silt once with the same pressure echo and mass
+ok 29 - The accepted Grave II outcome still reaches Silt once with the same pressure echo and mass
+  ---
+  duration_ms: 338.6902
+  type: 'test'
+  ...
+1..29
+# tests 29
+# suites 0
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9009.5565

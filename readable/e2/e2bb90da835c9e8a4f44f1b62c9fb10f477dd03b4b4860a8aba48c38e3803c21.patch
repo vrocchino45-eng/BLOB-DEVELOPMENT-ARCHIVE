@@ -1,0 +1,336 @@
+diff --git a/BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-fixtures.mjs b/BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-fixtures.mjs
+new file mode 100644
+index 0000000..cfcaefe
+--- /dev/null
++++ b/BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-fixtures.mjs
+@@ -0,0 +1,53 @@
++export const freshSeries = () => ({
++  "id": "fl-i01-series",
++  "source": {
++    "id": "reference-source",
++    "socket": "feed",
++    "potential": 6,
++    "quantity": 10,
++    "energy": 60
++  },
++  "receiver": {
++    "id": "reference-receiver",
++    "socket": "sink",
++    "potential": 2,
++    "quantityCapacity": 12,
++    "energyCapacity": 24
++  },
++  "elements": [
++    {
++      "id": "specimen-a",
++      "input": "a-in",
++      "output": "a-out",
++      "length": 2,
++      "area": 1,
++      "conductivity": 4
++    },
++    {
++      "id": "specimen-b",
++      "input": "b-in",
++      "output": "b-out",
++      "length": 2,
++      "area": 1,
++      "conductivity": 1
++    }
++  ],
++  "interfaces": [
++    {
++      "from": "feed",
++      "to": "a-in",
++      "resistance": 0.5
++    },
++    {
++      "from": "a-out",
++      "to": "b-in",
++      "resistance": 0.5
++    },
++    {
++      "from": "b-out",
++      "to": "sink",
++      "resistance": 0.5
++    }
++  ]
++});
++export const connected = [true, true, true];
+diff --git a/BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-pathway.mjs b/BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-pathway.mjs
+new file mode 100644
+index 0000000..dc4117b
+--- /dev/null
++++ b/BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-pathway.mjs
+@@ -0,0 +1,96 @@
++// FL-I01 experiment. The production runtime does not import this module.
++const MAX = 1e6;
++const exactCount = (items, length) => Array.isArray(items) && items.length === length && items.filter(Boolean).length === length;
++const bound = (value, low, high) => Number.isFinite(value) && value >= low && value <= high;
++const name = value => typeof value === 'string' && /^[a-z][a-z0-9-]{1,47}$/.test(value);
++
++function requireValid(condition, reason) {
++  if (!condition) throw new RangeError(reason);
++}
++
++function readPath(spec) {
++  requireValid(name(spec?.id) && exactCount(spec.elements, 2) && exactCount(spec.interfaces, 3), 'Two elements and three interfaces required');
++  const { source, receiver } = spec;
++  requireValid([source, receiver].every(port => name(port?.id) && name(port.socket)), 'Invalid ports');
++  requireValid(spec.elements.every(element =>
++    name(element.id) && name(element.input) && name(element.output)
++    && [element.length, element.area, element.conductivity].every(value => bound(value, 1e-6, MAX))), 'Invalid material property');
++  requireValid(new Set([source.id, receiver.id, ...spec.elements.map(element => element.id)]).size === 4, 'Distinct identities required');
++  requireValid([source, receiver].every(port => bound(port.potential, 0, MAX))
++    && bound(source.quantity, 0, MAX) && bound(source.energy, 0, MAX)
++    && bound(receiver.quantityCapacity, 0, MAX) && bound(receiver.energyCapacity, 0, MAX), 'Invalid port budgets');
++  requireValid(spec.interfaces.every(link => name(link.from) && name(link.to)
++    && bound(link.resistance, 0, MAX)), 'Invalid interface');
++  const [first, second] = spec.elements;
++  const socketPairs = [[source.socket, first.input], [first.output, second.input], [second.output, receiver.socket]];
++  const compatible = spec.interfaces.every((link, i) => link.from === socketPairs[i][0] && link.to === socketPairs[i][1]);
++  const bulk = spec.elements.map(element => element.length / (element.area * element.conductivity));
++  const contact = spec.interfaces.map(link => link.resistance);
++  const resistance = [...bulk, ...contact].reduce((sum, value) => sum + value, 0);
++  requireValid(bound(resistance, 1e-8, MAX), 'Outside admitted resistance envelope');
++  const drive = source.potential - receiver.potential;
++  requireValid(drive <= 0 || bound(drive / resistance, 1e-10, MAX), 'Outside admitted steady current envelope');
++  return { compatible, bulk, contact, resistance, drive };
++}
++
++/**
++ * Supplies and accepts a provisional quantity under fixed port potentials.
++ * A capacity-limited step transfers for a shorter active interval at the
++ * same admitted current. Only this same-session fixture owns its budgets.
++ */
++export function createPathwayFixture(specification) {
++  const spec = structuredClone(specification);
++  const path = readPath(spec);
++  const { source, receiver } = spec;
++  let state = {
++    step: 0, sourceQuantity: source.quantity, sourceEnergy: source.energy,
++    receiverQuantity: 0, receiverEnergy: 0, dissipatedEnergy: 0
++  };
++  const snapshot = () => ({ id: spec.id, ...state });
++  const describe = () => ({ ...structuredClone(path), elementIds: spec.elements.map(element => element.id) });
++
++  function evaluate({ step, dt, links } = {}) {
++    requireValid(Number.isSafeInteger(step) && step === state.step + 1, 'Stale or out-of-sequence step');
++    requireValid(bound(dt, 1e-6, 1) && Array.isArray(links) && links.length === 3
++      && [0, 1, 2].every(index => typeof links[index] === 'boolean'), 'Invalid interval or contact flags');
++    const current = path.drive > 0 ? path.drive / path.resistance : 0;
++    let reason = 'accepted';
++    if (!path.compatible) reason = 'incompatible';
++    else if (links.includes(false)) reason = 'open';
++    else if (path.drive <= 0) reason = path.drive === 0 ? 'equal-potential' : 'reverse-not-admitted';
++    else if (state.sourceQuantity === 0 || state.sourceEnergy === 0) reason = 'empty-source';
++    const remainingQuantity = Math.max(0, receiver.quantityCapacity - state.receiverQuantity);
++    const remainingEnergy = Math.max(0, receiver.energyCapacity - state.receiverEnergy);
++    const budgetLimited = potential => potential > 0 ? remainingEnergy / potential : Infinity;
++    const quantity = reason === 'accepted'
++      ? Math.min(current * dt, state.sourceQuantity, state.sourceEnergy / source.potential,
++        remainingQuantity, budgetLimited(receiver.potential))
++      : 0;
++    if (reason === 'accepted' && quantity === 0) reason = 'full-receiver';
++    const activeTime = quantity > 0 ? quantity / current : 0;
++    const debited = quantity * source.potential;
++    const accepted = quantity * receiver.potential;
++    const distribute = resistances => resistances.map(resistance => (quantity * current) * resistance);
++    const bulkLoss = distribute(path.bulk);
++    const interfaceLoss = distribute(path.contact);
++    const loss = [...bulkLoss, ...interfaceLoss].reduce((sum, value) => sum + value, 0);
++    const tolerance = 1e-10 * Math.max(1, debited);
++    if (![quantity, activeTime, debited, accepted, loss].every(Number.isFinite)
++      || debited > state.sourceEnergy + tolerance || accepted > remainingEnergy + tolerance
++      || Math.abs(debited - accepted - loss) > tolerance) {
++      throw new RangeError('Unbalanced settlement');
++    }
++    state = {
++      step, sourceQuantity: Math.max(0, state.sourceQuantity - quantity),
++      sourceEnergy: Math.max(0, state.sourceEnergy - debited),
++      receiverQuantity: Math.min(receiver.quantityCapacity, state.receiverQuantity + quantity),
++      receiverEnergy: Math.min(receiver.energyCapacity, state.receiverEnergy + accepted),
++      dissipatedEnergy: state.dissipatedEnergy + loss
++    };
++    return { id: spec.id + '/' + step, reason, quantity, current: quantity > 0 ? current : 0,
++      activeTime, debited, accepted, loss, bulkLoss, interfaceLoss, state: snapshot() };
++  }
++  const run = Object.freeze({ describe, snapshot, evaluate });
++  // Re-opening an existing fixture retains the owner and its step watermark.
++  return Object.freeze({ open: () => run });
++}
+diff --git a/BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-pathway.test.mjs b/BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-pathway.test.mjs
+new file mode 100644
+index 0000000..6f9aa34
+--- /dev/null
++++ b/BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-pathway.test.mjs
+@@ -0,0 +1,144 @@
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import {createPathwayFixture} from './fl-i01-pathway.mjs';
++import {freshSeries, connected} from './fl-i01-fixtures.mjs';
++
++function setup(change = spec => spec) {
++  const spec = freshSeries();
++  change(spec);
++  return createPathwayFixture(spec);
++}
++const sample = (run, step = 1, dt = 0.5, links = connected) => run.evaluate({step, dt, links});
++const close = (actual, expected) => assert.ok(Math.abs(actual - expected) <= 1e-10 * Math.max(1, Math.abs(expected)), `${actual} vs ${expected}`);
++function equivalent(a, b) {
++  for (const key of ['sourceQuantity', 'sourceEnergy', 'receiverQuantity', 'receiverEnergy', 'dissipatedEnergy']) close(a[key], b[key]);
++}
++function accounted(report) {
++  close(report.debited, report.accepted + report.loss);
++  close(report.loss, [...report.bulkLoss, ...report.interfaceLoss].reduce((a, b) => a + b));
++  assert.ok(report.loss >= 0);
++}
++
++test('connected series debits and delivers once, with separate bulk and interface loss', () => {
++  const run = setup().open();
++  assert.deepEqual(run.describe(), {compatible:true, bulk:[0.5,2], contact:[0.5,0.5,0.5], resistance:4, drive:4, elementIds:['specimen-a','specimen-b']});
++  const r = sample(run);
++  assert.equal(r.reason, 'accepted');
++  close(r.current, 1); close(r.activeTime, 0.5); close(r.quantity, 0.5);
++  close(r.debited, 3); close(r.accepted, 1); close(r.loss, 2);
++  assert.deepEqual(r.bulkLoss, [0.25, 1]);
++  assert.deepEqual(r.interfaceLoss, [0.25, 0.25, 0.25]);
++  close(r.state.sourceQuantity,9.5); close(r.state.sourceEnergy,57);
++  close(r.state.receiverQuantity,0.5); close(r.state.receiverEnergy,1);
++  accounted(r);
++});
++
++test('a conductivity-only material comparison changes throughput and maintains energy attribution', () => {
++  const standard = setup().open(), changed = setup(s => {s.elements[1].conductivity = 4;}).open();
++  assert.deepEqual(standard.describe().elementIds, changed.describe().elementIds);
++  const r = sample(changed);
++  close(r.current,1.6); close(r.quantity,0.8);
++  assert.ok(r.quantity > sample(standard).quantity); accounted(r);
++});
++
++test('each interrupted interface blocks transfer and recontact never catches up open time', () => {
++  const run = setup().open();
++  const first = sample(run);
++  for (let i = 0; i < 3; i++) {
++    const links = [...connected];
++    links[i] = false;
++    const result = sample(run, 2+i, 0.5, links);
++    assert.equal(result.reason,'open');
++    assert.equal(result.current,0);
++    equivalent(first.state,result.state);
++    accounted(result);
++  }
++  const reopened = sample(run,5);
++  close(reopened.quantity, 0.5); close(reopened.state.receiverQuantity,1);
++});
++
++test('mismatched ports isolate a geometrically connected representation', () => {
++  const run = setup(s => {s.interfaces[1].from = 'other-port';}).open();
++  const r = sample(run);
++  assert.equal(r.reason,'incompatible');
++  close(r.quantity,0); accounted(r);
++});
++
++test('quantity capacity limits accepted interval and saturates exactly once', () => {
++  const run = setup(s => {s.receiver.quantityCapacity = 0.125;}).open();
++  const r = sample(run);
++  close(r.activeTime,0.125); close(r.quantity,0.125); close(r.debited,0.75);
++  close(r.accepted,0.25); close(r.loss,0.5);
++  const next = sample(run,2);
++  assert.equal(next.reason,'full-receiver'); equivalent(r.state,next.state);
++  accounted(r); accounted(next);
++});
++
++test('energy capacity limits delivery independently of quantity capacity', () => {
++  const run = setup(s => {s.receiver.energyCapacity = 0.2;}).open();
++  const r = sample(run);
++  close(r.quantity,0.1); close(r.state.receiverEnergy,0.2); accounted(r);
++  assert.equal(sample(run,2).reason,'full-receiver');
++});
++
++test('empty and budget-limited source debits never reach past available supply', () => {
++  for (const key of ['energy','quantity']) {
++    const empty = sample(setup(s => {s.source[key] = 0;}).open());
++    assert.equal(empty.reason,'empty-source'); close(empty.debited,0);
++  }
++  const run = setup(s => {s.source.energy = 0.3;}).open();
++  const r = sample(run);
++  close(r.quantity,0.05); close(r.state.sourceEnergy,0); accounted(r);
++  assert.equal(sample(run,2).reason,'empty-source');
++});
++
++test('equal potential and a reverse out-of-scope drive cannot create transfer', () => {
++  for (const [potential,reason] of [[2,'equal-potential'],[1,'reverse-not-admitted']]) {
++    const run = setup(s => {s.source.potential = potential;}).open();
++    const before = run.snapshot(), r = sample(run);
++    assert.equal(r.reason,reason); equivalent(before,r.state); accounted(r);
++  }
++});
++
++test('invalid properties and duplicate identities cannot construct an owner', () => {
++  for (const value of [NaN, -1, Infinity, 0]) {
++    assert.throws(() => setup(s => {s.elements[0].conductivity = value;}),RangeError);
++  }
++  for (const path of [
++    s => {s.interfaces[1].resistance = -1;},
++    s => {s.source.energy = Infinity;},
++    s => {s.receiver.quantityCapacity = -1;},
++    s => {delete s.interfaces[1];},
++    s => {s.elements[1].id = s.elements[0].id;}
++  ]) assert.throws(() => setup(path),RangeError);
++});
++
++test('invalid, stale and skipped samples leave the owner and budgets unchanged', () => {
++  const owner = setup(), run = owner.open();
++  const initial = run.snapshot();
++  for (const [step,dt,links] of [[2,0.5,connected],[1,NaN,connected],[1,-1,connected],[1,0.5,[true,1,true]],[1,0.5,[true,,true]]]) {
++    assert.throws(() => sample(run,step,dt,links),RangeError);
++    assert.deepEqual(run.snapshot(),initial);
++  }
++  const r = sample(run);
++  assert.equal(owner.open(),run);
++  assert.throws(() => sample(owner.open()),RangeError);
++  assert.deepEqual(run.snapshot(),r.state);
++});
++
++test('repeatable evaluation and partitioned time preserve the settled budget', () => {
++  const single = setup().open(), split = setup().open(), repeat = setup().open();
++  assert.deepEqual(sample(single),sample(repeat));
++  for (let i = 0; i < 5; i++) accounted(sample(split,i+1,0.1));
++  equivalent(single.snapshot(),split.snapshot());
++});
++
++test('fixture and result are isolated from caller mutation or ordinary gameplay globals', () => {
++  const spec = freshSeries(), fixture = createPathwayFixture(spec), run = fixture.open();
++  spec.source.energy = 0; spec.elements[0].conductivity = 0;
++  const view = run.describe(); view.bulk[0] = 100;
++  const r = sample(run); close(r.current,1);
++  r.state.sourceEnergy = 0;
++  assert.equal(run.snapshot().sourceEnergy,57);
++  assert.deepEqual(Object.keys(run.snapshot()).sort(),['dissipatedEnergy','id','receiverEnergy','receiverQuantity','sourceEnergy','sourceQuantity','step']);
++});
+diff --git a/BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-witness.mjs b/BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-witness.mjs
+new file mode 100644
+index 0000000..f213b6e
+--- /dev/null
++++ b/BLOB_BOT_SERIES1/director/experiments/fl-i01/fl-i01-witness.mjs
+@@ -0,0 +1,19 @@
++import fs from 'node:fs';
++import assert from 'node:assert/strict';
++import {createPathwayFixture} from './fl-i01-pathway.mjs';
++import {freshSeries, connected} from './fl-i01-fixtures.mjs';
++const out=process.argv[2];
++const variants=[['connected',s=>{}],['more conductive B',s=>{s.elements[1].conductivity=4;}],
++ ['incompatible',s=>{s.interfaces[1].from='other-port';}],['capacity limited',s=>{s.receiver.quantityCapacity=0.625;}]];
++const cases=variants.map(([name,configure])=>{
++ const spec=freshSeries();configure(spec);
++ const run=createPathwayFixture(spec).open(), initial=run.snapshot();
++ const timeline=Array.from({length:12},(_,i)=>{
++  const links=name==='incompatible'||i<4||i>6?connected:[true,false,true];
++  const r=run.evaluate({step:i+1,dt:0.25,links});
++  assert.ok(Math.abs(r.debited-r.accepted-r.loss)<1e-10);
++  return r;
++ });
++ return {name,config:spec,path:run.describe(),initial,timeline};
++});
++fs.writeFileSync(out,JSON.stringify({verdict:'PASS',classification:'Standalone numerical runtime, fixed potentials and synthetic coefficients',cases},null,2)+'\n',{flag:'wx'});

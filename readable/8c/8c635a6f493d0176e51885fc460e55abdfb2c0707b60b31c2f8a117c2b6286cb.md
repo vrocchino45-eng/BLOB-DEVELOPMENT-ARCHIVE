@@ -1,0 +1,40 @@
+# Proposed Silt single-port energy regulator
+
+Status — specification for Director review. The receiving load is one bounded fixture assembly, called `w15-v14-silt-regulator-reference-1` here. The label identifies a proposed test specimen. Its composition, construction, mounted identity, and coefficients are unqualified. The earlier FL-I02 transmission and its v10 and v12 admissions stay intact. [Exact prior bounded admission](../../v13/fl-i02/BOUNDED-ADMISSION.json) · [v13 functional assessment](../../v13/fl-i02/FUNCTIONAL-DEPENDENCIES.md)
+
+The regulator should deliver a finite quantized service level to one independently metered downstream load. It retains some previously accepted energy and can hold a selected output rate through a brief reduction in supply. It caps requested output at an independently declared rating, refuses draw when the usable store is insufficient, and accepts a fresh request after a transient interruption. Verify service at the downstream sink by comparing its recorded energy increase and achieved interval rate. An input receipt or internal assertion that the regulator ran is insufficient. This is E* in and E* out within the same isolated calibration. Physical work, chemical transformation, material assembly, and sustained machinery remain separate qualification gates.
+
+## Owner and interface
+
+| Responsibility | Source-grounded boundary | Proposed single-fixture contract |
+| --- | --- | --- |
+| Material identification | `src/ecology/MaterialIdentityLedger.js::register/transfer` own material identity and custody. FL-I02’s carrier U is a reference coordinate distinct from conserved material Q. | Verify assembly ID, component IDs and generations, material/interface signature, assembly ownership, and supported configuration before commissioning. Existing Silt grain IDs and masses grant no receiver material credit. |
+| Port and transmission | `src/world/RegionalTerritoryExpansion.js::readNativeEnergyContact` authenticates the commissioned rigid region frame, fixed tissue terminal positions, contact and facing. `prepareNativeEnergyInterval` and `settleNativeEnergyInterval` own the immutable offer, source budget and existing path meter accounting. | Begin with one test commissioning datum at the exact receiver interface role. Use v12 port geometry and carrier as reference data. An assembly receiver requires an actual owner-issued port match including Host, cell, mount, generation, ordered step, connection, and one incoming offer ID. No implicit approval through names or proximity. |
+| Input acceptance and storage | `readNativeEnergyMeters` exposes cumulative receiver acceptance. `acceptFlow` and `CoreRadialPerformanceSystem.settleFlowReserve` handle normalized Shelf conduction and physiology separately. | The one fixture-local receiver owns stored E*. Check headroom on opening state before draw. Refuse an indivisible offer that crosses capacity without debiting the source side or minting accepted delivery. Response includes accepted amount and remaining capacity. Cumulative acceptance remains a separate history counter. |
+| Draw and service | Source has no buyer-side draw or downstream load owner. Existing private interlock and atomic meter update are the relevant seam. | Authenticate a demand from one independent bounded test sink, with a separate keyed draw ID and requested rate. Validate receiver, output sink scope, capacities, expected opening state and contact/interlock at commit. Debit the receiver only when the independent downstream acceptance can commit with it. |
+| Interrupt and recovery | FL-I02 revalidates step, terminal geometry and interlock revision at final settlement. Lifecycle stamps prevent replay. | Before owning commit, invalidate on opening, detach, mismatched generation, scope or duplicate. Preserve the last committed meter values. A new step can recover with same legitimate mount and closing state. An already settled input remains in the buffer if the subsequent draw is interrupted. No remount reset, old offer replay, catch-up credit, or assumed offscreen process. Archive a terminal closing meter if this one-shot fixture retires with inventory. |
+
+State transitions are `uncommissioned → ready → interrupted → ready` under a current authenticated mount, or `→ retired` on mount, identity or lifecycle invalidation. `ready` reports ability to evaluate a request; keep depleted, charged, capacity-blocked and output witness as observations. No extra global owner, player mapping, progression event, region receipt, or storage keyed to the Core.
+
+## Discrete accounting, provisional reference numbers
+
+Each settled owner interval is **0.0125 Ts**, matching FL-I02. Inventories and packets are fixture **E***; requested, rated and measured output rates are **E*/Ts**. Proposed fixture capacity **0.075 E*** and rated output **1 E*/Ts** are test design targets requiring approval and calibration. Reuse **1e-10 E*** as a proposed residual limit because the admitted transmission tests use **1e-10**; validate the bound with independent reference computations. Power is the received sink delta divided by actual simulation seconds.
+
+```text
+0 ≤ opening ≤ capacity
+0 ≤ accepted ≤ capacity − opening
+planned output = min(nonnegative requested rate, rated rate) × interval
+drawn from store = measured sink acceptance + accounted receiver loss
+closing = opening + accepted delivery − measured sink acceptance − receiver loss
+receiver residual = opening + accepted delivery − measured sink acceptance − receiver loss − closing
+```
+
+Use a whole-step request with an explicit insufficient-energy refusal if inventory cannot cover planned draw and declared receiver loss. The first fixture assumes **zero receiver-side loss** as an ideal reference case. Retain an explicit loss meter, with positive loss outside this fixture until calibrated independently. The already modeled FL-I02 path loss belongs to the preceding transmission settlement. It is accounted at the source-to-receiver boundary and excluded from receiver loss. Source debit, receiver accepted input, sink output, and both loss terms must remain separately observable. Across a matched run require `sum(source debit) = sum(path loss) + sum(sink output) + sum(receiver loss) + closing − opening`.
+
+## Minimum future implementation proposal
+
+First qualify the arithmetic, output ownership, state lifetimes and rejection controls in one future isolated test `scripts/testSiltEnergyRegulatorFixture.mjs`, with a separate measurement sink driven by separately authored demands. Use authored receive samples calibrated to the exact FL-I02 interval values; the existing FL-I02 commissioned profiles remain fixed per mount. This stage has zero runtime source edits and grants no mounted claim.
+
+If that isolated gate and real assembly/port authentication pass, the smallest proposed runtime admission is one opt-in single-assembly receiver subowner in `src/world/SiltEnergyRegulatorFixture.js` and a narrowly scoped settlement seam in `src/world/RegionalTerritoryExpansion.js`. The seam would ask the subowner for receiver acceptance before debit and commit the accepted inventory once with the existing transmission offer. The subowner would settle draw and downstream acceptance only against a fresh authenticated load and step. Existing owner behavior remains the default for the exact v10 and v12 fixture profiles. Any actual broader contract, lifecycle service, mechanics, chemistry, or law needs a separate approval. **No implementation or executable fixture was created here.** [Acceptance matrix](ACCEPTANCE-MATRIX.md)
+
+The registered functional blueprint defines distinct contact, functional connection, activation, and integration witnesses. This specification targets isolated functional regulation evidence and leaves physical construction and the FC-01 machinery milestone open. [Registered functional blueprint](https://github.com/vrocchino45-eng/BLOB-HOST-CORE/blob/b452d7fd3858e53cb93bb20c7bf5de80ff51fcfc/docs/architecture/functional/BLOB_Functional_Architecture_and_Living_Machinery_Blueprint_v1.md)

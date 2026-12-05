@@ -1,0 +1,112 @@
+{
+  "version": 15,
+  "parentEvidence": "94629eb53393b90115da6b73ba50e270b71dfafe",
+  "evidenceOnly": true,
+  "candidates": {
+    "pi08": {
+      "candidate": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "parent": "97f1fdd92867f580909584f640d9326d762bef35",
+      "tree": "ab9340800d90122741388f950661fd56be8c2edc",
+      "sourceSHA256": {
+        "scripts/testPI08NativeAttachment.mjs": "22458753d614ae982b54e48625a82d5c9e53633e82cf150c335371d91e14af8b",
+        "src/contact/SiltTrajectoryMemory.js": "64b7c08db64efabbf57365c8859d6f017090113164298f77a839eb2682aeafb2",
+        "src/routes/SiltPressureRouteSystem.js": "cc7ada9605d5f9746a75e272eed06753190b6a0a249d3ad152e77f1d163b5156"
+      }
+    },
+    "fl-i02": {
+      "candidate": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+      "parent": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+      "tree": "3742893d1e57ea1a3d00e62f6cb9738bca14c9d3",
+      "sourceSHA256": {
+        "scripts/testFLI02NativeEnergySettlement.mjs": "498ba98896cf2f5172f9232bab748c3a2a8d3d8fe7819b668a377fa3e3b97af9",
+        "src/world/RegionalTerritoryExpansion.js": "1daf11c5422bc7227a2a92ad23d2f4bd224ba17f603b712af61b12891bbb7bac"
+      }
+    }
+  },
+  "verdicts": {
+    "PI08": "PROPOSED_TEMPORARY_PLACEMENT_MOUNTED_DUAL_SUPPORT_BLOCKED",
+    "FLI02": "ISOLATED_FUNCTIONAL_REGULATOR_PASS"
+  },
+  "documents": [
+    {
+      "path": "DIRECTOR-AUTHORIZATION.json",
+      "bytes": 6101,
+      "sha256": "2f7bed016dc8957aa2561555e1e674a2d44d3414376682a87e1584fc9f119ade"
+    },
+    {
+      "path": "OWNERSHIP-AND-DEPENDENCIES.md",
+      "bytes": 1615,
+      "sha256": "82b5ab875b294a6963a051dc58bf12d07b11f7c91da15ee5c27bb428487afdf3"
+    },
+    {
+      "path": "PRESERVATION.json",
+      "bytes": 2929,
+      "sha256": "ec48ee74c432d9aa824b42b14e26ccb3dd5f55b5d63a6ceaac231986faf3ee8e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1443,
+      "sha256": "a119b8ed7008255ff054016fa4f078f1ae49eb065ae63b17d8c829c57bb38dee"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 1874,
+      "sha256": "5ca6e1d7e3bd227abe6092d161c1b7be11de386bd90c39a0b22caadd89bd052b"
+    },
+    {
+      "path": "pi08/WAITING-SITE-PROPOSAL.md",
+      "bytes": 9455,
+      "sha256": "52ec852d96d6b088c584c1962e59e240fab3b095898df4274ec2a07929725b03"
+    },
+    {
+      "path": "lab/COMPATIBILITY.json",
+      "bytes": 989,
+      "sha256": "18e72368c65b41a263e23fa617a87d7cd97a06ea259b92dbc61ca29de6ed2578"
+    },
+    {
+      "path": "lab/EXECUTABLES.json",
+      "bytes": 464,
+      "sha256": "67a7b064f872d1f8307e4fb0eef8fcc5d15fb558f07b567ccc9c712bd2b57601"
+    },
+    {
+      "path": "lab/FROZEN-FIXTURE.json",
+      "bytes": 7960,
+      "sha256": "882e77618aa96762c34dc480315fb9faf2340a7c0d169122b3750fcff8ffe14c"
+    },
+    {
+      "path": "lab/FROZEN-FIXTURE.json.sha256",
+      "bytes": 66,
+      "sha256": "e1232b12ec012d493babfbf532e0c7d22417b61897f25e93bf77752fb020d97e"
+    },
+    {
+      "path": "lab/QUALIFICATION.md",
+      "bytes": 3961,
+      "sha256": "aec6ffa1a601ea3b7b0d281988027737a475f11b312b562982363d8a6d1347db"
+    },
+    {
+      "path": "lab/REGULATOR.tap",
+      "bytes": 1569,
+      "sha256": "e2dd00765c43b12f744dc1ddabcd4ca7f268bea57d8baf88419f8ba5eb63d239"
+    },
+    {
+      "path": "lab/RESULTS.json",
+      "bytes": 149315,
+      "sha256": "7015305fa65c4376643842307ced767497ee0904dd9c02c0e13bab20909a37d6"
+    },
+    {
+      "path": "lab/SCOPE.json",
+      "bytes": 468,
+      "sha256": "bb88b15e393d092419ad821dacbb3ab5c7b131b70b3ccbb65e099fc76e3f50ba"
+    },
+    {
+      "path": "lab/regulator.mjs",
+      "bytes": 6344,
+      "sha256": "d82634fdf90b1fdb7ebf78d53d26215810474f1f8d1ecd03efd2d2a747a6bd7d"
+    },
+    {
+      "path": "lab/regulator.test.mjs",
+      "bytes": 15502,
+      "sha256": "5b7adc57efa5f15331109b9ef48a14417dbb6c2b157aaba4efad9bee95549e4d"
+    }
+  ]
+}

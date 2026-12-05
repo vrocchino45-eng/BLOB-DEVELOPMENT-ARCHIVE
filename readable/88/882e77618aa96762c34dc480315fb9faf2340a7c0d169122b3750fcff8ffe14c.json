@@ -1,0 +1,372 @@
+{
+  "version": "15",
+  "fixture": "w15-v15-silt-regulator-lab-1",
+  "proof": "ISOLATED_FUNCTIONAL_ONLY",
+  "scope": "Node standard library only. No runtime or test source in any candidate checkout. Two executable files inside the authorized evidence directory.",
+  "files": [
+    "lab/regulator.mjs",
+    "lab/regulator.test.mjs"
+  ],
+  "authorities": {
+    "v14": "94629eb53393b90115da6b73ba50e270b71dfafe",
+    "flI02V12": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+    "flI02V10": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+    "pi08": "982934a9d2ec076436297a2d67cadd1564f06a09"
+  },
+  "identity": {
+    "receiver": "w15-v15-synthetic-regulator-01",
+    "port": "w15-v15-receiver-port-01",
+    "source": "w15-v15-reference-port-offer",
+    "sink": "w15-v15-independent-sink-01",
+    "host": "w15-v15-lab-host",
+    "cell": "w15-v15-lab-cell",
+    "mount": 1,
+    "generation": 0,
+    "carrier": "FL-I02 fixture reference E* packet"
+  },
+  "calibration": {
+    "energyUnit": "E*",
+    "timeUnit": "Ts",
+    "energyQuantumE": 0.000001,
+    "capacityQ": 200000,
+    "ratedRateQPerTs": 1000000,
+    "stepNumerator": 1,
+    "stepDenominator": 80,
+    "referenceIntervalTs": 0.0125,
+    "interruptionIntervals": 8,
+    "interruptionTs": 0.1,
+    "internalLossQ": 0,
+    "residualToleranceE": 1e-10,
+    "sourceAllowanceQ": 400000,
+    "sinkAllowanceQ": 400000,
+    "incomingMarksQ": [
+      0,
+      12500,
+      25000
+    ],
+    "requestedRatesQPerTs": [
+      0,
+      500000,
+      1000000,
+      2000000
+    ],
+    "initialInventoryQ": 0
+  },
+  "contracts": {
+    "dimensions": "v14 capacitance placeholder 0.075 E* explicitly provisional. v15 0.200 E* supersedes only the laboratory capacity. 1 E*/Ts × 1/80 Ts = 0.0125 E* each; eight steps cost 0.100 E*; no simulated FL-I02 path loss or upstream reconfiguration. Reference input marks equal v12 nominal and doubled-resistance accepted output per interval. Source test allowance 0.400 E* authorizes bounded port offers only; no combined paths or native transfers inferred.",
+    "transactions": "Immutable identity-branded supply and demand offers scoped to fixture, receiver/port, sink/source, generation, mount and ordered step. Incoming settles first against opening headroom. Draw and metering-sink acceptance commit once. Reopening an interrupted step requires a fresh interval. A previously settled input survives an interrupted draw. Closing = opening + accepted − independently measured sink delivery − receiver loss. Authorized draw equals sink delivery + loss.",
+    "observer": "Independent test driver reads raw source meter, buffer snapshot and sink meter before and after each interval. Tests compare to separately frozen expected marks, then compute residuals from before/after readings. Audit every accepted and rejected interval."
+  },
+  "matrix": {
+    "idle": {
+      "offersQ": [
+        0
+      ],
+      "demandsQPerTs": [
+        0
+      ],
+      "sinkQ": [
+        0
+      ],
+      "closingQ": 0
+    },
+    "emptyDemand": {
+      "offersQ": [
+        0
+      ],
+      "demandsQPerTs": [
+        1000000
+      ],
+      "sinkQ": [
+        0
+      ],
+      "closingQ": 0,
+      "drawStatus": "insufficient-energy"
+    },
+    "stored": {
+      "offersQ": [
+        25000
+      ],
+      "demandsQPerTs": [
+        0
+      ],
+      "sinkQ": [
+        0
+      ],
+      "closingQ": 25000
+    },
+    "exactCapacity": {
+      "offersQ": [
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        12500
+      ],
+      "demandsQPerTs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "sinkQ": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closingQ": 200000,
+      "finalInput": "capacity"
+    },
+    "partialHeadroom": {
+      "offersQ": [
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        25000,
+        0,
+        12500,
+        12500
+      ],
+      "demandsQPerTs": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        500000,
+        0,
+        1000000
+      ],
+      "sinkQ": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6250,
+        0,
+        12500
+      ],
+      "closingQ": 181250,
+      "inputRejectionsAt": [
+        10,
+        11
+      ]
+    },
+    "draw": {
+      "offersQ": [
+        25000,
+        0
+      ],
+      "demandsQPerTs": [
+        0,
+        1000000
+      ],
+      "sinkQ": [
+        0,
+        12500
+      ],
+      "closingQ": 12500
+    },
+    "insufficient": {
+      "offersQ": [
+        12500,
+        0,
+        0
+      ],
+      "demandsQPerTs": [
+        0,
+        500000,
+        1000000
+      ],
+      "sinkQ": [
+        0,
+        6250,
+        0
+      ],
+      "closingQ": 6250,
+      "drawStatus": "insufficient-energy"
+    },
+    "variableDemand": {
+      "offersQ": [
+        25000,
+        12500,
+        12500,
+        12500
+      ],
+      "demandsQPerTs": [
+        0,
+        500000,
+        1000000,
+        2000000
+      ],
+      "sinkQ": [
+        0,
+        6250,
+        12500,
+        12500
+      ],
+      "closingQ": 31250
+    },
+    "matchedOutage": {
+      "offersQ": [
+        25000,
+        25000,
+        25000,
+        25000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        25000
+      ],
+      "demandsQPerTs": [
+        0,
+        0,
+        0,
+        0,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000
+      ],
+      "sinkQ": [
+        0,
+        0,
+        0,
+        0,
+        12500,
+        12500,
+        12500,
+        12500,
+        12500,
+        12500,
+        12500,
+        12500,
+        12500
+      ],
+      "directQ": [
+        25000,
+        25000,
+        25000,
+        25000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        25000
+      ],
+      "outageStartInterval": 5,
+      "outageEndInterval": 12,
+      "closingQ": 12500
+    },
+    "exhaustion": {
+      "offersQ": [
+        25000,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "demandsQPerTs": [
+        0,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000,
+        1000000
+      ],
+      "sinkQ": [
+        0,
+        12500,
+        12500,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "closingQ": 0,
+      "firstRefusalInterval": 4
+    },
+    "interruptedInput": {
+      "entryQ": 0,
+      "offerQ": 25000,
+      "requestedRateQPerTs": 0,
+      "interruptedClosingQ": 0,
+      "recoveryClosingQ": 25000
+    },
+    "interruptedDraw": {
+      "entryQ": 0,
+      "offerQ": 25000,
+      "requestedRateQPerTs": 1000000,
+      "interruptedClosingQ": 25000,
+      "recoveryClosingQ": 12500
+    },
+    "duplicates": {
+      "offerQ": 25000,
+      "requestedRateQPerTs": 1000000,
+      "closingQ": 12500,
+      "verify": "Input and draw duplicate, same-interval conflict, expired next-interval offer, and retired mount leave meters unchanged."
+    },
+    "invalid": {
+      "verify": "Wrong receiver, port, source, sink, host, cell, generation, mount, and timing; forged object identity, amount marks outside fixture, and invalid demand cannot change meters. Separate valid positive control."
+    },
+    "sinkRefusal": {
+      "offerQ": 25000,
+      "requestedRateQPerTs": 1000000,
+      "initialSinkQ": 0,
+      "refusedClosingQ": 25000,
+      "recoveredClosingQ": 12500
+    },
+    "lifetimes": {
+      "verify": "No remount catch-up or reissue after retirement. Settled storage remains accounted in retired snapshot."
+    }
+  }
+}

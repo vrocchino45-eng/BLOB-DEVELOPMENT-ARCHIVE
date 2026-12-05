@@ -1,0 +1,81 @@
+[
+  {
+    "args": [
+      "--test",
+      "--test-reporter=tap",
+      "--test-concurrency=3",
+      "scripts/testF1SiltFlow.mjs",
+      "scripts/testB5FlowReserveSettlement.mjs",
+      "scripts/testCH02SiltShelfConsequence.mjs",
+      "scripts/testWave1VerbInteraction.mjs",
+      "scripts/testWave1CoreEngine.mjs",
+      "scripts/testSiltHeldMotionReporting.mjs",
+      "scripts/testLocalSiltSeepExchange.mjs",
+      "scripts/testLocalSiltEcologicalResistance.mjs",
+      "scripts/testC2ContextualLabels.mjs",
+      "scripts/testWave1TargetLifecycle.mjs",
+      "scripts/testWC01VascularReadability.mjs",
+      "scripts/testCH01VascularRecovery.mjs",
+      "scripts/testCH03GraveRecoilSettling.mjs",
+      "scripts/testCC01VascularResidualRecovery.mjs",
+      "scripts/testB5GraveCoreFeedback.mjs"
+    ],
+    "exit": 0,
+    "tap": {
+      "tests": 212,
+      "pass": 212,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "file": "focused-regressions.tap"
+  },
+  {
+    "args": [
+      "scripts/validateLS1BLivingSiltMaterialCycle.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "validateLS1BLivingSiltMaterialCycle.log"
+  },
+  {
+    "args": [
+      "scripts/smokeHC031W1StabilizedAimLocalContact.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "smokeHC031W1StabilizedAimLocalContact.log"
+  },
+  {
+    "args": [
+      "scripts/smokeHC031U21RelationshipIntentLatch.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "smokeHC031U21RelationshipIntentLatch.log"
+  },
+  {
+    "args": [
+      "scripts/validateHC031C2FragmentFieldCapture.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "validateHC031C2FragmentFieldCapture.log"
+  },
+  {
+    "args": [
+      "scripts/validateHC031DRuptureConsequence.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "validateHC031DRuptureConsequence.log"
+  },
+  {
+    "args": [
+      "scripts/verifyWave1CoreProfiles.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "verifyWave1CoreProfiles.log"
+  }
+]

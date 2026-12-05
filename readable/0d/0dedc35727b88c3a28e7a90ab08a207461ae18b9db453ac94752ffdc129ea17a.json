@@ -1,0 +1,105 @@
+{
+  "parent": "f6d2ef390a62fabe2331cd2d8744dc5e8460b3a5",
+  "patchSha256": "12b0e05d5d8094f2318c94ff29884d5a046abf92141592fd8135b526ba855972",
+  "files": [
+    {
+      "path": "src/world/RegionalTerritoryExpansion.js",
+      "change": "modify",
+      "beforeSha256": "b655726d7a456ee65fab4b0544004f278d3466fa7d467d43d5c04aae2643102b",
+      "afterSha256": "d9d4011fbfa788a4fccb34f464f291de77bd3f26770de691a29636ee841b6497",
+      "rawGitBlob": "e885b939350978bd4ab64cf2f9f3c666576c6bd3",
+      "bytes": 34691
+    },
+    {
+      "path": "scripts/testCH02SiltShelfConsequence.mjs",
+      "change": "add",
+      "beforeSha256": null,
+      "afterSha256": "13654e281f300c779feaf10702df43f4a8ece82d01e107af10f680d0881b0086",
+      "rawGitBlob": "8da9039326cf62aa2def202efaca817be819ccba",
+      "bytes": 14134
+    }
+  ],
+  "approvedManifestSha256": "81a944fb0e608e8efab4937f3ca806410ef2e4be1f04f8152704fbee32c7d426",
+  "protectedBeforePromotion": true,
+  "results": {
+    "maintained": 181,
+    "focusedIncluded": 11,
+    "supplemental": 9,
+    "mountedHub": 18,
+    "shelf": 720,
+    "matchedReceiverPressureAndDebit": 354,
+    "blockedShelf": 180,
+    "imprintHistoryDivergences": 342,
+    "vascular": 986,
+    "receipt": 18,
+    "buildFiles": 541,
+    "identicalStaticFiles": 536
+  },
+  "matchesCH02I1": {
+    "maintained": true,
+    "supplemental": true,
+    "hub": true,
+    "shelf": true,
+    "vascular": true,
+    "matchedFixtures": true,
+    "holdCurves": true,
+    "receipt": true,
+    "build": true
+  },
+  "baselineExceptions": [
+    {
+      "file": "validateHC024C1CoreWorkReadability.mjs",
+      "status": "reproduced_baseline_exception"
+    },
+    {
+      "file": "validateHC024C2RetainedAnatomyManipulation.mjs",
+      "status": "reproduced_baseline_exception"
+    }
+  ],
+  "representativeFixture": {
+    "layout": "2:1:0",
+    "imprint": 0.5,
+    "baseline": [
+      {
+        "current": 0.19538046,
+        "resistance": 0.45,
+        "pressure": 0.136766322,
+        "imprintBefore": 0.5,
+        "imprintAfter": 0.500957364254,
+        "actualDebit": 0.0001318818104999453,
+        "mountSequence": 1
+      },
+      {
+        "current": 0.1952852344088481,
+        "resistance": 0.45026806199112,
+        "pressure": 0.13669966408619366,
+        "imprintBefore": 0.500957364254,
+        "imprintAfter": 0.5019142619026034,
+        "actualDebit": 0.00013189605604913002,
+        "mountSequence": 1
+      }
+    ],
+    "candidate": [
+      {
+        "current": 0.19538046,
+        "resistance": 0.45,
+        "pressure": 0.136766322,
+        "imprintBefore": 0.5,
+        "imprintAfter": 0.500478682127,
+        "actualDebit": 0.0001318818104999453,
+        "mountSequence": 1
+      },
+      {
+        "current": 0.19533284720442404,
+        "resistance": 0.45013403099556004,
+        "pressure": 0.13673299304309683,
+        "imprintBefore": 0.500478682127,
+        "imprintAfter": 0.5009567894411713,
+        "actualDebit": 0.0001318889428469916,
+        "mountSequence": 1
+      }
+    ]
+  },
+  "materialRegressions": 0,
+  "readiness": "passed"
+}

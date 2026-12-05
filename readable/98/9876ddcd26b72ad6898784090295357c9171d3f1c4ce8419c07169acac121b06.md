@@ -1,0 +1,8 @@
+# Ownership and dependencies
+P: six logical workstreams A physical (PI/FE), B material/chemistry, C energy (FL), D interaction (CX/MP), E organization/intelligence (Core/CC/RA), F integration (IN/CI/PF). Independent source/isolated/replay work may proceed only within authorized scope; shared owner, ABI, production, integration and promotion changes require review. No agents launched.
+
+E: earlier pinned-source ownership candidates: SiltGripAuthority reversible grip; SiltPressureRouteSystem accepted route pose/transitions; MaterialIdentityLedger custody; SiltTrajectoryMemory eligible free motion; SiltFlowContract authored contact; CoreFlowSystem accepted Flow; RegionalTerritoryExpansion regional acceptance; CoreRadialPerformanceSystem operational reserve; GuidePromptSystem guidance; OrbiterSystem behavior; CoreWorkReadability presentation; TemporalHistorySystem observation. Not fresh repository verification.
+
+Open native boundaries: supported normal reaction, persistent axial attachment, route/custody atomic handshake, structural closure, calibrated source/receiver energy settlement. M01 depends on these and integrated function, interruption/recovery, regression and human qualification. Combat and relic expression consume qualified relationships; do not bypass M01 gate. Companion identity/knowledge and generational continuity owners unresolved.
+
+Keep qualified movement/camera/transition/interaction and historical evidence. Inspect overlap; quarantine only evidenced competing experimental paths. Delete targets: none authorized. One authoritative settlement per effect; observation and presentation do not confer write authority.

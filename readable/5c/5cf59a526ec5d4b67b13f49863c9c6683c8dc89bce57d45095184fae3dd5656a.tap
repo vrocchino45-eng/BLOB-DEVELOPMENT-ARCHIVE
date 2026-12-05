@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: first ingress is delivered to the authored recipient before the intended endpoint
+ok 1 - first ingress is delivered to the authored recipient before the intended endpoint
+  ---
+  duration_ms: 37.0144
+  type: 'test'
+  ...
+# Subtest: swept contact finds low and high speed ingress and rejects a near miss
+ok 2 - swept contact finds low and high speed ingress and rejects a near miss
+  ---
+  duration_ms: 80.4059
+  type: 'test'
+  ...
+# Subtest: split catch-up, repeated overlap and duplicate steps preserve actual pose and emit a single impact
+ok 3 - split catch-up, repeated overlap and duplicate steps preserve actual pose and emit a single impact
+  ---
+  duration_ms: 9.6304
+  type: 'test'
+  ...
+# Subtest: same release recontacts after separation and retains history through a fresh mount
+ok 4 - same release recontacts after separation and retains history through a fresh mount
+  ---
+  duration_ms: 21.2475
+  type: 'test'
+  ...
+# Subtest: wrong host, cell, generation or stale mount receive no accepted sample
+ok 5 - wrong host, cell, generation or stale mount receive no accepted sample
+  ---
+  duration_ms: 3.4688
+  type: 'test'
+  ...
+# Subtest: ordinary release retains its existing trajectory with and without contact capability
+ok 6 - ordinary release retains its existing trajectory with and without contact capability
+  ---
+  duration_ms: 4.3158
+  type: 'test'
+  ...
+# Subtest: mounted gameplay launches, contacts and retrieves the same conserved grain with no extra credit
+ok 7 - mounted gameplay launches, contacts and retrieves the same conserved grain with no extra credit
+  ---
+  duration_ms: 2972.2549
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 12138.8153

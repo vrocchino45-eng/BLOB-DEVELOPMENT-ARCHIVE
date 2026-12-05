@@ -1,0 +1,8 @@
+page.evaluate: Error: Source clip lacks end sync marker: Balanced
+    at locate (eval at evaluate (:311:30), <anonymous>:80:45)
+    at async Promise.all (index 1)
+    at async eval (eval at evaluate (:311:30), <anonymous>:84:21)
+    at async <anonymous>:337:30
+    at composeGroup (E:\BLOB-PARALLEL-CONVERGENCE-WAVE-03\repository\BLOB_BOT_SERIES1\director\compose.mjs:11:15)
+    at main (E:\BLOB-PARALLEL-CONVERGENCE-WAVE-03\repository\BLOB_BOT_SERIES1\director\compose.mjs:263:62)
+    at async file:///E:/BLOB-PARALLEL-CONVERGENCE-WAVE-03/repository/BLOB_BOT_SERIES1/director/compose.mjs:278:7

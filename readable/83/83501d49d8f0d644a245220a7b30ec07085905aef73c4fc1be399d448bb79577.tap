@@ -1,0 +1,77 @@
+TAP version 13
+# Subtest: first ingress is delivered to the authored recipient before the intended endpoint
+ok 1 - first ingress is delivered to the authored recipient before the intended endpoint
+  ---
+  duration_ms: 29.5053
+  type: 'test'
+  ...
+# Subtest: swept contact finds low and high speed ingress and rejects a near miss
+ok 2 - swept contact finds low and high speed ingress and rejects a near miss
+  ---
+  duration_ms: 28.1864
+  type: 'test'
+  ...
+# Subtest: split catch-up, repeated overlap and duplicate steps preserve actual pose and emit a single impact
+ok 3 - split catch-up, repeated overlap and duplicate steps preserve actual pose and emit a single impact
+  ---
+  duration_ms: 5.3579
+  type: 'test'
+  ...
+# Subtest: same release recontacts after separation and retains history through a fresh mount
+ok 4 - same release recontacts after separation and retains history through a fresh mount
+  ---
+  duration_ms: 15.1898
+  type: 'test'
+  ...
+# Subtest: wrong host, cell, generation or stale mount receive no accepted sample
+ok 5 - wrong host, cell, generation or stale mount receive no accepted sample
+  ---
+  duration_ms: 2.4662
+  type: 'test'
+  ...
+# Subtest: ordinary release retains its existing trajectory with and without contact capability
+ok 6 - ordinary release retains its existing trajectory with and without contact capability
+  ---
+  duration_ms: 1.522
+  type: 'test'
+  ...
+# Subtest: mounted gameplay launches, contacts and retrieves the same conserved grain with no extra credit
+ok 7 - mounted gameplay launches, contacts and retrieves the same conserved grain with no extra credit
+  ---
+  duration_ms: 2033.7553
+  type: 'test'
+  ...
+# Subtest: the canonically selected Shelf does not override intervening sediment contact
+not ok 8 - the canonically selected Shelf does not override intervening sediment contact
+  ---
+  duration_ms: 948.9212
+  type: 'test'
+  location: 'E:\\BLOB-PARALLEL-CONVERGENCE-WAVE-06\\b\\scripts\\testPI03FreeMaterialContact.mjs:164:1'
+  failureType: 'testCodeFailure'
+  error: 'rig.tap is not a function'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///E:/BLOB-PARALLEL-CONVERGENCE-WAVE-06/b/scripts/testPI03FreeMaterialContact.mjs:168:7)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: oblique ingress removes inward speed and preserves the accepted tangent
+ok 9 - oblique ingress removes inward speed and preserves the accepted tangent
+  ---
+  duration_ms: 3.1943
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 8
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 8780.3378

@@ -1,0 +1,94 @@
+TAP version 13
+# Subtest: zero friction and zero prescribed normal load preserve motion
+ok 1 - zero friction and zero prescribed normal load preserve motion
+  ---
+  duration_ms: 9.2352
+  type: 'test'
+  ...
+# Subtest: low and higher friction with different support and dt follow the Coulomb cap
+ok 2 - low and higher friction with different support and dt follow the Coulomb cap
+  ---
+  duration_ms: 6.5077
+  type: 'test'
+  ...
+# Subtest: equal and unequal inertia conserve tangent momentum and account dissipated energy
+ok 3 - equal and unequal inertia conserve tangent momentum and account dissipated energy
+  ---
+  duration_ms: 2.5681
+  type: 'test'
+  ...
+# Subtest: the stopping impulse cannot reverse slip or accelerate a settled pair
+ok 4 - the stopping impulse cannot reverse slip or accelerate a settled pair
+  ---
+  duration_ms: 1.7711
+  type: 'test'
+  ...
+# Subtest: constant support gives partition parity until the pair settles
+ok 5 - constant support gives partition parity until the pair settles
+  ---
+  duration_ms: 1.9014
+  type: 'test'
+  ...
+# Subtest: contact loss and impact exclusion settle nothing and accumulate no catch-up
+ok 6 - contact loss and impact exclusion settle nothing and accumulate no catch-up
+  ---
+  duration_ms: 1.8169
+  type: 'test'
+  ...
+# Subtest: invalid or nonfinite input fails closed
+ok 7 - invalid or nonfinite input fails closed
+  ---
+  duration_ms: 5.4324
+  type: 'test'
+  ...
+# Subtest: exact native provenance, distinct releases, Q8 and independent tangent
+ok 8 - exact native provenance, distinct releases, Q8 and independent tangent
+  ---
+  duration_ms: 46.4438
+  type: 'test'
+  ...
+# Subtest: declared normal reaction and work budget across zero and positive preload
+ok 9 - declared normal reaction and work budget across zero and positive preload
+  ---
+  duration_ms: 34.756
+  type: 'test'
+  ...
+# Subtest: zero friction preserves velocities, and the supported stop cannot reverse slip
+ok 10 - zero friction preserves velocities, and the supported stop cannot reverse slip
+  ---
+  duration_ms: 19.7301
+  type: 'test'
+  ...
+# Subtest: partitioned intervals match one longer step in momentum and dissipation
+ok 11 - partitioned intervals match one longer step in momentum and dissipation
+  ---
+  duration_ms: 19.6257
+  type: 'test'
+  ...
+# Subtest: old impact, stale frame, duplicate and illegal substep cannot settle
+ok 12 - old impact, stale frame, duplicate and illegal substep cannot settle
+  ---
+  duration_ms: 10.2414
+  type: 'test'
+  ...
+# Subtest: mount, identity, geometry, unbalanced force and nonfinite inputs fail atomically
+ok 13 - mount, identity, geometry, unbalanced force and nonfinite inputs fail atomically
+  ---
+  duration_ms: 12.7933
+  type: 'test'
+  ...
+# Subtest: interruption ends consecutive ownership and leaves no catch-up
+ok 14 - interruption ends consecutive ownership and leaves no catch-up
+  ---
+  duration_ms: 8.5212
+  type: 'test'
+  ...
+1..14
+# tests 14
+# suites 0
+# pass 14
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 903.5427

@@ -1,0 +1,60 @@
+{
+  "candidate": "c8c9136f4f4d2387a1f02f71c88908f1c5f4a65b",
+  "sourceCheckoutSha": "c8c9136f4f4d2387a1f02f71c88908f1c5f4a65b",
+  "trigger": "push",
+  "hosted": {
+    "id": 45574307786,
+    "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/45574307786",
+    "conclusion": "success",
+    "runner": [
+      "ubuntu-24.04"
+    ],
+    "steps": [
+      {
+        "name": "Set up job",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+        "conclusion": "success"
+      },
+      {
+        "name": "Install from the committed lockfile",
+        "conclusion": "success"
+      },
+      {
+        "name": "Run deterministic tests and build",
+        "conclusion": "success"
+      },
+      {
+        "name": "Upload verification evidence",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020",
+        "conclusion": "success"
+      },
+      {
+        "name": "Post Run actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683",
+        "conclusion": "success"
+      },
+      {
+        "name": "Complete job",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "artifact": {
+    "id": 15003770710,
+    "url": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/45574307786/artifacts/15003770710",
+    "sha256": "39a847db469cabfeead37f1e2d25d2758b6c1583abb88ac6021cab99b5206e1c",
+    "bytes": 74148,
+    "createdAt": "2026-11-25T08:13:15Z",
+    "expiresAt": "2026-12-09T08:13:15Z",
+    "retentionDays": 14
+  }
+}

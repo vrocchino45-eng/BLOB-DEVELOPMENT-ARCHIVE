@@ -1,0 +1,77 @@
+{
+  "anchors": [
+    {
+      "start": {
+        "at": 32.485119999999995,
+        "bracketSeconds": 0.4000000000000057
+      },
+      "end": {
+        "at": 55.91199999999999,
+        "bracketSeconds": 0.10000000000000142
+      },
+      "duration": 60.12,
+      "sourceWallComparisonMs": -1996.5200005722072
+    },
+    {
+      "start": {
+        "at": 32.576,
+        "bracketSeconds": 0.10000000000000142
+      },
+      "end": {
+        "at": 70.45200000000003,
+        "bracketSeconds": 0.09999999999999432
+      },
+      "duration": 74.76,
+      "sourceWallComparisonMs": -640.8000001907058
+    },
+    {
+      "start": {
+        "at": 25.855999999999995,
+        "bracketSeconds": 0.09999999999999787
+      },
+      "end": {
+        "at": 56.111999999999995,
+        "bracketSeconds": 0.20000000000000284
+      },
+      "duration": 63.92,
+      "sourceWallComparisonMs": -1120.1999998092651
+    }
+  ],
+  "outputTicks": 1327,
+  "estimatedMissedOutputIntervals": 13,
+  "largestOutputIntervalMs": 100.20000000000073,
+  "durationSeconds": 44.876000000000026,
+  "dimensions": [
+    1536,
+    376
+  ],
+  "audio": "No audio captured by Playwright source recorder",
+  "panels": [
+    {
+      "label": "Deep",
+      "driftMsMax": 176.58500000000288,
+      "driftSamples": 695,
+      "decodedFrames": 3231,
+      "droppedDuringDecode": 0,
+      "sourceCaptureDroppedFrames": "unavailable from source encoder"
+    },
+    {
+      "label": "Balanced",
+      "driftMsMax": 198.2520000000001,
+      "driftSamples": 1124,
+      "decodedFrames": 2781,
+      "droppedDuringDecode": 1,
+      "sourceCaptureDroppedFrames": "unavailable from source encoder"
+    },
+    {
+      "label": "Membrane",
+      "driftMsMax": 204.67099999999405,
+      "driftSamples": 899,
+      "decodedFrames": 2558,
+      "droppedDuringDecode": 1,
+      "sourceCaptureDroppedFrames": "unavailable from source encoder"
+    }
+  ],
+  "video": "E:\\BLOB-PARALLEL-CONVERGENCE-WAVE-03\\evidence\\comparisons-final\\DL-EXP-001-objective.webm",
+  "bytes": 5381289
+}

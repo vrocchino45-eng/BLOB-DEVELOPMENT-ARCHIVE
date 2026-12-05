@@ -1,0 +1,238 @@
+{
+  "scenario": {
+    "schema": "blob.dev-scenario.v1",
+    "id": "dl-exp-001.deep",
+    "revision": 1,
+    "build": {
+      "checkpoint": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe"
+    },
+    "environment": {
+      "host": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+      "receiver": "silt_porosity_shelf_front",
+      "seed": null,
+      "origin": "receiver-center-world",
+      "offset": [
+        0,
+        0,
+        1.18
+      ],
+      "facing": [
+        0,
+        0,
+        -1
+      ]
+    },
+    "authoritative": {
+      "core": {
+        "placements": [
+          "deep_core",
+          "deep_core",
+          "deep_core"
+        ],
+        "reserve": 0.7,
+        "source": "existing-debug-anatomy"
+      },
+      "material": {
+        "ids": [
+          "silt-grain-01",
+          "silt-grain-02",
+          "silt-grain-03",
+          "silt-grain-04",
+          "silt-grain-05",
+          "silt-grain-06",
+          "silt-grain-07",
+          "silt-grain-08"
+        ],
+        "custody": "native-cycle",
+        "generation": 0,
+        "totalMass": 8,
+        "cycle": "dormant"
+      },
+      "regional": {
+        "progression": "fresh",
+        "receipts": 0,
+        "imprint": 0
+      },
+      "relationships": {
+        "flow": "released",
+        "attachment": "unattached",
+        "grip": "unheld"
+      }
+    },
+    "derived": {
+      "physiology": "derive-from-owner",
+      "chemistry": "derive-from-owner"
+    },
+    "presentation": {
+      "camera": "far-world",
+      "yaw": 0,
+      "pitch": 0.18,
+      "width": 768,
+      "height": 432
+    },
+    "input": {
+      "profile": "experimental-flow",
+      "standardPad": true,
+      "start": "neutral",
+      "stabilize": 0.82,
+      "demand": 0.46
+    },
+    "initialize": "mounted-silt-shelf-v1",
+    "requiredActions": [
+      "canonical_selection",
+      "analog_flow_request",
+      "accepted_current",
+      "release",
+      "recovery_window"
+    ],
+    "acceptance": {
+      "heldSeconds": 2.2,
+      "dose": 0.12,
+      "minimumDose": 0.03,
+      "objectiveLimitSeconds": 3.8,
+      "recoverySeconds": 1.3
+    },
+    "telemetry": [
+      "start",
+      "state",
+      "input",
+      "time",
+      "camera",
+      "reserve",
+      "flow",
+      "material",
+      "receipts",
+      "coverage"
+    ],
+    "reset": "fresh-disposable-browser-context",
+    "expectedDurationSeconds": 10
+  },
+  "mode": "input",
+  "started": 1795553490865,
+  "elapsedWallMs": 1307483,
+  "isolation": {
+    "storageKeys": [
+      "blob.telemetry.session.3ba5e824-d049-4868-85f1-310745a6ebc2",
+      "blob.telemetry.session.index.v1"
+    ],
+    "sessionKeys": []
+  },
+  "video": "E:\\BLOB-PARALLEL-CONVERGENCE-WAVE-03\\evidence\\pilot\\dl-exp-001.deep-input\\gameplay.webm",
+  "evaluation": {
+    "status": "INVALID_SETUP",
+    "reason": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    sessionKeys: [],\n+   storageKeys: [\n+     'blob.telemetry.session.3ba5e824-d049-4868-85f1-310745a6ebc2',\n+     'blob.telemetry.session.index.v1'\n+   ]\n-   storageKeys: []\n  }\n"
+  },
+  "failure": {
+    "message": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    sessionKeys: [],\n+   storageKeys: [\n+     'blob.telemetry.session.3ba5e824-d049-4868-85f1-310745a6ebc2',\n+     'blob.telemetry.session.index.v1'\n+   ]\n-   storageKeys: []\n  }\n",
+    "stack": "AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    sessionKeys: [],\n+   storageKeys: [\n+     'blob.telemetry.session.3ba5e824-d049-4868-85f1-310745a6ebc2',\n+     'blob.telemetry.session.index.v1'\n+   ]\n-   storageKeys: []\n  }\n\n    at execute (file:///E:/BLOB-PARALLEL-CONVERGENCE-WAVE-03/repository/BLOB_BOT_SERIES1/director/run.mjs:165:12)\n    at async main (file:///E:/BLOB-PARALLEL-CONVERGENCE-WAVE-03/repository/BLOB_BOT_SERIES1/director/run.mjs:264:53)\n    at async file:///E:/BLOB-PARALLEL-CONVERGENCE-WAVE-03/repository/BLOB_BOT_SERIES1/director/run.mjs:295:34",
+    "diagnostic": {
+      "activeCell": "CELL_MEMBRANE_NURSERY_001",
+      "active": false,
+      "isRunning": true,
+      "frame": 2,
+      "flow": {
+        "owner": "CoreFlowSystem",
+        "step": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_MEMBRANE_NURSERY_001",
+          "mountSequence": 1,
+          "frame": 2,
+          "substep": 2
+        },
+        "phase": "retracted",
+        "reason": "outside_silt",
+        "profile": {
+          "topologyId": "forming_topology",
+          "phaseCount": 3,
+          "reserve01": 1,
+          "stability": 1,
+          "recovery": 1,
+          "enduranceCapacity": 1
+        },
+        "actionSequence": 0,
+        "intendedTargetId": null,
+        "receiverId": null,
+        "ready": false,
+        "demand01": 0,
+        "extension": 0,
+        "contactValid": false,
+        "contactPoint": null,
+        "tip": [
+          0.04770546012855311,
+          0.004148576397514916,
+          -0.28390666063462067
+        ],
+        "strain01": 0,
+        "overloaded": false,
+        "circulation": 0,
+        "result": null,
+        "lastResult": null
+      },
+      "lastInput": {
+        "moveX": 0,
+        "moveY": 0,
+        "moveZ": 0,
+        "boostHeld": false,
+        "interactPressed": false,
+        "interactEventId": 0,
+        "primaryActionContext": "world",
+        "primaryActionRole": "commit_reserved",
+        "primaryActionSuppressed": false,
+        "coreWorkPressed": false,
+        "coreWorkViewPressed": false,
+        "coreWorkViewSource": "none",
+        "coreWorkEventId": 0,
+        "coreWorkManipX": 0,
+        "coreWorkManipY": 0,
+        "coreWorkManipDepth": 0,
+        "coreWorkSelectPrevPressed": false,
+        "coreWorkSelectNextPressed": false,
+        "coreWorkTraversalSuppressed": false,
+        "worldInteractSuppressedByCoreWork": false,
+        "guideHonedForReadability": false,
+        "pulsePressed": false,
+        "pulseEventId": 0,
+        "pulseSource": "none",
+        "pulseHeld": false,
+        "pulseReleased": false,
+        "pulseHoldSeconds": 0,
+        "pulseCharge01": 0,
+        "pulseReleaseCharge01": 0,
+        "pulseReleaseKind": "none",
+        "pulseCommitment": "idle",
+        "pulseChargeRateMultiplier": 1,
+        "pulseEffectiveChargeThresholdSeconds": 0.34,
+        "pulseEffectiveFullChargeSeconds": 1.28,
+        "absorbHeld": false,
+        "flowDemand01": 0,
+        "flowActionSequence": 0,
+        "stabilizeHeld": false,
+        "resonanceHeld": false,
+        "guideFocusPressed": false,
+        "cancelPressed": false,
+        "cameraLookX": 0,
+        "cameraLookY": 0,
+        "recenterCameraPressed": false,
+        "toggleInspectionCameraPressed": false,
+        "nearWorldToggleSequence": 0,
+        "statusPageTogglePressed": false,
+        "statusPageEventId": 0,
+        "statusPageSource": "none",
+        "statusTabPrevPressed": false,
+        "statusTabNextPressed": false,
+        "menuUpPressed": false,
+        "menuDownPressed": false,
+        "menuLeftPressed": false,
+        "menuRightPressed": false,
+        "debugJumpSlot": 0,
+        "debugJumpDirect": false,
+        "debugTestPlatformSlot": 0,
+        "debugCoreWorkSeedPressed": false,
+        "debugCoreEngineCyclePressed": false
+      },
+      "seed": false
+    }
+  },
+  "errors": []
+}

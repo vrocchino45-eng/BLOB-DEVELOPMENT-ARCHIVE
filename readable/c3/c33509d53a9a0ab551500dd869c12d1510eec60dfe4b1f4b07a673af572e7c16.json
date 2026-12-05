@@ -1,0 +1,365 @@
+{
+  "status": "architectural-freeze-candidate",
+  "archive": {
+    "filename": "BLOB_AR05_Master_Reference_v0.1.zip",
+    "bytes": 17166,
+    "sha256": "747648a5f6d29cede1199d19de3cf31dd2e54dff936ad16ad1cc78d4ec713760",
+    "zipCRCValidated": true,
+    "members": 11
+  },
+  "destination": "docs/architecture/AR-05/v0.1",
+  "referenceParent": "d58f41788746920821262d10dd7a7d14ccd85d45",
+  "documents": [
+    {
+      "path": "docs/architecture/AR-05/v0.1/00_README.md",
+      "archiveMember": "BLOB_AR05_v0.1/00_README.md",
+      "bytes": 739,
+      "sha256": "369282621e2b0c09e01903a3850f7009dcfaf138bb84a7ff03ada7f43b486e7e",
+      "crc32": "964e5b8c"
+    },
+    {
+      "path": "docs/architecture/AR-05/v0.1/01_SOURCE_AUTHORITY.md",
+      "archiveMember": "BLOB_AR05_v0.1/01_SOURCE_AUTHORITY.md",
+      "bytes": 1028,
+      "sha256": "9694b86d45ec2693ff80d544a082ca3802b07c717fdd0567862ecedef2b18fdf",
+      "crc32": "5a3f3bbe"
+    },
+    {
+      "path": "docs/architecture/AR-05/v0.1/02_WORLD_AND_CORE.md",
+      "archiveMember": "BLOB_AR05_v0.1/02_WORLD_AND_CORE.md",
+      "bytes": 2003,
+      "sha256": "5232e77ee000b51de79d1a62a61339da1497360a42a0cc2e470afb3bd6eba3d8",
+      "crc32": "b665154a"
+    },
+    {
+      "path": "docs/architecture/AR-05/v0.1/03_UNIVERSAL_ARCHITECTURE.md",
+      "archiveMember": "BLOB_AR05_v0.1/03_UNIVERSAL_ARCHITECTURE.md",
+      "bytes": 2051,
+      "sha256": "ca210b916f88c29421fdbd4b7da7fd7da6799eb29bab57c8ba2736416d3a457b",
+      "crc32": "cc82aab9"
+    },
+    {
+      "path": "docs/architecture/AR-05/v0.1/04_RELIC_COMPANION_CONTINUITY.md",
+      "archiveMember": "BLOB_AR05_v0.1/04_RELIC_COMPANION_CONTINUITY.md",
+      "bytes": 1526,
+      "sha256": "f89cf5bae1f544ab45bb1228256abab913b692f2405df971275a62c40a2ba1e9",
+      "crc32": "818440a9"
+    },
+    {
+      "path": "docs/architecture/AR-05/v0.1/05_ACTS_AND_MIRROR.md",
+      "archiveMember": "BLOB_AR05_v0.1/05_ACTS_AND_MIRROR.md",
+      "bytes": 1749,
+      "sha256": "ad2c32194b825a6e0f7d2863b46def2ad564f8352b3cb577783853dde679b006",
+      "crc32": "6dbdb522"
+    },
+    {
+      "path": "docs/architecture/AR-05/v0.1/06_OWNERSHIP_AND_DEPENDENCIES.md",
+      "archiveMember": "BLOB_AR05_v0.1/06_OWNERSHIP_AND_DEPENDENCIES.md",
+      "bytes": 1652,
+      "sha256": "9876ddcd26b72ad6898784090295357c9171d3f1c4ce8419c07169acac121b06",
+      "crc32": "8702c16e"
+    },
+    {
+      "path": "docs/architecture/AR-05/v0.1/07_QUALIFICATION_AND_EVIDENCE.md",
+      "archiveMember": "BLOB_AR05_v0.1/07_QUALIFICATION_AND_EVIDENCE.md",
+      "bytes": 2463,
+      "sha256": "4c6f2f90c2b94f149275bcb92e6b24606f8397665ede88636598e5f089b8fe12",
+      "crc32": "0f82aa1e"
+    },
+    {
+      "path": "docs/architecture/AR-05/v0.1/08_FREEZE_AND_OPEN_REGISTER.md",
+      "archiveMember": "BLOB_AR05_v0.1/08_FREEZE_AND_OPEN_REGISTER.md",
+      "bytes": 1440,
+      "sha256": "af5861b8dd8b5a47459f928468e3ef0c31212b9d65c3493a39d78ae73001412c",
+      "crc32": "68861a1c"
+    },
+    {
+      "path": "docs/architecture/AR-05/v0.1/09_SOURCE_MANIFEST.json",
+      "archiveMember": "BLOB_AR05_v0.1/09_SOURCE_MANIFEST.json",
+      "bytes": 2428,
+      "sha256": "a2cf9a20553785ad978587f140e4ac1033e65155468d88a97f64e29e4aad1ae5",
+      "crc32": "ea2d7913"
+    },
+    {
+      "path": "docs/architecture/AR-05/v0.1/BLOB_MASTER_ARCHITECTURE_v0.1.md",
+      "archiveMember": "BLOB_AR05_v0.1/BLOB_MASTER_ARCHITECTURE_v0.1.md",
+      "bytes": 14707,
+      "sha256": "7051aae7e8847497ef06fc0443e2de9417c6484a32ac1ef9456c150b61e23352",
+      "crc32": "e8c58275"
+    }
+  ],
+  "sourceManifestIdentityChecks": [
+    {
+      "filename": "BLOB_Filled_V1_Region_Specs_Pack.zip",
+      "bytes": 14015,
+      "sha256": "78f0248171e7672fe98ece919c3536a6ea41f4af4f81cb016c836241b28f04bf",
+      "identity": "not located in bounded mounted search",
+      "contentReview": "not performed"
+    },
+    {
+      "filename": "BLOB_Full_Blueprint_Document.docx",
+      "bytes": 43622,
+      "sha256": "f976b929600e1a613ebddcec1cb3f924eeffb31c0edb2972d7cf0cbd62f0a430",
+      "identity": "not located in bounded mounted search",
+      "contentReview": "not performed"
+    },
+    {
+      "filename": "BLOB_Implementation_Template_Pack_v1.zip",
+      "bytes": 6544,
+      "sha256": "1c7a6383df6b1efacb0ec0bd88e22a8360b8c5b8c5cf1cdac5f98f1f0036c6fe",
+      "identity": "not located in bounded mounted search",
+      "contentReview": "not performed"
+    },
+    {
+      "filename": "BLOB_MASTER_BLUEPRINT_REFERENCE.md",
+      "bytes": 14211,
+      "sha256": "4a05d3144319f6cea9d535924d17c5a3948a332796d07b27a1526cf2f9427a67",
+      "identity": "not located in bounded mounted search",
+      "contentReview": "not performed"
+    },
+    {
+      "filename": "BLOB_Master_Pack_v1.zip",
+      "bytes": 8134981,
+      "sha256": "ba30ca0a244ff7c7bcbb4c2f7b40cdb16c8c8258d0c260af7cd511c1d27cd4e4",
+      "identity": "not located in bounded mounted search",
+      "contentReview": "not performed"
+    },
+    {
+      "filename": "BLOB_Master_Source_Index_v1.md",
+      "bytes": 5088,
+      "sha256": "4284eebfaafd36bdfb119416129cc0052746335e8f2e26c947868e330e3fb943",
+      "identity": "not located in bounded mounted search",
+      "contentReview": "not performed"
+    },
+    {
+      "filename": "BLOB_Project_Structure_v5.zip",
+      "bytes": 14266,
+      "sha256": "77174185230e1278858982f929355c9dda1674c65a14685af14ef03d1236da6f",
+      "identity": "not located in bounded mounted search",
+      "contentReview": "not performed"
+    },
+    {
+      "filename": "BLOB_SANDBOX_V2.zip",
+      "bytes": 49555,
+      "sha256": "4af988a26bfb300da544a68da5ae0b8857bc75881f5961bb02d0b0ced45299b1",
+      "identity": "match",
+      "contentReview": "not performed",
+      "sameNameFilesRead": 1,
+      "matchingCopies": 1,
+      "distinctFingerprints": [
+        {
+          "bytes": 49555,
+          "sha256": "4af988a26bfb300da544a68da5ae0b8857bc75881f5961bb02d0b0ced45299b1"
+        }
+      ]
+    },
+    {
+      "filename": "BLOB_V1_Packs_Collection.docx",
+      "bytes": 42100,
+      "sha256": "4d2a56a00a79f579a2f957b6d5b29784514c3cbe5861796dd8c3a1a54c0f0c44",
+      "identity": "not located in bounded mounted search",
+      "contentReview": "not performed"
+    },
+    {
+      "filename": "BLOB_V1_Packs_Source_Docs.zip",
+      "bytes": 9190,
+      "sha256": "e59df2303cb26545321e5faeb94f7be3cb308a3ca07fc9595dacc8873f4059f4",
+      "identity": "not located in bounded mounted search",
+      "contentReview": "not performed"
+    },
+    {
+      "filename": "BLOB_World_Blueprint_v1.docx",
+      "bytes": 7842551,
+      "sha256": "9aea42abf97861069d78a878a6a1bd35dc526a979866e7d520a5716e5cff3675",
+      "identity": "not located in bounded mounted search",
+      "contentReview": "not performed"
+    },
+    {
+      "filename": "BLOB_World_Chemistry_Workbook_v1_45_refreshed.xlsx",
+      "bytes": 425907,
+      "sha256": "0318660ddd9eca478e1abe7ecac02548fb937eeb33035c56d178cdaeea641ffb",
+      "identity": "not located in bounded mounted search",
+      "contentReview": "not performed"
+    },
+    {
+      "filename": "BLOB_v4_REFERENCE.zip",
+      "bytes": 1052984,
+      "sha256": "5ddcdfe50ddaa75778f52ac44b7af164b1ba3f9764c42a794be81499e997f2c9",
+      "identity": "not located in bounded mounted search",
+      "contentReview": "not performed"
+    },
+    {
+      "filename": "BUILD_STRATEGY_REFERENCE.md",
+      "bytes": 15132,
+      "sha256": "34ad021eb4bdffa2d4942d96cbd9eac11dbfabd4c008f0bd4b1a58749bf450ef",
+      "identity": "match",
+      "contentReview": "not performed",
+      "sameNameFilesRead": 1,
+      "matchingCopies": 1,
+      "distinctFingerprints": [
+        {
+          "bytes": 15132,
+          "sha256": "34ad021eb4bdffa2d4942d96cbd9eac11dbfabd4c008f0bd4b1a58749bf450ef"
+        }
+      ]
+    },
+    {
+      "filename": "HOST_CORE_Blueprint_v1_reference_docs(2).zip",
+      "bytes": 91796,
+      "sha256": "94e182b45e56d05aac36419ed13f6138c32dc6715926388b20072bccd0f5759c",
+      "identity": "not located in bounded mounted search",
+      "contentReview": "not performed"
+    }
+  ],
+  "sourceSearch": {
+    "scope": "Exact supplied basenames in mounted Drive by filename and SHA-256 only",
+    "discoveryExitCode": 0,
+    "discoveryErrors": false
+  },
+  "reference": {
+    "v2": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+    "v3": "d58f41788746920821262d10dd7a7d14ccd85d45",
+    "in05": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+    "in06": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+    "ci10": "286da835ab8ef6cfbcf5a58e7d2a68e8f3d39b56",
+    "linuxQualification": "356a662d714fb58449279ffc500a3299fc840b4e"
+  },
+  "delivery": {
+    "base": "d58f41788746920821262d10dd7a7d14ccd85d45",
+    "branch": "docs/ar05-master-reference-v0.1",
+    "changes": [
+      {
+        "path": "docs/architecture/AR-05/NEXT-ENGINEERING-WORK-ORDER.md",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/REGISTRATION-MANIFEST.json",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/REGISTRATION.md",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/SOURCE-AUTHORITY-REGISTER.md",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/WAVE15-ENGINEERING-RECONCILIATION.md",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/v0.1/00_README.md",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/v0.1/01_SOURCE_AUTHORITY.md",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/v0.1/02_WORLD_AND_CORE.md",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/v0.1/03_UNIVERSAL_ARCHITECTURE.md",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/v0.1/04_RELIC_COMPANION_CONTINUITY.md",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/v0.1/05_ACTS_AND_MIRROR.md",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/v0.1/06_OWNERSHIP_AND_DEPENDENCIES.md",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/v0.1/07_QUALIFICATION_AND_EVIDENCE.md",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/v0.1/08_FREEZE_AND_OPEN_REGISTER.md",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/v0.1/09_SOURCE_MANIFEST.json",
+        "status": "added"
+      },
+      {
+        "path": "docs/architecture/AR-05/v0.1/BLOB_MASTER_ARCHITECTURE_v0.1.md",
+        "status": "added"
+      }
+    ],
+    "supplementalFingerprints": [
+      {
+        "path": "docs/architecture/AR-05/REGISTRATION.md",
+        "sha256": "010c3a7d7763320c65f36b329467f536d63f1f8ea55e6ed9738c24bd0649f32f",
+        "bytes": 3606
+      },
+      {
+        "path": "docs/architecture/AR-05/SOURCE-AUTHORITY-REGISTER.md",
+        "sha256": "b68464831073ee8caafa4dd72d28e41fcdc7cd8fa12712efd95db4be79f02222",
+        "bytes": 4847
+      },
+      {
+        "path": "docs/architecture/AR-05/WAVE15-ENGINEERING-RECONCILIATION.md",
+        "sha256": "02e9612a173a633f2b2eefdd5eb9528c5ac05f366e2aa84cd1e5997ee5e62c05",
+        "bytes": 16484
+      },
+      {
+        "path": "docs/architecture/AR-05/NEXT-ENGINEERING-WORK-ORDER.md",
+        "sha256": "25796b2149b07f2a433b92544c8b6552b4a7f739cec5bacf2596757c52593759",
+        "bytes": 6836
+      }
+    ],
+    "manifestSelfFingerprint": "Recorded in the publication receipt",
+    "productionChanges": 0
+  },
+  "verification": {
+    "wave15ArchiveCounts": {
+      "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4": 28,
+      "d58f41788746920821262d10dd7a7d14ccd85d45": 15
+    },
+    "v3LiveReadback": {
+      "run": 46307966548,
+      "workflowRevision": "356a662d714fb58449279ffc500a3299fc840b4e",
+      "jobs": [
+        {
+          "id": 141487578175,
+          "name": "Published v2 fixtures on pinned Linux",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 141487578576,
+          "name": "native-cx02-replay",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "artifacts": [
+        {
+          "id": 15328054804,
+          "name": "blob-w15v3-v2-fixtures",
+          "sha256": "6da194b0f8497594eb891bae1db4e1afdfdd66f67751238eeff4c0023905d617",
+          "bytes": 2921,
+          "expired": false,
+          "revision": "356a662d714fb58449279ffc500a3299fc840b4e"
+        },
+        {
+          "id": 15328039928,
+          "name": "blob-w15v3-v2-cx02-browser",
+          "sha256": "d02329224f0350925fc73777e8311ec0c628b0936af84d31a2c0370e45bd0874",
+          "bytes": 6275697,
+          "expired": false,
+          "revision": "356a662d714fb58449279ffc500a3299fc840b4e"
+        }
+      ]
+    },
+    "historicalHostedZIPs": 12,
+    "recoveryFiles": 91
+  }
+}

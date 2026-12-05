@@ -1,0 +1,23 @@
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: locked HC031A1 owner drifted: src/audio/EventAnchoredHostAudioSystem.js
++ actual - expected
+
++ '422947c9573b4a64fd944c82b4e0ab73aa4245aec51a34873d5063c3aa0a7813'
+- '1aca02b5326966750baf78739c16dfd8dce8cc54db78aa7852cb936a124f1972'
+
+    at file:///E:/BLOB-CH03-P1/repository/scripts/validateHC031BGraveIIResonanceGameplay.mjs:26:10
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '422947c9573b4a64fd944c82b4e0ab73aa4245aec51a34873d5063c3aa0a7813',
+  expected: '1aca02b5326966750baf78739c16dfd8dce8cc54db78aa7852cb936a124f1972',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.14.0

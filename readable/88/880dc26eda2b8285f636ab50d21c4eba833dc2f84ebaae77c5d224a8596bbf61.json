@@ -1,0 +1,135 @@
+{
+  "FOCUSED": {
+    "source": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+    "files": [
+      "scripts/testPI08NativeAttachment.mjs"
+    ],
+    "expected": 13,
+    "counts": {
+      "tests": 13,
+      "pass": 13,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": true,
+    "rawSHA256": "0f744d6d8bba9aa705536f8466e10076b0a451576875bf9e1f62f4f7822f5460"
+  },
+  "V8-SUPPORT": {
+    "source": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+    "files": [
+      "scripts/testW15SiltNormalSupport.mjs"
+    ],
+    "expected": 13,
+    "counts": {
+      "tests": 13,
+      "pass": 13,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": true,
+    "rawSHA256": "b27c4614756c0fad17b904a90d6d62a1b41ced1fbcf04b33aa0c5002f159ff88"
+  },
+  "PI04-MOUNTED": {
+    "source": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+    "files": [
+      "scripts/testPI04SiltPairMomentum.mjs"
+    ],
+    "expected": 15,
+    "counts": {
+      "tests": 15,
+      "pass": 15,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": true,
+    "rawSHA256": "b1f3f402a5f4570fd4ceceada510645a15f0f824709ab371acad63632092cdde"
+  },
+  "PI03-PI04": {
+    "source": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+    "files": [
+      "scripts/testPI03FreeMaterialContact.mjs",
+      "scripts/testPI04SiltPairMomentum.mjs"
+    ],
+    "expected": 24,
+    "counts": {
+      "tests": 24,
+      "pass": 24,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": true,
+    "rawSHA256": "bf134b85dd17b4c6425ab5d013c142c4b796ac6872b26ca0a9f127197698eacc"
+  },
+  "F1-B5-CH02": {
+    "source": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+    "files": [
+      "scripts/testF1SiltFlow.mjs",
+      "scripts/testB5FlowReserveSettlement.mjs",
+      "scripts/testCH02SiltShelfConsequence.mjs"
+    ],
+    "expected": 42,
+    "counts": {
+      "tests": 42,
+      "pass": 42,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": true,
+    "rawSHA256": "95c4efe9ddd3e66362edbf191b9fe54e5ee5644b9531b1bc2a3c76a002cd60cb"
+  },
+  "T1-return-Hub": {
+    "source": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+    "files": [
+      "scripts/testT1ReturnReadout.mjs"
+    ],
+    "expected": 10,
+    "counts": {
+      "tests": 10,
+      "pass": 10,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": true,
+    "rawSHA256": "1cc8638678bda54169e97433ec9074473bff4611dc4df451f07ac2e2f57aea50"
+  },
+  "PI07-reference": {
+    "source": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+    "files": [
+      "EVIDENCE/director/wave-15/v2/lab/pi07-supported/pi07-sliding-reference.test.mjs",
+      "EVIDENCE/director/wave-15/v2/lab/pi07-supported/supported-pair.test.mjs"
+    ],
+    "expected": 14,
+    "counts": {
+      "tests": 14,
+      "pass": 14,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": true,
+    "rawSHA256": "794e804670416486e8870591c50e1142f7b7b513dca0fe6e6dc1251136c3905c"
+  },
+  "IN06-isolated": {
+    "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+    "files": [
+      "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs",
+      "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs"
+    ],
+    "expected": 17,
+    "counts": {
+      "tests": 17,
+      "pass": 17,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": true,
+    "rawSHA256": "8286b83898a2994bfa4a249953dabfb363efc55fde9b732c2d3126967ee13900"
+  }
+}

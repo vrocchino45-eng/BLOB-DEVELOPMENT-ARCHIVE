@@ -1,0 +1,189 @@
+{
+  "base": "a38e7401d9f929a96f17bfee84cde7e303fd3456",
+  "focused": {
+    "label": "focused-ch03",
+    "args": [
+      "--test",
+      "--test-reporter=tap",
+      "scripts/testCH03GraveRecoilSettling.mjs"
+    ],
+    "exit": 0,
+    "signal": null,
+    "tests": 29,
+    "pass": 29,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "maintained": {
+    "label": "maintained-ch02-and-ch03",
+    "args": [
+      "--test",
+      "--test-reporter=tap",
+      "--test-concurrency=3",
+      "scripts/testWave1CoreEngine.mjs",
+      "scripts/testWave1VerbInteraction.mjs",
+      "scripts/testWave1HostResponse.mjs",
+      "scripts/testWave1FeedbackState.mjs",
+      "scripts/testWave1TargetLifecycle.mjs",
+      "scripts/testF1SiltFlow.mjs",
+      "scripts/testC2CascadeVisuals.mjs",
+      "scripts/testC2ContextualLabels.mjs",
+      "scripts/testLocalSiltSeepExchange.mjs",
+      "scripts/testLocalSiltEcologicalResistance.mjs",
+      "scripts/testSiltHeldMotionReporting.mjs",
+      "scripts/testB5FlowReserveSettlement.mjs",
+      "scripts/testB5GraveCoreFeedback.mjs",
+      "scripts/testC63RouteReadiness.mjs",
+      "scripts/testT1ReturnReadout.mjs",
+      "scripts/testWC01VascularReadability.mjs",
+      "scripts/testWC01VascularCaption.mjs",
+      "scripts/testCH01VascularRecovery.mjs",
+      "scripts/testCH02SiltShelfConsequence.mjs",
+      "scripts/testCH03GraveRecoilSettling.mjs"
+    ],
+    "exit": 0,
+    "signal": null,
+    "tests": 210,
+    "pass": 210,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0,
+    "sharedCH02P1": 181,
+    "newCH03": 29
+  },
+  "supplemental": [
+    {
+      "label": "verifyWave1CoreProfiles",
+      "args": [
+        "scripts/verifyWave1CoreProfiles.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "checkC63HubRouteAccess",
+      "args": [
+        "scripts/checkC63HubRouteAccess.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "validateRecipeDataLoad",
+      "args": [
+        "scripts/validateRecipeDataLoad.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "smokeHC031W1StabilizedAimLocalContact",
+      "args": [
+        "scripts/smokeHC031W1StabilizedAimLocalContact.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "smokeHC031U21RelationshipIntentLatch",
+      "args": [
+        "scripts/smokeHC031U21RelationshipIntentLatch.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "validateLS1BLivingSiltMaterialCycle",
+      "args": [
+        "scripts/validateLS1BLivingSiltMaterialCycle.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "validateHC016QTenderCompanion",
+      "args": [
+        "scripts/validateHC016QTenderCompanion.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "validateHC031C2FragmentFieldCapture",
+      "args": [
+        "scripts/validateHC031C2FragmentFieldCapture.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "validateHC031DRuptureConsequence",
+      "args": [
+        "scripts/validateHC031DRuptureConsequence.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    }
+  ],
+  "mountedHub": 18,
+  "historical": [
+    {
+      "name": "validateHC016FGraveRoundtrip",
+      "exit": 1,
+      "status": "reproduced_ch02_p1_exception"
+    },
+    {
+      "name": "validateHC031A1GraveIIOctaveResonance",
+      "exit": 1,
+      "status": "reproduced_ch02_p1_exception"
+    },
+    {
+      "name": "validateHC031BGraveIIResonanceGameplay",
+      "exit": 1,
+      "status": "reproduced_ch02_p1_exception"
+    },
+    {
+      "name": "validateHC024C1CoreWorkReadability",
+      "exit": 1,
+      "status": "reproduced_ch02_p1_exception"
+    },
+    {
+      "name": "validateHC024C2RetainedAnatomyManipulation",
+      "exit": 1,
+      "status": "reproduced_ch02_p1_exception"
+    }
+  ],
+  "build": {
+    "label": "production-build",
+    "args": [
+      "node_modules/vite/bin/vite.js",
+      "build",
+      "--outDir",
+      "E:\\BLOB-CH03-I1\\evidence\\dist-verified"
+    ],
+    "exit": 0,
+    "signal": null,
+    "files": 541,
+    "unchangedStaticFiles": 536,
+    "generatedScripts": [
+      {
+        "path": "assets/ChemistryDebugPanel-CLxc9Y0b.js",
+        "sha256": "485ae9dbde47c4e84360cdc468af06151fdb397fdbe46da2ca6b75e732d8e268"
+      },
+      {
+        "path": "assets/index-BYQeXmn-.js",
+        "sha256": "a780568cb322816deee56d4e9dc8b5d7b9970d88e769543515af0a09cbae752c"
+      },
+      {
+        "path": "assets/RecipeDebugOverlay-D-EE6lyq.js",
+        "sha256": "20adeee479e776fb71149979a44399543d595381d14368188beef1be2cfd421d"
+      },
+      {
+        "path": "assets/RuntimeDiagnosticSummary-DAeLP2Sg.js",
+        "sha256": "bc62d50f18111b6eca99614050a04d62007160f390d4f48a1d890bc036d9037f"
+      }
+    ],
+    "matchedCH02ScriptRoles": true
+  }
+}

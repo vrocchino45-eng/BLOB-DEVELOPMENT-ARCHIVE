@@ -1,0 +1,74 @@
+{
+  "branch": "integration/pi02-p1",
+  "commit": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+  "parent": "8a15b59530733fdccc61118b4d8f14174f49566a",
+  "checkout": "E:/BLOB-PARALLEL-CONVERGENCE-WAVE-02/track-a/repository",
+  "clean": true,
+  "patchSHA256": "8edd4520524804ad9c778bf24f1ebf64c8a68ecef93c041ea46c07eb17b3c7ea",
+  "files": [
+    {
+      "file": "src/contact/SiltTrajectoryMemory.js",
+      "change": "modified",
+      "sha256": "0414184ef505462e512721723a76b7dbb6f396c9e204d572fed4e679abd71fc2",
+      "baselineSHA256": "1de5c25bbd50d869b79a8fd040a332b5b837a5bea320e0a68e1fcbc39fd4790a",
+      "baselineEnding": "LF",
+      "candidateEnding": "LF",
+      "bytes": 7668,
+      "blob": "fe9a7aa53c2e6b6a0147b395999f01d4ae362ae0"
+    },
+    {
+      "file": "src/input/InputSystem.js",
+      "change": "modified",
+      "sha256": "dd4859c02f583fac51694d73019983a8bab53c4ddb5805c54ed0530da58957dc",
+      "baselineSHA256": "178f4a90cc5a71313ff0504dfe7d6a8390e7078976855d14c290e082d2b14b9c",
+      "baselineEnding": "LF",
+      "candidateEnding": "LF",
+      "bytes": 49449,
+      "blob": "4a903195da7ba612837a4d077728af04c62999f2"
+    },
+    {
+      "file": "src/player/CoreRadialPerformanceSystem.js",
+      "change": "modified",
+      "sha256": "4fafffef6eb8da9d425e3acb54fbab3fc5cdfeafd7d1548723826d7006a4cde7",
+      "baselineSHA256": "9f6ad9b0aff44be1cacdfa123a0e01f96352bc80bbb94d1a56ae993c49c3e04d",
+      "baselineEnding": "LF",
+      "candidateEnding": "LF",
+      "bytes": 27384,
+      "blob": "be4a75efe6f3f95eddd1452ac927298f39279069"
+    },
+    {
+      "file": "src/routes/SiltPressureRouteSystem.js",
+      "change": "modified",
+      "sha256": "756f353689c1124f6330fe4bf4e49a642a09d3f08160d24df4abe5ac4a2bbfbd",
+      "baselineSHA256": "9d245e41fd5beaf9860d9b57524498ff22544434aab430089687d76d7d2f3b11",
+      "baselineEnding": "CRLF",
+      "candidateEnding": "CRLF",
+      "bytes": 153099,
+      "blob": "7e330bb93360499ff41a08071f05a75b32c794d5"
+    },
+    {
+      "file": "src/targeting/TargetingSystem.js",
+      "change": "modified",
+      "sha256": "3a212674122b216793ce807e76d5eee7a69fc9269bbc58835b1c56f4eaa98ca0",
+      "baselineSHA256": "db3deb3c75ebe9b95e81ae8f6599c06ac0e252d61de95e65085e20cb959b0068",
+      "baselineEnding": "CRLF",
+      "candidateEnding": "CRLF",
+      "bytes": 60746,
+      "blob": "2720856fa783507e2af56212da7bd8ce173833c0"
+    },
+    {
+      "file": "scripts/testPI02DirectedSiltLaunch.mjs",
+      "change": "added",
+      "sha256": "8595821fe54361afead3c17541c725088b69048ac605260b3ed574ab57ebbe86",
+      "baselineSHA256": null,
+      "baselineEnding": null,
+      "candidateEnding": "LF",
+      "bytes": 21229,
+      "blob": "b4181e8dc9882768d80a36211e7e79d1e0dddaed"
+    }
+  ],
+  "checkoutBytesEqualStagedAndCommittedBlobs": true,
+  "protectedVerification": "protected-verification.json",
+  "gates": "promotion-gate.json",
+  "localOnly": true
+}

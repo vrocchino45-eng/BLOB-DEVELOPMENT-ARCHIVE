@@ -1,0 +1,20 @@
+vite v7.1.0 building for production...
+transforming...
+✓ 181 modules transformed.
+rendering chunks...
+computing gzip size...
+../evidence/dist-verified/index.html                                       2.17 kB │ gzip:   0.75 kB
+../evidence/dist-verified/assets/RuntimeDiagnosticSummary-BVPzy4dV.js     10.27 kB │ gzip:   3.89 kB
+../evidence/dist-verified/assets/ChemistryDebugPanel-BnZ2vf2B.js          26.49 kB │ gzip:   8.33 kB
+../evidence/dist-verified/assets/RecipeDebugOverlay-8EraESpq.js           45.63 kB │ gzip:  14.18 kB
+../evidence/dist-verified/assets/index-o64MFSNl.js                     2,829.70 kB │ gzip: 738.77 kB
+✓ built in 1m 9s
+
+(!) outDir E:\BLOB-CH02-P1\evidence\dist-verified is not inside project root and will not be emptied.
+Use --emptyOutDir to override.
+
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.

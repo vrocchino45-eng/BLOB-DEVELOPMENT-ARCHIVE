@@ -1,0 +1,58 @@
+  readWaitingPocketAuthorization(unit, step, frameState) {
+    const pocket = this.waitingPocket;
+    if (!pocket) return 'disabled';
+    if (!this.livingCycle?.units.includes(unit)) return 'invalid-identity';
+    if (!step || step.hostId !== pocket.geometry.hostId || step.cellId !== pocket.geometry.cellId
+      || step.mountCount !== this.mountCount || step.mountSequence !== frameState.firstSliceRuntimeMount?.mountSequence) return 'stale-mount';
+    if (siltFlowUnavailableReason(frameState) || !this.siltRigidLocalFrame()) return 'interrupted';
+    if (pocket.active && pocket.active.unitId !== unit.id) return 'occupied';
+    const owner = this.materialIdentity.get(unit.id);
+    if (unit.phase !== pocket.geometry.phase || unit.generation !== pocket.geometry.generation
+      || owner?.originSignature !== pocket.geometry.originSignature || owner.owner !== 'environment'
+      || owner.representation !== 'individual' || this.siltGrip.heldId === unit.id
+      || this.siltPlateSeat.isSeated(unit.id)) return 'incompatible-material';
+    const record = this.siltTrajectory.free.get(unit.id)?.freeContact;
+    const origin = record?.source;
+    const scope = ['hostId', 'cellId', 'mountCount', 'mountSequence'];
+    if (!origin || origin.generation !== unit.generation || !scope.every(key => origin[key] === step[key])) return 'unauthenticated-release';
+    if (pocket.active) return pocket.active.releaseSequence === record.releaseSequence ? 'eligible' : 'unauthenticated-release';
+    if (step.frame !== origin.frame || step.substep !== origin.substep) return 'unauthenticated-release';
+    return 'eligible';
+  }
+
+  closeWaitingPocket(reason, step) {
+    const pocket = this.waitingPocket;
+    if (!pocket?.active) return;
+    pocket.lastExit = { ...pocket.active, reason, step };
+    pocket.active = null;
+  }
+
+  advanceWaitingPocket(unit, step, frameState) {
+    const pocket = this.waitingPocket;
+    if (!pocket || pocket.mode !== 'supported') return null;
+    const reason = this.readWaitingPocketAuthorization(unit, step, frameState);
+    if (reason !== 'eligible') {
+      if (pocket.active?.unitId === unit.id) this.closeWaitingPocket(reason, step);
+      return null;
+    }
+    if (!pocket.active) {
+      const { releaseSequence } = this.siltTrajectory.free.get(unit.id).freeContact;
+      pocket.active = { unitId: unit.id, generation: unit.generation, releaseSequence, inside: false,
+        ingress: null, launchStep: step };
+    }
+    return { geometry: pocket.geometry, inside: pocket.active.inside };
+  }
+
+  publishWaitingPocketMotion(motion, step) {
+    const pocket = this.waitingPocket;
+    if (!pocket?.active || !motion) return;
+    pocket.active.inside = motion.inside;
+    if (motion.ingress && !pocket.active.ingress) {
+      pocket.active.ingress = { siteId: pocket.geometry.id, position: motion.ingress, step };
+    }
+    pocket.lastMotion = { siteId: pocket.geometry.id, unitId: pocket.active.unitId,
+      releaseSequence: pocket.active.releaseSequence, step, ...motion };
+    if (motion.separated) this.closeWaitingPocket('separated', step);
+  }
+
+

@@ -1,0 +1,92 @@
+{
+  "version": 3,
+  "authority": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+  "baseline": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "candidate": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+  "originalTooling": "286da835ab8ef6cfbcf5a58e7d2a68e8f3d39b56",
+  "qualification": {
+    "workflowCommit": "356a662d714fb58449279ffc500a3299fc840b4e",
+    "actionsRun": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/actions/runs/46307966548",
+    "deterministic": 25,
+    "chromiumSamples": 480,
+    "preparedHumanMinutes": 23
+  },
+  "dispositions": {
+    "native": "pending owner admission",
+    "IN06": "awaiting Director",
+    "M01": "unqualified",
+    "wave16": "unopened"
+  },
+  "documents": [
+    {
+      "name": "BOUNDARY-WITNESSES.json",
+      "sha256": "b1edf8a7df86ca1802b4797ffde34a957e81cd685442ff7d116aef05d00c162d",
+      "bytes": 3773
+    },
+    {
+      "name": "IN06-DIRECTOR-ADMISSION.json",
+      "sha256": "c6da7bd7ea92645f5588cbd17c9fbe462128a0daef5a66f3a5136bef7ffaeb74",
+      "bytes": 2531
+    },
+    {
+      "name": "NATIVE-FOUNDATION.md",
+      "sha256": "051584d1e08357a06a223d55be961fece8917d039b870c4c6a35c783669fbe61",
+      "bytes": 10407
+    },
+    {
+      "name": "NATIVE-STRUCTURE-CASES.json",
+      "sha256": "701524f56185b211bcb490d7e91e47e57714b86d945657929c5bdb5651e6bf44",
+      "bytes": 4073
+    },
+    {
+      "name": "PRESERVED-AUTHORITY.json",
+      "sha256": "667a9484f5ca5e3876f6ba7eb065c329d95052fc63d3f7eace9a8f0e1449c04f",
+      "bytes": 1076
+    },
+    {
+      "name": "README.md",
+      "sha256": "722e3cd1f0aad11c5296e9b335080ced55836cb039bd8dff6dd0022fa05f444d",
+      "bytes": 6877
+    },
+    {
+      "name": "results/HOSTED-LINUX.json",
+      "sha256": "aef2c489f724720c4707c8ce25c0009ecf5c226f865492ce33fcb957c70dff27",
+      "bytes": 7892
+    },
+    {
+      "name": "results/IN06-original-17.tap",
+      "sha256": "d4f7ab5a3a20fbb79ff5b6afaa8587d958a6b2abd08a1c2c1648c81b4dffb769",
+      "bytes": 4006
+    },
+    {
+      "name": "results/Native-Shelf-regressions.tap",
+      "sha256": "d36fad68fe6af4fde807a90448a2ceea53a55d0ac67da5b2d7eb0fa47cb7f1c3",
+      "bytes": 10424
+    },
+    {
+      "name": "results/PF11-COLD-WARM.json",
+      "sha256": "402c06f31b300fe8003e96378edaf1d7b43918f90280d66f5565ccc14298557c",
+      "bytes": 5611
+    },
+    {
+      "name": "results/WINDOWS-FOCUSED.json",
+      "sha256": "18d252b58bb82d9e8068ec390543463adbb72ebead03f45ddc5b59cbf0765bf2",
+      "bytes": 751
+    },
+    {
+      "name": "results/WINDOWS-V2-BUILD.json",
+      "sha256": "bd677018fbb223793bef8c0f89cbe195e71b8d1e33f6a93188b0c8bc69c2e290",
+      "bytes": 1742
+    },
+    {
+      "name": "tools/observe-boundaries.mjs",
+      "sha256": "e04a9b6792d6b5ea7c461921cfb3929ad33ac85bd981aa6050836db7a5af9a24",
+      "bytes": 4383
+    },
+    {
+      "name": "tools/pf11-reproduce.cjs",
+      "sha256": "f0079421de91294cd43dd534f58fc611863249f050da96c8a587848f46e01f4c",
+      "bytes": 4243
+    }
+  ]
+}

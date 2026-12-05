@@ -1,0 +1,1127 @@
+TAP version 13
+# Subtest: Production registration keeps settlement opt-in and between Flow and telemetry
+ok 1 - Production registration keeps settlement opt-in and between Flow and telemetry
+  ---
+  duration_ms: 1299.8688
+  type: 'test'
+  ...
+# Subtest: Selection, misalignment, dwell and receiver rejection each leave reserve equal to idle
+ok 2 - Selection, misalignment, dwell and receiver rejection each leave reserve equal to idle
+  ---
+  duration_ms: 1001.6879
+  type: 'test'
+  ...
+# Subtest: A short delivery preserves same-step pressure and imprint and updates the next profile
+ok 3 - A short delivery preserves same-step pressure and imprint and updates the next profile
+  ---
+  duration_ms: 394.5013
+  type: 'test'
+  ...
+# Short delivery reserve 0.628800000 → 0.628709381 at I=0.183691, R=0.328881
+# Subtest: Sustained delivery preserves overload at matched profiles and costs only accepted work
+ok 4 - Sustained delivery preserves overload at matched profiles and costs only accepted work
+  ---
+  duration_ms: 916.4109
+  type: 'test'
+  ...
+# Full RT overload at step 71, total debit 0.008429644, reserve 0.749070356
+# Subtest: Returned resistance scales the cost, and the debit clips at low and empty reserve
+ok 5 - Returned resistance scales the cost, and the debit clips at low and empty reserve
+  ---
+  duration_ms: 332.2733
+  type: 'test'
+  ...
+# Returned resistance 0.328881 → 0.496881, debit 0.000090606 → 0.000102623
+# Subtest: Zero, stale, mismatched and replayed deliveries never debit reserve or replace last settlement
+ok 6 - Zero, stale, mismatched and replayed deliveries never debit reserve or replace last settlement
+  ---
+  duration_ms: 164.7226
+  type: 'test'
+  ...
+# Subtest: Fixed and catch-up steps agree and the final debit survives release or unmount
+ok 7 - Fixed and catch-up steps agree and the final debit survives release or unmount
+  ---
+  duration_ms: 728.756
+  type: 'test'
+  ...
+# Subtest: Legal radial placements feed real current and retain their existing profiles
+ok 8 - Legal radial placements feed real current and retain their existing profiles
+  ---
+  duration_ms: 580.0684
+  type: 'test'
+  ...
+# First membrane/deep delivery debits 0.000077472/0.000104885
+# Subtest: Mounted Flow leaves the subsequent authenticated B5-B Grave recovery unchanged
+ok 9 - Mounted Flow leaves the subsequent authenticated B5-B Grave recovery unchanged
+  ---
+  duration_ms: 3703.3947
+  type: 'test'
+  ...
+# Subtest: An authenticated release reduces only Stabilize demand during measured, marginal trace recovery
+ok 10 - An authenticated release reduces only Stabilize demand during measured, marginal trace recovery
+  ---
+  duration_ms: 3020.5302
+  type: 'test'
+  ...
+# Unarranged Core: reserve spent 0.000750000 → 0.000730795, Stabilize demand 0.2 → 0.195, recovery/s 0.431038/0.307884
+# Subtest: Intact, out-of-range, unheld, unread, unsettled and fully clipped traces emit no witness
+ok 11 - Intact, out-of-range, unheld, unread, unsettled and fully clipped traces emit no witness
+  ---
+  duration_ms: 4145.8705
+  type: 'test'
+  ...
+# Subtest: Earned Core sets the same recovery ceiling in both cases and suppresses false feedback
+ok 12 - Earned Core sets the same recovery ceiling in both cases and suppresses false feedback
+  ---
+  duration_ms: 796.6061
+  type: 'test'
+  ...
+# Earned Grave Core: reserve spent 0.000750000 → 0.000750000, Stabilize demand 0.2 → 0.2, recovery/s 0.483000/0.345000
+# Subtest: Two Core Work layouts retain their cost law, including concurrent verbs and paired coordination
+ok 13 - Two Core Work layouts retain their cost law, including concurrent verbs and paired coordination
+  ---
+  duration_ms: 3310.4483
+  type: 'test'
+  ...
+# deep_core: reserve spent 0.000953908 → 0.000947094, Stabilize demand 0.142 → 0.138, recovery/s 0.431038/0.307884
+# membrane: reserve spent 0.007412986 → 0.007353078, Stabilize demand 0.31 → 0.302, recovery/s 0.431038/0.307884
+# Subtest: Catch-up and fixed steps agree, and one witness cannot reduce demand twice
+ok 14 - Catch-up and fixed steps agree, and one witness cannot reduce demand twice
+  ---
+  duration_ms: 785.4168
+  type: 'test'
+  ...
+# Three fixed or catch-up steps spend 0.002192384 reserve
+# Subtest: Grave clears live evidence on interruption and remounts from retained C2 memory
+ok 15 - Grave clears live evidence on interruption and remounts from retained C2 memory
+  ---
+  duration_ms: 431.8758
+  type: 'test'
+  ...
+# Subtest: Core rejects stale, foreign, mismatched and invalid witnesses independently of Grave
+ok 16 - Core rejects stale, foreign, mismatched and invalid witnesses independently of Grave
+  ---
+  duration_ms: 405.16
+  type: 'test'
+  ...
+# Subtest: A qualified release drives one directional pair without moving or consuming matter
+ok 17 - A qualified release drives one directional pair without moving or consuming matter
+  ---
+  duration_ms: 2082.305
+  type: 'test'
+  ...
+# Subtest: An ineligible release, forged transaction, or button-only attempt leaves Silt crests hidden
+ok 18 - An ineligible release, forged transaction, or button-only attempt leaves Silt crests hidden
+  ---
+  duration_ms: 679.7431
+  type: 'test'
+  ...
+# Subtest: A positive Vascular effect travels as two existing folds and ends on unmount
+ok 19 - A positive Vascular effect travels as two existing folds and ends on unmount
+  ---
+  duration_ms: 684.922
+  type: 'test'
+  ...
+# Subtest: Vascular cadence and current match with the cascade renderer enabled or bypassed
+ok 20 - Vascular cadence and current match with the cascade renderer enabled or bypassed
+  ---
+  duration_ms: 1312.2703
+  type: 'test'
+  ...
+# Subtest: Saturated and forged arrivals cannot create a Vascular or Grave one-shot
+ok 21 - Saturated and forged arrivals cannot create a Vascular or Grave one-shot
+  ---
+  duration_ms: 1072.7626
+  type: 'test'
+  ...
+# Subtest: Grave bends its authored rings on arrival and restores only the retained form after remount
+ok 22 - Grave bends its authored rings on arrival and restores only the retained form after remount
+  ---
+  duration_ms: 829.4198
+  type: 'test'
+  ...
+# Subtest: Labels and existing one-shot audio signatures reference the same render event IDs
+ok 23 - Labels and existing one-shot audio signatures reference the same render event IDs
+  ---
+  duration_ms: 429.978
+  type: 'test'
+  ...
+# Subtest: Repeated crossings and label changes keep the same mesh and material allocations
+ok 24 - Repeated crossings and label changes keep the same mesh and material allocations
+  ---
+  duration_ms: 495.3092
+  type: 'test'
+  ...
+# 36 owner steps and 411 stable mesh allocations checked in 106.7 ms
+# Subtest: Idle keeps route guidance and canonical attention adds a single primary identity
+ok 25 - Idle keeps route guidance and canonical attention adds a single primary identity
+  ---
+  duration_ms: 100.4631
+  type: 'test'
+  ...
+# Subtest: Grip and contact outrank selection, while alignment loss and overload distinguish blocked delivery
+ok 26 - Grip and contact outrank selection, while alignment loss and overload distinguish blocked delivery
+  ---
+  duration_ms: 26.568
+  type: 'test'
+  ...
+# Subtest: T1-A remains the actionable instruction near the fold and yields to active interaction farther away
+ok 27 - T1-A remains the actionable instruction near the fold and yields to active interaction farther away
+  ---
+  duration_ms: 3.5984
+  type: 'test'
+  ...
+# Subtest: Hub direct-entry guidance and Core Work retain their existing action slots
+ok 28 - Hub direct-entry guidance and Core Work retain their existing action slots
+  ---
+  duration_ms: 3.1202
+  type: 'test'
+  ...
+# Subtest: Only a qualified Silt release outranks passive identity and keeps provenance in the notes
+ok 29 - Only a qualified Silt release outranks passive identity and keeps provenance in the notes
+  ---
+  duration_ms: 11.9715
+  type: 'test'
+  ...
+# Subtest: Vascular presents a confirmed membrane change and retains history without replay on remount
+ok 30 - Vascular presents a confirmed membrane change and retains history without replay on remount
+  ---
+  duration_ms: 4.2817
+  type: 'test'
+  ...
+# Subtest: Grave remembers the same Silt source and distinguishes available recovery from applied recovery
+ok 31 - Grave remembers the same Silt source and distinguishes available recovery from applied recovery
+  ---
+  duration_ms: 9.0033
+  type: 'test'
+  ...
+# Subtest: The Silt owner controls the boost cue in Reservoir and Veins and its expiration
+ok 32 - The Silt owner controls the boost cue in Reservoir and Veins and its expiration
+  ---
+  duration_ms: 4.0356
+  type: 'test'
+  ...
+# Subtest: A verified local arrival occupies the spare secondary slot independently of Pulse
+ok 33 - A verified local arrival occupies the spare secondary slot independently of Pulse
+  ---
+  duration_ms: 8.0876
+  type: 'test'
+  ...
+# Subtest: A settled phase, Garden placement and zero imprint cannot report an arrival
+ok 34 - A settled phase, Garden placement and zero imprint cannot report an arrival
+  ---
+  duration_ms: 3.4683
+  type: 'test'
+  ...
+# Subtest: Arrival expiry and same-session remount keep only the retained Garden imprint
+ok 35 - Arrival expiry and same-session remount keep only the retained Garden imprint
+  ---
+  duration_ms: 2.524
+  type: 'test'
+  ...
+# Subtest: Return-fold, safety and grip guidance reserve their priority during an arrival
+ok 36 - Return-fold, safety and grip guidance reserve their priority during an arrival
+  ---
+  duration_ms: 4.9462
+  type: 'test'
+  ...
+# Subtest: F1 guidance and C2 live consequences or history take precedence over Garden feedback
+ok 37 - F1 guidance and C2 live consequences or history take precedence over Garden feedback
+  ---
+  duration_ms: 22.3137
+  type: 'test'
+  ...
+# Subtest: Reading either label setting leaves owner state intact and labels off suppresses environmental text
+ok 38 - Reading either label setting leaves owner state intact and labels off suppresses environmental text
+  ---
+  duration_ms: 6.696
+  type: 'test'
+  ...
+# PASS hub_to_grave direct entry without Grave
+# PASS hub_to_grave compatibility awake
+# PASS hub_to_grave rejects unprepared destination
+# PASS hub_to_grave rejects distant interaction
+# PASS hub_to_grave rejects inactive Hub
+# PASS hub_to_vascular direct entry without Grave
+# PASS hub_to_vascular compatibility awake
+# PASS hub_to_vascular rejects unprepared destination
+# PASS hub_to_vascular rejects distant interaction
+# PASS hub_to_vascular rejects inactive Hub
+# PASS hub_to_silt direct entry without Grave
+# PASS hub_to_silt compatibility awake
+# PASS hub_to_silt rejects unprepared destination
+# PASS hub_to_silt rejects distant interaction
+# PASS hub_to_silt rejects inactive Hub
+# PASS grave_return retains owner
+# PASS vascular_return retains owner
+# PASS silt_return retains owner
+# PASS hub_comb_entry retains owner
+# C63 readiness integration: PASS (19 assertions). This is a logic-level test, not a browser traversal test.
+# Subtest: scripts\\testC63RouteReadiness.mjs
+ok 5 - scripts\\testC63RouteReadiness.mjs
+  ---
+  duration_ms: 1829.9168
+  type: 'test'
+  ...
+# Subtest: Matched scattered Vascular step uses the real 2:1:0 and 0:0:3 Core profiles
+ok 40 - Matched scattered Vascular step uses the real 2:1:0 and 0:0:3 Core profiles
+  ---
+  duration_ms: 1116.2271
+  type: 'test'
+  ...
+# {"deep":{"eligible":true,"factor":1.1,"turbulenceRemoved":0.02529999999999999,"integrityRestored":0.01870000000000005,"neutralReason":null},"membrane":{"eligible":true,"factor":1,"turbulenceRemoved":0.02300000000000002,"integrityRestored":0.017000000000000015,"neutralReason":"coherence_at_or_below_neutral"}}
+# Subtest: Release clears the last live evidence and restoring LT reads a fresh sample
+ok 41 - Release clears the last live evidence and restoring LT reads a fresh sample
+  ---
+  duration_ms: 476.1944
+  type: 'test'
+  ...
+# Subtest: Out-of-range hold contributes no recovery
+ok 42 - Out-of-range hold contributes no recovery
+  ---
+  duration_ms: 558.3919
+  type: 'test'
+  ...
+# Subtest: The native Stabilize fringe retains its original rate outside the authored current
+ok 43 - The native Stabilize fringe retains its original rate outside the authored current
+  ---
+  duration_ms: 517.3675
+  type: 'test'
+  ...
+# Subtest: inspection preserves the original reweave rate
+ok 44 - inspection preserves the original reweave rate
+  ---
+  duration_ms: 403.5021
+  type: 'test'
+  ...
+# Subtest: Core Work preserves the original reweave rate
+ok 45 - Core Work preserves the original reweave rate
+  ---
+  duration_ms: 254.6089
+  type: 'test'
+  ...
+# Subtest: skipped simulation frame preserves the original reweave rate
+ok 46 - skipped simulation frame preserves the original reweave rate
+  ---
+  duration_ms: 223.3548
+  type: 'test'
+  ...
+# Subtest: wrong timestamp preserves the original reweave rate
+ok 47 - wrong timestamp preserves the original reweave rate
+  ---
+  duration_ms: 268.1309
+  type: 'test'
+  ...
+# Subtest: foreign Host preserves the original reweave rate
+ok 48 - foreign Host preserves the original reweave rate
+  ---
+  duration_ms: 155.4775
+  type: 'test'
+  ...
+# Subtest: foreign cell preserves the original reweave rate
+ok 49 - foreign cell preserves the original reweave rate
+  ---
+  duration_ms: 167.0037
+  type: 'test'
+  ...
+# Subtest: invalid Core coherence preserves the original reweave rate
+ok 50 - invalid Core coherence preserves the original reweave rate
+  ---
+  duration_ms: 238.5514
+  type: 'test'
+  ...
+# Subtest: mount sequence mismatch preserves the original reweave rate
+ok 51 - mount sequence mismatch preserves the original reweave rate
+  ---
+  duration_ms: 340.3984
+  type: 'test'
+  ...
+# Subtest: unmounted authority preserves the original reweave rate
+ok 52 - unmounted authority preserves the original reweave rate
+  ---
+  duration_ms: 314.6726
+  type: 'test'
+  ...
+# Subtest: foreign mount cell preserves the original reweave rate
+ok 53 - foreign mount cell preserves the original reweave rate
+  ---
+  duration_ms: 187.0313
+  type: 'test'
+  ...
+# Subtest: debug-seeded sample preserves the original reweave rate
+ok 54 - debug-seeded sample preserves the original reweave rate
+  ---
+  duration_ms: 284.9166
+  type: 'test'
+  ...
+# Subtest: debug enabled on this step preserves the original reweave rate
+ok 55 - debug enabled on this step preserves the original reweave rate
+  ---
+  duration_ms: 225.9783
+  type: 'test'
+  ...
+# Subtest: Forming Core and non-scattered circulation use native recovery
+ok 56 - Forming Core and non-scattered circulation use native recovery
+  ---
+  duration_ms: 401.592
+  type: 'test'
+  ...
+# Subtest: Core Work exit needs a world-mode sample published after the suspension
+ok 57 - Core Work exit needs a world-mode sample published after the suspension
+  ---
+  duration_ms: 201.9768
+  type: 'test'
+  ...
+# Subtest: Unmount clears evidence and remount rejects the previous lifetime until a fresh owner sample
+ok 58 - Unmount clears evidence and remount rejects the previous lifetime until a fresh owner sample
+  ---
+  duration_ms: 122.3623
+  type: 'test'
+  ...
+# Subtest: Legacy prior-step reader remains compatible when no mount stamp exists
+ok 59 - Legacy prior-step reader remains compatible when no mount stamp exists
+  ---
+  duration_ms: 89.6923
+  type: 'test'
+  ...
+# Subtest: Catch-up substeps match fixed-step recovery and reject an out-of-order prior sample
+ok 60 - Catch-up substeps match fixed-step recovery and reject an out-of-order prior sample
+  ---
+  duration_ms: 279.8725
+  type: 'test'
+  ...
+# Subtest: Evidence reports actual physical clipping at the turbulence and integrity bounds
+ok 61 - Evidence reports actual physical clipping at the turbulence and integrity bounds
+  ---
+  duration_ms: 255.7824
+  type: 'test'
+  ...
+# Subtest: Reweave leaves receipts, phase, credits and return permission with their original owners
+ok 62 - Reweave leaves receipts, phase, credits and return permission with their original owners
+  ---
+  duration_ms: 254.4037
+  type: 'test'
+  ...
+# Subtest: Post-read recovery and valve eligibility retain their original behavior
+ok 63 - Post-read recovery and valve eligibility retain their original behavior
+  ---
+  duration_ms: 623.9937
+  type: 'test'
+  ...
+# Subtest: Pristine and saturated Shelf retain the exact first-contact and full-imprint bounds
+ok 64 - Pristine and saturated Shelf retain the exact first-contact and full-imprint bounds
+  ---
+  duration_ms: 5186.7808
+  type: 'test'
+  ...
+# Subtest: Matched 0.50 imprint halves retention while pressure, current, resistance and immediate debit match CH01-P1
+ok 65 - Matched 0.50 imprint halves retention while pressure, current, resistance and immediate debit match CH01-P1
+  ---
+  duration_ms: 510.0921
+  type: 'test'
+  ...
+# Subtest: Release and same-session remount retain ownership without changing materials or permissions
+ok 66 - Release and same-session remount retain ownership without changing materials or permissions
+  ---
+  duration_ms: 1052.0678
+  type: 'test'
+  ...
+# Subtest: Shelf preserves imprint and reserve when the crown is out_of_reach
+ok 67 - Shelf preserves imprint and reserve when the crown is out_of_reach
+  ---
+  duration_ms: 693.5302
+  type: 'test'
+  ...
+# Subtest: Shelf preserves imprint and reserve when the crown is obstructed
+ok 68 - Shelf preserves imprint and reserve when the crown is obstructed
+  ---
+  duration_ms: 515.0201
+  type: 'test'
+  ...
+# Subtest: Receiver rejects stale hostId before retaining imprint
+ok 69 - Receiver rejects stale hostId before retaining imprint
+  ---
+  duration_ms: 466.558
+  type: 'test'
+  ...
+# Subtest: Receiver rejects stale cellId before retaining imprint
+ok 70 - Receiver rejects stale cellId before retaining imprint
+  ---
+  duration_ms: 431.0042
+  type: 'test'
+  ...
+# Subtest: Receiver rejects stale mountSequence before retaining imprint
+ok 71 - Receiver rejects stale mountSequence before retaining imprint
+  ---
+  duration_ms: 736.4346
+  type: 'test'
+  ...
+# Subtest: Receiver rejects stale substep before retaining imprint
+ok 72 - Receiver rejects stale substep before retaining imprint
+  ---
+  duration_ms: 549.0662
+  type: 'test'
+  ...
+# Subtest: Forming topology retains the existing neutral performance at an imprinted Shelf
+ok 73 - Forming topology retains the existing neutral performance at an imprinted Shelf
+  ---
+  duration_ms: 589.5794
+  type: 'test'
+  ...
+# Subtest: Fixed and catch-up simulation agree on imprint, physical delivery and reserve
+ok 74 - Fixed and catch-up simulation agree on imprint, physical delivery and reserve
+  ---
+  duration_ms: 980.323
+  type: 'test'
+  ...
+# Subtest: The opt-in InputSystem latches calibrated RT, preserves B Cancel and requires release on reconnect
+ok 75 - The opt-in InputSystem latches calibrated RT, preserves B Cancel and requires release on reconnect
+  ---
+  duration_ms: 95.9376
+  type: 'test'
+  ...
+# Subtest: Near World input is opt-in, edge-triggered and leaves modal controls and held Flow intact
+ok 76 - Near World input is opt-in, edge-triggered and leaves modal controls and held Flow intact
+  ---
+  duration_ms: 117.0611
+  type: 'test'
+  ...
+# Subtest: Near World preserves the gameplay sightline, clears authored walls and suspends during inspection
+ok 77 - Near World preserves the gameplay sightline, clears authored walls and suspends during inspection
+  ---
+  duration_ms: 82.8472
+  type: 'test'
+  ...
+# Subtest: Far and Near views produce identical receiver samples and retained site state for the same held action
+ok 78 - Far and Near views produce identical receiver samples and retained site state for the same held action
+  ---
+  duration_ms: 1855.4504
+  type: 'test'
+  ...
+# Subtest: The crown only reaches the authored disc from its exposed face and rejects obstruction
+ok 79 - The crown only reaches the authored disc from its exposed face and rejects obstruction
+  ---
+  duration_ms: 154.2016
+  type: 'test'
+  ...
+# Subtest: S01 blocked Shelf geometry stops before the nearest hit while the physical tip stays extended
+ok 80 - S01 blocked Shelf geometry stops before the nearest hit while the physical tip stays extended
+  ---
+  duration_ms: 574.6449
+  type: 'test'
+  ...
+# Subtest: S01 angled obstructions clear every visible crown vertex in Far and Near World
+ok 81 - S01 angled obstructions clear every visible crown vertex in Far and Near World
+  ---
+  duration_ms: 1611.3337
+  type: 'test'
+  ...
+# Subtest: S01 rendering preserves blocked and accepted state, reserve, receiver and telemetry across context exits
+ok 82 - S01 rendering preserves blocked and accepted state, reserve, receiver and telemetry across context exits
+  ---
+  duration_ms: 5008.2609
+  type: 'test'
+  ...
+# Subtest: The territory owner rejects forged, stale, duplicate and post-handoff samples
+ok 83 - The territory owner rejects forged, stale, duplicate and post-handoff samples
+  ---
+  duration_ms: 146.5258
+  type: 'test'
+  ...
+# Subtest: Accepted current bounds strain and pressure, preserves mass and progression, then recovers
+ok 84 - Accepted current bounds strain and pressure, preserves mass and progression, then recovers
+  ---
+  duration_ms: 629.1293
+  type: 'test'
+  ...
+# Subtest: Catch-up substeps match fixed steps and Core arrangements matter across 3, 6 and 12
+ok 85 - Catch-up substeps match fixed steps and Core arrangements matter across 3, 6 and 12
+  ---
+  duration_ms: 796.2162
+  type: 'test'
+  ...
+# Subtest: A continuous approach from the Silt entry fits the authored movement envelope
+ok 86 - A continuous approach from the Silt entry fits the authored movement envelope
+  ---
+  duration_ms: 84.55
+  type: 'test'
+  ...
+# Subtest: A normal mounted Silt approach acquires the same visible patch and delivers current
+ok 87 - A normal mounted Silt approach acquires the same visible patch and delivers current
+  ---
+  duration_ms: 1417.7135
+  type: 'test'
+  ...
+# Subtest: Off-axis world movement reaches the same Shelf approach with Far and Near framing
+ok 88 - Off-axis world movement reaches the same Shelf approach with Far and Near framing
+  ---
+  duration_ms: 1822.5506
+  type: 'test'
+  ...
+# Subtest: Shelf touch is distinct from delivery and each accepted sample drives the visual circuit
+ok 89 - Shelf touch is distinct from delivery and each accepted sample drives the visual circuit
+  ---
+  duration_ms: 79.146
+  type: 'test'
+  ...
+# Subtest: Release, obstruction, retarget, and Core Work clear live Flow cues on the first sample
+ok 90 - Release, obstruction, retarget, and Core Work clear live Flow cues on the first sample
+  ---
+  duration_ms: 480.869
+  type: 'test'
+  ...
+# Subtest: The Shelf retains its owner-derived collar mark after an actual route unmount and remount
+ok 91 - The Shelf retains its owner-derived collar mark after an actual route unmount and remount
+  ---
+  duration_ms: 362.8295
+  type: 'test'
+  ...
+# Subtest: The mounted Silt route still reads pressure, opens the ribs, accepts the packet and readies return
+ok 92 - The mounted Silt route still reads pressure, opens the ribs, accepts the packet and readies return
+  ---
+  duration_ms: 648.5582
+  type: 'test'
+  ...
+# Subtest: The existing Silt seat accepts and extracts one gripped identity without changing mass
+ok 93 - The existing Silt seat accepts and extracts one gripped identity without changing mass
+  ---
+  duration_ms: 218.6805
+  type: 'test'
+  ...
+# Subtest: Optional labels and exports use the owner result and distinguish live delivery from history
+ok 94 - Optional labels and exports use the owner result and distinguish live delivery from history
+  ---
+  duration_ms: 171.8762
+  type: 'test'
+  ...
+# Subtest: Flow labels explain selection, range, alignment, obstruction and receiver-confirmed delivery
+ok 95 - Flow labels explain selection, range, alignment, obstruction and receiver-confirmed delivery
+  ---
+  duration_ms: 217.4381
+  type: 'test'
+  ...
+# Subtest: Session exports deduplicate Flow transitions while retaining frame, substep and receiver identity
+ok 96 - Session exports deduplicate Flow transitions while retaining frame, substep and receiver identity
+  ---
+  duration_ms: 186.8762
+  type: 'test'
+  ...
+# Subtest: The default and explicit disabled routes produce identical positions and state
+ok 97 - The default and explicit disabled routes produce identical positions and state
+  ---
+  duration_ms: 1752.7626
+  type: 'test'
+  ...
+# Subtest: A mature bud reduces speed with distance falloff and never reverses the increment
+ok 98 - A mature bud reduces speed with distance falloff and never reverses the increment
+  ---
+  duration_ms: 1673.9944
+  type: 'test'
+  ...
+# Subtest: Native maturation supports resistance after the earned route and preserves the actual Hub crossing
+ok 99 - Native maturation supports resistance after the earned route and preserves the actual Hub crossing
+  ---
+  duration_ms: 3168.7013
+  type: 'test'
+  ...
+# Subtest: Growing, recycled, dormant and no-longer-owned sources do not slow another grain
+ok 100 - Growing, recycled, dormant and no-longer-owned sources do not slow another grain
+  ---
+  duration_ms: 2884.7409
+  type: 'test'
+  ...
+# Subtest: Only one eligible free receiver is selected in stable grain identity order
+ok 101 - Only one eligible free receiver is selected in stable grain identity order
+  ---
+  duration_ms: 220.3052
+  type: 'test'
+  ...
+# Subtest: Held material and the pending return-goal grain are excluded from B3
+ok 102 - Held material and the pending return-goal grain are excluded from B3
+  ---
+  duration_ms: 411.6696
+  type: 'test'
+  ...
+# Subtest: Native circulation and a verified B1 arrival are identical with the flag enabled
+ok 103 - Native circulation and a verified B1 arrival are identical with the flag enabled
+  ---
+  duration_ms: 748.9419
+  type: 'test'
+  ...
+# Subtest: Removing the source mesh from the scene leaves the full resistance trace identical
+ok 104 - Removing the source mesh from the scene leaves the full resistance trace identical
+  ---
+  duration_ms: 624.4545
+  type: 'test'
+  ...
+# Subtest: Fixed steps and runtime catch-up agree while the free grain crosses the resistance zone
+ok 105 - Fixed steps and runtime catch-up agree while the free grain crosses the resistance zone
+  ---
+  duration_ms: 472.6294
+  type: 'test'
+  ...
+# Subtest: The grain exits without stopping and its ordinary recovery resumes immediately
+ok 106 - The grain exits without stopping and its ordinary recovery resumes immediately
+  ---
+  duration_ms: 479.4509
+  type: 'test'
+  ...
+# Subtest: Unmount pauses trajectories and an old release cannot supply the new mount
+ok 107 - Unmount pauses trajectories and an old release cannot supply the new mount
+  ---
+  duration_ms: 155.0301
+  type: 'test'
+  ...
+# Subtest: A legitimately awakened grain arrives and settles inside the authored Garden with neutral input
+ok 108 - A legitimately awakened grain arrives and settles inside the authored Garden with neutral input
+  ---
+  duration_ms: 1698.8285
+  type: 'test'
+  ...
+# Subtest: Matching native settled events outside the Garden do not deliver and provide a no-delivery control
+ok 109 - Matching native settled events outside the Garden do not deliver and provide a no-delivery control
+  ---
+  duration_ms: 2184.0858
+  type: 'test'
+  ...
+# Subtest: An in-pocket settled pose cannot substitute for an outside resolved approach or a different grain
+ok 110 - An in-pocket settled pose cannot substitute for an outside resolved approach or a different grain
+  ---
+  duration_ms: 1866.2423
+  type: 'test'
+  ...
+# Subtest: A dormant reservoir does not awaken or create a delivery under neutral input
+ok 111 - A dormant reservoir does not awaken or create a delivery under neutral input
+  ---
+  duration_ms: 1169.5712
+  type: 'test'
+  ...
+# Subtest: Held, seated and disturbed free grains cannot qualify even at the receiving pocket
+ok 112 - Held, seated and disturbed free grains cannot qualify even at the receiving pocket
+  ---
+  duration_ms: 1501.9998
+  type: 'test'
+  ...
+# Subtest: Duplicate native event observation cannot increase imprint or restart the arrival cue
+ok 113 - Duplicate native event observation cannot increase imprint or restart the arrival cue
+  ---
+  duration_ms: 647.7602
+  type: 'test'
+  ...
+# Subtest: A settled event witnessed under another frame, substep, cell or mount is stale
+ok 114 - A settled event witnessed under another frame, substep, cell or mount is stale
+  ---
+  duration_ms: 3587.1297
+  type: 'test'
+  ...
+# Subtest: The Garden saturates at one after eight actual arrivals, then later settlements do not replay the cue
+ok 115 - The Garden saturates at one after eight actual arrivals, then later settlements do not replay the cue
+  ---
+  duration_ms: 2419.8472
+  type: 'test'
+  ...
+# Subtest: Fixed updates and the runtime catch-up planner produce identical delivered identities and receiver values
+ok 116 - Fixed updates and the runtime catch-up planner produce identical delivered identities and receiver values
+  ---
+  duration_ms: 2950.7275
+  type: 'test'
+  ...
+# Subtest: Leaving clears the one-shot geometry, retains the bed mark and pauses Silt until a fresh mount
+ok 117 - Leaving clears the one-shot geometry, retains the bed mark and pauses Silt until a fresh mount
+  ---
+  duration_ms: 1024.6541
+  type: 'test'
+  ...
+# Subtest: Pulse and Absorb alone report the accepted pose and their own components
+ok 118 - Pulse and Absorb alone report the accepted pose and their own components
+  ---
+  duration_ms: 1411.8901
+  type: 'test'
+  ...
+# Subtest: Matched composed steps agree despite different receipt order and preserve C2 provenance
+ok 119 - Matched composed steps agree despite different receipt order and preserve C2 provenance
+  ---
+  duration_ms: 1368.2753
+  type: 'test'
+  ...
+# Subtest: The outer limit clips the applied Pulse contribution and the composed step resolves inward
+ok 120 - The outer limit clips the applied Pulse contribution and the composed step resolves inward
+  ---
+  duration_ms: 276.8969
+  type: 'test'
+  ...
+# Subtest: A braced Pulse reports zero accepted movement and retains the separate pressure receipt
+ok 121 - A braced Pulse reports zero accepted movement and retains the separate pressure receipt
+  ---
+  duration_ms: 339.9505
+  type: 'test'
+  ...
+# Subtest: An RT-off flush preserves the previous receipt and supplies no current pull recipient
+ok 122 - An RT-off flush preserves the previous receipt and supplies no current pull recipient
+  ---
+  duration_ms: 249.2403
+  type: 'test'
+  ...
+# Subtest: One rendered frame retains all substeps with unique identities and no recorder duplicates
+ok 123 - One rendered frame retains all substeps with unique identities and no recorder duplicates
+  ---
+  duration_ms: 254.7992
+  type: 'test'
+  ...
+# Subtest: Release, unmount and remount clear the live sample and retain separately identified history
+ok 124 - Release, unmount and remount clear the live sample and retain separately identified history
+  ---
+  duration_ms: 252.3495
+  type: 'test'
+  ...
+# Subtest: No grip or a rejected pose leaves the accepted-motion trace empty
+ok 125 - No grip or a rejected pose leaves the accepted-motion trace empty
+  ---
+  duration_ms: 166.8272
+  type: 'test'
+  ...
+# Subtest: Accepted acquisition headroom and Core follow appear as motion without verb components
+ok 126 - Accepted acquisition headroom and Core follow appear as motion without verb components
+  ---
+  duration_ms: 218.8882
+  type: 'test'
+  ...
+# Subtest: Batched pulls describe their applied step and the recorder reports a bounded history gap
+ok 127 - Batched pulls describe their applied step and the recorder reports a bounded history gap
+  ---
+  duration_ms: 558.7207
+  type: 'test'
+  ...
+# Subtest: At the inner limit a Pulse moves the grain and an Absorb-only step stays still
+ok 128 - At the inner limit a Pulse moves the grain and an Absorb-only step stays still
+  ---
+  duration_ms: 340.0517
+  type: 'test'
+  ...
+# Subtest: A clipped Pulse with zero applied travel differs from opposing components that sum to zero
+ok 129 - A clipped Pulse with zero applied travel differs from opposing components that sum to zero
+  ---
+  duration_ms: 341.0981
+  type: 'test'
+  ...
+# Subtest: The physical Pulse cutoff uses the accepted contribution before receipt rounding
+ok 130 - The physical Pulse cutoff uses the accepted contribution before receipt rounding
+  ---
+  duration_ms: 333.9083
+  type: 'test'
+  ...
+# Subtest: Absorb opening a brace preserves the existing brace gate on the release sample
+ok 131 - Absorb opening a brace preserves the existing brace gate on the release sample
+  ---
+  duration_ms: 113.3241
+  type: 'test'
+  ...
+# Subtest: Matching substeps preserve release through catch-up, and real elapsed steps still decay it
+ok 132 - Matching substeps preserve release through catch-up, and real elapsed steps still decay it
+  ---
+  duration_ms: 354.2945
+  type: 'test'
+  ...
+# Subtest: Core Work interruption and Silt unmount clear the grip without reusing Pulse on reacquisition
+ok 133 - Core Work interruption and Silt unmount clear the grip without reusing Pulse on reacquisition
+  ---
+  duration_ms: 403.1863
+  type: 'test'
+  ...
+# Subtest: Hub fallback names only prepared spokes and preserves commit and Comb priority
+ok 134 - Hub fallback names only prepared spokes and preserves commit and Comb priority
+  ---
+  duration_ms: 126.3152
+  type: 'test'
+  ...
+# Subtest: Each Hub spoke displays distinct commit, approach, and unavailable guidance
+ok 135 - Each Hub spoke displays distinct commit, approach, and unavailable guidance
+  ---
+  duration_ms: 60.9908
+  type: 'test'
+  ...
+# Subtest: Grave entry, first return and revisit have identical owner traces with labels on and off
+ok 136 - Grave entry, first return and revisit have identical owner traces with labels on and off
+  ---
+  duration_ms: 114.5619
+  type: 'test'
+  ...
+# Subtest: Vascular entry, first return and revisit have identical owner traces with labels on and off
+ok 137 - Vascular entry, first return and revisit have identical owner traces with labels on and off
+  ---
+  duration_ms: 60.3037
+  type: 'test'
+  ...
+# Subtest: Silt entry, first return and revisit have identical owner traces with labels on and off
+ok 138 - Silt entry, first return and revisit have identical owner traces with labels on and off
+  ---
+  duration_ms: 114.9641
+  type: 'test'
+  ...
+# Subtest: C1 Status follows the actual Grave offer through the commit boundary
+ok 139 - C1 Status follows the actual Grave offer through the commit boundary
+  ---
+  duration_ms: 142.9028
+  type: 'test'
+  ...
+# Subtest: C1 Status follows the actual Vascular offer through the commit boundary
+ok 140 - C1 Status follows the actual Vascular offer through the commit boundary
+  ---
+  duration_ms: 13.1069
+  type: 'test'
+  ...
+# Subtest: C1 Status follows the actual Silt offer through the commit boundary
+ok 141 - C1 Status follows the actual Silt offer through the commit boundary
+  ---
+  duration_ms: 9.1426
+  type: 'test'
+  ...
+# Subtest: C1 Status optional investigation is separate from preparation, approach and entry
+ok 142 - C1 Status optional investigation is separate from preparation, approach and entry
+  ---
+  duration_ms: 20.2706
+  type: 'test'
+  ...
+# Subtest: C1 Status preserves inactive historical rows and withholds unplayable or unmatched offers
+ok 143 - C1 Status preserves inactive historical rows and withholds unplayable or unmatched offers
+  ---
+  duration_ms: 5.8679
+  type: 'test'
+  ...
+# Subtest: C1 Vascular caption distinguishes brace, readiness, projection and release
+ok 144 - C1 Vascular caption distinguishes brace, readiness, projection and release
+  ---
+  duration_ms: 1102.6907
+  type: 'test'
+  ...
+# Subtest: C1 Vascular scatter, recovery and return retain route guidance precedence
+ok 145 - C1 Vascular scatter, recovery and return retain route guidance precedence
+  ---
+  duration_ms: 1966.0288
+  type: 'test'
+  ...
+# Subtest: C1 Vascular transition and modal precedence do not promote an old readiness state
+ok 146 - C1 Vascular transition and modal precedence do not promote an old readiness state
+  ---
+  duration_ms: 1433.6996
+  type: 'test'
+  ...
+# Subtest: V01 native readiness follows the owner with labels off, independently of cadence and C2
+ok 147 - V01 native readiness follows the owner with labels off, independently of cadence and C2
+  ---
+  duration_ms: 2165.0517
+  type: 'test'
+  ...
+# Subtest: V01 deterministic none trace preserves reads, load, identity, return and Vascular II
+ok 148 - V01 deterministic none trace preserves reads, load, identity, return and Vascular II
+  ---
+  duration_ms: 3898.5446
+  type: 'test'
+  ...
+# Subtest: V01 deterministic authentic trace preserves reads, load, identity, return and Vascular II
+ok 149 - V01 deterministic authentic trace preserves reads, load, identity, return and Vascular II
+  ---
+  duration_ms: 3264.8341
+  type: 'test'
+  ...
+# Subtest: V01 deterministic duplicate-stale trace preserves reads, load, identity, return and Vascular II
+ok 150 - V01 deterministic duplicate-stale trace preserves reads, load, identity, return and Vascular II
+  ---
+  duration_ms: 3097.1008
+  type: 'test'
+  ...
+# Subtest: V01 deterministic saturated trace preserves reads, load, identity, return and Vascular II
+ok 151 - V01 deterministic saturated trace preserves reads, load, identity, return and Vascular II
+  ---
+  duration_ms: 1933.3347
+  type: 'test'
+  ...
+# Subtest: V01 deterministic release-revisit trace preserves reads, load, identity, return and Vascular II
+ok 152 - V01 deterministic release-revisit trace preserves reads, load, identity, return and Vascular II
+  ---
+  duration_ms: 2031.2357
+  type: 'test'
+  ...
+# Subtest: V01 ready permission remains readable during recovery; release and range loss remove it
+ok 153 - V01 ready permission remains readable during recovery; release and range loss remove it
+  ---
+  duration_ms: 104.5515
+  type: 'test'
+  ...
+# Subtest: Standard startup uses Core coherence in the mounted scar repair path
+ok 154 - Standard startup uses Core coherence in the mounted scar repair path
+  ---
+  duration_ms: 483.4087
+  type: 'test'
+  ...
+# Subtest: The explicit comparison keeps the original repair rate and the trial marker
+ok 155 - The explicit comparison keeps the original repair rate and the trial marker
+  ---
+  duration_ms: 121.8255
+  type: 'test'
+  ...
+# Subtest: Incomplete, stale and inspection samples retain the existing repair guards
+ok 156 - Incomplete, stale and inspection samples retain the existing repair guards
+  ---
+  duration_ms: 66.408
+  type: 'test'
+  ...
+# Subtest: Core labels and selected-piece previews use the live radial charge, recovery, endurance and stability
+ok 157 - Core labels and selected-piece previews use the live radial charge, recovery, endurance and stability
+  ---
+  duration_ms: 98.5005
+  type: 'test'
+  ...
+# Subtest: The existing HUD and telemetry expose feedback through the existing label setting
+ok 158 - The existing HUD and telemetry expose feedback through the existing label setting
+  ---
+  duration_ms: 119.2857
+  type: 'test'
+  ...
+# Subtest: Stale or unintegrated verb data cannot claim that control or a target effect was established
+ok 159 - Stale or unintegrated verb data cannot claim that control or a target effect was established
+  ---
+  duration_ms: 5.0087
+  type: 'test'
+  ...
+# Subtest: Regional response reports measured changes, session-retained values and temporary waves
+ok 160 - Regional response reports measured changes, session-retained values and temporary waves
+  ---
+  duration_ms: 11.6985
+  type: 'test'
+  ...
+# Subtest: Vascular pressure is temporary and requires the mounted response from the current Host episode
+ok 161 - Vascular pressure is temporary and requires the mounted response from the current Host episode
+  ---
+  duration_ms: 29.4614
+  type: 'test'
+  ...
+# Subtest: grave chemistry shapes each verb in the existing local circuit
+ok 162 - grave chemistry shapes each verb in the existing local circuit
+  ---
+  duration_ms: 1159.5259
+  type: 'test'
+  ...
+# Subtest: vascular chemistry shapes each verb in the existing local circuit
+ok 163 - vascular chemistry shapes each verb in the existing local circuit
+  ---
+  duration_ms: 532.8305
+  type: 'test'
+  ...
+# Subtest: silt chemistry shapes each verb in the existing local circuit
+ok 164 - silt chemistry shapes each verb in the existing local circuit
+  ---
+  duration_ms: 509.4559
+  type: 'test'
+  ...
+# Subtest: Pulse answers actual releases once, with charge and the ambient chord effect
+ok 165 - Pulse answers actual releases once, with charge and the ambient chord effect
+  ---
+  duration_ms: 241.2628
+  type: 'test'
+  ...
+# Subtest: Local response uses a current cell chemistry sample and preserves Hub behavior
+ok 166 - Local response uses a current cell chemistry sample and preserves Hub behavior
+  ---
+  duration_ms: 327.6117
+  type: 'test'
+  ...
+# Subtest: The Host response preserves the 3, 6, and 12 Core phases and territory structure
+ok 167 - The Host response preserves the 3, 6, and 12 Core phases and territory structure
+  ---
+  duration_ms: 291.8291
+  type: 'test'
+  ...
+# Subtest: Relationship release clears the lock and audit while preserving world attention
+ok 168 - Relationship release clears the lock and audit while preserving world attention
+  ---
+  duration_ms: 217.9301
+  type: 'test'
+  ...
+# Subtest: Core Work clears world aim and requires fresh acquisition; external inspection retains aim
+ok 169 - Core Work clears world aim and requires fresh acquisition; external inspection retains aim
+  ---
+  duration_ms: 52.5349
+  type: 'test'
+  ...
+# Subtest: Region handoff and unmount clear publications without replacing another producer’s selection
+ok 170 - Region handoff and unmount clear publications without replacing another producer’s selection
+  ---
+  duration_ms: 33.6083
+  type: 'test'
+  ...
+# Subtest: The production mount profile clears Nursery bond, assist and VFX on deactivation
+ok 171 - The production mount profile clears Nursery bond, assist and VFX on deactivation
+  ---
+  duration_ms: 57.8337
+  type: 'test'
+  ...
+# Subtest: Consuming Nursery matter credits chemistry exactly once and publishes no active bond
+ok 172 - Consuming Nursery matter credits chemistry exactly once and publishes no active bond
+  ---
+  duration_ms: 61.7178
+  type: 'test'
+  ...
+# Subtest: The census separates external providers, chemistry acquisition and Pulse recipients
+ok 173 - The census separates external providers, chemistry acquisition and Pulse recipients
+  ---
+  duration_ms: 31.0534
+  type: 'test'
+  ...
+# Subtest: Stabilize delivery requires a matching reactive response in the world
+ok 174 - Stabilize delivery requires a matching reactive response in the world
+  ---
+  duration_ms: 26.168
+  type: 'test'
+  ...
+# Subtest: Silt grip, appetite, ambient territory and unknown delivery remain separate
+ok 175 - Silt grip, appetite, ambient territory and unknown delivery remain separate
+  ---
+  duration_ms: 6.961
+  type: 'test'
+  ...
+# Subtest: Core progression keeps the 3, 6 and 12 phases and radial performance tradeoffs
+ok 176 - Core progression keeps the 3, 6 and 12 phases and radial performance tradeoffs
+  ---
+  duration_ms: 34.2768
+  type: 'test'
+  ...
+# Subtest: Stabilize establishes control only on the retained target and clears it on handoff or release
+ok 177 - Stabilize establishes control only on the retained target and clears it on handoff or release
+  ---
+  duration_ms: 175.2705
+  type: 'test'
+  ...
+# Subtest: Controller X releases one Pulse, RT holds Absorb, and LT holds Stabilize
+ok 178 - Controller X releases one Pulse, RT holds Absorb, and LT holds Stabilize
+  ---
+  duration_ms: 54.7073
+  type: 'test'
+  ...
+# Subtest: Pulse publishes broad discovery early and applies recoil once to the current step's targets
+ok 179 - Pulse publishes broad discovery early and applies recoil once to the current step's targets
+  ---
+  duration_ms: 44.7265
+  type: 'test'
+  ...
+# Subtest: Pulse and Absorb oppose each other while Stabilize contains the draw
+ok 180 - Pulse and Absorb oppose each other while Stabilize contains the draw
+  ---
+  duration_ms: 267.8839
+  type: 'test'
+  ...
+# Subtest: Core configuration and endurance shape interaction output, control, and cost
+ok 181 - Core configuration and endurance shape interaction output, control, and cost
+  ---
+  duration_ms: 316.2536
+  type: 'test'
+  ...
+1..181
+# tests 181
+# suites 0
+# pass 181
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 66841.2993

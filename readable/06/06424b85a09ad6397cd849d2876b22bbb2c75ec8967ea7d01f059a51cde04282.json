@@ -1,0 +1,31 @@
+{
+  "schema": "blob.director-runs.v1",
+  "head": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+  "sourceFingerprint": "bc3ace7f45da8cd6a7dd3720c1dbd2fa7d78ebc844aac49f5e1ddbafeacef72f",
+  "status": "FAIL",
+  "mode": "--pilot",
+  "stagingDeclared": true,
+  "productionSourcesIdentical": true,
+  "startingStateParity": false,
+  "parityError": null,
+  "ordinary": {
+    "key": "__director_isolation_witness__",
+    "value": "ordinary-context-only",
+    "hasDirectorPad": false,
+    "hasDirectorRuntime": false,
+    "hasOverlay": false,
+    "startupFlowFlag": false,
+    "storageIntact": true
+  },
+  "runs": [
+    {
+      "scenario": "dl-exp-001.deep",
+      "mode": "input",
+      "evaluation": {
+        "status": "INVALID_SETUP",
+        "reason": "Expected values to be strictly deep-equal:\n+ actual - expected\n\n  {\n    sessionKeys: [],\n+   storageKeys: [\n+     'blob.telemetry.session.3ba5e824-d049-4868-85f1-310745a6ebc2',\n+     'blob.telemetry.session.index.v1'\n+   ]\n-   storageKeys: []\n  }\n"
+      },
+      "video": "E:\\BLOB-PARALLEL-CONVERGENCE-WAVE-03\\evidence\\pilot\\dl-exp-001.deep-input\\gameplay.webm"
+    }
+  ]
+}

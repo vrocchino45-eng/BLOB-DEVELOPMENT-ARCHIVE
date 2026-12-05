@@ -1,0 +1,127 @@
+diff --git a/scripts/testPI08WaitingSite.mjs b/scripts/testPI08WaitingSite.mjs
+index 1c96ecde3e6f85b4a0974219d259e3c5ba35fbbe..c757120edd620d891eaf6e3a7545858cfa15018f 100644
+--- a/scripts/testPI08WaitingSite.mjs
++++ b/scripts/testPI08WaitingSite.mjs
+@@ -6,0 +7 @@ import { Vector3 } from 'three';
++import { PlayerMovementController } from '../src/player/PlayerMovementController.js';
+@@ -24 +25,3 @@ const withPocket = definitions
+-  .replace('flowExperiment, recipeDataSystem:', 'flowExperiment, waitingPocketTrial, recipeDataSystem:');
++  .replace('flowExperiment, recipeDataSystem:', 'flowExperiment, waitingPocketTrial, recipeDataSystem:')
++  .replace('return { frame, route, targeting, radial, ledger, playerRoot, camera, step,',
++    'return { frame, route, targeting, radial, ledger, playerRoot, camera, step, registry, setApproachStick(x, y) { pad.axes[0] = x; pad.axes[1] = y; },');
+@@ -277,0 +281,115 @@ test('interruption retires existing witness and a fresh legal release can be adm
++test('v17 frozen lifecycle-aware removal uses controller-equivalent final approach', t => {
++  const source = process.env.BLOB_PI08_REMOVAL_SPEC;
++  assert.ok(source, 'Provide the published v17 frozen removal protocol');
++  const protocolBytes = readFileSync(source);
++  const protocolHash = createHash('sha256').update(protocolBytes).digest('hex');
++  assert.equal(protocolHash, readFileSync(source + '.sha256', 'utf8').trim());
++  const revision = JSON.parse(protocolBytes);
++  assert.equal(revision.version, 17);
++  assert.equal(revision.initial.grain, unitId);
++  assert.equal(revision.clock.stepTs, H);
++  assert.equal(revision.measure.gripRangeLw, trial.gripRangeLw);
++  const mounted = startup(t, 'supported');
++  const { game, unit, directed } = mounted;
++  const { route, registry, frame } = game;
++  const initialLedger = rig.receipts(game);
++  const original = structuredClone(route.materialIdentity.get(unitId));
++  const reacquisitions = route.siltTrajectory.reacquisitions;
++  const releases = route.siltTrajectory.releases;
++  const trace = report.revisedRemoval = { protocolHash, status: 'pending', originalCustody: original,
++    worldInput: [], acquisition: null, hostReceiptsBefore: initialLedger };
++  assert.equal(unit.generation, revision.initial.generation);
++  assert.equal(directed.frame, revision.initial.expectedReleaseFrame);
++  assert.equal(route.livingCycle.recipe.minimumSettleSeconds, revision.clock.authoredMinimumSettledAgeTs);
++
++  const freeObservation = observe(mounted, revision.clock.observationIntervals);
++  trace.freeObservation = freeObservation;
++  const mouth = freeObservation.rows.find(row => row.activeWitness?.ingress);
++  const reaction = freeObservation.rows.find(row => row.pocket?.impacts
++    .some(hit => vector(hit.specificImpulse).length() > trial.specificImpulseMin));
++  assert.equal(mouth?.frame, revision.initial.expectedMouthFrame);
++  assert.equal(reaction?.interval, revision.initial.expectedFirstReactionInterval);
++  const supported = freeObservation.rows.slice(reaction.interval - 1);
++  assert.ok(supported.every(row => row.qualifiedGeometryInside && row.activeWitness?.inside));
++  assert.ok(supported.length >= revision.measure.requiredContinuousContainedReactionIntervals);
++  trace.firstReaction = reaction.interval;
++  trace.continuousContainmentSamples = supported.length;
++
++  // Add the existing movement owner after the already registered route owner.
++  // Only standard pad axes are written from here through the retrieval.
++  const cellRecipes = JSON.parse(readFileSync(new URL('../public/data/world/localCellRecipes.json', import.meta.url), 'utf8'));
++  const localCellRecipe = cellRecipes.find(recipe => recipe.id === 'CELL_MEMBRANE_NURSERY_001');
++  assert.ok(localCellRecipe, 'Use the runtime startup movement recipe, with live Silt tuning supplied by the route');
++  const movement = new PlayerMovementController({
++    playerRoot: game.playerRoot, camera: game.camera, frameState: frame, localCellRecipe
++  });
++  registry.register('playerMovement', movement);
++  const initialCore = coreLocal(game);
++  const initialReach = initialCore.distanceTo(vector(free(game).position));
++  game.aimAt(rig.grainMesh(game, unit).position.toArray());
++  game.setApproachStick(...revision.controller.leftStick);
++  for (let i = 0; i < revision.clock.controllerApproachIntervals; i++) {
++    const before = coreLocal(game);
++    boundedStep(game);
++    const after = coreLocal(game);
++    const owner = route.materialIdentity.get(unitId);
++    trace.worldInput.push({ frame: frame.frame, phase: unit.phase, phaseAge: unit.age,
++      generation: unit.generation, custody: owner.owner, position: free(game).position.slice(),
++      coreBefore: before.toArray(), coreAfter: after.toArray(), travelledLw: after.distanceTo(before),
++      reachLw: after.distanceTo(vector(free(game).position)), input: [frame.input.moveX, frame.input.moveZ],
++      movementRan: frame.runtimeExecution.executedSystemIds.includes('playerMovement'),
++      materialQ: route.materialIdentity.totalMass() });
++  }
++  game.setApproachStick(0, 0);
++  const approach = trace.approach = {
++    initialCore: initialCore.toArray(), finalCore: coreLocal(game).toArray(), initialReach,
++    finalReach: coreLocal(game).distanceTo(vector(free(game).position)),
++    travelledLw: trace.worldInput.reduce((distance, step) => distance + step.travelledLw, 0),
++    seconds: trace.worldInput.length * H
++  };
++  assert.ok(approach.travelledLw >= revision.measure.minMeasuredControllerTravelLw);
++  assert.ok(approach.finalReach < initialReach, 'Controller approach must reduce native specimen distance');
++  assert.ok(trace.worldInput.every(row => row.movementRan && row.input[1] < 0 && row.generation === revision.initial.generation
++    && row.phase === revision.initial.phase && row.custody === 'environment' && row.materialQ === 8));
++
++  game.stabilize(true);
++  game.aimAt(rig.grainMesh(game, unit).position.toArray());
++  boundedStep(game);
++  const reach = coreLocal(game).distanceTo(vector(free(game).position));
++  trace.acquisition = { readyFrame: frame.frame, reach, phase: unit.phase, phaseAge: unit.age,
++    candidate: frame.siltMaterialAim.candidateId, movement: frame.runtimeExecution.executedSystemIds.includes('playerMovement') };
++  assert.equal(unit.phase, revision.initial.phase);
++  assert.equal(unit.generation, revision.initial.generation);
++  assert.ok(reach <= revision.measure.gripRangeLw);
++  assert.equal(frame.siltMaterialAim.candidateId, unitId);
++  game.interact(true);
++  boundedStep(game);
++  game.interact(false);
++  const commitFrame = frame.frame;
++  boundedStep(game);
++  const afterCustody = structuredClone(route.materialIdentity.get(unitId));
++  Object.assign(trace.acquisition, { commitFrame, endFrame: frame.frame, afterCustody, resultingPhase: unit.phase,
++    resultingGeneration: unit.generation, lastExit: structuredClone(route.waitingPocket.lastExit),
++    reacquisitionIncrease: route.siltTrajectory.reacquisitions - reacquisitions,
++    releasesAdded: route.siltTrajectory.releases - releases });
++  assert.equal(commitFrame - directed.frame, revision.clock.observationIntervals + revision.clock.controllerApproachIntervals + 2);
++  assert.ok(frame.frame - directed.frame <= revision.clock.maximumRevisedExitInterval);
++  assert.equal(unit.generation, revision.initial.generation);
++  assert.equal(unit.phase, revision.initial.phase);
++  assert.equal(route.siltGrip.heldId, unitId);
++  assert.equal(afterCustody.owner, 'grip');
++  assert.equal(afterCustody.historySequence, original.historySequence + 1);
++  assert.equal(afterCustody.mass, original.mass);
++  assert.equal(afterCustody.originSignature, original.originSignature);
++  assert.equal(trace.acquisition.reacquisitionIncrease, 1);
++  assert.equal(trace.acquisition.releasesAdded, 0);
++  assert.equal(route.waitingPocket.active, null);
++  assert.equal(route.waitingPocket.lastExit?.reason, 'reacquired');
++  assert.equal(route.siltTrajectory.free.has(unitId), false);
++  assert.equal(route.siltTrajectory.held.has(unitId), true);
++  assert.equal(route.materialIdentity.totalMass(), 8);
++  trace.hostReceiptsAfter = rig.receipts(game);
++  assert.deepEqual(trace.hostReceiptsAfter, initialLedger);
++  trace.status = 'PASS';
++});
++

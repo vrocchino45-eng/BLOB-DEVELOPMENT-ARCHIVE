@@ -1,0 +1,53 @@
+{
+  "schema": "blob.director-runs.v1",
+  "head": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+  "sourceFingerprint": "bc3ace7f45da8cd6a7dd3720c1dbd2fa7d78ebc844aac49f5e1ddbafeacef72f",
+  "status": "FAIL",
+  "mode": "--pilot",
+  "stagingDeclared": true,
+  "productionSourcesIdentical": true,
+  "startingStateParity": true,
+  "parityError": null,
+  "ordinary": {
+    "key": "__director_isolation_witness__",
+    "value": "ordinary-context-only",
+    "hasDirectorPad": false,
+    "hasDirectorRuntime": false,
+    "hasOverlay": false,
+    "startupFlowFlag": false,
+    "storageIntact": true
+  },
+  "runs": [
+    {
+      "scenario": "dl-exp-001.deep",
+      "mode": "input",
+      "evaluation": {
+        "status": "NOT_EXERCISED",
+        "missing": [
+          "analog_flow_request"
+        ],
+        "violations": [],
+        "dose": 0.20921682625992516,
+        "currentDose": 0.2988811803713217,
+        "secondsToRelease": 2.6499999999999986,
+        "reserveAtStart": 0.7,
+        "reserveAtEnd": 0.8477203938103012,
+        "directFlowDebit": 0,
+        "strainPeak": 0.6552545284596862,
+        "strainAtEnd": 0,
+        "imprintAtEnd": 0.30039659454011913,
+        "maxTravelFromStart": 0.4821736673476677,
+        "maximumAuthorityStep": 0.049999999999999996,
+        "simulationSteps": 80,
+        "observedFrames": 27,
+        "simulatedTimeDroppedMs": 30684.70000076294,
+        "acceptedSteps": 37,
+        "acceptedInFrustum": 37,
+        "acceptedFirstReserve": 0.6917882628010302,
+        "releaseReserve": 0.6527203938103024,
+        "acceptedLastReserve": 0.6452203938103025
+      },
+      "video": "E:\\BLOB-PARALLEL-CONVERGENCE-WAVE-03\\evidence\\pilot-2\\dl-exp-001.deep-input\\gameplay.webm"
+    }
+  ]
+}

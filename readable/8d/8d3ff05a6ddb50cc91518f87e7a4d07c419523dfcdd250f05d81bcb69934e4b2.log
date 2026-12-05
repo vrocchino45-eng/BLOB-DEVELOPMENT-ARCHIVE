@@ -1,0 +1,12 @@
+file:///E:/BLOB-PARALLEL-CONVERGENCE-WAVE-03/repository/src/routes/SiltPressureRouteSystem.js:2385
+    this.returnRoundTrip.observe(entry);
+                         ^
+
+TypeError: Cannot read properties of undefined (reading 'observe')
+    at SiltPressureRouteSystem.recordSiltDecision (file:///E:/BLOB-PARALLEL-CONVERGENCE-WAVE-03/repository/src/routes/SiltPressureRouteSystem.js:2385:26)
+    at file:///E:/BLOB-PARALLEL-CONVERGENCE-WAVE-03/repository/scripts/smokeLS1E1.mjs:11:6
+    at ModuleJob.run (node:internal/modules/esm/module_job:430:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:661:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.14.0

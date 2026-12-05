@@ -1,0 +1,93 @@
+{
+  "sourceEvidence": "4dc5ab3ae2d68df7a428606fdf0894dfd6bdbf76",
+  "verifiedV16Files": 19,
+  "carriedForwardEnergyEvidenceVerified": {
+    "EVIDENCE/director/wave-15/v12/fl-i02/CALIBRATION.json": "39688364db71c2d1f71853974c89e5ec7f9201f8fc076840df7679ee26192bf1",
+    "EVIDENCE/director/wave-15/v12/fl-i02/RESULTS.json": "5672f4599d1e57d7eaecf4ed634c1e6672ea54e551051616fee4d2c5ece70d33",
+    "EVIDENCE/director/wave-15/v12/fl-i02/CANDIDATE-MANIFEST.json": "cfa861158253afc671f0e4d4865d04da4f43d6fa7f57fa0879d71a9700afb7f9",
+    "EVIDENCE/director/wave-15/v12/fl-i02/REGRESSIONS.json": "1c2f301c95d28489627098aeddf818601d00da69618b0a7b5892c7c8c85e2282",
+    "EVIDENCE/director/wave-15/v11/fl-i02/BOUNDED-ADMISSION.json": "645602b09d0254c6dbd8c704494e000005611cad25d6b637d9f01ef09e467ac0",
+    "EVIDENCE/director/wave-15/v13/fl-i02/BOUNDED-ADMISSION.json": "c148b71b3749a63365bb8e5968afa5502f98b3d98256cd789dbe464b0d1840dc",
+    "EVIDENCE/director/wave-15/v13/pi08/REGRESSIONS.json": "4f735b64746855926723e4b75a268a8643ea78dcc8407917908bd19076627fc0",
+    "EVIDENCE/director/wave-15/v12/pi08/BROWSER.json": "b21004fb544a9408bdf3054efeac98786a3bd0143ef108c9c360d9154065adf2",
+    "EVIDENCE/director/wave-15/v14/pi08/CIRCULATION-RESULTS.json": "6cb8c95ab81acdf9a76cd66f60ccb955e289d7115e717921aad9a9f0dc3d60d6",
+    "EVIDENCE/director/wave-15/v14/fl-i02/REGULATOR-SPEC.md": "8c635a6f493d0176e51885fc460e55abdfb2c0707b60b31c2f8a117c2b6286cb",
+    "EVIDENCE/director/wave-15/v15/lab/regulator.mjs": "d82634fdf90b1fdb7ebf78d53d26215810474f1f8d1ecd03efd2d2a747a6bd7d",
+    "EVIDENCE/director/wave-15/v15/lab/regulator.test.mjs": "5b7adc57efa5f15331109b9ef48a14417dbb6c2b157aaba4efad9bee95549e4d",
+    "EVIDENCE/director/wave-15/v15/lab/RESULTS.json": "7015305fa65c4376643842307ced767497ee0904dd9c02c0e13bab20909a37d6",
+    "EVIDENCE/director/wave-15/v15/lab/FROZEN-FIXTURE.json": "882e77618aa96762c34dc480315fb9faf2340a7c0d169122b3750fcff8ffe14c"
+  },
+  "preflight": {
+    "originalCheckoutClean": true,
+    "originalIndexUnchanged": true,
+    "protectedLocalRefsUnchanged": true,
+    "checkedWorktrees": 16,
+    "verifiedRecoveryFiles": 91,
+    "recoveryBundleVerified": true,
+    "candidates": {
+      "pi08": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "fl-i02": "dfaa970efa3900b58e2c142c206b76586dd34eee"
+    },
+    "FLI02V10": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+    "IN06": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+    "IN06Status": "isolated-only",
+    "M01": "unqualified",
+    "wave16": "unopened"
+  },
+  "candidateLineage": {
+    "pi08": {
+      "candidate": "982934a9d2ec076436297a2d67cadd1564f06a09",
+      "parent": "97f1fdd92867f580909584f640d9326d762bef35",
+      "tree": "ab9340800d90122741388f950661fd56be8c2edc",
+      "sourceSHA256": {
+        "scripts/testPI08NativeAttachment.mjs": "22458753d614ae982b54e48625a82d5c9e53633e82cf150c335371d91e14af8b",
+        "src/contact/SiltTrajectoryMemory.js": "64b7c08db64efabbf57365c8859d6f017090113164298f77a839eb2682aeafb2",
+        "src/routes/SiltPressureRouteSystem.js": "cc7ada9605d5f9746a75e272eed06753190b6a0a249d3ad152e77f1d163b5156"
+      }
+    },
+    "fl-i02": {
+      "candidate": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+      "parent": "6445ed49828ad4ae18d5c398a02c2f1452263b73",
+      "tree": "3742893d1e57ea1a3d00e62f6cb9738bca14c9d3",
+      "sourceSHA256": {
+        "scripts/testFLI02NativeEnergySettlement.mjs": "498ba98896cf2f5172f9232bab748c3a2a8d3d8fe7819b668a377fa3e3b97af9",
+        "src/world/RegionalTerritoryExpansion.js": "1daf11c5422bc7227a2a92ad23d2f4bd224ba17f603b712af61b12891bbb7bac"
+      }
+    }
+  },
+  "waitingPocketBase": {
+    "candidate": "10d251e4d766f7e84f2fe6e58bbe54045ae8d442",
+    "parent": "982934a9d2ec076436297a2d67cadd1564f06a09",
+    "tree": "8b8fed8e18fb5a3e9968c5adf11af65104bb000a",
+    "mode": "local isolated opt-in candidate",
+    "qualification": "partial: retention passes; full mounted placement/removal fails",
+    "combineWithFLI02": false,
+    "files": [
+      {
+        "path": "public/data/routes/siltPressureRouteCircuit_HC012A.json",
+        "size": 11684,
+        "sha256": "c9b90efe38e78151afdc63be3b64c6fb385d5c05367a9f008fc114cb3fa8673c"
+      },
+      {
+        "path": "scripts/testPI08WaitingSite.mjs",
+        "size": 14655,
+        "sha256": "04034a8f3f5fc1c15ae2559a9ab86043362accf55c994cff0bfe4ec0317db096"
+      },
+      {
+        "path": "src/contact/SiltTrajectoryMemory.js",
+        "size": 36221,
+        "sha256": "6eabd9fc65b204c9fa99671d7fadc9c0ce11a1f82af4f39f56a22ca5dac7c475"
+      },
+      {
+        "path": "src/routes/SiltPressureRouteSystem.js",
+        "size": 169879,
+        "sha256": "1170533c08ed0c2c1b01a4e5a37c6d9f1dbfda7df760ee01df4eea65789c52ae"
+      }
+    ],
+    "patchSHA256": "90f3346653d2e9a30a990355fb0993cb5faf0bbfa20fb5cfba0e83698d572e28",
+    "localPatchReconstructed": true,
+    "apply": "git apply --unidiff-zero CANDIDATE.patch on the exact PI08 v12 parent"
+  },
+  "promotedBaseline": false,
+  "integratedTracks": false
+}

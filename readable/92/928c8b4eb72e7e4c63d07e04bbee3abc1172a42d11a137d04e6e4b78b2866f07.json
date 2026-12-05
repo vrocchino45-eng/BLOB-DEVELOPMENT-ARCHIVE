@@ -1,0 +1,114 @@
+{
+  "scenario": "C01",
+  "attempts": [
+    {
+      "attempt": 1,
+      "exit": 0,
+      "signal": null,
+      "failure": null
+    }
+  ],
+  "matchedCH02P1": true,
+  "state": {
+    "checks": [
+      [
+        "Actual normalized input grips existing finite Silt grain",
+        "PASS"
+      ],
+      [
+        "Region exit releases grip without generating a deliberate Host cause",
+        "PASS"
+      ],
+      [
+        "Hidden Silt simulation remains paused",
+        "PASS"
+      ],
+      [
+        "Existing imprint and seat survive a real route update",
+        "PASS"
+      ],
+      [
+        "Remount retains completed checkpoint, seated identity and finite supply",
+        "PASS"
+      ],
+      [
+        "Retained seated grain can be extracted after remount",
+        "PASS"
+      ],
+      [
+        "Deliberate free release emits exactly one authenticated Silt cause",
+        "PASS"
+      ],
+      [
+        "Hidden Vascular does not consume pending Silt cause",
+        "PASS"
+      ],
+      [
+        "Mounted Vascular applies one local effect with authenticated Silt parent",
+        "PASS"
+      ],
+      [
+        "Repeated Vascular updates do not replay the cause",
+        "PASS"
+      ],
+      [
+        "Hidden Grave does not consume Vascular memory",
+        "PASS"
+      ],
+      [
+        "Mounted Grave receives applied Vascular history without moving Silt mass",
+        "PASS"
+      ],
+      [
+        "Grave remount does not duplicate retained memory pressure",
+        "PASS"
+      ],
+      [
+        "Authenticated Grave memory feeds the existing Grave II layout",
+        "PASS"
+      ],
+      [
+        "Real Grave II completion evaluator publishes one authenticated return outcome",
+        "PASS"
+      ],
+      [
+        "Existing return engine credits Grave phase two once",
+        "PASS"
+      ],
+      [
+        "Silt consumes Grave II pressure echo only after remount",
+        "PASS"
+      ],
+      [
+        "Return echo does not accumulate on repeated frames or remount",
+        "PASS"
+      ]
+    ],
+    "summary": {
+      "expected": 18,
+      "passed": 18,
+      "failed": 0,
+      "complete": true
+    },
+    "counts": {
+      "initialMass": 8,
+      "finalMass": 8,
+      "initialReceipts": 0,
+      "host": 1,
+      "vascular": 1,
+      "grave": 1,
+      "returned": 1
+    },
+    "subject": "silt-grain-01",
+    "releaseVelocity": [
+      0,
+      0,
+      0.462
+    ],
+    "sourceCell": "CELL_SILT_PRESSURE_ROUTE_001",
+    "effectDelta": 0.15016400000000002,
+    "memoryPressure": 0.15016400000000002,
+    "retainedEcho": 0.028,
+    "verifiedSameRunLineage": true
+  }
+}

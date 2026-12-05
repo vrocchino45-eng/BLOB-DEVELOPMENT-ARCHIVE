@@ -1,0 +1,106 @@
+TAP version 13
+# Subtest: idle
+ok 1 - idle
+  ---
+  duration_ms: 40.561
+  type: 'test'
+  ...
+# Subtest: emptyDemand
+ok 2 - emptyDemand
+  ---
+  duration_ms: 3.5811
+  type: 'test'
+  ...
+# Subtest: stored
+ok 3 - stored
+  ---
+  duration_ms: 8.7035
+  type: 'test'
+  ...
+# Subtest: exactCapacity
+ok 4 - exactCapacity
+  ---
+  duration_ms: 5.5171
+  type: 'test'
+  ...
+# Subtest: partialHeadroom
+ok 5 - partialHeadroom
+  ---
+  duration_ms: 7.9113
+  type: 'test'
+  ...
+# Subtest: draw
+ok 6 - draw
+  ---
+  duration_ms: 1.4282
+  type: 'test'
+  ...
+# Subtest: insufficient
+ok 7 - insufficient
+  ---
+  duration_ms: 1.7985
+  type: 'test'
+  ...
+# Subtest: variableDemand
+ok 8 - variableDemand
+  ---
+  duration_ms: 2.7963
+  type: 'test'
+  ...
+# Subtest: matchedOutage
+ok 9 - matchedOutage
+  ---
+  duration_ms: 11.4734
+  type: 'test'
+  ...
+# Subtest: exhaustion
+ok 10 - exhaustion
+  ---
+  duration_ms: 3.8589
+  type: 'test'
+  ...
+# Subtest: interruptedInput
+ok 11 - interruptedInput
+  ---
+  duration_ms: 5.586
+  type: 'test'
+  ...
+# Subtest: interruptedDraw
+ok 12 - interruptedDraw
+  ---
+  duration_ms: 19.6566
+  type: 'test'
+  ...
+# Subtest: duplicates
+ok 13 - duplicates
+  ---
+  duration_ms: 5.0522
+  type: 'test'
+  ...
+# Subtest: invalid
+ok 14 - invalid
+  ---
+  duration_ms: 8.2638
+  type: 'test'
+  ...
+# Subtest: sinkRefusal
+ok 15 - sinkRefusal
+  ---
+  duration_ms: 4.6676
+  type: 'test'
+  ...
+# Subtest: lifetimes
+ok 16 - lifetimes
+  ---
+  duration_ms: 2.0648
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3748.7038

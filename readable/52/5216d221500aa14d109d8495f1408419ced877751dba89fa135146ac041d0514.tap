@@ -1,0 +1,60 @@
+TAP version 13
+# Subtest: projection preserves owner bytes and separates unconfirmed candidates and retained history
+ok 1 - projection preserves owner bytes and separates unconfirmed candidates and retained history
+  ---
+  duration_ms: 20.6268
+  type: 'test'
+  ...
+# Subtest: ordinary RT remains Absorb and the Flow publication stays absent
+ok 2 - ordinary RT remains Absorb and the Flow publication stays absent
+  ---
+  duration_ms: 445.4492
+  type: 'test'
+  ...
+# Subtest: real Flow publishes only the current receiver-confirmed sample and retains its history
+ok 3 - real Flow publishes only the current receiver-confirmed sample and retains its history
+  ---
+  duration_ms: 481.3144
+  type: 'test'
+  ...
+# Subtest: material acquisition, launch, actual contact, remount and retrieval keep their distinct truth
+not ok 4 - material acquisition, launch, actual contact, remount and retrieval keep their distinct truth
+  ---
+  duration_ms: 604.8031
+  type: 'test'
+  location: 'E:\\BLOB-PARALLEL-DEVELOPMENT-WAVE-07\\ui03\\scripts\\testUI03PlayerInformation.mjs:95:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    null !== 0
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 0
+  actual: ~
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-07/ui03/scripts/testUI03PlayerInformation.mjs:99:10)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: inspection and Core Work suppress live world information while retaining layout
+ok 5 - inspection and Core Work suppress live world information while retaining layout
+  ---
+  duration_ms: 124.8537
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 4
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5363.7463

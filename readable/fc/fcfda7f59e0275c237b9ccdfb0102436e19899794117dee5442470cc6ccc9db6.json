@@ -1,0 +1,401 @@
+{
+  "commit": "8a15b59530733fdccc61118b4d8f14174f49566a",
+  "mountedCases": [
+    "attachment-default",
+    "attachment-flow",
+    "keyboard-grain",
+    "controller-grain",
+    "controller-grain-and-flow",
+    "low-deep",
+    "low-balanced",
+    "low-membrane",
+    "low-mixed",
+    "default-at-shelf",
+    "flow-blocked",
+    "flow-balanced",
+    "flow-deep",
+    "flow-membrane",
+    "flow-mixed",
+    "in-flight-absorb"
+  ],
+  "focused": {
+    "tests": 212,
+    "pass": 212,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "supplemental": 6,
+  "checkedMass": 8,
+  "equivalentKeyboardAndControllerPoses": 18,
+  "grain": {
+    "id": "silt-grain-01",
+    "generation": 0,
+    "firstReceipt": {
+      "schemaVersion": 1,
+      "id": "CELL_SILT_PRESSURE_ROUTE_001:silt-trajectory:14",
+      "sequence": 1,
+      "kind": "silt_material_disturbance_observed",
+      "sourceCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "sourceSystem": "SiltPressureRouteSystem",
+      "sourceReceiptSequence": 14,
+      "subjectId": "silt-grain-01",
+      "simulationSeconds": 4.617,
+      "origin": [
+        -0.0228,
+        -0.276,
+        -11.5189
+      ],
+      "releaseVelocity": [
+        0.0323,
+        0.004,
+        -1.2864
+      ],
+      "effectType": "observed_only",
+      "targetCellId": null,
+      "materialTransfer": false,
+      "routeCredit": false,
+      "worldConsequence": false
+    },
+    "seat": {
+      "pass": "LS1D1D2N1",
+      "siteId": "silt-garden-catchment-contact",
+      "occupied": true,
+      "unitId": "silt-grain-01",
+      "position": [
+        -5.35,
+        -2.4705,
+        -10.4
+      ],
+      "contactPosition": [
+        -5.35,
+        -2.6905,
+        -10.4
+      ],
+      "seats": 1,
+      "extractions": 0,
+      "lastOutcome": "seated",
+      "sequence": 1,
+      "owner": "environment",
+      "representation": "individual",
+      "physicsAttachment": false,
+      "progressionCredit": false
+    },
+    "remount": {
+      "pass": "LS1D1D2N1",
+      "siteId": "silt-garden-catchment-contact",
+      "occupied": true,
+      "unitId": "silt-grain-01",
+      "position": [
+        -5.35,
+        -2.4705,
+        -10.4
+      ],
+      "contactPosition": [
+        -5.35,
+        -2.6905,
+        -10.4
+      ],
+      "seats": 1,
+      "extractions": 0,
+      "lastOutcome": "seated",
+      "sequence": 1,
+      "owner": "environment",
+      "representation": "individual",
+      "physicsAttachment": false,
+      "progressionCredit": false
+    },
+    "finalReceiptCount": 2
+  },
+  "layouts": [
+    {
+      "name": "3:0:0 Deep",
+      "traits": {
+        "output": 0.88,
+        "response": 0.88,
+        "enduranceCapacity": 1.55,
+        "recovery": 1.5,
+        "efficiency": 1.35,
+        "stability": 1.3
+      },
+      "reason": "current_accepted",
+      "phase": "conducting",
+      "contact": true,
+      "receiver": "silt_porosity_shelf_front",
+      "request": 0.39518054672703895,
+      "accepted": 0.1909535040145497,
+      "pressure": 0.13366745281018477,
+      "resistance": 0.3288809324832549,
+      "debit": 0.00009420144969185529,
+      "strain": 0.005364055907070564,
+      "overloaded": false,
+      "imprint": 0.0009356721696712933,
+      "reserve": 0.9962499663328108
+    },
+    {
+      "name": "1:1:1 Balanced",
+      "traits": {
+        "output": 1.02,
+        "response": 1.053,
+        "enduranceCapacity": 1.107,
+        "recovery": 1.067,
+        "efficiency": 1.063,
+        "stability": 1.017
+      },
+      "reason": "current_accepted",
+      "phase": "conducting",
+      "contact": true,
+      "receiver": "silt_porosity_shelf_front",
+      "request": 0.3637281270130339,
+      "accepted": 0.1757555146300317,
+      "pressure": 0.12302886024102218,
+      "resistance": 0.3288809324832549,
+      "debit": 0.00008670395631094063,
+      "strain": 0.006607642926368175,
+      "overloaded": false,
+      "imprint": 0.0008612020216871551,
+      "reserve": 0.9910718369843792
+    },
+    {
+      "name": "0:0:3 Membrane",
+      "traits": {
+        "output": 1.18,
+        "response": 1.2,
+        "enduranceCapacity": 0.72,
+        "recovery": 0.65,
+        "efficiency": 0.72,
+        "stability": 0.7
+      },
+      "reason": "current_accepted",
+      "phase": "conducting",
+      "contact": true,
+      "receiver": "silt_porosity_shelf_front",
+      "request": 0.308541163662603,
+      "accepted": 0.14908885779439984,
+      "pressure": 0.10436220045607988,
+      "resistance": 0.3288809324832549,
+      "debit": 0.00007354872386144962,
+      "strain": 0.0089650408221751,
+      "overloaded": false,
+      "imprint": 0.0007305354031925591,
+      "reserve": 0.9676623843245712
+    },
+    {
+      "name": "2:0:1 Mixed",
+      "traits": {
+        "output": 0.98,
+        "response": 0.987,
+        "enduranceCapacity": 1.273,
+        "recovery": 1.217,
+        "efficiency": 1.14,
+        "stability": 1.1
+      },
+      "reason": "current_accepted",
+      "phase": "conducting",
+      "contact": true,
+      "receiver": "silt_porosity_shelf_front",
+      "request": 0.38514296084017213,
+      "accepted": 0.1861032850125801,
+      "pressure": 0.13027229950880606,
+      "resistance": 0.3288809324832549,
+      "debit": 0.0000918087328697359,
+      "strain": 0.006265850632568702,
+      "overloaded": false,
+      "imprint": 0.0009119060965616423,
+      "reserve": 0.9933686412332475
+    }
+  ],
+  "firstBalancedHigh": {
+    "reason": "current_accepted",
+    "phase": "conducting",
+    "contact": true,
+    "receiver": "silt_porosity_shelf_front",
+    "request": 0.7115464087302995,
+    "accepted": 0.2657631507366311,
+    "pressure": 0.18603420551564176,
+    "resistance": 0.3288809324832549,
+    "debit": 0.00013110664925097826,
+    "strain": 0.011647005537566871,
+    "overloaded": false,
+    "imprint": 0.0013022394386094924,
+    "reserve": 0.9910274342914391
+  },
+  "overload": {
+    "reason": "overload",
+    "phase": "overload",
+    "contact": true,
+    "receiver": "silt_porosity_shelf_front",
+    "request": 0.16665219190203734,
+    "accepted": 0.07161049386474462,
+    "pressure": 0.05012734570532123,
+    "resistance": 0.40319405270676273,
+    "debit": 0.000043309387856460546,
+    "strain": 1,
+    "overloaded": true,
+    "imprint": 0.2656617642314824,
+    "reserve": 0.8057531834420834
+  },
+  "released": {
+    "reason": "target_changed",
+    "phase": "recovering",
+    "contact": false,
+    "receiver": "silt_porosity_shelf_front",
+    "request": 0,
+    "accepted": 0,
+    "pressure": 0,
+    "resistance": null,
+    "debit": 0,
+    "strain": 0.8520426666666658,
+    "overloaded": true,
+    "imprint": 0.2656617642314824,
+    "reserve": 0.7949948462576667
+  },
+  "recovered": {
+    "reason": "ready",
+    "phase": "retracted",
+    "contact": false,
+    "receiver": "silt_porosity_shelf_front",
+    "request": 0,
+    "accepted": 0,
+    "pressure": 0,
+    "resistance": null,
+    "debit": 0,
+    "strain": 0,
+    "overloaded": false,
+    "imprint": 0.2656617642314824,
+    "reserve": 1
+  },
+  "remount": {
+    "reason": "aim_at_shelf",
+    "phase": "retracted",
+    "contact": false,
+    "receiver": "silt_porosity_shelf_front",
+    "request": 0,
+    "accepted": 0,
+    "pressure": 0,
+    "resistance": null,
+    "debit": 0,
+    "strain": 0,
+    "overloaded": false,
+    "imprint": 0.2656617642314824,
+    "reserve": 1
+  },
+  "blocked": {
+    "reason": "obstructed",
+    "phase": "disconnected",
+    "contact": false,
+    "receiver": "silt_porosity_shelf_front",
+    "request": 0,
+    "accepted": 0,
+    "pressure": 0,
+    "resistance": null,
+    "debit": 0,
+    "strain": 0,
+    "overloaded": false,
+    "imprint": 0.1628,
+    "reserve": 0.8207906378058424
+  },
+  "simultaneous": {
+    "selected": "silt_porosity_shelf",
+    "held": "silt-grain-01",
+    "flow": {
+      "reason": "current_accepted",
+      "phase": "conducting",
+      "contact": true,
+      "receiver": "silt_porosity_shelf_front",
+      "request": 0.691137215880939,
+      "accepted": 0.2451531116744884,
+      "pressure": 0.17160717817214186,
+      "resistance": 0.380926485670484,
+      "debit": 0.00014007796992199228,
+      "strain": 0.2826798132068672,
+      "overloaded": false,
+      "imprint": 0.18685494115290857,
+      "reserve": 0.7705981830605073
+    }
+  },
+  "previousSelectionHandoff": {
+    "prior": "silt_porosity_shelf",
+    "refresh": "none",
+    "input": {
+      "pulse": "none",
+      "charge": 0,
+      "stabilize": false,
+      "absorb": false,
+      "flow": 1,
+      "action": 1,
+      "cancel": false
+    },
+    "reason": "aim_at_shelf"
+  },
+  "inFlightAbsorb": {
+    "before": {
+      "pulse": "none",
+      "charge": 0,
+      "stabilize": false,
+      "absorb": true,
+      "flow": 0,
+      "action": 0,
+      "cancel": false
+    },
+    "selected": {
+      "pulse": "none",
+      "charge": 0,
+      "stabilize": true,
+      "absorb": true,
+      "flow": 0,
+      "action": 0,
+      "cancel": false
+    },
+    "nextPress": {
+      "reason": "current_accepted",
+      "phase": "conducting",
+      "contact": true,
+      "receiver": "silt_porosity_shelf_front",
+      "request": 0.709783796620582,
+      "accepted": 0.24599592199430206,
+      "pressure": 0.17219714539601144,
+      "resistance": 0.3787981767820655,
+      "debit": 0.00013977421012090208,
+      "strain": 0.18239300401350633,
+      "overloaded": false,
+      "imprint": 0.17926636233916707,
+      "reserve": 0.971615637016384
+    }
+  },
+  "attachment": {
+    "witness": "support witness at fixed pose, actual movement-owner acquisition and actual Shelf acceptance",
+    "surfaceId": "SILT_ENTRY_SEDIMENT_SHELF_D11B",
+    "owner": "authored_suction_support",
+    "default": 0,
+    "experiment": 0.24415393913418118
+  },
+  "protectedReferences": {
+    "cc01": "8a15b59530733fdccc61118b4d8f14174f49566a",
+    "unchangedCheckoutsAndIndexes": [
+      "E:\\BLOB-CC01-I3\\repository",
+      "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-HOST-CORE",
+      "E:\\BLOB-CH03-P1\\repository",
+      "E:\\BLOB-CC01-I2\\repository",
+      "E:\\BLOB-CC01-I1\\repository",
+      "E:\\BLOB-CH02-P1\\repository",
+      "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-CH01-P1\\repository",
+      "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-WC01-P1\\repository",
+      "E:\\BLOB-CH03-I1\\repository"
+    ],
+    "preExistingLocalRefsUnchanged": true,
+    "remoteTrackingAddition": [
+      {
+        "checkout": "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-HOST-CORE",
+        "added": "refs/remotes/origin/integration/cc01-p1 8a15b59530733fdccc61118b4d8f14174f49566a",
+        "reason": "fetch: storing head"
+      }
+    ],
+    "originalWorkingTreeEntries": 90,
+    "coordinationArchiveHashesMatch": 6,
+    "protectedRemoteRefsCompared": 30,
+    "fr01Evidence": "58be6c9616076d889a46401b4b6794137dbfda5430913cc81d83f8ebcbb5b194",
+    "cc01ManifestSHA256": "ed0224acdfab06efbbcbb73495748959eb58536d09fe82ea96fea6a911e17858"
+  },
+  "archiveCount": 6
+}

@@ -1,0 +1,48 @@
+{
+  "reproduced": [
+    {
+      "name": "validateHC016FGraveRoundtrip",
+      "status": "reproduced_baseline_exception",
+      "exit": 1,
+      "signature": "/ENOENT:[^\\n]*HubGraveMorphTransitionSystem\\.js/"
+    },
+    {
+      "name": "validateHC031A1GraveIIOctaveResonance",
+      "status": "reproduced_baseline_exception",
+      "exit": 1,
+      "signature": "/locked parent owner drifted: src\\/audio\\/EventAnchoredHostAudioSystem\\.js/"
+    },
+    {
+      "name": "validateHC031BGraveIIResonanceGameplay",
+      "status": "reproduced_baseline_exception",
+      "exit": 1,
+      "signature": "/locked HC031A1 owner drifted: src\\/audio\\/EventAnchoredHostAudioSystem\\.js/"
+    },
+    {
+      "name": "validateHC024C1CoreWorkReadability",
+      "status": "reproduced_baseline_exception",
+      "exit": 1,
+      "signature": "/ENOENT:[^\\n]*E:\\\\E:\\\\[^\\n]*\\\\src\\\\main\\.js/"
+    },
+    {
+      "name": "validateHC024C2RetainedAnatomyManipulation",
+      "status": "reproduced_baseline_exception",
+      "exit": 1,
+      "signature": "/ENOENT:[^\\n]*E:\\\\E:\\\\[^\\n]*\\\\src\\\\main\\.js/"
+    }
+  ],
+  "carried": [
+    "Legacy Node C0C fixture",
+    "245 standalone validators",
+    "Eight Bot quick failures",
+    "U02 browser timeout",
+    "Absent package targets",
+    "Archived cases"
+  ],
+  "unexecuted": [
+    "Physical-controller Experience acceptance",
+    "Unassisted campaign traversal",
+    "Assertions beyond the reproduced historical blockers"
+  ],
+  "newMaterialFailures": []
+}

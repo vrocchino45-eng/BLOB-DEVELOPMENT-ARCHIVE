@@ -1,0 +1,266 @@
+TAP version 13
+# Subtest: Production registration keeps settlement opt-in and between Flow and telemetry
+ok 1 - Production registration keeps settlement opt-in and between Flow and telemetry
+  ---
+  duration_ms: 778.9856
+  type: 'test'
+  ...
+# Subtest: Selection, misalignment, dwell and receiver rejection each leave reserve equal to idle
+ok 2 - Selection, misalignment, dwell and receiver rejection each leave reserve equal to idle
+  ---
+  duration_ms: 581.4549
+  type: 'test'
+  ...
+# Subtest: A short delivery preserves same-step pressure and imprint and updates the next profile
+ok 3 - A short delivery preserves same-step pressure and imprint and updates the next profile
+  ---
+  duration_ms: 244.6989
+  type: 'test'
+  ...
+# Short delivery reserve 0.628800000 → 0.628709381 at I=0.183691, R=0.328881
+# Subtest: Sustained delivery preserves overload at matched profiles and costs only accepted work
+ok 4 - Sustained delivery preserves overload at matched profiles and costs only accepted work
+  ---
+  duration_ms: 664.2648
+  type: 'test'
+  ...
+# Full RT overload at step 71, total debit 0.008429644, reserve 0.749070356
+# Subtest: Returned resistance scales the cost, and the debit clips at low and empty reserve
+ok 5 - Returned resistance scales the cost, and the debit clips at low and empty reserve
+  ---
+  duration_ms: 208.1852
+  type: 'test'
+  ...
+# Returned resistance 0.328881 → 0.496881, debit 0.000090606 → 0.000102623
+# Subtest: Zero, stale, mismatched and replayed deliveries never debit reserve or replace last settlement
+ok 6 - Zero, stale, mismatched and replayed deliveries never debit reserve or replace last settlement
+  ---
+  duration_ms: 82.0932
+  type: 'test'
+  ...
+# Subtest: Fixed and catch-up steps agree and the final debit survives release or unmount
+ok 7 - Fixed and catch-up steps agree and the final debit survives release or unmount
+  ---
+  duration_ms: 240.1729
+  type: 'test'
+  ...
+# Subtest: Legal radial placements feed real current and retain their existing profiles
+ok 8 - Legal radial placements feed real current and retain their existing profiles
+  ---
+  duration_ms: 195.7234
+  type: 'test'
+  ...
+# First membrane/deep delivery debits 0.000077472/0.000104885
+# Subtest: Mounted Flow leaves the subsequent authenticated B5-B Grave recovery unchanged
+ok 9 - Mounted Flow leaves the subsequent authenticated B5-B Grave recovery unchanged
+  ---
+  duration_ms: 2166.6882
+  type: 'test'
+  ...
+# Subtest: Pristine and saturated Shelf retain the exact first-contact and full-imprint bounds
+ok 10 - Pristine and saturated Shelf retain the exact first-contact and full-imprint bounds
+  ---
+  duration_ms: 2373.6076
+  type: 'test'
+  ...
+# Subtest: Matched 0.50 imprint halves retention while pressure, current, resistance and immediate debit match CH01-P1
+ok 11 - Matched 0.50 imprint halves retention while pressure, current, resistance and immediate debit match CH01-P1
+  ---
+  duration_ms: 447.6654
+  type: 'test'
+  ...
+# Subtest: Release and same-session remount retain ownership without changing materials or permissions
+ok 12 - Release and same-session remount retain ownership without changing materials or permissions
+  ---
+  duration_ms: 557.9844
+  type: 'test'
+  ...
+# Subtest: Shelf preserves imprint and reserve when the crown is out_of_reach
+ok 13 - Shelf preserves imprint and reserve when the crown is out_of_reach
+  ---
+  duration_ms: 257.436
+  type: 'test'
+  ...
+# Subtest: Shelf preserves imprint and reserve when the crown is obstructed
+ok 14 - Shelf preserves imprint and reserve when the crown is obstructed
+  ---
+  duration_ms: 263.6176
+  type: 'test'
+  ...
+# Subtest: Receiver rejects stale hostId before retaining imprint
+ok 15 - Receiver rejects stale hostId before retaining imprint
+  ---
+  duration_ms: 250.2643
+  type: 'test'
+  ...
+# Subtest: Receiver rejects stale cellId before retaining imprint
+ok 16 - Receiver rejects stale cellId before retaining imprint
+  ---
+  duration_ms: 270.9505
+  type: 'test'
+  ...
+# Subtest: Receiver rejects stale mountSequence before retaining imprint
+ok 17 - Receiver rejects stale mountSequence before retaining imprint
+  ---
+  duration_ms: 220.3463
+  type: 'test'
+  ...
+# Subtest: Receiver rejects stale substep before retaining imprint
+ok 18 - Receiver rejects stale substep before retaining imprint
+  ---
+  duration_ms: 288.4714
+  type: 'test'
+  ...
+# Subtest: Forming topology retains the existing neutral performance at an imprinted Shelf
+ok 19 - Forming topology retains the existing neutral performance at an imprinted Shelf
+  ---
+  duration_ms: 391.1821
+  type: 'test'
+  ...
+# Subtest: Fixed and catch-up simulation agree on imprint, physical delivery and reserve
+ok 20 - Fixed and catch-up simulation agree on imprint, physical delivery and reserve
+  ---
+  duration_ms: 955.4387
+  type: 'test'
+  ...
+# Subtest: The opt-in InputSystem latches calibrated RT, preserves B Cancel and requires release on reconnect
+ok 21 - The opt-in InputSystem latches calibrated RT, preserves B Cancel and requires release on reconnect
+  ---
+  duration_ms: 96.8444
+  type: 'test'
+  ...
+# Subtest: Near World input is opt-in, edge-triggered and leaves modal controls and held Flow intact
+ok 22 - Near World input is opt-in, edge-triggered and leaves modal controls and held Flow intact
+  ---
+  duration_ms: 45.8597
+  type: 'test'
+  ...
+# Subtest: Near World preserves the gameplay sightline, clears authored walls and suspends during inspection
+ok 23 - Near World preserves the gameplay sightline, clears authored walls and suspends during inspection
+  ---
+  duration_ms: 57.1673
+  type: 'test'
+  ...
+# Subtest: Far and Near views produce identical receiver samples and retained site state for the same held action
+ok 24 - Far and Near views produce identical receiver samples and retained site state for the same held action
+  ---
+  duration_ms: 864.6352
+  type: 'test'
+  ...
+# Subtest: The crown only reaches the authored disc from its exposed face and rejects obstruction
+ok 25 - The crown only reaches the authored disc from its exposed face and rejects obstruction
+  ---
+  duration_ms: 201.4161
+  type: 'test'
+  ...
+# Subtest: S01 blocked Shelf geometry stops before the nearest hit while the physical tip stays extended
+ok 26 - S01 blocked Shelf geometry stops before the nearest hit while the physical tip stays extended
+  ---
+  duration_ms: 304.7804
+  type: 'test'
+  ...
+# Subtest: S01 angled obstructions clear every visible crown vertex in Far and Near World
+ok 27 - S01 angled obstructions clear every visible crown vertex in Far and Near World
+  ---
+  duration_ms: 836.6145
+  type: 'test'
+  ...
+# Subtest: S01 rendering preserves blocked and accepted state, reserve, receiver and telemetry across context exits
+ok 28 - S01 rendering preserves blocked and accepted state, reserve, receiver and telemetry across context exits
+  ---
+  duration_ms: 3302.4776
+  type: 'test'
+  ...
+# Subtest: The territory owner rejects forged, stale, duplicate and post-handoff samples
+ok 29 - The territory owner rejects forged, stale, duplicate and post-handoff samples
+  ---
+  duration_ms: 81.2078
+  type: 'test'
+  ...
+# Subtest: Accepted current bounds strain and pressure, preserves mass and progression, then recovers
+ok 30 - Accepted current bounds strain and pressure, preserves mass and progression, then recovers
+  ---
+  duration_ms: 400.3406
+  type: 'test'
+  ...
+# Subtest: Catch-up substeps match fixed steps and Core arrangements matter across 3, 6 and 12
+ok 31 - Catch-up substeps match fixed steps and Core arrangements matter across 3, 6 and 12
+  ---
+  duration_ms: 554.8258
+  type: 'test'
+  ...
+# Subtest: A continuous approach from the Silt entry fits the authored movement envelope
+ok 32 - A continuous approach from the Silt entry fits the authored movement envelope
+  ---
+  duration_ms: 44.403
+  type: 'test'
+  ...
+# Subtest: A normal mounted Silt approach acquires the same visible patch and delivers current
+ok 33 - A normal mounted Silt approach acquires the same visible patch and delivers current
+  ---
+  duration_ms: 720.6291
+  type: 'test'
+  ...
+# Subtest: Off-axis world movement reaches the same Shelf approach with Far and Near framing
+ok 34 - Off-axis world movement reaches the same Shelf approach with Far and Near framing
+  ---
+  duration_ms: 740.2487
+  type: 'test'
+  ...
+# Subtest: Shelf touch is distinct from delivery and each accepted sample drives the visual circuit
+ok 35 - Shelf touch is distinct from delivery and each accepted sample drives the visual circuit
+  ---
+  duration_ms: 286.0759
+  type: 'test'
+  ...
+# Subtest: Release, obstruction, retarget, and Core Work clear live Flow cues on the first sample
+ok 36 - Release, obstruction, retarget, and Core Work clear live Flow cues on the first sample
+  ---
+  duration_ms: 694.5799
+  type: 'test'
+  ...
+# Subtest: The Shelf retains its owner-derived collar mark after an actual route unmount and remount
+ok 37 - The Shelf retains its owner-derived collar mark after an actual route unmount and remount
+  ---
+  duration_ms: 329.6278
+  type: 'test'
+  ...
+# Subtest: The mounted Silt route still reads pressure, opens the ribs, accepts the packet and readies return
+ok 38 - The mounted Silt route still reads pressure, opens the ribs, accepts the packet and readies return
+  ---
+  duration_ms: 392.6997
+  type: 'test'
+  ...
+# Subtest: The existing Silt seat accepts and extracts one gripped identity without changing mass
+ok 39 - The existing Silt seat accepts and extracts one gripped identity without changing mass
+  ---
+  duration_ms: 94.1707
+  type: 'test'
+  ...
+# Subtest: Optional labels and exports use the owner result and distinguish live delivery from history
+ok 40 - Optional labels and exports use the owner result and distinguish live delivery from history
+  ---
+  duration_ms: 125.3861
+  type: 'test'
+  ...
+# Subtest: Flow labels explain selection, range, alignment, obstruction and receiver-confirmed delivery
+ok 41 - Flow labels explain selection, range, alignment, obstruction and receiver-confirmed delivery
+  ---
+  duration_ms: 86.0601
+  type: 'test'
+  ...
+# Subtest: Session exports deduplicate Flow transitions while retaining frame, substep and receiver identity
+ok 42 - Session exports deduplicate Flow transitions while retaining frame, substep and receiver identity
+  ---
+  duration_ms: 105.6951
+  type: 'test'
+  ...
+1..42
+# tests 42
+# suites 0
+# pass 42
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 12575.9239

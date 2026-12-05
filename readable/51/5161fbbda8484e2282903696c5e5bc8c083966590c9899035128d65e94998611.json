@@ -1,0 +1,289 @@
+{
+  "mediaSHA256": "394235000406f5a3aad1a9f4c28a220da04c90c6b48b8a6a9025dca083009147",
+  "sourceUnchanged": true,
+  "hardware": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1070 Ti (0x00001B82) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "paired": {
+      "no-video": {
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1070 Ti (0x00001B82) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 29,
+        "medianFrameMs": 141.5999994277954,
+        "minFrameMs": 106.40000057220459,
+        "maxFrameMs": 185.80000019073486,
+        "wallMs": 4185.400000572205,
+        "simulationMs": 3997.800001144409,
+        "discardedMs": 187.59999942779544,
+        "dose": 0.18044044164908465,
+        "actions": [
+          "canonical_selection",
+          "analog_flow_request",
+          "accepted_current",
+          "release",
+          "recovery_window"
+        ],
+        "startingPose": [
+          -2.45,
+          -0.54,
+          -3.67
+        ],
+        "startingReserve": 0.7,
+        "massBefore": 8,
+        "massAfter": 8
+      },
+      "video": {
+        "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1070 Ti (0x00001B82) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+        "frames": 28,
+        "medianFrameMs": 144.5,
+        "minFrameMs": 114.69999980926514,
+        "maxFrameMs": 215.9000005722046,
+        "wallMs": 4090.7999992370605,
+        "simulationMs": 3900.8999996185303,
+        "discardedMs": 189.89999961853033,
+        "dose": 0.17984031967689187,
+        "actions": [
+          "canonical_selection",
+          "analog_flow_request",
+          "accepted_current",
+          "release",
+          "recovery_window"
+        ],
+        "startingPose": [
+          -2.45,
+          -0.54,
+          -3.67
+        ],
+        "startingReserve": 0.7,
+        "massBefore": 8,
+        "massAfter": 8,
+        "bytes": 848669,
+        "mapping": {
+          "actions": [
+            {
+              "name": "canonical_selection",
+              "step": {
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountSequence": 2,
+                "frame": 20,
+                "substep": 0
+              },
+              "simSeconds": 2.7431000013351428,
+              "action": 0,
+              "consequence": null,
+              "eventWallMs": 15569.5,
+              "captureWallMs": 15709.800000190735,
+              "encodedFrameObserved": 417,
+              "ptsSeconds": 16.8,
+              "marker": 2,
+              "renderDelayMs": 140.30000019073486,
+              "ptsResidualMs": -95.10000038146788,
+              "eventToFrameMs": 45.199999809266984,
+              "status": "WITHIN_100_MS"
+            },
+            {
+              "name": "analog_flow_request",
+              "step": {
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountSequence": 2,
+                "frame": 22,
+                "substep": 0
+              },
+              "simSeconds": 3.0431000013351417,
+              "action": 1,
+              "consequence": null,
+              "eventWallMs": 15964.699999809265,
+              "captureWallMs": 16081.5,
+              "encodedFrameObserved": 427,
+              "ptsSeconds": 17.2,
+              "marker": 4,
+              "renderDelayMs": 116.80000019073486,
+              "ptsResidualMs": -66.80000019073441,
+              "eventToFrameMs": 50.000000000000455,
+              "status": "WITHIN_100_MS"
+            },
+            {
+              "name": "accepted_current",
+              "step": {
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountSequence": 2,
+                "frame": 24,
+                "substep": 0
+              },
+              "simSeconds": 3.3431000013351406,
+              "action": 1,
+              "consequence": {
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountSequence": 2,
+                "frame": 24,
+                "substep": 0,
+                "targetId": "silt_porosity_shelf",
+                "attentionSequence": 2,
+                "relationshipSequence": 1,
+                "actionSequence": 1,
+                "receiverId": "silt_porosity_shelf_front",
+                "siteId": "silt_porosity_shelf",
+                "owner": "silt:RegionalTerritoryExpansion",
+                "conductivity01": 0.72,
+                "resistance01": 0.4079045193302937,
+                "profile": {
+                  "topologyId": "three_way_balance",
+                  "phaseCount": 3,
+                  "reserve01": 0.683,
+                  "stability": 1.017,
+                  "recovery": 1.067,
+                  "enduranceCapacity": 1.107
+                },
+                "acceptedCurrent01": 0.14883387033468629,
+                "pressure01": 0.1041837092342804,
+                "before": {
+                  "imprint": 0.23606,
+                  "strain": 0,
+                  "void": 0
+                },
+                "after": {
+                  "imprint": 0.23773139215948116,
+                  "strain": 0,
+                  "void": 0
+                },
+                "retainedDuringSession": true,
+                "materialTransferred": 0,
+                "progressionCredit": false,
+                "hostReceipt": false
+              },
+              "eventWallMs": 16281.199999809265,
+              "captureWallMs": 16397.300000190735,
+              "encodedFrameObserved": 435,
+              "ptsSeconds": 17.52,
+              "marker": 6,
+              "renderDelayMs": 116.10000038146973,
+              "ptsResidualMs": -62.600000381469044,
+              "eventToFrameMs": 53.50000000000068,
+              "status": "WITHIN_100_MS"
+            },
+            {
+              "name": "release",
+              "step": {
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountSequence": 2,
+                "frame": 37,
+                "substep": 1
+              },
+              "simSeconds": 5.252433334350578,
+              "action": 1,
+              "consequence": null,
+              "eventWallMs": 18186.39999961853,
+              "captureWallMs": 18290.10000038147,
+              "encodedFrameObserved": 482,
+              "ptsSeconds": 19.4,
+              "marker": 19,
+              "renderDelayMs": 103.70000076293945,
+              "ptsResidualMs": -75.40000057220504,
+              "eventToFrameMs": 28.30000019073441,
+              "status": "WITHIN_100_MS"
+            },
+            {
+              "name": "recovery_window",
+              "step": {
+                "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+                "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+                "mountSequence": 2,
+                "frame": 47,
+                "substep": 0
+              },
+              "simSeconds": 6.514133334795623,
+              "action": 1,
+              "consequence": null,
+              "eventWallMs": 19463.10000038147,
+              "captureWallMs": 19561.300000190735,
+              "encodedFrameObserved": 515,
+              "ptsSeconds": 20.72,
+              "marker": 29,
+              "renderDelayMs": 98.19999980926514,
+              "ptsResidualMs": -26.600000381469727,
+              "eventToFrameMs": 71.59999942779541,
+              "status": "WITHIN_100_MS"
+            }
+          ],
+          "captured": 29,
+          "encodedMarkers": 133,
+          "missingCapturedMarkers": [],
+          "maxAbsPtsResidualMs": 96.4999999999983,
+          "dimensions": [
+            768,
+            432
+          ],
+          "decoderDrops": 5,
+          "codec": "video/webm;codecs=vp8",
+          "nativeAudioTrack": false,
+          "signalObserved": false
+        }
+      }
+    },
+    "scoped3DObservedMaxPercent": 0.8131556889784382,
+    "gpuSampleCount": 7
+  },
+  "software": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "neutral": {
+      "frames": 5,
+      "minFrameMs": 1804.1999998092651,
+      "medianFrameMs": 2212,
+      "maxFrameMs": 2310.6000003814697,
+      "rawMs": 10538.89999961853,
+      "simulationMs": 750,
+      "discardedMs": 9788.89999961853,
+      "simulationWallRatio": 0.071164922337924,
+      "medianCaptureCallMs": 0
+    },
+    "captureProbe": {
+      "frames": 5,
+      "minFrameMs": 1833.1000003814697,
+      "medianFrameMs": 1910.8000001907349,
+      "maxFrameMs": 2908.6000003814697,
+      "rawMs": 10487,
+      "simulationMs": 750,
+      "discardedMs": 9737,
+      "simulationWallRatio": 0.07151711642986555,
+      "medianCaptureCallMs": 1.8000001907348633
+    }
+  },
+  "firstPreview": {
+    "metrics": [
+      {
+        "frames": 5,
+        "minFrameMs": 91.20000076293945,
+        "medianFrameMs": 111.89999961853027,
+        "maxFrameMs": 163.19999980926514,
+        "rawMs": 597.3999996185303,
+        "simulationMs": 584.1999998092651,
+        "discardedMs": 13.199999809265146,
+        "simulationWallRatio": 0.9779042520627821,
+        "medianCaptureCallMs": 0
+      },
+      {
+        "frames": 5,
+        "minFrameMs": 169,
+        "medianFrameMs": 182.60000038146973,
+        "maxFrameMs": 348.1000003814697,
+        "rawMs": 1139.6000003814697,
+        "simulationMs": 750,
+        "discardedMs": 389.6000003814697,
+        "simulationWallRatio": 0.6581256579053572,
+        "medianCaptureCallMs": 1.6000003814697266
+      }
+    ],
+    "encodedBytes": 110
+  },
+  "storage": {
+    "actualTemporary": "E:\\BLOB-DIRECTOR-EVIDENCE-PUBLICATION\\tmp",
+    "actualNpmCache": "E:\\BLOB-DIRECTOR-EVIDENCE-PUBLICATION\\npm-cache",
+    "playwrightBrowsers": "E:\\BLOB-DIRECTOR-EVIDENCE-PUBLICATION\\playwright-browsers",
+    "volumeAvailableBytes": 2639984082944
+  },
+  "developmentProfile": "EVIDENCE/director/presentation-profile.v1.json",
+  "publication": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/tree/84fa88d75285652f0b90378ac61dc0ee77905b4a/EVIDENCE/director/wave-03/v1"
+}

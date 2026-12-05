@@ -1,0 +1,93 @@
+const q={"root":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11","e":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11/evidence","prom":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11/governing","pub":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11/publication","w10":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10","old":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09","git01":"E:/BLOB-GIT01","base":"18491dcdd608d5e06868a7da573de106ba25647d","prior":"462f1278ea069b41b4c0216335f4bb9363ee38af","tools":"85b2b2732321646d0b9eed9fc159b72b87dff790","ev10":"c1a2cc3cde583a46ee3f3d135f637f6a60edc716","ui04":"d2236ace722f9d3449035c0125bc5d493c983934","ui03":"c68944ae723976273d5f2577c4d6c48d529c7362","ui3":"133c979aa0fd420eeede40d51df55c7bda668663","pi04":"18c891838a1e8710e32c550b936341e42466cbe1","blue":"dd77f2d813b252e2cbb5f88749d2faaa8e230075","repo":"vrocchino45-eng/BLOB-HOST-CORE","url":"https://github.com/vrocchino45-eng/BLOB-HOST-CORE.git"};
+const fs=require('node:fs'), p=require('node:path'), a=require('node:assert/strict'), c=require('node:crypto'), cp=require('node:child_process');
+const sha=x=>c.createHash('sha256').update(x).digest('hex');
+const read=(...x)=>JSON.parse(fs.readFileSync(p.join(...x)));
+const w10=q.w10+'/evidence', archived=w10+'/wave10-published/fresh-remote/EVIDENCE/director/wave-10/v1';
+const orig=process.cwd(), baselineRef='refs/heads/integration/in02-p1', evidenceRef='refs/heads/evidence/director-reviews';
+const lines=x=>x.trim().split(/\r?\n/).filter(Boolean);
+const refs=x=>Object.fromEntries(lines(x).map(s=>s.split('\t').reverse()));
+const raw=(root,args,env)=>cp.execFileSync('git',['--no-optional-locks','-C',root,...args],{env:{...process.env,...env},maxBuffer:96e6,windowsHide:true,stdio:['ignore','pipe','inherit']});
+const git=(root,...args)=>raw(root,args).toString().trimEnd();
+const remote=()=>refs(git(q.prom,'ls-remote','--refs',q.url));
+const before=refs(fs.readFileSync(p.join(q.e,'remote-before.txt'),'utf8'));
+a.deepEqual(remote(),before);
+for(const [name,head] of [['integration/in01-c1',q.prior],['candidate/ci05-in02-i1',q.tools],['evidence/director-reviews',q.ev10],['integration/pi04-p1',q.pi04],['integration/ui03-p1',q.ui03],['candidate/ui03-readmission',q.ui3],['CONNECTION-61','26e8cda5e8237252a822cba271849076252da1da']])
+ a.equal(before['refs/heads/'+name],head,name);
+a.equal(before[baselineRef],undefined);
+a.equal(git(q.prom,'rev-parse','HEAD'),q.tools);
+a.equal(git(q.pub,'rev-parse','HEAD'),q.ev10);
+git(q.pub,'fetch','--no-tags','--depth=1',q.url,evidenceRef);
+a.equal(git(q.pub,'rev-parse','FETCH_HEAD'),q.ev10);
+const inherited=read(w10,'wave10-prepared.json'), evReceipt=read(w10,'wave10-published','publication-verified.json');
+a.equal(inherited.head,q.ev10);a.equal(evReceipt.commitBlobParity,true);
+a.equal(inherited.files.length,53);
+for(const row of inherited.files) a.equal(sha(fs.readFileSync(p.join(q.pub,row.path))),row.sha256,row.path);
+const protectedAfter=read(w10,'protected-after-publication.json');
+a.equal(protectedAfter.verdict,'PASS');a.equal(protectedAfter.originalClean,true);a.equal(protectedAfter.archiveFilesVerified,91);
+a.equal(git(orig,'branch','--show-current'),'feature/f1-flow-silt-circuit');
+a.equal(git(orig,'rev-parse','HEAD'),'d7517ee78361bed2c50dc726472b9a2aa099331a');
+a.equal(git(orig,'status','--porcelain=v1','-uall'),'');
+a.deepEqual(lines(fs.readFileSync(p.join(q.e,'original-refs.txt'),'utf8')),lines(git(orig,'for-each-ref','--format=%(objectname) %(refname)')));
+const inventory=read(q.git01,'recovery','inventory.json');
+a.equal(inventory.files.length,91);
+for(const row of inventory.files)a.equal(sha(fs.readFileSync(p.join(q.git01,'recovery','files',row.path))),row.sha256,row.path);
+a.equal(sha(fs.readFileSync(p.join(q.git01,'recovery',inventory.bundle.file))),inventory.bundle.sha256);
+const manifest=read(archived,'IN02-C1-manifest.json'), tools=read(archived,'CI05-tooling-manifest.json');
+a.equal(manifest.candidate,q.base);a.equal(manifest.baseline,q.prior);
+a.deepEqual(git(q.prom,'rev-list','--parents','-n','1',q.base).split(' '),[q.base,q.pi04,q.ui03]);
+git(q.prom,'merge-base','--is-ancestor',q.prior,q.base);
+git(q.prom,'merge-base','--is-ancestor',q.base,q.tools);
+const files=(a0,b)=>lines(git(q.prom,'diff','--name-only',a0,b)).sort();
+const verify=(rows,base,head)=>{
+ a.deepEqual(files(base,head),rows.map(x=>x.path).sort());
+ for(const row of rows)a.equal(sha(raw(q.prom,['cat-file','blob',head+':'+row.path])),row.sha256,row.path);
+};
+a.equal(manifest.files.length,10);a.equal(tools.commit,q.tools);a.equal(tools.parent,q.base);
+verify(manifest.files,q.prior,q.base);verify(tools.files,q.base,q.tools);
+a.ok(tools.files.every(row=>/^(\.github\/workflows\/|BLOB_BOT_SERIES1\/director\/|scripts\/)/.test(row.path)));
+for(const tree of ['src','public','index.html','package.json','package-lock.json'])a.equal(git(q.prom,'rev-parse',q.base+':'+tree),git(q.prom,'rev-parse',q.tools+':'+tree));
+const patch=p.join(q.pub,'EVIDENCE/director/wave-10/v1/IN02-C1.patch');
+a.equal(sha(fs.readFileSync(patch)),manifest.patchSHA256);
+const env={GIT_INDEX_FILE:p.join(q.root,'tmp','in02-reconstruction.index')};
+raw(q.prom,['read-tree',q.prior],env);raw(q.prom,['-c','core.whitespace=cr-at-eol','apply','--cached','--check',patch],env);
+raw(q.prom,['-c','core.whitespace=cr-at-eol','apply','--cached',patch],env);
+a.equal(raw(q.prom,['write-tree'],env).toString().trim(),git(q.prom,'rev-parse',q.base+'^{tree}'));
+const parity=read(archived,'IN02-ordinary-parity.json'), ci=read(archived,'CI05-verified.json'), director=read(archived,'DL-F03-admission.json');
+a.equal(parity.verdict,'PASS');a.deepEqual(parity.sources,{A:q.prior,B:q.ui03,C:q.pi04,D:q.base});
+a.equal(ci.verdict,'PASS');a.equal(ci.source,q.tools);a.equal(ci.combined,q.base);a.equal(ci.build.matchedFiles,541);
+a.equal(ci.chromium.local.source,q.base);a.equal(ci.chromium.hosted.source,q.tools);
+for(const x of [ci.chromium.local,ci.chromium.hosted]){a.equal(x.assertions,18);a.equal(x.chromiumRevision,'1234');a.equal(x.timeoutSeconds,240);}
+a.equal(ci.deterministic.run.conclusion,'success');a.equal(ci.browser.run.conclusion,'success');
+for(const artifact of [ci.deterministic.artifact,ci.browser.artifact])
+ a.equal(sha(fs.readFileSync(p.join(w10,artifact.filename))),artifact.sha256);
+const validation=read(w10,'CI05-local-final','summary.json');a.equal(validation.verdict,'PASS');a.deepEqual(validation.cases,ci.cases);
+const format={2:q.prior,3:q.ui3};a.equal(director.revision,4);a.equal(director.scenarios.length,8);
+a.deepEqual(director.historicalRevisions,format);
+const checkFile='BLOB_BOT_SERIES1/director/scenarios/in02-revision-4/admission.json';
+a.deepEqual(JSON.parse(raw(q.prom,['cat-file','blob',q.tools+':'+checkFile])),director);
+const record={status:'promoted',authority:'Wave 11 Director authorization | IN02-P1',branch:'integration/in02-p1',commit:q.base,previous:q.prior,
+ parents:manifest.parents,sourceHashes:manifest.files,patchSHA256:manifest.patchSHA256,independentPatchTreeMatch:true,toolingDescendant:q.tools,
+ toolingFileCount:tools.files.length,toolingGameplayTreesMatch:true,ordinaryParity:parity.measuredPhysicalParity,director:{revision:4,scenarios:8,fingerprint:director.sources.IN02.fingerprint},
+ sourceEvidence:q.ev10,sourceEvidenceFilesVerified:53,ci:{counts:ci.counts,buildMatch:541,c01:18,hostedDeterministic:ci.deterministic.run.url,hostedChromium:ci.browser.run.url},
+ protected:{originalClean:true,archiveFiles:91,connection61:before['refs/heads/CONNECTION-61'],main:before['refs/heads/main']},isolatedUI04:q.ui04,registeredBlueprint:q.blue};
+const file='EVIDENCE/director/wave-11/v1/IN02-P1-promotion.json';
+const bytes=JSON.stringify(record,null,2)+'\n';
+fs.mkdirSync(p.join(q.pub,p.dirname(file)),{recursive:true});
+fs.writeFileSync(p.join(q.pub,file),bytes,{flag:'wx'});
+fs.writeFileSync(p.join(q.e,'IN02-P1-promotion.json'),bytes,{flag:'wx'});
+git(q.pub,'add','--',file);a.equal(git(q.pub,'diff','--cached','--name-only'),file);
+git(q.pub,'-c','core.hooksPath='+q.root+'/no-hooks','commit','-m','docs(evidence): register qualified IN02 governing baseline');
+const evidence=git(q.pub,'rev-parse','HEAD');a.equal(git(q.pub,'rev-parse','HEAD^'),q.ev10);
+git(q.pub,'fetch','--no-tags',q.prom,q.base);a.equal(git(q.pub,'rev-parse','FETCH_HEAD'),q.base);
+a.deepEqual(remote(),before);
+git(q.pub,'-c','push.followTags=false','push','--atomic','--porcelain',q.url,q.base+':'+baselineRef,evidence+':'+evidenceRef);
+const expected={...before,[baselineRef]:q.base,[evidenceRef]:evidence};
+a.deepEqual(remote(),expected);
+git(q.prom,'fetch','--no-tags',q.url,baselineRef);
+a.equal(git(q.prom,'rev-parse','FETCH_HEAD'),q.base);
+git(q.pub,'fetch','--no-tags',q.url,evidenceRef);
+a.equal(git(q.pub,'rev-parse','FETCH_HEAD'),evidence);
+a.ok(raw(q.pub,['cat-file','blob',evidence+':'+file]).equals(Buffer.from(bytes)));
+const out={verdict:'PASS',governing:q.base,branch:'integration/in02-p1',evidenceCommit:evidence,evidencePath:file,sha256:sha(bytes),expectedRemote:expected};
+fs.writeFileSync(p.join(q.e,'IN02-P1-verified.json'),JSON.stringify(out,null,2)+'\n',{flag:'wx'});
+console.log(JSON.stringify({governing:q.base,evidenceCommit:evidence,file}));

@@ -1,0 +1,16 @@
+const q={"root":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-13","e":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-13/evidence","git":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-13/sources","prev":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-12","w11":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-11","pe":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-12/evidence","pub":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-13/publication","pi":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-13/pi06","baseDir":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-13/in03","d":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-13/in04","ciDir":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-13/ci08","old":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09","ten":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10","base":"310b827c5a2f446beb33c60545bdf17a9b6e204d","prior":"18491dcdd608d5e06868a7da573de106ba25647d","ci":"cb4b746f4e677e8bc104b9bdd42eb8de4029980f","ev":"1448ede43b5d650b2c7e2829970d0ef1548a291d","ev11":"28505e4489ec1c270722753f6a2c430eeb6b47f2","blue":"dd77f2d813b252e2cbb5f88749d2faaa8e230075","repo":"vrocchino45-eng/BLOB-HOST-CORE","url":"https://github.com/vrocchino45-eng/BLOB-HOST-CORE.git","browser":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-07/browser-cache","work":"C:/Users/vrocc_000/.codex/attachments/1ae28b97-961f-40fb-8eea-24d88b4069d2/Pasted text.txt","head":"3d0f4eef0e9b7f216c953da31189e08ba979fb83"},fs=require('fs'),p=require('path'),a=require('assert/strict'),cp=require('child_process'),c=require('crypto');
+const file=n=>p.join(q.e,n), read=n=>JSON.parse(fs.readFileSync(file(n))), sha=b=>c.createHash('sha256').update(b).digest('hex');
+const raw=(...args)=>cp.execFileSync('git',['--no-optional-locks','-C',q.ciDir,...args],{windowsHide:true,maxBuffer:96e6,stdio:['ignore','pipe','inherit']});
+const git=(...args)=>raw(...args).toString().trimEnd();
+const refs=()=>Object.fromEntries(git('ls-remote','--refs',q.url).split(/\r?\n/).filter(Boolean).map(x=>x.split('\t').reverse()));
+const m=read('CI08-tooling-manifest.json'),in04=read('IN04-C1-manifest.json'),p1=read('IN03-P1-verified.json');
+a.equal(m.source,in04.candidate);a.equal(git('rev-parse','HEAD^'),in04.candidate);
+a.equal(git('rev-parse','HEAD'),m.commit);a.equal(git('status','--porcelain=v1','-uall'),'');
+const dest='refs/heads/'+m.branch;
+a.equal(p1.expectedRemote[dest],undefined);a.deepEqual(refs(),p1.expectedRemote);
+for(const row of m.files)a.equal(sha(raw('cat-file','blob','HEAD:'+row.path)),row.sha256,row.path);
+git('-c','push.followTags=false','push','--porcelain',q.url,m.commit+':'+dest);
+const expected={...p1.expectedRemote,[dest]:m.commit};a.deepEqual(refs(),expected);
+git('fetch','--no-tags',q.url,dest);a.equal(git('rev-parse','FETCH_HEAD'),m.commit);
+fs.writeFileSync(file('CI08-publication.json'),JSON.stringify({branch:m.branch,commit:m.commit,source:m.source,expected,freshFetch:true},null,2)+'\n',{flag:'wx'});
+console.log(JSON.stringify({branch:m.branch,commit:m.commit}));

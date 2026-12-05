@@ -1,0 +1,283 @@
+{
+  "candidate": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+  "passed": true,
+  "timing": {
+    "sourceMinimumSettledAgeTs": 5,
+    "releasePhaseAgeTs": 2.1124999999999963,
+    "releaseFrame": 1927,
+    "firstConditionallyAccessiblePocketSample": {
+      "frame": 1934,
+      "interval": 7,
+      "reachLw": 1.1740124892641255,
+      "phaseAgeTs": 2.1999999999999975
+    },
+    "firstSampleMeetingPlanningSupport": {
+      "frame": 2054,
+      "interval": 127,
+      "reachLw": 1.271719675609851,
+      "phaseAgeTs": 3.700000000000019
+    },
+    "lastDirectlyObservedFreeRangeAndSettled": {
+      "frame": 2111,
+      "interval": 184,
+      "reachLw": 1.2719263898599953,
+      "phaseAgeTs": 4.412500000000029
+    },
+    "observedV16RetirementFrame": 2158,
+    "observedV16RetirementSecondsAfterRelease": 2.8875,
+    "conservativeLastFullySettledFrameInOriginalRun": 2157,
+    "note": "The unheld settled state grows only when the authored age floor and independent pairing condition are both reached. Records after late fixture approach do not establish continuous aim or range. The step evaluates grip before ecology. Deadline is a conservative timing bound, not a guarantee of last-frame grip.",
+    "measuredFreeFirstAfterRetirementGap": {
+      "actualLateDistanceLw": 2.384952025356762,
+      "latePhase": "growing",
+      "lateFrame": 2280
+    },
+    "finalTrial": {
+      "passed": true,
+      "initialScope": {
+        "scenario": "Use unchanged v16 startup(t, 'supported') including mounting, native acquisition in settled phase, fixture-bounded carry, and native aimed directed release. Keep the same specimen and frozen geometry.",
+        "grain": "silt-grain-01",
+        "generation": 0,
+        "phase": "settled",
+        "expectedReleaseFrame": 1927,
+        "expectedMouthFrame": 1934,
+        "expectedFirstReactionInterval": 24
+      },
+      "approach": {
+        "initialCore": [
+          0.08683537640026717,
+          -0.2973252560687628,
+          -1.4000494710757538
+        ],
+        "finalCore": [
+          -0.060212507250289406,
+          -0.34422557354869104,
+          -1.4705305542724845
+        ],
+        "initialReach": 1.2717221679518256,
+        "finalReach": 1.1120915306878372,
+        "travelledLw": 0.16967705488489054,
+        "seconds": 0.2
+      },
+      "acquisition": {
+        "readyFrame": 2072,
+        "reach": 1.096268128712616,
+        "phase": "settled",
+        "phaseAge": 3.925000000000022,
+        "candidate": "silt-grain-01",
+        "movement": true,
+        "commitFrame": 2073,
+        "endFrame": 2074,
+        "afterCustody": {
+          "id": "silt-grain-01",
+          "originRegion": "silt",
+          "originSignature": "silt_accumulation_connection",
+          "mass": 1,
+          "composition": {
+            "silt": 1
+          },
+          "owner": "grip",
+          "representation": "individual",
+          "historySequence": 5
+        },
+        "resultingPhase": "settled",
+        "resultingGeneration": 0,
+        "lastExit": {
+          "unitId": "silt-grain-01",
+          "generation": 0,
+          "releaseSequence": 4,
+          "inside": true,
+          "ingress": {
+            "siteId": "SILT_ENTRY_WAITING_POCKET_V15",
+            "position": [
+              -1.0289819080140556,
+              -0.6421530314959605,
+              -1.294352297976396
+            ],
+            "step": {
+              "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+              "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+              "mountSequence": 1,
+              "mountCount": 1,
+              "frame": 1934,
+              "substep": 0,
+              "generation": 0
+            }
+          },
+          "launchStep": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "mountCount": 1,
+            "frame": 1927,
+            "substep": 0,
+            "generation": 0
+          },
+          "reason": "reacquired",
+          "step": {
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+            "mountSequence": 1,
+            "mountCount": 1,
+            "frame": 2073,
+            "substep": 0
+          }
+        },
+        "reacquisitionIncrease": 1,
+        "releasesAdded": 0
+      },
+      "settledTimeMarginAtCommitTs": 1.0625
+    }
+  },
+  "approach": {
+    "initialCore": [
+      0.08683537640026717,
+      -0.2973252560687628,
+      -1.4000494710757538
+    ],
+    "finalCore": [
+      -0.060212507250289406,
+      -0.34422557354869104,
+      -1.4705305542724845
+    ],
+    "initialReach": 1.2717221679518256,
+    "finalReach": 1.1120915306878372,
+    "travelledLw": 0.16967705488489054,
+    "seconds": 0.2
+  },
+  "acquisition": {
+    "readyFrame": 2072,
+    "reach": 1.096268128712616,
+    "phase": "settled",
+    "phaseAge": 3.925000000000022,
+    "candidate": "silt-grain-01",
+    "movement": true,
+    "commitFrame": 2073,
+    "endFrame": 2074,
+    "afterCustody": {
+      "id": "silt-grain-01",
+      "originRegion": "silt",
+      "originSignature": "silt_accumulation_connection",
+      "mass": 1,
+      "composition": {
+        "silt": 1
+      },
+      "owner": "grip",
+      "representation": "individual",
+      "historySequence": 5
+    },
+    "resultingPhase": "settled",
+    "resultingGeneration": 0,
+    "lastExit": {
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "releaseSequence": 4,
+      "inside": true,
+      "ingress": {
+        "siteId": "SILT_ENTRY_WAITING_POCKET_V15",
+        "position": [
+          -1.0289819080140556,
+          -0.6421530314959605,
+          -1.294352297976396
+        ],
+        "step": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1934,
+          "substep": 0,
+          "generation": 0
+        }
+      },
+      "launchStep": {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+        "mountSequence": 1,
+        "mountCount": 1,
+        "frame": 1927,
+        "substep": 0,
+        "generation": 0
+      },
+      "reason": "reacquired",
+      "step": {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+        "mountSequence": 1,
+        "mountCount": 1,
+        "frame": 2073,
+        "substep": 0
+      }
+    },
+    "reacquisitionIncrease": 1,
+    "releasesAdded": 0
+  },
+  "originalFailure": {
+    "distance": 2.384952025356762,
+    "attempt": {
+      "generation": 0,
+      "phase": "growing",
+      "phaseAge": 1.4999999999999967,
+      "aimCandidateId": null
+    },
+    "afterCustody": "environment",
+    "step": {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "mountCount": 1,
+      "frame": 2280,
+      "substep": 0
+    },
+    "lastExit": {
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "releaseSequence": 4,
+      "inside": true,
+      "ingress": {
+        "siteId": "SILT_ENTRY_WAITING_POCKET_V15",
+        "position": [
+          -1.0289819080140556,
+          -0.6421530314959605,
+          -1.294352297976396
+        ],
+        "step": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1934,
+          "substep": 0,
+          "generation": 0
+        }
+      },
+      "launchStep": {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+        "mountSequence": 1,
+        "mountCount": 1,
+        "frame": 1927,
+        "substep": 0,
+        "generation": 0
+      },
+      "reason": "incompatible-material",
+      "step": {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+        "mountSequence": 1,
+        "mountCount": 1,
+        "frame": 2158,
+        "substep": 0,
+        "generation": 0
+      }
+    }
+  },
+  "suite": {
+    "tests": 4,
+    "pass": 3,
+    "fail": 1,
+    "cancelled": 0,
+    "skipped": 0,
+    "todo": 0
+  }
+}

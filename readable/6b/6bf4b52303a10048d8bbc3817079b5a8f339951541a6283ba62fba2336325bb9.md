@@ -1,0 +1,11 @@
+# Proposed next bounded pass
+
+**DEFERRED pending Director authorization.** Exact IN05 `1d4e4c649723a10288dc18accd99a60cbaeb9d5a`, the v4 proposed scope and the v5 ownership audit. Only one released specimen and the existing `SILT_ENTRY_SEDIMENT_SHELF_D11B` boundary are in scope.
+
+1. **Approve the load source and independent reaction observation.** Decide whether the existing bounded trajectory drive can receive a legitimate inertial calibration or identify another existing authorized source on this boundary. Approve an independent observation at continuing contact and the single route/trajectory settlement boundary. Without those decisions, record the blocker.
+2. **Freeze the protocol.** Declare phase preservation, measurement channels, permitted direction and load envelope, units for force/time/displacement/work, numerical uncertainty and acceptance tolerances before execution. Use the existing stamp and custody authority.
+3. **Qualify the narrow witness.** Only after approval, observe two consecutive valid intervals with separately measured source load and reaction, static boundary work, recorded grain displacement and work, a bounded load change, interruption and exactly-once release. Exercise unsupported contact, generation, mount, normal, stale/duplicate interval, removed support, wrong direction, overload and interruption controls. Reject without new work or custody changes.
+4. **Rerun protective gates.** Keep controller, camera, movement, Silt/Hub and Surface transitions, Core Work, chemistry, ownership and progression unchanged. Run PI03–07, F1/B5/CH02, C2/Q8, preparatory Hub return and fixed-pinned movement controls. Keep archive and PF11 limits and LS1 signatures separate. Preserve registered refs. Visual and feel targets remain the existing game. Diagnostic visuals can read settled data after measurement approval. No systems are marked for removal.
+5. **Return for review.** Stop on missing authority, failed independent measurement or dimensional accounting, duplicate work/material, or any route regression. Deliver the measured witness or exact blocker. Attachment and structural closure remain separate, gated work orders. IN06's isolated admission requires its own explicit Director decision.
+
+[Ownership audit](SUPPORT-OWNERSHIP.md) · [Acceptance matrix](ACCEPTANCE-MATRIX.json)

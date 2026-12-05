@@ -1,0 +1,22 @@
+const a=require('node:assert/strict'), fs=require('node:fs'), p=require('node:path'), cp=require('node:child_process'), c=require('node:crypto');
+const [root,out,parent]=process.argv.slice(2);
+const g=(...args)=>cp.execFileSync('git',['-C',root,...args],{windowsHide:true,maxBuffer:19e6});
+const text=(...args)=>g(...args).toString('utf8').trimEnd();
+const sha=x=>c.createHash('sha256').update(x).digest('hex');
+a.equal(text('branch','--show-current'),'candidate/ci03-chromium-i1');
+a.equal(text('rev-parse','HEAD'),parent);
+const verification=JSON.parse(fs.readFileSync(p.join(out,'ci03-chromium-local','summary.json')));
+a.equal(verification.verdict,'PASS');
+a.equal(verification.assertions,18);
+const files=['.github/workflows/blob-ci03-chromium.yml','scripts/verifyCI03Chromium.mjs'];
+a.deepEqual(text('status','--porcelain','-uall').split(/\r?\n/).map(row=>row.slice(3)).sort(),files);
+g('add','--',...files);g('diff','--cached','--check');
+g('commit','-m','ci: prepare an opt-in pinned Chromium receipt replay');
+const head=text('rev-parse','HEAD');
+const patch=g('diff','--binary','HEAD^','HEAD');
+a.equal(text('status','--porcelain','-uall'),'');
+fs.writeFileSync(p.join(out,'CI03-Chromium-candidate.patch'),patch);
+const result={candidate:'candidate/ci03-chromium-i1',parent,head,stage:'LOCAL_ONLY',hostedVerdict:'UNEXECUTED',local:verification,
+  files:files.map(path=>({path,sha256:sha(g('cat-file','blob',head+':'+path))})),patchSHA256:sha(patch)};
+fs.writeFileSync(p.join(out,'CI03-Chromium-candidate.json'),JSON.stringify(result,null,2)+'\n');
+console.log(JSON.stringify(result));

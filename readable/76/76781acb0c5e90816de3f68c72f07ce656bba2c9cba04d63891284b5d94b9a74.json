@@ -1,0 +1,93 @@
+{
+  "readiness": "passed",
+  "parent": "a38e7401d9f929a96f17bfee84cde7e303fd3456",
+  "files": [
+    {
+      "path": "src/routes/GraveMemoryRouteSystem.js",
+      "change": "modify",
+      "beforeSha256": "701dcbf25c2b39e3e8f89db996ff3ec0d6cf17e7d18ee3e7c01fcfa9d3e0bad5",
+      "afterSha256": "52c9969016daa427ae7b3ad78fcb9bd8ad78c70382f9a145ebe44bcd8589f3e7",
+      "rawGitBlob": "bdbe86b4fe504abdd0a673f83de3f8dbb95f8a6e",
+      "bytes": 80468
+    },
+    {
+      "path": "scripts/testCH03GraveRecoilSettling.mjs",
+      "change": "add",
+      "beforeSha256": null,
+      "afterSha256": "d9067e916f6d4276ee941b2254cfcac3979ad48907b643ef632d63723817fa5c",
+      "rawGitBlob": "5a13118e85a45d93ff2191fec38fdb7f91493370",
+      "bytes": 16463
+    }
+  ],
+  "patchSha256": "59c6d0791943356210b5e0bc90dfe7a16ecbf1b098233f5ae91501791a75bfe5",
+  "approvedManifestSha256": "1403857ba4c534d46ff532add367a8762b35c2dc976fcce3b0716668ee759d63",
+  "results": {
+    "focused": 29,
+    "maintained": 210,
+    "supplemental": 9,
+    "mountedHub": 18,
+    "matchedGrave": 28,
+    "neutralFallback": 26,
+    "authenticatedBranches": 2,
+    "receipt": 18,
+    "buildFiles": 541,
+    "staticFilesIdenticalToCH02P1": 536,
+    "generatedBuildMatchesCH03I1": true
+  },
+  "checks": {
+    "exactNeutralFallback": true,
+    "freshRemount": true,
+    "fixedCatchUpParity": true,
+    "unchangedProgressionAndPermissions": true,
+    "exactReceiptLineage": true,
+    "unchangedMaterial": true,
+    "noBudgetDoubleSpending": true,
+    "unchangedB5WitnessAndReserve": true
+  },
+  "matchedRecovery": {
+    "step": 0.05,
+    "recoilNative": 0.024149999999999998,
+    "additional": 0.002249999999999995,
+    "recoilTotal": 0.026399999999999993,
+    "trace": 1,
+    "reserve": 0.5992625814728121,
+    "earnedFactor": 1.15,
+    "worldFactor": 1.02628,
+    "traceNativeApplied": 0
+  },
+  "artifacts": [
+    {
+      "name": "preflight-manifest.json",
+      "sha256": "2709987ce056565b7e7dbfbcb48c0a3489ba8df4b801ceebe2a1c1810c83bc92"
+    },
+    {
+      "name": "matched-grave-parity.json",
+      "sha256": "cb9710b6e19250f215233bcc7e1d9ed8dc498ffc0cae434d996ad3899f52aa94"
+    },
+    {
+      "name": "authenticated-recovery-proof.json",
+      "sha256": "b5a5b831b79e5a811d483eb51d6213d7b18e5883a2c27881ce0b9e7d62bbcfe6"
+    },
+    {
+      "name": "native-results.json",
+      "sha256": "238e7174a1b433e015878a8f13452dd5a538845791bfd53b357f24be861bd7b3"
+    },
+    {
+      "name": "receipt-regression.json",
+      "sha256": "928c8b4eb72e7e4c63d07e04bbee3abc1172a42d11a137d04e6e4b78b2866f07"
+    },
+    {
+      "name": "build-comparison.json",
+      "sha256": "924770ccf630b10673fba42eb843fa864b4a03af7992e571ad325d2238f1f3ca"
+    },
+    {
+      "name": "baseline-exceptions.json",
+      "sha256": "22374c27b0687d9b2feb6961903c57716858647dda012fec0b41a5a3e864214c"
+    },
+    {
+      "name": "protected-prepromotion.json",
+      "sha256": "3d42a0ef8c0bfe7a4e89ba5aeb14b3306f433c6c4ac819eea58723f092e04c36"
+    }
+  ],
+  "newMaterialRegressions": 0
+}

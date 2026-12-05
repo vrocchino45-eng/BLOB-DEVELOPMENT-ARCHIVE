@@ -1,0 +1,21 @@
+{
+  "candidate": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+  "parent": "10d251e4d766f7e84f2fe6e58bbe54045ae8d442",
+  "tree": "b794b77211432bd6a15cce0eba3a5a7555d2e712",
+  "unchangedRuntimeTrees": {
+    "src": "751e82b8ecf8a7aecd222e029bb620d9837e39c4",
+    "public": "9cea7d6fc92b0d1b9a50a4a1058a8dd87a2c4feb"
+  },
+  "applies": "git apply --unidiff-zero CANDIDATE.patch on exact v16 waiting-pocket candidate",
+  "files": [
+    {
+      "path": "scripts/testPI08WaitingSite.mjs",
+      "bytes": 22143,
+      "sha256": "2292e6a41634066e3f1ec1cec7fa4b6f61c4dc8ddef7237cf51bdf764bee5125"
+    }
+  ],
+  "patchSHA256": "7e8c6ba8200dfaced99a5b2e96b5e2129ede89c552522dcfaaf8133f515a7379",
+  "locallyReconstructed": true,
+  "initialAbortedHarnessCandidate": "96e59facdfafa08778009c8dd57a65ca9b2ba0e5",
+  "testSourceOnly": true
+}

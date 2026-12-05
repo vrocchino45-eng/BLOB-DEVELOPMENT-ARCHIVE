@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: only loop closure differs and inactive material stock remains accounted for
+ok 1 - only loop closure differs and inactive material stock remains accounted for
+  ---
+  duration_ms: 15.8433
+  type: 'test'
+  ...
+# Subtest: independent force and moment balance under vertical and lateral loads
+ok 2 - independent force and moment balance under vertical and lateral loads
+  ---
+  duration_ms: 5.5216
+  type: 'test'
+  ...
+# Subtest: member forces, elastic work, and fixed-support work are accountable
+ok 3 - member forces, elastic work, and fixed-support work are accountable
+  ---
+  duration_ms: 1.3568
+  type: 'test'
+  ...
+# Subtest: rejects unsupported equilibrium and loads outside the linear range
+ok 4 - rejects unsupported equilibrium and loads outside the linear range
+  ---
+  duration_ms: 1.0216
+  type: 'test'
+  ...
+# Subtest: matched load reversal retains stock and support, with reversible elastic work
+ok 5 - matched load reversal retains stock and support, with reversible elastic work
+  ---
+  duration_ms: 3.6703
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 543.5328

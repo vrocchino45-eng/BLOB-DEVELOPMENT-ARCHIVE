@@ -1,0 +1,332 @@
+{
+  "baseline": "8a15b59530733fdccc61118b4d8f14174f49566a",
+  "candidateFiles": [
+    {
+      "file": "src/contact/SiltTrajectoryMemory.js",
+      "change": "modified",
+      "sha256": "0414184ef505462e512721723a76b7dbb6f396c9e204d572fed4e679abd71fc2",
+      "baselineSHA256": "1de5c25bbd50d869b79a8fd040a332b5b837a5bea320e0a68e1fcbc39fd4790a",
+      "baselineEnding": "LF",
+      "candidateEnding": "LF",
+      "bytes": 7668
+    },
+    {
+      "file": "src/input/InputSystem.js",
+      "change": "modified",
+      "sha256": "dd4859c02f583fac51694d73019983a8bab53c4ddb5805c54ed0530da58957dc",
+      "baselineSHA256": "178f4a90cc5a71313ff0504dfe7d6a8390e7078976855d14c290e082d2b14b9c",
+      "baselineEnding": "LF",
+      "candidateEnding": "LF",
+      "bytes": 49449
+    },
+    {
+      "file": "src/player/CoreRadialPerformanceSystem.js",
+      "change": "modified",
+      "sha256": "4fafffef6eb8da9d425e3acb54fbab3fc5cdfeafd7d1548723826d7006a4cde7",
+      "baselineSHA256": "9f6ad9b0aff44be1cacdfa123a0e01f96352bc80bbb94d1a56ae993c49c3e04d",
+      "baselineEnding": "LF",
+      "candidateEnding": "LF",
+      "bytes": 27384
+    },
+    {
+      "file": "src/routes/SiltPressureRouteSystem.js",
+      "change": "modified",
+      "sha256": "756f353689c1124f6330fe4bf4e49a642a09d3f08160d24df4abe5ac4a2bbfbd",
+      "baselineSHA256": "9d245e41fd5beaf9860d9b57524498ff22544434aab430089687d76d7d2f3b11",
+      "baselineEnding": "CRLF",
+      "candidateEnding": "CRLF",
+      "bytes": 153099
+    },
+    {
+      "file": "src/targeting/TargetingSystem.js",
+      "change": "modified",
+      "sha256": "3a212674122b216793ce807e76d5eee7a69fc9269bbc58835b1c56f4eaa98ca0",
+      "baselineSHA256": "db3deb3c75ebe9b95e81ae8f6599c06ac0e252d61de95e65085e20cb959b0068",
+      "baselineEnding": "CRLF",
+      "candidateEnding": "CRLF",
+      "bytes": 60746
+    },
+    {
+      "file": "scripts/testPI02DirectedSiltLaunch.mjs",
+      "change": "added",
+      "sha256": "8595821fe54361afead3c17541c725088b69048ac605260b3ed574ab57ebbe86",
+      "baselineSHA256": null,
+      "baselineEnding": null,
+      "candidateEnding": "LF",
+      "bytes": 21229
+    }
+  ],
+  "patchSHA256": "8edd4520524804ad9c778bf24f1ebf64c8a68ecef93c041ea46c07eb17b3c7ea",
+  "release": {
+    "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+    "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+    "mountSequence": 1,
+    "unitId": "silt-grain-01",
+    "generation": 0,
+    "frame": 223,
+    "substep": 0,
+    "chargeSequence": 1,
+    "charge01": 0.5070921985815612,
+    "intendedTargetId": null,
+    "actualRecipientId": null,
+    "releaseDirection": [
+      -0.6084806950256562,
+      0.19950186722152663,
+      -0.7680821888028774
+    ],
+    "releasePosition": [
+      1.1769,
+      -0.4202,
+      -12.2272
+    ],
+    "releaseVelocity": [
+      -0.5161,
+      0.1692,
+      -0.6515
+    ],
+    "releaseDecisionSequence": 6,
+    "receipt": {
+      "schemaVersion": 1,
+      "id": "CELL_SILT_PRESSURE_ROUTE_001:silt-trajectory:6",
+      "sequence": 1,
+      "kind": "silt_material_disturbance_observed",
+      "sourceCellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "sourceSystem": "SiltPressureRouteSystem",
+      "sourceReceiptSequence": 6,
+      "subjectId": "silt-grain-01",
+      "simulationSeconds": 3.717,
+      "origin": [
+        1.1769,
+        -0.4202,
+        -12.2272
+      ],
+      "releaseVelocity": [
+        -0.5161,
+        0.1692,
+        -0.6515
+      ],
+      "effectType": "observed_only",
+      "targetCellId": null,
+      "materialTransfer": false,
+      "routeCredit": false,
+      "worldConsequence": false
+    },
+    "reserveBefore": 0.8897931709677427,
+    "reserveAfter": 0.8885431709677427,
+    "firstDelta": [
+      -0.00849314517224431,
+      0.0027857011275467247,
+      -0.010724643044740745
+    ],
+    "mass": 8
+  },
+  "vectors": [
+    {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "frame": 223,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 0.5070921985815612,
+      "intendedTargetId": null,
+      "actualRecipientId": null,
+      "releaseDirection": [
+        -0.6084806950256562,
+        0.19950186722152663,
+        -0.7680821888028774
+      ],
+      "releasePosition": [
+        1.1769,
+        -0.4202,
+        -12.2272
+      ],
+      "releaseVelocity": [
+        -0.5161,
+        0.1692,
+        -0.6515
+      ],
+      "releaseDecisionSequence": 6,
+      "speed": 0.8481981490194375
+    },
+    {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "frame": 223,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 0.5070921985815612,
+      "intendedTargetId": null,
+      "actualRecipientId": null,
+      "releaseDirection": [
+        0.6084806950256562,
+        0.19950186722152663,
+        -0.7680821888028774
+      ],
+      "releasePosition": [
+        1.1769,
+        -0.4202,
+        -12.2272
+      ],
+      "releaseVelocity": [
+        0.5161,
+        0.1692,
+        -0.6515
+      ],
+      "releaseDecisionSequence": 6,
+      "speed": 0.8481981490194375
+    },
+    {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "frame": 201,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 0.11702127659574461,
+      "intendedTargetId": null,
+      "actualRecipientId": null,
+      "releaseDirection": [
+        -0.6084806950256562,
+        0.19950186722152663,
+        -0.7680821888028774
+      ],
+      "releasePosition": [
+        1.1769,
+        -0.4202,
+        -12.2272
+      ],
+      "releaseVelocity": [
+        -0.3765,
+        0.1235,
+        -0.4753
+      ],
+      "releaseDecisionSequence": 6,
+      "speed": 0.6188009292171434
+    },
+    {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "frame": 263,
+      "substep": 0,
+      "chargeSequence": 1,
+      "charge01": 1,
+      "intendedTargetId": null,
+      "actualRecipientId": null,
+      "releaseDirection": [
+        -0.6084806950256562,
+        0.19950186722152663,
+        -0.7680821888028774
+      ],
+      "releasePosition": [
+        1.1769,
+        -0.4202,
+        -12.2272
+      ],
+      "releaseVelocity": [
+        -0.6925,
+        0.227,
+        -0.8741
+      ],
+      "releaseDecisionSequence": 6,
+      "speed": 1.1380404474358545
+    }
+  ],
+  "reserve": {
+    "directed": {
+      "peak": 1.08,
+      "age": 0,
+      "debit": 0.0012499999999999734,
+      "launch": {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+        "mountSequence": 1,
+        "unitId": "silt-grain-01",
+        "generation": 0,
+        "frame": 270,
+        "substep": 0,
+        "chargeSequence": 1,
+        "charge01": 1,
+        "intendedTargetId": null,
+        "actualRecipientId": null,
+        "releaseDirection": [
+          -0.6084806950256562,
+          0.19950186722152663,
+          -0.7680821888028774
+        ],
+        "releasePosition": [
+          1.1769,
+          -0.4202,
+          -12.2272
+        ],
+        "releaseVelocity": [
+          -0.6925,
+          0.227,
+          -0.8741
+        ],
+        "releaseDecisionSequence": 6
+      }
+    },
+    "native": {
+      "peak": 1.08,
+      "age": 0,
+      "debit": 0.0012499999999999734,
+      "launch": null
+    }
+  },
+  "receiptBaselineParity": true,
+  "regression": {
+    "directed": {
+      "tests": 11,
+      "pass": 11,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "buildExit": 0,
+    "maintained": {
+      "tests": 245,
+      "pass": 245,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "supplemental": 9,
+    "lifecycle": 102,
+    "crossReplayParity": "PASS",
+    "c01": 18,
+    "b02": {
+      "passed": 1,
+      "failed": 0
+    },
+    "reproduced": [
+      {
+        "name": "smokeLS1E1",
+        "signature": "Cannot read properties of undefined (reading 'observe')",
+        "baselineExit": 1,
+        "candidateExit": 1
+      },
+      {
+        "name": "smokeLS1E2",
+        "signature": "ERR_UNSUPPORTED_RESOLVE_REQUEST",
+        "baselineExit": 1,
+        "candidateExit": 1
+      }
+    ]
+  },
+  "build": {
+    "fileCount": 541,
+    "byteIdenticalToBaseline": 536
+  },
+  "protectedCheckouts": 9
+}

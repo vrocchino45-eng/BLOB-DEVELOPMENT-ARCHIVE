@@ -1,0 +1,388 @@
+diff --git a/BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-fixtures.mjs b/BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-fixtures.mjs
+new file mode 100644
+index 0000000..2368d1e
+--- /dev/null
++++ b/BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-fixtures.mjs
+@@ -0,0 +1,25 @@
++import {freshSeries} from '../fl-i01/fl-i01-fixtures.mjs';
++import {createTopologyFixture} from './fl-i02-topology.mjs';
++
++const closed=()=>[true,true,true];
++export function config(count=2){
++  const {source,receiver,elements,interfaces}=freshSeries();
++  const branches=[{id:'path-standard',elements,interfaces}];
++  if(count===2){
++    const second=structuredClone(branches[0]);
++    second.id='path-more-conductive';
++    for(const element of second.elements)element.id+='-other';
++    second.elements[1].conductivity=4;
++    branches.push(second);
++  }
++  return {id:'fl-i02',source,receiver,branches};
++}
++export function tape(spec=config()){
++  const run=createTopologyFixture(spec).open();
++  const initial=run.snapshot(), paths=run.describe();
++  const steps=Array.from({length:10},(_,i)=>run.advance({
++    sequence:i+1,dt:0.25,
++    links:spec.branches.map((_,j)=>j===1&&i>=3&&i<6?[true,false,true]:closed())
++  }));
++  return {initial,paths,steps};
++}
+diff --git a/BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.mjs b/BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.mjs
+new file mode 100644
+index 0000000..6f2d9a3
+--- /dev/null
++++ b/BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.mjs
+@@ -0,0 +1,70 @@
++import {createPathwayFixture} from '../fl-i01/fl-i01-pathway.mjs';
++
++// A laboratory boundary with one source, one receiver and at most two series paths.
++const requireValid = (condition, message) => {
++  if (!condition) throw new RangeError(message);
++};
++const identifier = value => typeof value === 'string' && /^[a-z][a-z0-9-]{1,47}$/.test(value);
++
++export function createTopologyFixture(config) {
++  const {id,source,receiver,branches} = structuredClone(config);
++  requireValid(identifier(id) && Array.isArray(branches) && branches.length >= 1 && branches.length <= 2
++    && branches.filter(Boolean).length === branches.length && branches.every(branch=>identifier(branch.id))
++    && new Set(branches.map(branch=>branch.id)).size === branches.length,'One or two distinct series paths required');
++  // Reuse the FL-I01 constitutive validation and geometry. Branch descriptions own no settlement.
++  const paths=branches.map(branch=>({
++    id:branch.id,
++    ...createPathwayFixture({id:branch.id,source,receiver,elements:branch.elements,interfaces:branch.interfaces}).open().describe()
++  }));
++  const identities=paths.flatMap(path=>path.elementIds);
++  requireValid(new Set(identities).size===identities.length,'Independent material identities required for parallel branches');
++
++  let state={
++    sequence:0, sourceQuantity:source.quantity, sourceEnergy:source.energy,
++    receivedQuantity:0, receivedEnergy:0, loss:0
++  };
++  const snapshot=()=>({id,...state});
++  function advance({sequence,dt,links}={}){
++    requireValid(Number.isSafeInteger(sequence)&&sequence===state.sequence+1
++      && Number.isFinite(dt)&&dt>=1e-6&&dt<=1
++      && Array.isArray(links)&&links.length===paths.length
++      && paths.every((_,i)=>Array.isArray(links[i])&&links[i].length===3
++        && [0,1,2].every(j=>typeof links[i][j]==='boolean')),'Invalid interval, branch links or sequence');
++    const demand=paths.map((path,i)=>{
++      if(!path.compatible)return {reason:'incompatible',current:0};
++      if(links[i].includes(false))return {reason:'open',current:0};
++      if(path.drive===0)return {reason:'equal-potential',current:0};
++      if(path.drive<0)return {reason:'reverse-not-admitted',current:0};
++      return {reason:'accepted',current:path.drive/path.resistance};
++    });
++    const current=demand.reduce((sum,row)=>sum+row.current,0);
++    const receiverLimit=Math.min(Math.max(0,receiver.quantityCapacity-state.receivedQuantity),
++      receiver.potential>0?Math.max(0,receiver.energyCapacity-state.receivedEnergy)/receiver.potential:Infinity);
++    const sourceLimit=source.potential>0?Math.min(state.sourceQuantity,state.sourceEnergy/source.potential):0;
++    const available=Math.min(receiverLimit,sourceLimit);
++    const activeSeconds=current>0?Math.min(dt,available/current):0;
++    const deliveries=paths.map((path,i)=>{
++      const row=demand[i], quantity=row.current*activeSeconds;
++      const loss=r=>r*row.current*quantity;
++      const bulkLoss=path.bulk.map(loss), interfaceLoss=path.contact.map(loss);
++      const reason=row.reason==='accepted'&&quantity===0
++        ? sourceLimit===0?'empty-source':'full-receiver'
++        : row.reason;
++      return {id:path.id,reason,current:quantity>0?row.current:0,quantity,bulkLoss,interfaceLoss,
++        loss:[...bulkLoss,...interfaceLoss].reduce((sum,value)=>sum+value,0)};
++    });
++    const quantity=deliveries.reduce((sum,row)=>sum+row.quantity,0);
++    const debit=quantity*source.potential, acceptance=quantity*receiver.potential;
++    const loss=deliveries.reduce((sum,row)=>sum+row.loss,0), tolerance=1e-10*Math.max(1,debit);
++    requireValid([quantity,debit,acceptance,loss,state.loss+loss].every(Number.isFinite)
++      && quantity<=available+tolerance&&debit<=state.sourceEnergy+tolerance
++      && Math.abs(debit-acceptance-loss)<=tolerance,'Unbalanced isolated topology step');
++    state={sequence,sourceQuantity:Math.max(0,state.sourceQuantity-quantity),
++      sourceEnergy:Math.max(0,state.sourceEnergy-debit),
++      receivedQuantity:Math.min(receiver.quantityCapacity,state.receivedQuantity+quantity),
++      receivedEnergy:Math.min(receiver.energyCapacity,state.receivedEnergy+acceptance),loss:state.loss+loss};
++    return {activeSeconds,quantity,debit,acceptance,loss,deliveries,state:snapshot()};
++  }
++  const owner=Object.freeze({advance,snapshot,describe:()=>structuredClone(paths)});
++  return Object.freeze({open:()=>owner});
++}
+diff --git a/BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs b/BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs
+new file mode 100644
+index 0000000..da81df0
+--- /dev/null
++++ b/BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs
+@@ -0,0 +1,83 @@
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import {createPathwayFixture} from '../fl-i01/fl-i01-pathway.mjs';
++import {freshSeries} from '../fl-i01/fl-i01-fixtures.mjs';
++import {createTopologyFixture} from './fl-i02-topology.mjs';
++import {config,tape} from './fl-i02-fixtures.mjs';
++
++const yes=[true,true,true], closed=(n=2)=>Array.from({length:n},()=>[...yes]);
++const fixture=(edit=()=>{},n=2)=>{const s=config(n);edit(s);return createTopologyFixture(s);};
++const close=(a,b)=>assert.ok(Math.abs(a-b)<=1e-10*Math.max(1,Math.abs(b)),a+' != '+b);
++const step=(run,sequence=1,dt=0.5,links=closed())=>run.advance({sequence,dt,links});
++const balance=r=>{
++  close(r.debit,r.acceptance+r.loss);
++  close(r.loss,r.deliveries.reduce((q,x)=>q+x.loss,0));
++  close(r.quantity,r.deliveries.reduce((q,x)=>q+x.quantity,0));
++};
++test('one supported series path exactly retains the FL-I01 comparison at 1.0 and 1.6 qF/Ts',()=>{
++ for(const [conductivity,current] of [[1,1],[4,1.6]]){
++  const base=freshSeries();base.elements[1].conductivity=conductivity;
++  const expected=createPathwayFixture(base).open().evaluate({step:1,dt:0.5,links:yes});
++  const r=step(fixture(s=>{s.branches[0].elements[1].conductivity=conductivity;},1).open(),1,0.5,closed(1));
++  close(r.deliveries[0].current,current);close(r.quantity,expected.quantity);
++  close(r.debit,expected.debited);close(r.acceptance,expected.accepted);close(r.loss,expected.loss);balance(r);
++ }
++});
++test('two paths in parallel share drive and settle their summed transfer once',()=>{
++ const r=step(fixture().open());
++ assert.deepEqual(r.deliveries.map(x=>x.current),[1,1.6]);close(r.quantity,1.3);
++ close(r.debit,7.8);close(r.acceptance,2.6);close(r.loss,5.2);balance(r);
++});
++test('branch interruption and reconnection leave the other branch valid without catch-up',()=>{
++ const run=fixture().open(), isolated=step(run,1,0.5,[yes,[true,false,true]]);
++ assert.equal(isolated.deliveries[1].reason,'open');close(isolated.quantity,0.5);
++ const rejoined=step(run,2);close(rejoined.quantity,1.3);close(rejoined.state.receivedQuantity,1.8);
++ balance(isolated);balance(rejoined);
++});
++test('interface mismatch isolates one branch and increasing resistance reduces its matched current',()=>{
++ const mismatch=step(fixture(s=>{s.branches[1].interfaces[0].from='invalid-port';}).open());
++ assert.deepEqual(mismatch.deliveries.map(x=>x.reason),['accepted','incompatible']);
++ const resisted=step(fixture(s=>{s.branches[1].interfaces[0].resistance+=1;}).open());
++ close(resisted.deliveries[1].current,4/3.5);close(resisted.deliveries[0].current,1);
++ balance(mismatch);balance(resisted);
++});
++test('capacity limiting shortens the shared interval and splits delivery in current proportion',()=>{
++ const run=fixture(s=>{s.receiver.quantityCapacity=0.26;}).open(), r=step(run);
++ close(r.activeSeconds,0.1);close(r.deliveries[0].quantity,0.1);close(r.deliveries[1].quantity,0.16);
++ close(r.state.receivedQuantity,0.26);balance(r);
++ const saturated=step(run,2);
++ close(saturated.quantity,0);assert.ok(saturated.deliveries.every(x=>x.reason==='full-receiver'));
++});
++test('source energy and receiver energy are distinct bounded credits',()=>{
++ const src=step(fixture(s=>{s.source.energy=0.6;}).open());close(src.quantity,0.1);close(src.state.sourceEnergy,0);
++ const recv=step(fixture(s=>{s.receiver.energyCapacity=0.2;}).open());close(recv.quantity,0.1);close(recv.state.receivedEnergy,0.2);
++ balance(src);balance(recv);
++});
++test('empty source, equal potential and reverse direction remain zero transfer',()=>{
++ for(const [edit,reason] of [[s=>{s.source.quantity=0;},'empty-source'],
++ [s=>{s.source.potential=2;},'equal-potential'],[s=>{s.source.potential=1;},'reverse-not-admitted']]){
++  const r=step(fixture(edit).open());
++  assert.ok(r.deliveries.every(x=>x.reason===reason));close(r.debit,0);balance(r);
++ }
++});
++test('invalid geometry, interfaces, nonfinite intervals and duplicate specimen IDs reject atomically',()=>{
++ for(const edit of [s=>{s.branches[0].elements[0].area=-1;},s=>{s.branches[1].interfaces[0].resistance=Infinity;},
++ s=>{s.branches[0].elements[0].id=s.branches[1].elements[0].id;},s=>{s.branches.push(s.branches[0]);}]){
++  assert.throws(()=>fixture(edit),RangeError);
++ }
++ const run=fixture().open(), initial=run.snapshot();
++ for(const input of [[1,NaN,closed()],[1,0.5,[yes,[true,,true]]],[2,0.5,closed()]]){
++  assert.throws(()=>step(run,...input),RangeError);assert.deepEqual(run.snapshot(),initial);
++ }
++});
++test('repeat evaluation, shared owner reopening and partitioned time preserve settlement',()=>{
++ assert.deepEqual(tape(),tape());
++ const owner=fixture(), run=owner.open();
++ const one=step(run);
++ assert.equal(owner.open(),run);
++ assert.throws(()=>step(owner.open()),RangeError);assert.deepEqual(one.state,run.snapshot());
++ const split=fixture().open();
++ for(let i=1;i<=5;i++)balance(step(split,i,0.1));
++ for(const key of ['sourceQuantity','sourceEnergy','receivedQuantity','receivedEnergy','loss'])
++  close(one.state[key],split.snapshot()[key]);
++});
+diff --git a/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.mjs b/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.mjs
+new file mode 100644
+index 0000000..541128d
+--- /dev/null
++++ b/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.mjs
+@@ -0,0 +1,77 @@
++// One prescribed axial fixture for an isolated attachment lifecycle.
++const near = (a, b) => Math.abs(a - b) <= 1e-10 * Math.max(1, Math.abs(a), Math.abs(b));
++const finite = x => Number.isFinite(x) && Math.abs(x) <= 1e6;
++const requireValid = (condition, message) => {
++  if (!condition) throw new RangeError(message);
++};
++
++export function createAxialAttachment(config) {
++  const { specimens, length, reactionLimit } = structuredClone(config);
++  requireValid(Array.isArray(specimens) && specimens.length === 2 && specimens.filter(Boolean).length === 2
++    && specimens.every((part, index) => part?.id === ['silt-grain-01', 'silt-grain-02'][index]
++      && Number.isSafeInteger(part.generation) && part.generation >= 0 && finite(part.mass) && part.mass >= 1e-6
++      && finite(part.x) && finite(part.v)), 'Fixture identities, generation and bounded inertia required');
++  requireValid(finite(length) && length > 0 && finite(reactionLimit) && reactionLimit > 0, 'Positive constraint limits required');
++
++  let state = { sequence: 0, manipulation: true, connected: false, recovered: [], specimens, work: 0 };
++  const snapshot = () => structuredClone(state);
++
++  function apply({ sequence, operation, force, dt, id } = {}) {
++    requireValid(Number.isSafeInteger(sequence) && sequence === state.sequence + 1, 'Expected next fixture sequence');
++    const [a, b] = state.specimens;
++    const next = snapshot();
++    let result = { operation, reaction: 0, work: 0, kineticChange: 0, disposition: 'accepted' };
++
++    switch (operation) {
++      case 'establish':
++        requireValid(state.manipulation && !state.connected && state.recovered.length === 0
++          && near(b.x - a.x, length) && a.v === b.v, 'Separate alignment and common velocity must be established first');
++        next.connected = true;
++        break;
++      case 'release-manipulation':
++        requireValid(state.manipulation && state.connected, 'No active attached manipulation');
++        next.manipulation = false;
++        break;
++      case 'load': {
++        requireValid(state.connected && !state.manipulation && finite(force) && finite(dt) && dt > 0 && dt <= 0.5,
++          'A retained constraint, finite force and supported interval are required');
++        const acceleration = force / (a.mass + b.mass);
++        const reaction = b.mass * acceleration;
++        if (Math.abs(reaction) > reactionLimit) {
++          next.connected = false;
++          result.disposition = 'separated-before-overload';
++          break;
++        }
++        const distance = a.v * dt + 0.5 * acceleration * dt ** 2;
++        const velocity = a.v + acceleration * dt;
++        const work = force * distance;
++        const kineticChange = 0.5 * (a.mass + b.mass) * (velocity ** 2 - a.v ** 2);
++        requireValid([distance, velocity, work, kineticChange, state.work + work, a.x + distance, b.x + distance].every(finite)
++          && near(work, kineticChange) && near((b.x + distance) - (a.x + distance), length), 'Load exceeded the verified fixture envelope');
++        next.specimens[0] = { ...a, x: a.x + distance, v: velocity };
++        next.specimens[1] = { ...b, x: b.x + distance, v: velocity };
++        next.work += work;
++        result = { ...result, reaction, work, kineticChange };
++        break;
++      }
++      case 'disconnect':
++        requireValid(state.connected && !state.manipulation, 'No released attachment to disconnect');
++        next.connected = false;
++        break;
++      case 'recover':
++        requireValid(!state.connected && !state.manipulation
++          && state.specimens.some(part => part.id === id) && !state.recovered.includes(id), 'One disconnected original specimen required');
++        next.recovered.push(id);
++        break;
++      default:
++        throw new RangeError('Unknown fixture operation');
++    }
++    next.sequence = sequence;
++    state = next;
++    return { ...result, state: snapshot() };
++  }
++
++  // Reopening the same mounted test fixture retains its local owner.
++  const run = Object.freeze({ apply, snapshot });
++  return Object.freeze({ open: () => run });
++}
+diff --git a/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs b/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs
+new file mode 100644
+index 0000000..e9c2056
+--- /dev/null
++++ b/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs
+@@ -0,0 +1,79 @@
++import assert from 'node:assert/strict';
++import test from 'node:test';
++import {createAxialAttachment} from './pi08-attachment.mjs';
++import {config,tape} from './pi08-fixture.mjs';
++
++const close = (a,b) => assert.ok(Math.abs(a-b) < 1e-10, a+' != '+b);
++const start = () => {
++  const fixture=createAxialAttachment(config()),run=fixture.open();
++  run.apply({sequence:1,operation:'establish'});
++  run.apply({sequence:2,operation:'release-manipulation'});
++  return {fixture,run};
++};
++test('intentional aligned attachment persists after temporary manipulation releases',()=>{
++  const {states}=tape();
++  assert.equal(states[0].state.connected,true);
++  assert.equal(states[1].state.manipulation,false);
++  assert.equal(states[1].state.connected,true);
++});
++test('supported load moves both specimens and accounts reaction and signed work',()=>{
++  const {states}=tape(), first=states[2], second=states[3];
++  close(first.reaction,3);close(first.work,0.5);close(first.kineticChange,0.5);
++  close(first.state.specimens[0].x,0.125);close(first.state.specimens[1].x,0.245);
++  close(second.reaction,-1.5);close(second.work,second.kineticChange);
++  close(second.state.specimens[0].v,0.25);close(second.state.specimens[1].v,0.25);
++});
++test('intentional disconnect leaves pose and velocity continuous and retains both original identities',()=>{
++  const {initial,states}=tape(), [loaded,disconnected,recovered]=[states[3],states[4],states.at(-1)];
++  assert.equal(disconnected.state.connected,false);
++  assert.deepEqual(disconnected.state.specimens,loaded.state.specimens);
++  assert.deepEqual(recovered.state.specimens.map(s=>s.id),initial.specimens.map(s=>s.id));
++  assert.deepEqual(recovered.state.specimens.map(s=>s.generation),initial.specimens.map(s=>s.generation));
++  assert.deepEqual(recovered.state.recovered,initial.specimens.map(s=>s.id));
++});
++test('overload disconnects before unsupported force performs work',()=>{
++  const {run}=start(), before=run.snapshot();
++  const overloaded=run.apply({sequence:3,operation:'load',force:8,dt:0.5});
++  assert.equal(overloaded.disposition,'separated-before-overload');assert.equal(overloaded.state.connected,false);
++  assert.equal(overloaded.work,0);assert.deepEqual(overloaded.state.specimens,before.specimens);
++});
++test('bad alignment, different approach velocity and foreign or duplicate specimen reject',()=>{
++  for(const edit of [s=>s.specimens[1].x+=0.01,s=>s.specimens[1].v=0.2]){
++    const spec=config();edit(spec);
++    const run=createAxialAttachment(spec).open();
++    assert.throws(()=>run.apply({sequence:1,operation:'establish'}),RangeError);
++    assert.equal(run.snapshot().sequence,0);
++  }
++  for(const id of ['other','silt-grain-01']){
++    const spec=config();spec.specimens[1].id=id;
++    assert.throws(()=>createAxialAttachment(spec),RangeError);
++  }
++});
++test('nonfinite input, invalid interval, skipped or duplicated steps leave budgets unchanged',()=>{
++  const {run}=start(), last=run.snapshot();
++  for(const patch of [{sequence:2},{sequence:4},{dt:0},{dt:0.6},{force:Infinity},{force:NaN}]){
++    assert.throws(()=>run.apply({sequence:3,operation:'load',force:4,dt:0.5,...patch}),RangeError);
++    assert.deepEqual(run.snapshot(),last);
++  }
++});
++test('partitioned load keeps equivalent mechanics and reopens the same retained owner',()=>{
++  const {run,fixture}=start(), {run: control}=start();
++  const one=run.apply({sequence:3,operation:'load',force:4,dt:0.5});
++  control.apply({sequence:3,operation:'load',force:4,dt:0.25});
++  const two=control.apply({sequence:4,operation:'load',force:4,dt:0.25});
++  for(const [i,a] of one.state.specimens.entries()){
++    close(a.x,two.state.specimens[i].x);close(a.v,two.state.specimens[i].v);
++  }
++  close(one.state.work,two.state.work);
++  assert.equal(fixture.open(),run);assert.deepEqual(fixture.open().snapshot(),one.state);
++});
++test('release cannot acquire a foreign identity or produce a second recovery',()=>{
++  const {run}=start();
++  assert.throws(()=>run.apply({sequence:3,operation:'recover',id:'silt-grain-01'}),RangeError);
++  run.apply({sequence:3,operation:'disconnect'});
++  assert.throws(()=>run.apply({sequence:4,operation:'recover',id:'silt-grain-03'}),RangeError);
++  run.apply({sequence:4,operation:'recover',id:'silt-grain-01'});
++  assert.throws(()=>run.apply({sequence:5,operation:'recover',id:'silt-grain-01'}),RangeError);
++  assert.deepEqual(run.snapshot().recovered,['silt-grain-01']);
++  assert.deepEqual(tape(),tape());
++});
+diff --git a/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-fixture.mjs b/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-fixture.mjs
+new file mode 100644
+index 0000000..5cfcda8
+--- /dev/null
++++ b/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-fixture.mjs
+@@ -0,0 +1,18 @@
++import {createAxialAttachment} from './pi08-attachment.mjs';
++
++export const config = () => ({
++  length: 0.12, reactionLimit: 4,
++  specimens: [{id:'silt-grain-01',generation:0,mass:1,x:0,v:0},{id:'silt-grain-02',generation:0,mass:3,x:0.12,v:0}]
++});
++
++export function tape(force = 4) {
++  const run = createAxialAttachment(config()).open();
++  const initial = run.snapshot();
++  const inputs = [
++    {operation:'establish'}, {operation:'release-manipulation'},
++    {operation:'load',force,dt:0.5}, {operation:'load',force:-2,dt:0.5},
++    {operation:'disconnect'}, {operation:'recover',id:'silt-grain-01'}, {operation:'recover',id:'silt-grain-02'}
++  ];
++  const states = inputs.map((input,index)=>run.apply({...input,sequence:index+1}));
++  return {initial,states};
++}

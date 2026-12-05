@@ -1,0 +1,11 @@
+from pathlib import Path
+import json,sys
+r=Path(sys.argv[1])
+mods=json.loads("{\"pi08/REPORT.md\":[[\"The choice of an axial tangent direction\",\"The v8 Shelf witness uses the native released-trajectory point. PI04 radii of 0.06 Lw are scoped pair-impact values. A supported two-body fixture must validate its own anchored clearance before load. Keep the authored v8 boundary unchanged. The choice of an axial tangent direction\"],[\"A later authorized regrip that intersects the attachment must first finish atomic detachment through the route.\",\"A later authorized regrip that intersects the attachment must first finish atomic detachment through the route before grip acquisition and ledger reconciliation. The unmount hook retires the connection before existing release cleanup.\"]],\"fl-i02/REPORT.md\":[[\"Candidate receiver anchor is the mounted `silt_porosity_shelf` site at its existing `silt_porosity_shelf_front` disc.\",\"Candidate receiver anchor is the mounted `silt_porosity_shelf` tissue instance. A direct line from the Catchment Bowl lies behind the existing `silt_porosity_shelf_front` disc. Its signed front-side distance is approximately −5.35 Lw using the authored site and disc coordinates. Commission a separately validated tissue-facing test patch within this existing site, leaving the F1 face and reach intact.\"],[\"Use a distinct explicit qualification entry on this owner, with the existing read-only cycle/context witnesses.\",\"Use a distinct opt-in qualification entry on the already-mounted owner. Only the later test fixture calls it with the frozen commissioning manifest and current route context. There is no second territory instance and no route constructor or GameRuntime edit.\"]],\"fl-i02/PROPOSED-SCOPE.json\":[[\"Constructor-only opt-in commissioning, opposed port validation\",\"Explicit mounted-test-only commissioning on the existing owner, opposed port validation\"],[\"silt_catchment_bowl and silt_porosity_shelf_front\",\"silt_catchment_bowl and silt_porosity_shelf (distinct tissue-facing fixture port; F1 disc unchanged)\"]]}")
+for f, changes in mods.items():
+    p=r/f
+    data=p.read_text(encoding='utf-8')
+    for a,b in changes:
+        assert data.count(a)==1,(f,a)
+        data=data.replace(a,b)
+    p.write_bytes(data.encode())

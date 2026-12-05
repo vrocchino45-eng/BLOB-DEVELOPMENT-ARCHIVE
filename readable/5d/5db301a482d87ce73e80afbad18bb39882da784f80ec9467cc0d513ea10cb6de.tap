@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: PI02 topology accepts its exact scenario checkpoint and the actual working tree
+ok 1 - PI02 topology accepts its exact scenario checkpoint and the actual working tree
+  ---
+  duration_ms: 16.3577
+  type: 'test'
+  ...
+# Subtest: compatible descendants preserve the gameplay fingerprint and their own exact source commit
+ok 2 - compatible descendants preserve the gameplay fingerprint and their own exact source commit
+  ---
+  duration_ms: 1.8136
+  type: 'test'
+  ...
+# Subtest: reject dependency input changes and dirty or ignored gameplay inputs
+ok 3 - reject dependency input changes and dirty or ignored gameplay inputs
+  ---
+  duration_ms: 20.8486
+  type: 'test'
+  ...
+# Subtest: diagnostics separate missing identity, unrelated ancestry and unknown scenario revision
+ok 4 - diagnostics separate missing identity, unrelated ancestry and unknown scenario revision
+  ---
+  duration_ms: 5.106
+  type: 'test'
+  ...
+# Subtest: maps exact substep, consequence and decoded presentation marker
+ok 5 - maps exact substep, consequence and decoded presentation marker
+  ---
+  duration_ms: 31.5293
+  type: 'test'
+  ...
+# Subtest: reports presentation delay and matched-frame gaps without fabricating success
+ok 6 - reports presentation delay and matched-frame gaps without fabricating success
+  ---
+  duration_ms: 4.1591
+  type: 'test'
+  ...
+# Subtest: version one definitions validate on compatible Director ancestry
+ok 7 - version one definitions validate on compatible Director ancestry
+  ---
+  duration_ms: 92.4767
+  type: 'test'
+  ...
+# Subtest: wrong build is incompatible
+ok 8 - wrong build is incompatible
+  ---
+  duration_ms: 6.5643
+  type: 'test'
+  ...
+# Subtest: malformed documents fail before setup
+ok 9 - malformed documents fail before setup
+  ---
+  duration_ms: 66.8311
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 58663.8412

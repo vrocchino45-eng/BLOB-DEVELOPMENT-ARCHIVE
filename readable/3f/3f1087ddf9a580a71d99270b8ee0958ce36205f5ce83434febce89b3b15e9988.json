@@ -1,0 +1,83 @@
+{
+  "baseline": "8a15b59530733fdccc61118b4d8f14174f49566a",
+  "protectedUnchanged": [
+    "E:\\BLOB-CC01-I3\\repository",
+    "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-HOST-CORE",
+    "E:\\BLOB-CH03-P1\\repository",
+    "E:\\BLOB-CC01-I2\\repository",
+    "E:\\BLOB-CC01-I1\\repository",
+    "E:\\BLOB-CH02-P1\\repository",
+    "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-CH01-P1\\repository",
+    "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-WC01-P1\\repository",
+    "E:\\BLOB-CH03-I1\\repository"
+  ],
+  "fresh": {
+    "commit": "8a15b59530733fdccc61118b4d8f14174f49566a",
+    "tests": [
+      "scripts/testF1SiltFlow.mjs",
+      "scripts/testB5FlowReserveSettlement.mjs",
+      "scripts/testCH02SiltShelfConsequence.mjs",
+      "scripts/testWave1VerbInteraction.mjs",
+      "scripts/testWave1CoreEngine.mjs",
+      "scripts/testSiltHeldMotionReporting.mjs",
+      "scripts/testLocalSiltSeepExchange.mjs",
+      "scripts/testLocalSiltEcologicalResistance.mjs",
+      "scripts/testC2ContextualLabels.mjs",
+      "scripts/testWave1TargetLifecycle.mjs"
+    ],
+    "tap": {
+      "tests": 110,
+      "pass": 110,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "exit": 0
+  },
+  "reused": [
+    {
+      "file": "promotion-manifest.json",
+      "sha256": "ed0224acdfab06efbbcbb73495748959eb58536d09fe82ea96fea6a911e17858"
+    },
+    {
+      "file": "independent-integration-manifest.json",
+      "sha256": "d5e67d26960008f5572c3f334037c1b35a92a9cea5e332273817af7c66ea2230"
+    },
+    {
+      "file": "automated-results.json",
+      "sha256": "31d404f268a55bf1740a348b8b7d2f9d5959a588cf8769eae4031a8ff9b7d7ef"
+    },
+    {
+      "file": "baseline-exceptions.json",
+      "sha256": "ea712e5d5f6f1790e7d917dca047dae2b352503cff8a9b0c5375ab9405b9af11"
+    },
+    {
+      "file": "build-comparison.json",
+      "sha256": "d154312b83a630f2901e2b9400864cf3beb60902aaa3886f5d0d6d3e376c7bd4"
+    },
+    {
+      "file": "protected-postpromotion.json",
+      "sha256": "a33c1ccd58a5f8b273bd4addc9db9d6cfe0581aed011fbe4ae5c07d04acc32f6"
+    }
+  ],
+  "remote": [],
+  "counts": {
+    "original": 90,
+    "docs": 57,
+    "operational": 33,
+    "wc01ExactRaw": 33,
+    "wc01LFEquivalent": 0,
+    "originalDocsRawExact": 51
+  },
+  "refsByWorkspace": {
+    "E:\\BLOB-CC01-I3\\repository": 3,
+    "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-HOST-CORE": 63,
+    "E:\\BLOB-CH03-P1\\repository": 3,
+    "E:\\BLOB-CC01-I2\\repository": 2,
+    "E:\\BLOB-CC01-I1\\repository": 2,
+    "E:\\BLOB-CH02-P1\\repository": 3,
+    "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-CH01-P1\\repository": 1,
+    "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-WC01-P1\\repository": 3,
+    "E:\\BLOB-CH03-I1\\repository": 2
+  }
+}

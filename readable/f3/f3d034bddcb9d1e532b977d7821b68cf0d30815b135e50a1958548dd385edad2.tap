@@ -1,0 +1,22 @@
+TAP version 13
+# Subtest: measured native directed release and PI03 fixed contact in ordinary mode
+ok 1 - measured native directed release and PI03 fixed contact in ordinary mode
+  ---
+  duration_ms: 23023.4981
+  type: 'test'
+  ...
+# Subtest: receiver-confirmed Flow and latest sample compared independently of UI
+ok 2 - receiver-confirmed Flow and latest sample compared independently of UI
+  ---
+  duration_ms: 12456.659
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 35724.2442

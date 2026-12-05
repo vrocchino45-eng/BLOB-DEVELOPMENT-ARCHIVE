@@ -1,0 +1,15 @@
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+page.waitForEvent: Timeout 180000ms exceeded while waiting for event "download"
+=========================== logs ===========================
+waiting for event "download"
+============================================================
+    at main (E:\BLOB-PARALLEL-CONVERGENCE-WAVE-03\repository\BLOB_BOT_SERIES1\director\compose.mjs:249:29)
+    at async file:///E:/BLOB-PARALLEL-CONVERGENCE-WAVE-03/repository/BLOB_BOT_SERIES1/director/compose.mjs:264:7 {
+  log: [],
+  name: 'TimeoutError'
+}
+
+Node.js v24.14.0

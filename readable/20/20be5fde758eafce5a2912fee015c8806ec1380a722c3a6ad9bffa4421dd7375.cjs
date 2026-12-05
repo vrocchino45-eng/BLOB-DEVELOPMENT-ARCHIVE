@@ -1,0 +1,35 @@
+const q={"root":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10","base":"462f1278ea069b41b4c0216335f4bb9363ee38af","pi03":"1c86d1f5a2466e218bc667d4a969a24d2be08797","dl":"bd8622941baac6fc74cc09f47438d205862bb053","prior":"fca9ae3af6bdbd7a2ed26984091251308c0f591b","uiSha":"c68944ae723976273d5f2577c4d6c48d529c7362","uiRev":"133c979aa0fd420eeede40d51df55c7bda668663","ci03":"c8c9136f4f4d2387a1f02f71c88908f1c5f4a65b","chromium":"bdbabf733c40fa36cbd44b2e9c7eb3472dd7b97d","baseline":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-07/baseline","old":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09","oldEvidence":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/evidence","uiOld":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-08/ui","ciOld":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-08/ci","pinBrowser":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-07/browser-cache","w7":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-07","repo":"vrocchino45-eng/BLOB-HOST-CORE","url":"https://github.com/vrocchino45-eng/BLOB-HOST-CORE.git","evidence":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/evidence","runtime":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/runtime","ui":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/ui","ci":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/ci","publication":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/publication","tmp":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/tmp","npm-cache":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/npm-cache","vite-cache":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/vite-cache","architecture":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/architecture","prevPub":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-08/evidence/wave08-published/fresh-remote/EVIDENCE/director/wave-08/v1","ci04":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/ci04","runtimeHead":"18c891838a1e8710e32c550b936341e42466cbe1","ciFinal":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/ci04-final","original":"C:/Users/vrocc_000/Documents/GitHub/BLOB-HOST-CORE","maint":"2ced7acdb5a3f6a30629c0a824e97890abcc52b8","reg":"dd77f2d813b252e2cbb5f88749d2faaa8e230075","blue":"docs/architecture/universal/BLOB_Universal_Physics_and_Organization_Blueprint_v1.md","ciHead":"e6688a95d3e2bcb04dd098a40743b84764c49307","repoDir":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/pi04","combined":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/in02","uiWork":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/ui04","pub":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/publication","dHead":"18491dcdd608d5e06868a7da573de106ba25647d","ciWork":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/ci05"};
+const fs=require('node:fs'), p=require('node:path'),a=require('node:assert/strict');
+const source=p.join(q.evidence,'performance','measurements.json');
+const data=JSON.parse(fs.readFileSync(source));a.equal(data.source,q.base);a.equal(data.runs.length,9);
+function stats(values){
+ const s=values.filter(Number.isFinite).sort((a,b)=>a-b);
+ const at=percent=>s[Math.min(s.length-1,Math.ceil(s.length*percent)-1)]??null;
+ return {count:s.length,p50:at(.5),p95:at(.95)};
+}
+const sum=values=>values.filter(Number.isFinite).reduce((s,x)=>s+x,0);
+const rows=data.runs.map(run=>({scene:run.zone,pixelRatio:run.pixelRatio,renderer:run.renderer,viewport:[768,432],buffer:run.measuredPixels,
+ frame:stats(run.rows.map(x=>x.wallMs)),cpu:stats(run.rows.map(x=>x.cpuRenderMs)),gpu:stats(run.rows.map(x=>x.gpuMs)),
+ registry:stats(run.rows.map(x=>x.registrySubstepsMs)),matrix:stats(run.rows.map(x=>x.sceneMatrixMs)),draw:stats(run.rows.map(x=>x.drawCalls)),
+ transparent:stats(run.rows.map(x=>x['draw.transparent'])),admittedMs:sum(run.rows.map(x=>x.admittedMs)),discardedMs:sum(run.rows.map(x=>x.discardedMs)),
+ catchUp:stats(run.rows.map(x=>x.slices)),gc:run.gc.length,allocated:sum(Object.values(run.allocated)),wholeHostBusy:run.wholeHostBusy,visible:run.visible,
+ attachedFrames:run.rows.filter(x=>x.attached).length,acceptedShelfFrames:run.rows.filter(x=>x.flow>0).length,activeCell:run.start.cell}));
+const baseline=str=>rows.filter(x=>x.scene===str);
+const classes=Object.fromEntries(['Surface Wake','Silt Shelf','Core Work'].map(name=>{
+ const [a,b,c]=baseline(name);
+ const reducedGpu=b.gpu.p50!==null&&[a,c].every(r=>r.gpu.p50!==null&&b.gpu.p50<r.gpu.p50*.9);
+ const reducedFrame=b.frame.p50!==null&&[a,c].every(r=>r.frame.p50!==null&&b.frame.p50<r.frame.p50*.9);
+ return [name,{reducedGpu,reducedFrame,classification:reducedGpu&&reducedFrame?'repeatable fill sensitivity in this bracket':reducedGpu?'GPU fill sensitivity with mixed frame cost':'inconclusive fill sensitivity'}];
+}));
+const format=x=>x===null?'—':Number(x).toFixed(1);
+const table=rows.map(x=>'| '+[x.scene,x.pixelRatio,x.buffer.join('×'),format(x.frame.p50)+' / '+format(x.frame.p95),format(x.cpu.p50),format(x.gpu.p50),format(x.registry.p50),format(x.matrix.p50),format(x.admittedMs)+' / '+format(x.discardedMs),x.draw.p50,x.transparent.p50,format(x.wholeHostBusy*100)+'%'].join(' | ')+' |').join('\n');
+const text='# PF06-A1 · Renderer and scheduler attribution\n\nPinned IN01. Same headedness, nominal 768×432 viewport, native update loop, matched stage at each intervention, and control → 0.5 pixel ratio → control. Three scenarios and 24 measured frames per trial. Actual renderer: '+rows[0].renderer+'. The resolution intervention changes only drawing-buffer pixels in the disposable browser.\n\n'
+ +'| Scene | Ratio | Buffer | Frame p50/p95 ms | CPU render p50 ms | GPU p50 ms | Registry p50 ms | Scene matrix p50 ms | Admitted/discarded ms | Draws p50 | Transparent draws p50 | Whole-host CPU |\n'
+ +'| --- | ---: | --- | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | ---: |\n'+table+'\n\n'
+ +Object.entries(classes).map(([name,x])=>'- '+name+' — '+x.classification+'.').join('\n')+'\n\n'
+ +'Render submission contains scene matrix/traversal work. GPU elapsed is asynchronous and can overlap CPU submission. Registry totals contain their stepped child work. These categories cannot be summed. Hidden object counts show retained scene topology; the probe does not assign per-hidden-object cost. Heap samples and GC records are attribution indicators under common instrumentation. Whole-host load includes other processes. Pending and disjoint GPU queries do not produce zero-valued measurements.\n\n'
+ +(rows.some(x=>x.attachedFrames)?'The raw records include attached frame witnesses.':'The sampled Surface and Shelf starts stayed unattached. A matched attached-locomotion measurement remains open.')
+ +' Native simulation, authored materials and presentation visibility stayed intact. Frame-tail overlap across workloads and CPU load variation limit causal attribution. The smallest next optimization investigation is an isolated render-resolution and scheduler attribution replay on quieter hardware with fixed authored state. No batching change is justified by this pass.\n\n[Raw samples](performance/measurements.json) · [Probe](PF06-probe.mjs)\n';
+fs.writeFileSync(p.join(q.evidence,'PF06-attribution.md'),text,{flag:'wx'});
+fs.writeFileSync(p.join(q.evidence,'PF06-summary.json'),JSON.stringify({source:q.base,rows,classes},null,2)+'\n',{flag:'wx'});
+console.log(JSON.stringify({rows:rows.map(x=>[x.scene,x.pixelRatio,x.frame.p50,x.gpu.p50,x.cpu.p50,x.admittedMs,x.discardedMs,x.attachedFrames]),classes}));

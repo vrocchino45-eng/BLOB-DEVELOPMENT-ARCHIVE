@@ -1,0 +1,23 @@
+HC031K Delta Manifest
+Required base: HC031J1 — Surface Detachment and Free-Movement Handoff
+
+Changed runtime / telemetry:
+- src/player/PlayerMovementController.js
+- src/core/SessionTelemetrySystem.js
+- src/main.js
+
+Build identity / validation:
+- package.json
+- package-lock.json
+- scripts/validateHC031KSurfaceContactIntentLock.mjs
+- public/data/build/hc031kSurfaceContactIntentLockContract.json
+- public/data/build/hc031kLockedParentHashes.json
+
+Documentation:
+- HC031K_BUILD_REPORT.md
+- HC031K_FOCUSED_PLAYTEST.md
+- HC031K_PATCH_APPLY.md
+- HC031K_DELTA_MANIFEST.txt
+
+No deletions.
+No node_modules files included.

@@ -1,0 +1,66 @@
+TAP version 13
+# Subtest: registered waiting pocket provides continuous passive support against the matched unsupported native launch
+not ok 1 - registered waiting pocket provides continuous passive support against the matched unsupported native launch
+  ---
+  duration_ms: 33698.3915
+  type: 'test'
+  location: '<isolated-candidate>/scripts\\testPI08WaitingSite.mjs:186:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+
+      assert.ok(removal.distance <= trial.gripRangeLw)
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (<isolated-candidate>/scripts/testPI08WaitingSite.mjs:209:12)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.start (node:internal/test_runner/test:1015:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+  ...
+# Subtest: waiting-pocket authorization rejects identity, incompatible material and duplicate occupancy
+ok 2 - waiting-pocket authorization rejects identity, incompatible material and duplicate occupancy
+  ---
+  duration_ms: 12847.1392
+  type: 'test'
+  ...
+# Subtest: interruption retires existing witness and a fresh legal release can be admitted
+ok 3 - interruption retires existing witness and a fresh legal release can be admitted
+  ---
+  duration_ms: 8401.9309
+  type: 'test'
+  ...
+# Subtest: v17 frozen lifecycle-aware removal uses controller-equivalent final approach
+not ok 4 - v17 frozen lifecycle-aware removal uses controller-equivalent final approach
+  ---
+  duration_ms: 8357.7563
+  type: 'test'
+  location: '<isolated-candidate>/scripts\\testPI08WaitingSite.mjs:281:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'physicalFeel')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    new PlayerMovementController (<isolated-candidate>/src/player/PlayerMovementController.js:167:42)
+    TestContext.<anonymous> (<isolated-candidate>/scripts/testPI08WaitingSite.mjs:320:20)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+1..4
+# tests 4
+# suites 0
+# pass 2
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 78599.1128

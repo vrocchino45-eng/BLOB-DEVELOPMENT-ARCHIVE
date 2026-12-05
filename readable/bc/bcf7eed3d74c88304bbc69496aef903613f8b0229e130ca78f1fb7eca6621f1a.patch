@@ -1,0 +1,552 @@
+diff --git a/scripts/testW15SiltNormalSupport.mjs b/scripts/testW15SiltNormalSupport.mjs
+new file mode 100644
+index 0000000000000000000000000000000000000000..ef35c705ea19f47726de79a952cebfe0571ba7a2
+--- /dev/null
++++ b/scripts/testW15SiltNormalSupport.mjs
+@@ -0,0 +1,287 @@
++import assert from 'node:assert/strict';
++import { readFileSync } from 'node:fs';
++import { registerHooks } from 'node:module';
++import { test } from 'node:test';
++import { Vector3 } from 'three';
++
++const H = 0.025;
++const EPS = 1e-10;
++const UNIT = 'silt-grain-01';
++const RECEIVER = 'SILT_ENTRY_SEDIMENT_SHELF_D11B';
++const vector = a => new Vector3().fromArray(a);
++const magnitude = a => Math.hypot(...a);
++const near = (actual, expected, tolerance = EPS) => {
++  assert.ok(Math.abs(actual - expected) <= tolerance, `${actual} versus ${expected}`);
++};
++
++// Reuse PI03's mounted PI02 input fixture, adding only the constructor option.
++// The pinned tests, authored boundary and production owner order are unchanged.
++const fixture = new URL('./testPI02DirectedSiltLaunch.mjs', import.meta.url);
++const [definition] = readFileSync(fixture, 'utf8').split("\ntest('keyboard and standard gamepad launch and retrieve");
++const source = definition
++  .replace('padMode = false, flowExperiment = false', 'padMode = false, flowExperiment = false, normalSupportExperiment = null')
++  .replace('flowExperiment, recipeDataSystem:', 'flowExperiment, normalSupportExperiment, recipeDataSystem:')
++  + '\nexport {prepare,commit,releasePulse,grainMesh,receipts,acquire,tap};';
++assert.notEqual(source, definition + '\nexport {prepare,commit,releasePulse,grainMesh,receipts,acquire,tap};');
++const hook = registerHooks({ load(url, ctx, next) {
++  return url === fixture.href ? { format: 'module', shortCircuit: true, source } : next(url, ctx);
++} });
++let rig;
++try { rig = await import(fixture.href); } finally { hook.deregister(); }
++
++function mountScenario(t, mode = 'supported', awaitIngress = true) {
++  const { game, unit } = rig.prepare(t, { padMode: true, flowExperiment: true, normalSupportExperiment: mode });
++  const { route } = game;
++  assert.equal(route.normalSupportExperiment.mode, mode);
++  assert.deepEqual([unit.id, unit.generation], [UNIT, 0]);
++
++  // Exact mounted PI03 Shelf approach, launch, and input release.
++  rig.tap(game, 'interact');
++  assert.equal(route.siltGrip.heldId, null);
++  const offset = new Vector3(0.30, 0, 0.69);
++  for (let i = 0; i < 35 && route.siltGrip.heldId !== unit.id; i++) {
++    const grain = rig.grainMesh(game, unit).position;
++    game.playerRoot.position.copy(route.root.localToWorld(grain.clone().sub(offset)));
++    game.aimAt(grain.toArray());
++    game.step();
++    if (game.frame.siltMaterialAim.candidateId === unit.id) rig.tap(game, 'interact');
++  }
++  assert.equal(route.siltGrip.heldId, UNIT);
++  const shelf = route.territoryExpansion.readFlowPatch(game.frame);
++  game.playerRoot.position.copy(route.root.localToWorld(new Vector3(-1.10, -0.75, -2.30)));
++  game.aimAt(route.root.worldToLocal(shelf.center.clone()).toArray());
++  game.steps(24);
++  assert.equal(game.frame.targeting.targetId, 'silt_porosity_shelf');
++  game.pulse(true);
++  game.steps(48);
++  const launch = rig.commit(game);
++  assert.equal(launch.intendedTargetId, 'silt_porosity_shelf');
++  assert.equal(launch.actualRecipientId, null);
++  rig.releasePulse(game);
++  const hits = () => route.siltTrajectory.snapshot().freeMaterialContacts ?? [];
++  if (awaitIngress) {
++    for (let i = 0; i < 100 && !hits().length; i++) game.step();
++    assert.equal(hits().length, 1);
++    const [hit] = hits();
++    assert.deepEqual([launch.frame, hit.frame, hit.substep, hit.microstep, hit.receiverId, hit.unitId, hit.generation],
++      [252, 265, 0, 0, RECEIVER, UNIT, 0]);
++    near(hit.inwardSpeedRemoved, 0.9430031034975261);
++    assert.equal(hit.response, 'accepted-stop-inward');
++  } else {
++    assert.equal(hits().length, 0);
++  }
++  assert.equal(route.materialIdentity.totalMass(), 8);
++  assert.equal(route.materialIdentity.get(UNIT).owner, 'environment');
++  return { game, unit, route, hits, launch };
++}
++
++function scopeRequest({ game, route }, force = -4, changes = {}) {
++  const { frame } = game;
++  const { center, radii } = route.freeMaterialSurface;
++  const { position } = route.siltTrajectory.get(UNIT);
++  const normal = vector(position.map((point, i) => (point - center[i]) / radii[i] ** 2)).normalize().toArray();
++  return { hostId: frame.activeHostId, cellId: frame.activeCellId, mountCount: route.mountCount,
++    mountSequence: frame.firstSliceRuntimeMount.mountSequence, frame: frame.frame + 1, substep: 0,
++    unitId: UNIT, generation: 0, receiverId: RECEIVER,
++    releaseSequence: route.siltTrajectory.free.get(UNIT).freeContact.releaseSequence,
++    force, normal, ...changes };
++}
++
++function exercise(scenario, request) {
++  assert.equal(scenario.route.requestNormalSupportInterval(request), true);
++  scenario.game.step(H);
++  return scenario.route.normalSupportExperiment.result;
++}
++
++function verify(scenario, result, signedLoad) {
++  assert.equal(result.reason, 'settled', JSON.stringify(result));
++  const { settlement: s } = result;
++  const { route } = scenario;
++  const { center, radii } = route.freeMaterialSurface;
++  assert.equal(s.seconds, H);
++  assert.equal(s.mass, 1);
++  assert.equal(s.ingressId, scenario.hits()[0].deduplicationId);
++  near(vector(s.appliedForce).dot(vector(s.normal)), signedLoad);
++  assert.deepEqual(route.siltTrajectory.get(UNIT), { position: s.endPosition, velocity: s.outgoingVelocity });
++  near(vector(s.endPosition).sub(vector(s.startPosition)).distanceTo(vector(s.displacement)), 0);
++  near(vector(s.outgoingVelocity).sub(vector(s.velocityBefore)).multiplyScalar(s.mass)
++    .distanceTo(vector(s.nativeImpulse).add(vector(s.appliedImpulse)).add(vector(s.reactionImpulse))), 0);
++  near(magnitude(s.momentumResidual), 0);
++  near(vector(s.reactionImpulse).distanceTo(vector(s.outgoingVelocity).sub(vector(s.trialVelocity)).multiplyScalar(s.mass)), 0);
++  near(vector(s.reactionForce).multiplyScalar(H).distanceTo(vector(s.reactionImpulse)), 0);
++  const level = s.endPosition.reduce((sum, value, i) => sum + ((value - center[i]) / radii[i]) ** 2, 0);
++  near(level, s.endLevel);
++  if (s.mode === 'supported') assert.ok(level >= 1 - 1e-9);
++  if (magnitude(s.reactionImpulse) > EPS) near(level, 1, 1e-9);
++  near(s.appliedWork, vector(s.appliedForce).dot(vector(s.displacement)));
++  assert.deepEqual(s.boundaryDisplacement, [0, 0, 0]);
++  near(s.supportWork, 0);
++  near(s.kineticChange, s.nativeMidpointWork + s.appliedWork + s.supportWork + s.discreteWorkAdjustment);
++  near(s.workResidual, 0);
++  assert.ok(Math.abs(s.rawWorkDifference) <= 0.015);
++  return s;
++}
++
++test('mounted ingress, two consecutive settlements, load change, unload, interruption and matched free control', t => {
++  const supported = mountScenario(t);
++  const { route, game, unit } = supported;
++  const ledger = rig.receipts(game);
++  const identity = structuredClone(route.materialIdentity.get(UNIT));
++  const chemistry = structuredClone(game.frame.chemObjectState);
++  const progress = [route.completed, route.pressureRead, route.ribsReleased, route.safeMatterAbsorbed];
++  const imprint = route.territoryExpansion.flowPatch.site.imprint;
++  const supportedSteps = [-4, -4, -5, 0].map(load => {
++    return verify(supported, exercise(supported, scopeRequest(supported, load)), load);
++  });
++  assert.equal(new Set(supportedSteps.map(step => step.id)).size, 4);
++  for (let i = 1; i < supportedSteps.length; i++) {
++    assert.equal(supportedSteps[i].frame, supportedSteps[i - 1].frame + 1);
++    assert.deepEqual(supportedSteps[i].startPosition, supportedSteps[i - 1].endPosition);
++  }
++  for (const step of supportedSteps.slice(0, 3)) assert.ok(magnitude(step.reactionForce) > 0);
++  assert.ok(magnitude(supportedSteps[2].reactionForce) > magnitude(supportedSteps[1].reactionForce) + 0.25);
++  assert.equal(magnitude(supportedSteps[3].appliedForce), 0);
++  assert.deepEqual(rig.receipts(game), ledger);
++  assert.deepEqual(game.frame.chemObjectState, chemistry);
++  assert.deepEqual([route.completed, route.pressureRead, route.ribsReleased, route.safeMatterAbsorbed], progress);
++  assert.equal(route.territoryExpansion.flowPatch.site.imprint, imprint);
++  assert.deepEqual(route.materialIdentity.get(UNIT), identity);
++  assert.equal(route.materialIdentity.totalMass(), 8);
++  assert.equal(supported.hits().length, 1);
++
++  // Fixture retirement and actual route unmount stop support; the same grain
++  // continues through the ordinary trajectory path and can be acquired again.
++  const beforeExit = route.siltTrajectory.get(UNIT);
++  game.mount('CELL_SIGNAL_CHORUS_NERVE_001');
++  game.step();
++  game.steps(3);
++  assert.deepEqual(route.siltTrajectory.get(UNIT), beforeExit);
++  assert.equal(route.requestNormalSupportInterval({}), false);
++  const anchor = route.entryAnchor.clone();
++  game.playerRoot.position.copy(anchor);
++  game.mount('CELL_SILT_PRESSURE_ROUTE_001');
++  game.steps(3);
++  assert.notDeepEqual(route.siltTrajectory.get(UNIT), beforeExit);
++  rig.acquire(game, unit);
++  assert.equal(unit.generation, 0);
++  assert.equal(route.materialIdentity.get(UNIT).owner, 'grip');
++  assert.equal(route.materialIdentity.totalMass(), 8);
++  assert.deepEqual(rig.receipts(game), ledger);
++
++  const free = mountScenario(t, 'free-control');
++  const freeTrace = verify(free, exercise(free, scopeRequest(free)), -4);
++  const first = supportedSteps[0];
++  for (const field of ['startPosition', 'velocityBefore', 'nativeVelocity', 'trialVelocity', 'normal', 'appliedForce']) {
++    assert.deepEqual(first[field], freeTrace[field], field);
++  }
++  assert.equal(magnitude(freeTrace.reactionForce), 0);
++  assert.ok(freeTrace.endLevel < 1);
++  assert.ok(vector(freeTrace.displacement).dot(vector(freeTrace.normal))
++    < vector(first.displacement).dot(vector(first.normal)) - 1e-4);
++  assert.ok(vector(freeTrace.outgoingVelocity).dot(vector(freeTrace.normal))
++    < vector(first.outgoingVelocity).dot(vector(first.normal)) - 0.01);
++  assert.equal(free.route.requestNormalSupportInterval(scopeRequest(free)), false);
++  t.diagnostic('SETTLEMENT ' + JSON.stringify({ ingress: supported.hits()[0], supported: supportedSteps,
++    free: freeTrace, inventory: 8, recoveredOwner: route.materialIdentity.get(UNIT).owner, unchangedReceipts: true }));
++});
++
++test('mounted free-load control advances the native specimen by the calibrated load', t => {
++  const free = mountScenario(t, 'free-control');
++  const trace = verify(free, exercise(free, scopeRequest(free)), -4);
++  const delta = vector(trace.outgoingVelocity).sub(vector(trace.nativeVelocity));
++  near(delta.dot(vector(trace.normal)), -4 * H);
++  near(delta.distanceTo(vector(trace.normal).multiplyScalar(-4 * H)), 0);
++  near(vector(trace.displacement).sub(vector(trace.nativeVelocity).multiplyScalar(H))
++    .dot(vector(trace.normal)), -4 * H * H);
++  assert.equal(magnitude(trace.reactionForce), 0);
++  assert.ok(trace.endLevel < 1);
++  assert.equal(free.hits().length, 1);
++  assert.equal(free.route.requestNormalSupportInterval(scopeRequest(free)), false);
++  assert.equal(free.route.materialIdentity.get(UNIT).owner, 'environment');
++  assert.equal(free.route.materialIdentity.totalMass(), 8);
++  t.diagnostic('FREE-CONTROL ' + JSON.stringify(trace));
++});
++
++function reject(scenario, request, reason) {
++  const { route, game } = scenario;
++  const { last, next } = route.normalSupportExperiment;
++  const identity = structuredClone(route.materialIdentity.get(UNIT));
++  const receipts = rig.receipts(game);
++  const outcome = exercise(scenario, request);
++  assert.deepEqual(outcome, { reason });
++  assert.equal(route.normalSupportExperiment.last, last);
++  assert.equal(route.normalSupportExperiment.next, next);
++  assert.deepEqual(route.materialIdentity.get(UNIT), identity);
++  assert.equal(route.materialIdentity.totalMass(), 8);
++  assert.deepEqual(rig.receipts(game), receipts);
++}
++
++test('unsupported contact', t => {
++  const s = mountScenario(t, 'supported', false);
++  reject(s, scopeRequest(s), 'unsupported-contact');
++});
++test('incorrect material generation', t => {
++  const s = mountScenario(t);
++  reject(s, scopeRequest(s, -4, { generation: 1 }), 'incorrect-material-generation');
++});
++test('mount mismatch', t => {
++  const s = mountScenario(t);
++  reject(s, scopeRequest(s, -4, { mountSequence: s.game.frame.firstSliceRuntimeMount.mountSequence + 1 }), 'mount-mismatch');
++});
++test('invalid normal', t => {
++  const s = mountScenario(t);
++  reject(s, scopeRequest(s, -4, { normal: [0, 0, 0] }), 'invalid-normal');
++});
++test('stale interval', t => {
++  const s = mountScenario(t);
++  reject(s, scopeRequest(s, -4, { frame: s.game.frame.frame }), 'stale-interval');
++});
++test('duplicate settlement', t => {
++  const s = mountScenario(t);
++  const request = scopeRequest(s);
++  const settled = verify(s, exercise(s, request), -4);
++  const before = s.route.siltTrajectory.get(UNIT);
++  assert.equal(s.route.requestNormalSupportInterval(request), true);
++  s.route.advanceSiltTrajectories(H, s.game.frame);
++  assert.deepEqual(s.route.normalSupportExperiment.result, { reason: 'duplicate-settlement' });
++  assert.equal(s.route.normalSupportExperiment.last, settled);
++  assert.equal(s.route.normalSupportExperiment.next, 1);
++  assert.deepEqual(s.route.siltTrajectory.get(UNIT), before);
++  assert.equal(s.route.materialIdentity.totalMass(), 8);
++});
++test('removed support', t => {
++  const s = mountScenario(t);
++  verify(s, exercise(s, scopeRequest(s)), -4);
++  const request = scopeRequest(s);
++  s.route.freeMaterialSurface = null;
++  reject(s, request, 'removed-support');
++  assert.equal(s.route.requestNormalSupportInterval(request), false);
++});
++test('load outside the authorized direction', t => {
++  const s = mountScenario(t);
++  reject(s, scopeRequest(s, 4), 'unauthorized-load-direction');
++});
++test('unsupported load magnitude', t => {
++  const s = mountScenario(t);
++  reject(s, scopeRequest(s, -6), 'unsupported-load-magnitude');
++});
++test('interruption during settlement', t => {
++  const s = mountScenario(t);
++  verify(s, exercise(s, scopeRequest(s)), -4);
++  const { siltTrajectory: trajectory } = s.route;
++  const resolve = trajectory.resolveNormalSupport;
++  let atCommit = false;
++  t.mock.method(trajectory, 'resolveNormalSupport', function (...args) {
++    const support = args.at(-1);
++    const confirm = support.confirmBoundary;
++    support.confirmBoundary = () => {
++      atCommit = true;
++      s.game.frame.statusPage = { open: true };
++      return confirm();
++    };
++    return resolve.apply(this, args);
++  });
++  reject(s, scopeRequest(s), 'interrupted');
++  assert.equal(atCommit, true);
++  assert.equal(s.route.requestNormalSupportInterval({}), false);
++});
+\ No newline at end of file
+diff --git a/src/contact/SiltTrajectoryMemory.js b/src/contact/SiltTrajectoryMemory.js
+index cb5eeee505d5e0c3ff0f106e423af324d8e66820..7059dea48505c4d4dfd005920741ae6ab7490b37 100644
+--- a/src/contact/SiltTrajectoryMemory.js
++++ b/src/contact/SiltTrajectoryMemory.js
+@@ -41,0 +42,18 @@ function sweepIngress(position, move, { center, radii }) {
++// The near root is the signed travel from a point to the authored ellipsoid
++// along its outward normal. The stable form avoids subtracting close roots.
++function ellipsoidNormalTravel(point, normal, center, radii) {
++  const offset = subtract(point, center).map((n, i) => n / radii[i]);
++  const axis = normal.map((n, i) => n / radii[i]);
++  const a = dot(axis, axis);
++  const b = dot(offset, axis);
++  const c = dot(offset, offset) - 1;
++  const discriminant = b * b - a * c;
++  return b > 0 && discriminant >= 0 ? -c / (b + Math.sqrt(discriminant)) : null;
++}
++
++function ellipsoidNormal(point, center, radii) {
++  const gradient = subtract(point, center).map((n, i) => n / radii[i] ** 2);
++  const magnitude = length(gradient);
++  return magnitude > 0 && Number.isFinite(magnitude) ? scale(gradient, 1 / magnitude) : null;
++}
++
+@@ -290 +308,94 @@ export class SiltTrajectoryMemory {
+-  advance(id,dt,nativePoint,resistance=null,contact=null){
++  resolveNormalSupport(record, unitId, surface, step, seconds, nativeVelocity, support) {
++    const { config, mode, request, last, confirmBoundary } = support;
++    const freeContact = record.freeContact;
++    if (!surface || !freeContact || Math.abs(seconds - config.h) > config.stepError
++      || unitId !== config.unitId || step.generation !== config.generation
++      || request.releaseSequence !== freeContact.releaseSequence) return { reason: 'unsupported-contact' };
++    const scopeFields = ['hostId', 'cellId', 'mountCount', 'mountSequence', 'generation'];
++    const ingress = this.freeContacts.findLast(row => row.unitId === unitId
++      && row.receiverId === surface.id && row.releaseSequence === freeContact.releaseSequence
++      && scopeFields.every(key => row[key] === step[key] && row[key] === freeContact.source[key]));
++    const predecessor = last ?? ingress;
++    const consecutive = predecessor && ((step.frame === predecessor.frame && step.substep === predecessor.substep + 1)
++      || (step.frame === predecessor.frame + 1 && step.substep === 0));
++    if (!ingress || !consecutive || (last && last.releaseSequence !== freeContact.releaseSequence)
++      || length(subtract(record.position, ingress.contactPosition)) > config.patchDistance) {
++      return { reason: 'unsupported-contact' };
++    }
++    const { center, radii } = surface;
++    const start = record.position;
++    const normal = ellipsoidNormal(start, center, radii);
++    if (!normal || !finite3(request.normal) || length(subtract(normal, request.normal)) > config.normalError) {
++      return { reason: 'invalid-normal' };
++    }
++    const startReach = ellipsoidNormalTravel(start, normal, center, radii);
++    const startGap = startReach === null ? null : -startReach;
++    if (startGap === null || startGap > config.gap || startGap < -config.penetration) {
++      return { reason: 'unsupported-contact' };
++    }
++
++    const { mass } = config;
++    const appliedForce = scale(normal, request.force);
++    const appliedImpulse = scale(appliedForce, seconds);
++    const trialVelocity = vec(nativeVelocity, scale(appliedImpulse, 1 / mass));
++    const trialEnd = vec(start, scale(trialVelocity, seconds));
++    // Keeping the tangential trial untouched, solve the ellipsoid along this
++    // one normal. Use the required normal velocity change to measure impulse.
++    const travel = ellipsoidNormalTravel(trialEnd, normal, center, radii);
++    if (travel === null || (mode === 'free-control' && travel <= 0)) return { reason: 'unsupported-contact' };
++    const correction = mode === 'supported' ? Math.max(0, travel) / seconds : 0;
++    const outgoingVelocity = vec(trialVelocity, scale(normal, correction));
++    const reactionImpulse = scale(subtract(outgoingVelocity, trialVelocity), mass);
++    const displacement = scale(outgoingVelocity, seconds);
++    const end = vec(start, displacement);
++    const endNormal = ellipsoidNormal(end, center, radii);
++    const endOffset = subtract(end, center).map((n, i) => n / radii[i]);
++    const endLevel = dot(endOffset, endOffset);
++    const normalCosine = endNormal ? dot(normal, endNormal) : null;
++    if (mode === 'supported' && (normalCosine === null || normalCosine < config.normalCosine)) {
++      return { reason: 'normal-sweep-out-of-range', measuredCosine: normalCosine, minimumCosine: config.normalCosine,
++        startGap, trialNormalTravel: travel, normal, endNormal };
++    }
++    if (length(subtract(end, ingress.contactPosition)) > config.patchDistance || length(outgoingVelocity) > this.maxSpeed
++      || (mode === 'supported' && endLevel < 1 - config.surfaceError)
++      || (correction > 0 && Math.abs(endLevel - 1) > config.surfaceError)
++      || (mode === 'supported' && request.force < 0 && length(reactionImpulse) <= config.balanceError)) {
++      return { reason: 'unsupported-contact' };
++    }
++
++    const velocityBefore = record.velocity;
++    const nativeImpulse = scale(subtract(nativeVelocity, velocityBefore), mass);
++    const momentumChange = scale(subtract(outgoingVelocity, velocityBefore), mass);
++    const momentumResidual = subtract(momentumChange, vec(vec(nativeImpulse, appliedImpulse), reactionImpulse));
++    const reactionForce = scale(reactionImpulse, 1 / seconds);
++    const boundaryDisplacement = confirmBoundary();
++    if (!boundaryDisplacement) return { reason: 'interrupted' };
++
++    // The stationary boundary datum is checked twice by the route. Keep
++    // specimen work and discrete integration adjustment separately observable.
++    const supportWork = dot(reactionForce, boundaryDisplacement);
++    const specimenReactionWork = dot(reactionForce, displacement);
++    const appliedWork = dot(appliedForce, displacement);
++    const kineticChange = mass / 2 * (dot(outgoingVelocity, outgoingVelocity) - dot(velocityBefore, velocityBefore));
++    const midpoint = scale(vec(velocityBefore, outgoingVelocity), 0.5);
++    const nativeMidpointWork = dot(nativeImpulse, midpoint);
++    const rawWorkDifference = kineticChange - nativeMidpointWork - appliedWork - supportWork;
++    const discreteWorkAdjustment = dot(vec(appliedImpulse, reactionImpulse), midpoint) - appliedWork - supportWork;
++    const workResidual = rawWorkDifference - discreteWorkAdjustment;
++    if (length(momentumResidual) > config.balanceError || Math.abs(workResidual) > config.balanceError
++      || Math.abs(rawWorkDifference) > config.rawWorkError) return { reason: 'mechanical-accounting' };
++
++    return { reason: 'settled', settlement: {
++      fixture: config.revision, mode, ...step, microstep: 0, receiverId: surface.id,
++      unitId, releaseSequence: freeContact.releaseSequence, ingressId: ingress.deduplicationId,
++      id: [config.revision, ...scopeFields.map(key => step[key]), unitId, freeContact.releaseSequence,
++        step.frame, step.substep, 0, surface.id].join(':'),
++      seconds, mass, normal, startGap, endLevel, appliedForce, appliedImpulse, reactionForce, reactionImpulse,
++      startPosition: [...start], endPosition: end, velocityBefore: [...velocityBefore], nativeVelocity,
++      trialVelocity, outgoingVelocity, nativeImpulse, momentumChange, momentumResidual,
++      displacement, boundaryDisplacement, appliedWork, supportWork, specimenReactionWork,
++      kineticChange, nativeMidpointWork, rawWorkDifference, discreteWorkAdjustment, workResidual
++    } };
++  }
++
++  advance(id,dt,nativePoint,resistance=null,contact=null,support=null){
+@@ -314,0 +426 @@ export class SiltTrajectoryMemory {
++    let normalSupport;
+@@ -318 +430,14 @@ export class SiltTrajectoryMemory {
+-      record.velocity = this.nativeVelocity(record, nativePoint, resistance, radiusSquared, step);
++      const nativeVelocity = this.nativeVelocity(record, nativePoint, resistance, radiusSquared, step);
++      if (support && microstep === 0) {
++        normalSupport = this.resolveNormalSupport(record, id, surface, contact?.step, step, nativeVelocity, support);
++        const settled = normalSupport.settlement;
++        if (settled) {
++          record.position = settled.endPosition;
++          record.velocity = settled.outgoingVelocity;
++          this.history.get(id).travelDistance += length(settled.displacement);
++          record.seconds += step;
++          microstep++;
++          continue;
++        }
++      }
++      record.velocity = nativeVelocity;
+@@ -326 +451,2 @@ export class SiltTrajectoryMemory {
+-    return this.finishAdvance(id, record, nativePoint);
++    const motion = this.finishAdvance(id, record, nativePoint);
++    return normalSupport ? { ...motion, normalSupport } : motion;
+diff --git a/src/routes/SiltPressureRouteSystem.js b/src/routes/SiltPressureRouteSystem.js
+index 642df1ad80edba58cd2a1cf6d57de07b2e310abb..3825c922258c606e980f19073079b6b3b34b6a2f 100644
+--- a/src/routes/SiltPressureRouteSystem.js
++++ b/src/routes/SiltPressureRouteSystem.js
+@@ -24,0 +25,9 @@ const TETHER_PULSE_DISTANCE = 0.28;
++// Frozen, constructor-only Wave 15 fixture. NF02 mechanical units; inventory Q is separate.
++const NORMAL_SUPPORT = Object.freeze({
++  revision: 'w15-v7-silt-normal-support-1', hostId: 'HOST_ALPHA_WOUNDED_NURSERY',
++  unitId: 'silt-grain-01', generation: 0, receiverId: 'SILT_ENTRY_SEDIMENT_SHELF_D11B',
++  mass: 1, h: 0.025, gap: 0.002, penetration: 1e-7, patchDistance: 0.15,
++  normalCosine: 0.995, normalError: 1e-8, stepError: 1e-12,
++  balanceError: 1e-10, rawWorkError: 0.015, surfaceError: 1e-9,
++  loads: Object.freeze([-4, -4, -5, 0]), freeLoads: Object.freeze([-4])
++});
+@@ -35 +44,4 @@ export class SiltPressureRouteSystem {
+-    flowExperiment = false, siltResistanceExperiment = false, siltPairExperiment = null }) {
++    flowExperiment = false, siltResistanceExperiment = false, siltPairExperiment = null,
++    normalSupportExperiment = null }) {
++    this.normalSupportExperiment = ['supported', 'free-control'].includes(normalSupportExperiment)
++      ? { mode: normalSupportExperiment, pending: null, result: null, last: null, next: 0, retired: false } : null;
+@@ -265,0 +278,4 @@ export class SiltPressureRouteSystem {
++    if (this.normalSupportExperiment) {
++      this.normalSupportExperiment.retired = true;
++      this.normalSupportExperiment.pending = null;
++    }
+@@ -1970,0 +1987,63 @@ export class SiltPressureRouteSystem {
++  requestNormalSupportInterval(request) {
++    const fixture = this.normalSupportExperiment;
++    if (!fixture || fixture.retired || fixture.pending) return false;
++    fixture.pending = { ...request, normal: Array.isArray(request?.normal) ? [...request.normal] : null };
++    return true;
++  }
++
++  readNormalSupportInterval(fixture, unit, contact, dt, frameState) {
++    const request = fixture.pending;
++    fixture.pending = null;
++    const reject = (reason, retire = false) => {
++      fixture.result = { reason };
++      if (retire) fixture.retired = true;
++      return null;
++    };
++    const config = NORMAL_SUPPORT;
++    if (request.unitId !== config.unitId || request.generation !== config.generation
++      || unit.generation !== config.generation) return reject('incorrect-material-generation');
++    if (this.freeMaterialSurface?.id !== config.receiverId) return reject('removed-support', true);
++    const step = contact?.step;
++    if (this.materialIdentity.get(unit.id)?.representation !== 'individual'
++      || !step || siltFlowUnavailableReason(frameState) || this.siltTrajectory.pairFixture) {
++      return reject('interrupted', true);
++    }
++    if (request.hostId !== config.hostId || step.hostId !== request.hostId || request.cellId !== step.cellId
++      || request.mountCount !== step.mountCount || request.mountSequence !== step.mountSequence
++      || (fixture.last && (fixture.last.mountCount !== step.mountCount
++        || fixture.last.mountSequence !== step.mountSequence))) return reject('mount-mismatch');
++    const sameInterval = (a, b) => a.frame === b.frame && a.substep === b.substep;
++    if (fixture.last && sameInterval(request, fixture.last)) return reject('duplicate-settlement');
++    if (!sameInterval(request, step) || Math.abs(dt - config.h) > config.stepError
++      || frameState.runtimeSimulationSubstepSeconds !== dt) return reject('stale-interval');
++    const expected = (fixture.mode === 'supported' ? config.loads : config.freeLoads)[fixture.next];
++    if (!Number.isFinite(request.force) || request.force < -5 || request.force === undefined) {
++      return reject('unsupported-load-magnitude');
++    }
++    if (request.force > 0) return reject('unauthorized-load-direction');
++    if (request.force !== expected) return reject('unsupported-load-magnitude');
++    if (request.receiverId !== config.receiverId || !this.siltRigidLocalFrame()) {
++      return reject('unsupported-contact');
++    }
++    const centerAtStart = this.root.localToWorld(new THREE.Vector3().fromArray(contact.surface.center)).toArray();
++    const confirmBoundary = () => {
++      const current = this.readHeldMotionStep(frameState);
++      if (!current || !['hostId', 'cellId', 'mountSequence', 'mountCount', 'frame', 'substep'].every(k => current[k] === step[k])
++        || siltFlowUnavailableReason(frameState) || this.freeMaterialSurface !== contact.surface
++        || this.materialIdentity.get(unit.id)?.owner !== 'environment'
++        || this.materialIdentity.get(unit.id)?.representation !== 'individual' || unit.generation !== step.generation
++        || this.siltGrip.heldId === unit.id || this.siltPlateSeat.isSeated(unit.id) || !this.siltRigidLocalFrame()) return null;
++      const center = this.root.localToWorld(new THREE.Vector3().fromArray(contact.surface.center)).toArray();
++      return center.every((value, i) => value === centerAtStart[i])
++        ? center.map((value, i) => value - centerAtStart[i]) : null;
++    };
++    return { config, mode: fixture.mode, request, last: fixture.last, confirmBoundary };
++  }
++
++  siltRigidLocalFrame() {
++    this.root.updateWorldMatrix(true, false);
++    const [x, y, z] = this.entryAnchor.toArray();
++    const expected = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, x, y, z, 1];
++    return this.root.matrixWorld.elements.every((value, i) => Math.abs(value - expected[i]) <= 1e-10);
++  }
++
+@@ -1988,2 +2067,18 @@ export class SiltPressureRouteSystem {
+-      resolved.set(unit.id, this.siltTrajectory.advance(unit.id, dt, nativePoint,
+-        resistance?.receiverId === unit.id ? resistance : null, contact));
++      const supportFixture = this.normalSupportExperiment;
++      const support = unit.id === NORMAL_SUPPORT.unitId && supportFixture?.pending && !supportFixture.retired
++        ? this.readNormalSupportInterval(supportFixture, unit, contact, dt, frameState) : null;
++      const motion = this.siltTrajectory.advance(unit.id, dt, nativePoint,
++        resistance?.receiverId === unit.id ? resistance : null, contact, support);
++      resolved.set(unit.id, motion);
++      if (support) {
++        const result = motion?.normalSupport ?? { reason: 'stale-interval' };
++        supportFixture.result = result;
++        if (result.settlement) {
++          supportFixture.last = result.settlement;
++          supportFixture.next++;
++          supportFixture.retired = supportFixture.next >= (supportFixture.mode === 'supported'
++            ? NORMAL_SUPPORT.loads.length : NORMAL_SUPPORT.freeLoads.length);
++        } else if (result.reason === 'interrupted') {
++          supportFixture.retired = true;
++        }
++      }
+@@ -2005,5 +2100 @@ export class SiltPressureRouteSystem {
+-    this.root.updateWorldMatrix(true, false);
+-    const [x, y, z] = this.entryAnchor.toArray();
+-    const expected = [1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, x, y, z, 1];
+-    const rigidFrame = this.root.matrixWorld.elements.every((value, i) => Math.abs(value - expected[i]) <= 1e-10);
+-    return this.siltTrajectory.advancePair(dt, entries, rigidFrame);
++    return this.siltTrajectory.advancePair(dt, entries, this.siltRigidLocalFrame());

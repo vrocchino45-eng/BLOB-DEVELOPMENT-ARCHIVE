@@ -1,0 +1,27 @@
+# Proposed Silt normal support ownership
+
+The mounted IN05 release reproduces the authenticated ingress of `silt-grain-01`, generation 0, against `SILT_ENTRY_SEDIMENT_SHELF_D11B`. The existing event covers closing-velocity removal at ingress. A continuing normal constraint and its mechanical settlement require the following extension and explicit Director approval.
+
+| Proposed file | Responsibility |
+| --- | --- |
+| `src/routes/SiltPressureRouteSystem.js` | Add an optional, default-null route fixture argument. At `advanceSiltTrajectories`, authorize the exact authored boundary and environment-owned released specimen, construct the scoped interval input, and call the existing trajectory owner. Invalidate the relationship on route unmount, unsupported transform, seat, regrip, or custody change. |
+| `src/contact/SiltTrajectoryMemory.js` | Extend `advance` with an optional scoped input. Use its existing native drive, one microstep loop, and its sole position and velocity settlement. Add the normal constraint inside the existing contact decision for eligible continuing contact. Publish the resolved result with the accepted step. |
+| `scripts/testW15SiltNormalSupport.mjs` | Mount the route directly using the existing PI02/PI03 test pattern. Supply the approved load schedule, independently calculate the geometry and mechanical residuals, and verify release, controls, and the pinned negative register. |
+
+IN05 source anchors are `SiltPressureRouteSystem.js:73,265,1202,1827,1919,1971`, `SiltTrajectoryMemory.js:27,90,124,151,194,290`, and `scripts/testPI02DirectedSiltLaunch.mjs:42,60`. The patch remains prospective. The existing material ledger supplies custody and generation. The route supplies mount and authored geometry. The trajectory owner settles motion and issues the reaction witness. `GameRuntime`, the material ledger, controls, configs and authored geometry need no changes.
+
+## Proposed interval contract
+
+The read-only input includes fixture revision, Host, cell, mount count and sequence, immutable release identity and generation, authored receiver ID, frame, substep, trajectory microstep, actual interval duration, and the authored load schedule revision. It contains the route-local stationary ellipsoid and an approved release-scoped mass and load. The route admits exactly one environment-owned free specimen with no pair, grip or seat settlement on that interval. The trajectory owner confirms its current release, fresh step, prior authenticated ingress, finite local geometry and a continuing bounded contact patch. A rigid stationary frame is required.
+
+The response includes the same step key, contact status and geometric witness, native drive impulse, external impulse, independently solved constraint impulse, accepted before/after positions and velocities, and accounting. The trajectory owner stages the interval locally and commits motion and the receipt together after eligibility and interval validation. Repeat keys deliver no second settlement or receipt. An invalid qualification on a fresh valid gameplay step takes the original trajectory path once. Interruptions retire the fixture scope and discard uncommitted qualification results. Release preserves the same ledger identity, generation and custody.
+
+## Proposed solve and independent checks
+
+Within the existing microstep, run the native trial velocity calculation first and preserve its tangential result. Freeze a local outward unit normal at the authored boundary and measure signed starting gap `g`. Sample the approved inward load once in the same frame. Let `h` be the actual microstep duration, `m` the approved inertial reference and `v_free` the trial normal velocity after the separate load impulse. Compute a unilateral reaction using `g_free = g + h * v_free`, `J_support = m * max(0, -g_free / h)`, and `v_accepted = v_free + J_support / m`. Resolve and publish one accepted motion through the existing integrator. Continuing reaction is `J_support / h` for this solved interval. Legacy swept ingress remains its own event and cannot supply reaction for any later interval. The old impact and pair solvers cannot settle the same motion while this relationship owns the interval.
+
+Require nonnegative reaction and gap, with complementarity within the approved tolerances. Independently remeasure the committed point against the authored ellipsoid and guard normal change and curvature error across the step. Stop qualification if the local 1-DOF approximation leaves its approved patch. Do not project through a second transform writer. Check momentum against separately measured native drive, external and reaction impulses. Record accepted displacement and signed work with the stated discrete scheme. Record the actual stationary boundary displacement for support work. If the scheme cannot separate measured loss from discretization residual, publish the residual without a loss claim.
+
+Use matched supported and free-control branches from separately staged copies of the same authenticated state. The free control requires separate fixture authorization to omit this one support surface in this one interval so the legacy ingress solver cannot hide the load effect. Use the same initial state, native drive, test load and measured interval. An invalid support request is a separate negative test and cannot grant that control override. If the fixture cannot isolate this comparison lawfully, stop.
+
+[Mounted witness](INGRESS-WITNESS.json) · [Calibration](CALIBRATION.md) · [Qualification sequence](QUALIFICATION-PLAN.md)

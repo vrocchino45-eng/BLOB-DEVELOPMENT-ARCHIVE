@@ -1,0 +1,192 @@
+diff --git a/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.mjs b/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.mjs
+new file mode 100644
+index 0000000..541128d
+--- /dev/null
++++ b/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.mjs
+@@ -0,0 +1,77 @@
++// One prescribed axial fixture for an isolated attachment lifecycle.
++const near = (a, b) => Math.abs(a - b) <= 1e-10 * Math.max(1, Math.abs(a), Math.abs(b));
++const finite = x => Number.isFinite(x) && Math.abs(x) <= 1e6;
++const requireValid = (condition, message) => {
++  if (!condition) throw new RangeError(message);
++};
++
++export function createAxialAttachment(config) {
++  const { specimens, length, reactionLimit } = structuredClone(config);
++  requireValid(Array.isArray(specimens) && specimens.length === 2 && specimens.filter(Boolean).length === 2
++    && specimens.every((part, index) => part?.id === ['silt-grain-01', 'silt-grain-02'][index]
++      && Number.isSafeInteger(part.generation) && part.generation >= 0 && finite(part.mass) && part.mass >= 1e-6
++      && finite(part.x) && finite(part.v)), 'Fixture identities, generation and bounded inertia required');
++  requireValid(finite(length) && length > 0 && finite(reactionLimit) && reactionLimit > 0, 'Positive constraint limits required');
++
++  let state = { sequence: 0, manipulation: true, connected: false, recovered: [], specimens, work: 0 };
++  const snapshot = () => structuredClone(state);
++
++  function apply({ sequence, operation, force, dt, id } = {}) {
++    requireValid(Number.isSafeInteger(sequence) && sequence === state.sequence + 1, 'Expected next fixture sequence');
++    const [a, b] = state.specimens;
++    const next = snapshot();
++    let result = { operation, reaction: 0, work: 0, kineticChange: 0, disposition: 'accepted' };
++
++    switch (operation) {
++      case 'establish':
++        requireValid(state.manipulation && !state.connected && state.recovered.length === 0
++          && near(b.x - a.x, length) && a.v === b.v, 'Separate alignment and common velocity must be established first');
++        next.connected = true;
++        break;
++      case 'release-manipulation':
++        requireValid(state.manipulation && state.connected, 'No active attached manipulation');
++        next.manipulation = false;
++        break;
++      case 'load': {
++        requireValid(state.connected && !state.manipulation && finite(force) && finite(dt) && dt > 0 && dt <= 0.5,
++          'A retained constraint, finite force and supported interval are required');
++        const acceleration = force / (a.mass + b.mass);
++        const reaction = b.mass * acceleration;
++        if (Math.abs(reaction) > reactionLimit) {
++          next.connected = false;
++          result.disposition = 'separated-before-overload';
++          break;
++        }
++        const distance = a.v * dt + 0.5 * acceleration * dt ** 2;
++        const velocity = a.v + acceleration * dt;
++        const work = force * distance;
++        const kineticChange = 0.5 * (a.mass + b.mass) * (velocity ** 2 - a.v ** 2);
++        requireValid([distance, velocity, work, kineticChange, state.work + work, a.x + distance, b.x + distance].every(finite)
++          && near(work, kineticChange) && near((b.x + distance) - (a.x + distance), length), 'Load exceeded the verified fixture envelope');
++        next.specimens[0] = { ...a, x: a.x + distance, v: velocity };
++        next.specimens[1] = { ...b, x: b.x + distance, v: velocity };
++        next.work += work;
++        result = { ...result, reaction, work, kineticChange };
++        break;
++      }
++      case 'disconnect':
++        requireValid(state.connected && !state.manipulation, 'No released attachment to disconnect');
++        next.connected = false;
++        break;
++      case 'recover':
++        requireValid(!state.connected && !state.manipulation
++          && state.specimens.some(part => part.id === id) && !state.recovered.includes(id), 'One disconnected original specimen required');
++        next.recovered.push(id);
++        break;
++      default:
++        throw new RangeError('Unknown fixture operation');
++    }
++    next.sequence = sequence;
++    state = next;
++    return { ...result, state: snapshot() };
++  }
++
++  // Reopening the same mounted test fixture retains its local owner.
++  const run = Object.freeze({ apply, snapshot });
++  return Object.freeze({ open: () => run });
++}
+diff --git a/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs b/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs
+new file mode 100644
+index 0000000..e9c2056
+--- /dev/null
++++ b/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs
+@@ -0,0 +1,79 @@
++import assert from 'node:assert/strict';
++import test from 'node:test';
++import {createAxialAttachment} from './pi08-attachment.mjs';
++import {config,tape} from './pi08-fixture.mjs';
++
++const close = (a,b) => assert.ok(Math.abs(a-b) < 1e-10, a+' != '+b);
++const start = () => {
++  const fixture=createAxialAttachment(config()),run=fixture.open();
++  run.apply({sequence:1,operation:'establish'});
++  run.apply({sequence:2,operation:'release-manipulation'});
++  return {fixture,run};
++};
++test('intentional aligned attachment persists after temporary manipulation releases',()=>{
++  const {states}=tape();
++  assert.equal(states[0].state.connected,true);
++  assert.equal(states[1].state.manipulation,false);
++  assert.equal(states[1].state.connected,true);
++});
++test('supported load moves both specimens and accounts reaction and signed work',()=>{
++  const {states}=tape(), first=states[2], second=states[3];
++  close(first.reaction,3);close(first.work,0.5);close(first.kineticChange,0.5);
++  close(first.state.specimens[0].x,0.125);close(first.state.specimens[1].x,0.245);
++  close(second.reaction,-1.5);close(second.work,second.kineticChange);
++  close(second.state.specimens[0].v,0.25);close(second.state.specimens[1].v,0.25);
++});
++test('intentional disconnect leaves pose and velocity continuous and retains both original identities',()=>{
++  const {initial,states}=tape(), [loaded,disconnected,recovered]=[states[3],states[4],states.at(-1)];
++  assert.equal(disconnected.state.connected,false);
++  assert.deepEqual(disconnected.state.specimens,loaded.state.specimens);
++  assert.deepEqual(recovered.state.specimens.map(s=>s.id),initial.specimens.map(s=>s.id));
++  assert.deepEqual(recovered.state.specimens.map(s=>s.generation),initial.specimens.map(s=>s.generation));
++  assert.deepEqual(recovered.state.recovered,initial.specimens.map(s=>s.id));
++});
++test('overload disconnects before unsupported force performs work',()=>{
++  const {run}=start(), before=run.snapshot();
++  const overloaded=run.apply({sequence:3,operation:'load',force:8,dt:0.5});
++  assert.equal(overloaded.disposition,'separated-before-overload');assert.equal(overloaded.state.connected,false);
++  assert.equal(overloaded.work,0);assert.deepEqual(overloaded.state.specimens,before.specimens);
++});
++test('bad alignment, different approach velocity and foreign or duplicate specimen reject',()=>{
++  for(const edit of [s=>s.specimens[1].x+=0.01,s=>s.specimens[1].v=0.2]){
++    const spec=config();edit(spec);
++    const run=createAxialAttachment(spec).open();
++    assert.throws(()=>run.apply({sequence:1,operation:'establish'}),RangeError);
++    assert.equal(run.snapshot().sequence,0);
++  }
++  for(const id of ['other','silt-grain-01']){
++    const spec=config();spec.specimens[1].id=id;
++    assert.throws(()=>createAxialAttachment(spec),RangeError);
++  }
++});
++test('nonfinite input, invalid interval, skipped or duplicated steps leave budgets unchanged',()=>{
++  const {run}=start(), last=run.snapshot();
++  for(const patch of [{sequence:2},{sequence:4},{dt:0},{dt:0.6},{force:Infinity},{force:NaN}]){
++    assert.throws(()=>run.apply({sequence:3,operation:'load',force:4,dt:0.5,...patch}),RangeError);
++    assert.deepEqual(run.snapshot(),last);
++  }
++});
++test('partitioned load keeps equivalent mechanics and reopens the same retained owner',()=>{
++  const {run,fixture}=start(), {run: control}=start();
++  const one=run.apply({sequence:3,operation:'load',force:4,dt:0.5});
++  control.apply({sequence:3,operation:'load',force:4,dt:0.25});
++  const two=control.apply({sequence:4,operation:'load',force:4,dt:0.25});
++  for(const [i,a] of one.state.specimens.entries()){
++    close(a.x,two.state.specimens[i].x);close(a.v,two.state.specimens[i].v);
++  }
++  close(one.state.work,two.state.work);
++  assert.equal(fixture.open(),run);assert.deepEqual(fixture.open().snapshot(),one.state);
++});
++test('release cannot acquire a foreign identity or produce a second recovery',()=>{
++  const {run}=start();
++  assert.throws(()=>run.apply({sequence:3,operation:'recover',id:'silt-grain-01'}),RangeError);
++  run.apply({sequence:3,operation:'disconnect'});
++  assert.throws(()=>run.apply({sequence:4,operation:'recover',id:'silt-grain-03'}),RangeError);
++  run.apply({sequence:4,operation:'recover',id:'silt-grain-01'});
++  assert.throws(()=>run.apply({sequence:5,operation:'recover',id:'silt-grain-01'}),RangeError);
++  assert.deepEqual(run.snapshot().recovered,['silt-grain-01']);
++  assert.deepEqual(tape(),tape());
++});
+diff --git a/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-fixture.mjs b/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-fixture.mjs
+new file mode 100644
+index 0000000..5cfcda8
+--- /dev/null
++++ b/BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-fixture.mjs
+@@ -0,0 +1,18 @@
++import {createAxialAttachment} from './pi08-attachment.mjs';
++
++export const config = () => ({
++  length: 0.12, reactionLimit: 4,
++  specimens: [{id:'silt-grain-01',generation:0,mass:1,x:0,v:0},{id:'silt-grain-02',generation:0,mass:3,x:0.12,v:0}]
++});
++
++export function tape(force = 4) {
++  const run = createAxialAttachment(config()).open();
++  const initial = run.snapshot();
++  const inputs = [
++    {operation:'establish'}, {operation:'release-manipulation'},
++    {operation:'load',force,dt:0.5}, {operation:'load',force:-2,dt:0.5},
++    {operation:'disconnect'}, {operation:'recover',id:'silt-grain-01'}, {operation:'recover',id:'silt-grain-02'}
++  ];
++  const states = inputs.map((input,index)=>run.apply({...input,sequence:index+1}));
++  return {initial,states};
++}

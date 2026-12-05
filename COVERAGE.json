@@ -1,0 +1,1343 @@
+{
+  "inventoryRoots": 59,
+  "inventoryFiles": 1348300,
+  "inventoryLogicalBytes": 111805852869,
+  "directPublishSourceGroups": 52,
+  "sourcePathMappings": 30790,
+  "directlyReadableSourcePathMappings": 30669,
+  "uniqueDirectReadableGitFiles": 3877,
+  "zipParts": 52,
+  "zipBytes": 126518613,
+  "uncompressedArchiveBytes": 848596719,
+  "status": "reviewed-tranche-complete; broader collection remains partial",
+  "localInventory": {
+    "uncompressedSHA256": "7633cea0b2fe91a079dff40c55fe96728b6b352ea0e33d29d07e3e3791fb0829",
+    "archiveSHA256": "43971a12f2a0da32920288e7efaa40b052c13f414e7db29aed059f013758a991",
+    "compressedBytes": 12707498,
+    "uncompressedBytes": 158560984,
+    "scope": "Local candidate and exclusion path census. Sensitive path metadata stays local."
+  },
+  "knownUnpublishedBundles": [
+    {
+      "sourcePath": "E:/BLOB-DEV04A-C3-PRESERVATION-20261204/WAVE1-AND-STASHES.bundle",
+      "bytes": 171361305,
+      "sha256": "2d95319c9384b9b99ef0b1e63125a72401e2fbf82250a95e7caef9e4adc1c0f6",
+      "references": {
+        "refs/preserve/wave1-verb-interaction": "9721c416383e5b8cecbf82f29f74332ca68028e8",
+        "refs/preserve/stash-hc031k": "130bde162d0134d6f15a943368b914c9bbbf4b5c",
+        "refs/preserve/stash-hc031i": "eb32296adcef0035a406011b3bd680902eec80e7"
+      },
+      "status": "opaque object-history bundle retained locally. The restored worktree is a separate source group."
+    }
+  ],
+  "traceableScopeRows": [
+    {
+      "root": "BLOB-AR05-W15",
+      "originalObservedFiles": 9327,
+      "originalLogicalBytes": 1106521853,
+      "readErrors": 0,
+      "selectedFiles": 726,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 913668,
+          "files": 72
+        },
+        "git-internals": {
+          "bytes": 414017620,
+          "files": 111
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 4427,
+        "staged-batch-cap": 3991
+      }
+    },
+    {
+      "root": "BLOB-CC01-A1",
+      "originalObservedFiles": 6,
+      "originalLogicalBytes": 5647010,
+      "readErrors": 0,
+      "selectedFiles": 6,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB-CC01-I1",
+      "originalObservedFiles": 8396,
+      "originalLogicalBytes": 652206004,
+      "readErrors": 0,
+      "selectedFiles": 586,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 898283,
+          "files": 71
+        },
+        "git-internals": {
+          "bytes": 1065896,
+          "files": 24
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 3694,
+        "reparse-point": 2,
+        "staged-batch-cap": 4021
+      }
+    },
+    {
+      "root": "BLOB-CC01-I2",
+      "originalObservedFiles": 8966,
+      "originalLogicalBytes": 667600081,
+      "readErrors": 0,
+      "selectedFiles": 500,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 898283,
+          "files": 71
+        },
+        "git-internals": {
+          "bytes": 1065914,
+          "files": 24
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 4238,
+        "reparse-point": 2,
+        "staged-batch-cap": 4133
+      }
+    },
+    {
+      "root": "BLOB-CC01-I3",
+      "originalObservedFiles": 8998,
+      "originalLogicalBytes": 834250145,
+      "readErrors": 0,
+      "selectedFiles": 544,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 898283,
+          "files": 71
+        },
+        "git-internals": {
+          "bytes": 173129276,
+          "files": 46
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 4245,
+        "reparse-point": 2,
+        "staged-batch-cap": 4092
+      }
+    },
+    {
+      "root": "BLOB-CH02-P1",
+      "originalObservedFiles": 10488,
+      "originalLogicalBytes": 878498998,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 898283,
+          "files": 71
+        },
+        "regenerable-dependency": {
+          "bytes": 74790355,
+          "files": 1527
+        },
+        "git-internals": {
+          "bytes": 173014305,
+          "files": 38
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 3694,
+        "staged-batch-cap": 4358
+      }
+    },
+    {
+      "root": "BLOB-CH03-I1",
+      "originalObservedFiles": 10480,
+      "originalLogicalBytes": 878541519,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 898283,
+          "files": 71
+        },
+        "regenerable-dependency": {
+          "bytes": 74790355,
+          "files": 1527
+        },
+        "git-internals": {
+          "bytes": 172936340,
+          "files": 26
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 3693,
+        "staged-batch-cap": 4363
+      }
+    },
+    {
+      "root": "BLOB-CH03-P1",
+      "originalObservedFiles": 10497,
+      "originalLogicalBytes": 878529048,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 898283,
+          "files": 71
+        },
+        "regenerable-dependency": {
+          "bytes": 74790355,
+          "files": 1527
+        },
+        "git-internals": {
+          "bytes": 173032083,
+          "files": 38
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 3694,
+        "staged-batch-cap": 4367
+      }
+    },
+    {
+      "root": "BLOB-DEV04A-C3-PRESERVATION-20261204",
+      "originalObservedFiles": 1,
+      "originalLogicalBytes": 171361305,
+      "readErrors": 0,
+      "selectedFiles": 0,
+      "status": "pending archival inspection",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB-DEV04A-C3-RESTORE-VERIFY-20261204",
+      "originalObservedFiles": 60,
+      "originalLogicalBytes": 172261164,
+      "readErrors": 0,
+      "selectedFiles": 22,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "git-internals": {
+          "bytes": 171676677,
+          "files": 27
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 11
+      }
+    },
+    {
+      "root": "BLOB-DIRECTOR-EVIDENCE-PUBLICATION",
+      "originalObservedFiles": 16977,
+      "originalLogicalBytes": 1450154810,
+      "readErrors": 0,
+      "selectedFiles": 686,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 1796566,
+          "files": 142
+        },
+        "git-internals": {
+          "bytes": 173645581,
+          "files": 99
+        },
+        "regenerable-dependency": {
+          "bytes": 1002,
+          "files": 1
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 6460,
+        "staged-batch-cap": 9589
+      }
+    },
+    {
+      "root": "BLOB-FR01-A1",
+      "originalObservedFiles": 6,
+      "originalLogicalBytes": 114389,
+      "readErrors": 0,
+      "selectedFiles": 6,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB-GIT01",
+      "originalObservedFiles": 42175,
+      "originalLogicalBytes": 4194985257,
+      "readErrors": 0,
+      "selectedFiles": 91,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 4491415,
+          "files": 355
+        },
+        "git-internals": {
+          "bytes": 703966970,
+          "files": 151
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB-MF01-AUDIT",
+      "originalObservedFiles": 8,
+      "originalLogicalBytes": 292882,
+      "readErrors": 0,
+      "selectedFiles": 8,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB-PARALLEL-AUDIT-WAVE-01",
+      "originalObservedFiles": 5069,
+      "originalLogicalBytes": 45086370,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 4159,
+        "staged-batch-cap": 110
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-CONVERGENCE-WAVE-02",
+      "originalObservedFiles": 14054,
+      "originalLogicalBytes": 933050990,
+      "readErrors": 0,
+      "selectedFiles": 399,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 898283,
+          "files": 71
+        },
+        "regenerable-dependency": {
+          "bytes": 74790355,
+          "files": 1527
+        },
+        "git-internals": {
+          "bytes": 173278762,
+          "files": 63
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 7922,
+        "staged-batch-cap": 4072
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-CONVERGENCE-WAVE-03",
+      "originalObservedFiles": 18914,
+      "originalLogicalBytes": 1743042228,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 1796566,
+          "files": 142
+        },
+        "regenerable-dependency": {
+          "bytes": 74790355,
+          "files": 1527
+        },
+        "git-internals": {
+          "bytes": 346019280,
+          "files": 50
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 5654,
+        "staged-batch-cap": 10741
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-CONVERGENCE-WAVE-04",
+      "originalObservedFiles": 37778,
+      "originalLogicalBytes": 2867902390,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 3593132,
+          "files": 284
+        },
+        "git-internals": {
+          "bytes": 176367771,
+          "files": 129
+        },
+        "regenerable-dependency": {
+          "bytes": 149580710,
+          "files": 3054
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 13584,
+        "staged-batch-cap": 19927
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-CONVERGENCE-WAVE-05",
+      "originalObservedFiles": 76087,
+      "originalLogicalBytes": 5881359487,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 10703606,
+          "files": 572
+        },
+        "regenerable-dependency": {
+          "bytes": 272888700,
+          "files": 5778
+        },
+        "git-internals": {
+          "bytes": 523636988,
+          "files": 294
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 35300,
+        "staged-batch-cap": 33343
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-CONVERGENCE-WAVE-06",
+      "originalObservedFiles": 68439,
+      "originalLogicalBytes": 5114311102,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "credentials-or-private-config": {
+          "bytes": 60,
+          "files": 3
+        },
+        "git-internals": {
+          "bytes": 353355476,
+          "files": 505
+        },
+        "generated-cache": {
+          "bytes": 9805323,
+          "files": 501
+        },
+        "regenerable-dependency": {
+          "bytes": 323040461,
+          "files": 7263
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 28139,
+        "credentials-or-private-config": 3,
+        "staged-batch-cap": 31228
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-07",
+      "originalObservedFiles": 39769,
+      "originalLogicalBytes": 3983678383,
+      "readErrors": 12,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 738703139,
+          "files": 895
+        },
+        "regenerable-dependency": {
+          "bytes": 149579102,
+          "files": 3054
+        },
+        "git-internals": {
+          "bytes": 520746195,
+          "files": 226
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 17899,
+        "staged-batch-cap": 16895
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-08",
+      "originalObservedFiles": 29526,
+      "originalLogicalBytes": 2384731601,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 2694849,
+          "files": 213
+        },
+        "regenerable-dependency": {
+          "bytes": 74789551,
+          "files": 1527
+        },
+        "git-internals": {
+          "bytes": 350654863,
+          "files": 230
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 14438,
+        "staged-batch-cap": 12318
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-09",
+      "originalObservedFiles": 43128,
+      "originalLogicalBytes": 3615841875,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 3593132,
+          "files": 284
+        },
+        "regenerable-dependency": {
+          "bytes": 131058998,
+          "files": 2874
+        },
+        "git-internals": {
+          "bytes": 871832704,
+          "files": 447
+        },
+        "credentials-or-private-config": {
+          "bytes": 20,
+          "files": 1
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 20135,
+        "credentials-or-private-config": 1,
+        "staged-batch-cap": 18587
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-10",
+      "originalObservedFiles": 70053,
+      "originalLogicalBytes": 5623950064,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "git-internals": {
+          "bytes": 532635906,
+          "files": 398
+        },
+        "generated-cache": {
+          "bytes": 7186264,
+          "files": 568
+        },
+        "credentials-or-private-config": {
+          "bytes": 40,
+          "files": 2
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "git-internals": 5,
+        "outside-selected-evidence-scope": 33498,
+        "reparse-point": 12,
+        "credentials-or-private-config": 2,
+        "staged-batch-cap": 34787
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-11",
+      "originalObservedFiles": 61296,
+      "originalLogicalBytes": 5056564288,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "git-internals": {
+          "bytes": 547044140,
+          "files": 265
+        },
+        "generated-cache": {
+          "bytes": 6287981,
+          "files": 497
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "git-internals": 5,
+        "outside-selected-evidence-scope": 29557,
+        "reparse-point": 10,
+        "staged-batch-cap": 30177
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-12",
+      "originalObservedFiles": 70377,
+      "originalLogicalBytes": 5371876727,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "git-internals": {
+          "bytes": 208029920,
+          "files": 316
+        },
+        "generated-cache": {
+          "bytes": 7186264,
+          "files": 568
+        },
+        "credentials-or-private-config": {
+          "bytes": 40,
+          "files": 2
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "git-internals": 7,
+        "outside-selected-evidence-scope": 33834,
+        "reparse-point": 11,
+        "credentials-or-private-config": 2,
+        "staged-batch-cap": 34857
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-13",
+      "originalObservedFiles": 65442,
+      "originalLogicalBytes": 4298547496,
+      "readErrors": 0,
+      "selectedFiles": 799,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 5404705,
+          "files": 427
+        },
+        "credentials-or-private-config": {
+          "bytes": 20,
+          "files": 1
+        },
+        "git-internals": {
+          "bytes": 217711480,
+          "files": 354
+        }
+      },
+      "selectedExclusions": {
+        "sensitive-name": 1
+      },
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 32350,
+        "credentials-or-private-config": 1,
+        "git-internals": 10,
+        "reparse-point": 12,
+        "staged-batch-cap": 31510
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-14",
+      "originalObservedFiles": 112124,
+      "originalLogicalBytes": 8540978429,
+      "readErrors": 0,
+      "selectedFiles": 799,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 11691380,
+          "files": 924
+        },
+        "git-internals": {
+          "bytes": 220039551,
+          "files": 375
+        },
+        "credentials-or-private-config": {
+          "bytes": 20,
+          "files": 1
+        }
+      },
+      "selectedExclusions": {
+        "sensitive-name": 1
+      },
+      "outsideSelection": {
+        "git-internals": 12,
+        "outside-selected-evidence-scope": 52191,
+        "credentials-or-private-config": 1,
+        "reparse-point": 12,
+        "staged-batch-cap": 57833
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15",
+      "originalObservedFiles": 112314,
+      "originalLogicalBytes": 8547515947,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "git-internals": {
+          "bytes": 226178294,
+          "files": 356
+        },
+        "generated-cache": {
+          "bytes": 11677679,
+          "files": 923
+        },
+        "credentials-or-private-config": {
+          "bytes": 20,
+          "files": 1
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "git-internals": 12,
+        "outside-selected-evidence-scope": 52386,
+        "credentials-or-private-config": 1,
+        "reparse-point": 10,
+        "staged-batch-cap": 57848
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-CONTINUATION",
+      "originalObservedFiles": 70187,
+      "originalLogicalBytes": 5406919023,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "credentials-or-private-config": {
+          "bytes": 20,
+          "files": 1
+        },
+        "git-internals": {
+          "bytes": 214896533,
+          "files": 193
+        },
+        "generated-cache": {
+          "bytes": 7186264,
+          "files": 568
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 32436,
+        "credentials-or-private-config": 1,
+        "git-internals": 7,
+        "reparse-point": 6,
+        "staged-batch-cap": 36189
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V10",
+      "originalObservedFiles": 31304,
+      "originalLogicalBytes": 2675561997,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 2694849,
+          "files": 213
+        },
+        "git-internals": {
+          "bytes": 552845727,
+          "files": 137
+        },
+        "regenerable-dependency": {
+          "bytes": 149571370,
+          "files": 3040
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 12871,
+        "staged-batch-cap": 14243
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V11",
+      "originalObservedFiles": 20361,
+      "originalLogicalBytes": 1808128763,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 1796566,
+          "files": 142
+        },
+        "git-internals": {
+          "bytes": 381046428,
+          "files": 92
+        },
+        "regenerable-dependency": {
+          "bytes": 74787109,
+          "files": 1522
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 8711,
+        "staged-batch-cap": 9094
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V12",
+      "originalObservedFiles": 30967,
+      "originalLogicalBytes": 2694919977,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 2694849,
+          "files": 213
+        },
+        "git-internals": {
+          "bytes": 553682387,
+          "files": 145
+        },
+        "regenerable-dependency": {
+          "bytes": 149571370,
+          "files": 3040
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 12510,
+        "staged-batch-cap": 14259
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V13",
+      "originalObservedFiles": 18526,
+      "originalLogicalBytes": 2063513481,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "git-internals": {
+          "bytes": 724484925,
+          "files": 139
+        },
+        "generated-cache": {
+          "bytes": 1796566,
+          "files": 142
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 8341,
+        "reparse-point": 3,
+        "staged-batch-cap": 9104
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V14",
+      "originalObservedFiles": 18236,
+      "originalLogicalBytes": 1711654300,
+      "readErrors": 0,
+      "selectedFiles": 795,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 1796566,
+          "files": 142
+        },
+        "git-internals": {
+          "bytes": 384427392,
+          "files": 79
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 8669,
+        "reparse-point": 1,
+        "staged-batch-cap": 8551
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V15",
+      "originalObservedFiles": 9487,
+      "originalLogicalBytes": 909360359,
+      "readErrors": 0,
+      "selectedFiles": 787,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 898283,
+          "files": 71
+        },
+        "git-internals": {
+          "bytes": 212059755,
+          "files": 52
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 4606,
+        "staged-batch-cap": 3971
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V16",
+      "originalObservedFiles": 27769,
+      "originalLogicalBytes": 2529248125,
+      "readErrors": 0,
+      "selectedFiles": 799,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 2694849,
+          "files": 213
+        },
+        "git-internals": {
+          "bytes": 557390506,
+          "files": 164
+        }
+      },
+      "selectedExclusions": {
+        "sensitive-name": 1
+      },
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 12876,
+        "reparse-point": 5,
+        "staged-batch-cap": 13716
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V17",
+      "originalObservedFiles": 19019,
+      "originalLogicalBytes": 1721358700,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 1796566,
+          "files": 142
+        },
+        "git-internals": {
+          "bytes": 385293827,
+          "files": 163
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 9321,
+        "reparse-point": 5,
+        "staged-batch-cap": 8593
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V18",
+      "originalObservedFiles": 16938,
+      "originalLogicalBytes": 1602751466,
+      "readErrors": 0,
+      "selectedFiles": 61,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 1796566,
+          "files": 142
+        },
+        "git-internals": {
+          "bytes": 345200041,
+          "files": 84
+        }
+      },
+      "selectedExclusions": {
+        "embedded-archive-or-media-needs-review": 2
+      },
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V3",
+      "originalObservedFiles": 36103,
+      "originalLogicalBytes": 2926388500,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 3593132,
+          "files": 284
+        },
+        "git-internals": {
+          "bytes": 210678542,
+          "files": 115
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 14713,
+        "git-internals": 2,
+        "reparse-point": 2,
+        "staged-batch-cap": 20191
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V4",
+      "originalObservedFiles": 18564,
+      "originalLogicalBytes": 2005125038,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 1796566,
+          "files": 142
+        },
+        "git-internals": {
+          "bytes": 621289985,
+          "files": 133
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 6550,
+        "git-internals": 1,
+        "staged-batch-cap": 10939
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V5",
+      "originalObservedFiles": 9340,
+      "originalLogicalBytes": 904991087,
+      "readErrors": 0,
+      "selectedFiles": 737,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 898283,
+          "files": 71
+        },
+        "git-internals": {
+          "bytes": 207356596,
+          "files": 85
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 4456,
+        "staged-batch-cap": 3991
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V6",
+      "originalObservedFiles": 9380,
+      "originalLogicalBytes": 905150094,
+      "readErrors": 0,
+      "selectedFiles": 727,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 898283,
+          "files": 71
+        },
+        "git-internals": {
+          "bytes": 207434835,
+          "files": 109
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 4467,
+        "staged-batch-cap": 4006
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7",
+      "originalObservedFiles": 20322,
+      "originalLogicalBytes": 2030241804,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 1796566,
+          "files": 142
+        },
+        "git-internals": {
+          "bytes": 622256369,
+          "files": 132
+        },
+        "regenerable-dependency": {
+          "bytes": 74787112,
+          "files": 1522
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 8642,
+        "staged-batch-cap": 9084
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V8",
+      "originalObservedFiles": 20319,
+      "originalLogicalBytes": 1993683921,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 1796566,
+          "files": 142
+        },
+        "git-internals": {
+          "bytes": 586503220,
+          "files": 115
+        },
+        "regenerable-dependency": {
+          "bytes": 74787113,
+          "files": 1522
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 8653,
+        "staged-batch-cap": 9087
+      }
+    },
+    {
+      "root": "BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V9",
+      "originalObservedFiles": 9362,
+      "originalLogicalBytes": 899677782,
+      "readErrors": 0,
+      "selectedFiles": 728,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 898283,
+          "files": 71
+        },
+        "git-internals": {
+          "bytes": 207803556,
+          "files": 49
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 4507,
+        "staged-batch-cap": 4007
+      }
+    },
+    {
+      "root": "BLOB-PI01-A1",
+      "originalObservedFiles": 50,
+      "originalLogicalBytes": 177298171,
+      "readErrors": 0,
+      "selectedFiles": 19,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 31
+      }
+    },
+    {
+      "root": "BLOB-PI02-I1",
+      "originalObservedFiles": 11060,
+      "originalLogicalBytes": 901334134,
+      "readErrors": 0,
+      "selectedFiles": 800,
+      "status": "selected subset",
+      "inventoryExcluded": {
+        "generated-cache": {
+          "bytes": 898283,
+          "files": 71
+        },
+        "regenerable-dependency": {
+          "bytes": 74790355,
+          "files": 1527
+        },
+        "git-internals": {
+          "bytes": 173128576,
+          "files": 45
+        }
+      },
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 4230,
+        "staged-batch-cap": 4387
+      }
+    },
+    {
+      "root": "BLOB-W15-DEV01",
+      "originalObservedFiles": 40,
+      "originalLogicalBytes": 7278159,
+      "readErrors": 0,
+      "selectedFiles": 39,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {
+        "embedded-archive-or-media-needs-review": 1
+      },
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB-W15-MF02",
+      "originalObservedFiles": 55,
+      "originalLogicalBytes": 637721,
+      "readErrors": 0,
+      "selectedFiles": 53,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {
+        "embedded-archive-or-media-needs-review": 2
+      },
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB-W15-MF03",
+      "originalObservedFiles": 61,
+      "originalLogicalBytes": 5954011,
+      "readErrors": 0,
+      "selectedFiles": 58,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {
+        "image-outside-identified-project-evidence": 1,
+        "embedded-archive-or-media-needs-review": 2
+      },
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB-W15-V18-RESTART",
+      "originalObservedFiles": 94,
+      "originalLogicalBytes": 22489516,
+      "readErrors": 0,
+      "selectedFiles": 14,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {
+        "outside-selected-evidence-scope": 80
+      }
+    },
+    {
+      "root": "BLOB_C1B_GAMEPLAY_SILHOUETTE_LOCK_HC031C_frames",
+      "originalObservedFiles": 0,
+      "originalLogicalBytes": 0,
+      "readErrors": 0,
+      "selectedFiles": 0,
+      "status": "empty",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_C1C_CANONICAL_TENDRIL_RESOLUTION_HC031C_frames",
+      "originalObservedFiles": 0,
+      "originalLogicalBytes": 0,
+      "readErrors": 0,
+      "selectedFiles": 0,
+      "status": "empty",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_C1_CORE_GUIDE_SOURCE_RECONSTRUCTION_HC031C_frames",
+      "originalObservedFiles": 0,
+      "originalLogicalBytes": 0,
+      "readErrors": 0,
+      "selectedFiles": 0,
+      "status": "empty",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_C2_SURFACE_WAKE_CANONICAL_RECONSTRUCTION_HC031C_frames",
+      "originalObservedFiles": 0,
+      "originalLogicalBytes": 0,
+      "readErrors": 0,
+      "selectedFiles": 0,
+      "status": "empty",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_C3_GUIDE_THRESHOLD_CANONICAL_RECONSTRUCTION_HC031C_frames",
+      "originalObservedFiles": 0,
+      "originalLogicalBytes": 0,
+      "readErrors": 0,
+      "selectedFiles": 0,
+      "status": "empty",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_C3_GUIDE_THRESHOLD_CONTINUOUS_TISSUE_TOPOLOGY_HC031C_frames",
+      "originalObservedFiles": 0,
+      "originalLogicalBytes": 0,
+      "readErrors": 0,
+      "selectedFiles": 0,
+      "status": "empty",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_HC-031W1_54b792d5-5bf8-4942-b1ab-c0c675dbcc8d.json",
+      "originalObservedFiles": 1,
+      "originalLogicalBytes": 2784898,
+      "readErrors": 0,
+      "selectedFiles": 1,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    }
+  ],
+  "excludedFromSourceRoots": [
+    "nonproject roots, external linked paths"
+  ],
+  "recordedScreeningDispositions": {
+    "sensitive-name": 3,
+    "embedded-archive-or-media-needs-review": 7,
+    "image-outside-identified-project-evidence": 1
+  }
+}

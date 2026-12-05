@@ -1,0 +1,160 @@
+{
+  "base": "f6d2ef390a62fabe2331cd2d8744dc5e8460b3a5",
+  "maintained": {
+    "label": "maintained-ch01-and-ch02",
+    "args": [
+      "--test",
+      "--test-reporter=tap",
+      "--test-concurrency=3",
+      "scripts/testWave1CoreEngine.mjs",
+      "scripts/testWave1VerbInteraction.mjs",
+      "scripts/testWave1HostResponse.mjs",
+      "scripts/testWave1FeedbackState.mjs",
+      "scripts/testWave1TargetLifecycle.mjs",
+      "scripts/testF1SiltFlow.mjs",
+      "scripts/testC2CascadeVisuals.mjs",
+      "scripts/testC2ContextualLabels.mjs",
+      "scripts/testLocalSiltSeepExchange.mjs",
+      "scripts/testLocalSiltEcologicalResistance.mjs",
+      "scripts/testSiltHeldMotionReporting.mjs",
+      "scripts/testB5FlowReserveSettlement.mjs",
+      "scripts/testB5GraveCoreFeedback.mjs",
+      "scripts/testC63RouteReadiness.mjs",
+      "scripts/testT1ReturnReadout.mjs",
+      "scripts/testWC01VascularReadability.mjs",
+      "scripts/testWC01VascularCaption.mjs",
+      "scripts/testCH01VascularRecovery.mjs",
+      "scripts/testCH02SiltShelfConsequence.mjs"
+    ],
+    "exit": 0,
+    "signal": null,
+    "tests": 181,
+    "pass": 181,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0,
+    "sharedCH01P1": 170,
+    "newCH02": 11
+  },
+  "supplemental": [
+    {
+      "label": "verifyWave1CoreProfiles",
+      "args": [
+        "scripts/verifyWave1CoreProfiles.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "checkC63HubRouteAccess",
+      "args": [
+        "scripts/checkC63HubRouteAccess.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "validateRecipeDataLoad",
+      "args": [
+        "scripts/validateRecipeDataLoad.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "smokeHC031W1StabilizedAimLocalContact",
+      "args": [
+        "scripts/smokeHC031W1StabilizedAimLocalContact.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "smokeHC031U21RelationshipIntentLatch",
+      "args": [
+        "scripts/smokeHC031U21RelationshipIntentLatch.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "validateLS1BLivingSiltMaterialCycle",
+      "args": [
+        "scripts/validateLS1BLivingSiltMaterialCycle.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "validateHC016QTenderCompanion",
+      "args": [
+        "scripts/validateHC016QTenderCompanion.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "validateHC031C2FragmentFieldCapture",
+      "args": [
+        "scripts/validateHC031C2FragmentFieldCapture.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    },
+    {
+      "label": "validateHC031DRuptureConsequence",
+      "args": [
+        "scripts/validateHC031DRuptureConsequence.mjs"
+      ],
+      "exit": 0,
+      "signal": null
+    }
+  ],
+  "parity": {
+    "hub": 18,
+    "vascular": 986
+  },
+  "historical": [
+    {
+      "file": "validateHC024C1CoreWorkReadability.mjs",
+      "status": "reproduced_baseline_exception"
+    },
+    {
+      "file": "validateHC024C2RetainedAnatomyManipulation.mjs",
+      "status": "reproduced_baseline_exception"
+    }
+  ],
+  "build": {
+    "label": "production-build",
+    "args": [
+      "node_modules/vite/bin/vite.js",
+      "build",
+      "--outDir",
+      "E:\\BLOB-CH02-P1\\evidence\\dist-verified"
+    ],
+    "exit": 0,
+    "signal": null,
+    "fileCount": 541,
+    "unchangedStaticFiles": 536,
+    "unchangedPaths": 536,
+    "generatedScripts": [
+      {
+        "path": "assets/ChemistryDebugPanel-BnZ2vf2B.js",
+        "sha256": "1a74ee4f1bf8d47700568c5f9484028bac5e64e73a278cef1c2fddd49c8a9708"
+      },
+      {
+        "path": "assets/index-o64MFSNl.js",
+        "sha256": "9840710423ce7f042a346eee00d23c6d3e40d7c5753193fc734968f313e401fe"
+      },
+      {
+        "path": "assets/RecipeDebugOverlay-8EraESpq.js",
+        "sha256": "73ec90818aa56fe0f607cf67dfffd6fcba9760a8e236c0fae6e8d0d4970f5f74"
+      },
+      {
+        "path": "assets/RuntimeDiagnosticSummary-BVPzy4dV.js",
+        "sha256": "ab6e2097ffa36d7ae11c289add858607ba23a9caee815e6ce0769fe23f707ada"
+      }
+    ],
+    "matchedCH01ScriptRoles": true
+  }
+}

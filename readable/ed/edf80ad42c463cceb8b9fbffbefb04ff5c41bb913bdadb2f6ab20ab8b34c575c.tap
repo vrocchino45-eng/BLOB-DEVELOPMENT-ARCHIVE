@@ -1,0 +1,112 @@
+TAP version 13
+# Subtest: one supported series path exactly retains the FL-I01 comparison at 1.0 and 1.6 qF/Ts
+ok 1 - one supported series path exactly retains the FL-I01 comparison at 1.0 and 1.6 qF/Ts
+  ---
+  duration_ms: 27.1071
+  type: 'test'
+  ...
+# Subtest: two paths in parallel share drive and settle their summed transfer once
+ok 2 - two paths in parallel share drive and settle their summed transfer once
+  ---
+  duration_ms: 8.6077
+  type: 'test'
+  ...
+# Subtest: branch interruption and reconnection leave the other branch valid without catch-up
+ok 3 - branch interruption and reconnection leave the other branch valid without catch-up
+  ---
+  duration_ms: 2.6261
+  type: 'test'
+  ...
+# Subtest: interface mismatch isolates one branch and increasing resistance reduces its matched current
+ok 4 - interface mismatch isolates one branch and increasing resistance reduces its matched current
+  ---
+  duration_ms: 4.4573
+  type: 'test'
+  ...
+# Subtest: capacity limiting shortens the shared interval and splits delivery in current proportion
+ok 5 - capacity limiting shortens the shared interval and splits delivery in current proportion
+  ---
+  duration_ms: 5.156
+  type: 'test'
+  ...
+# Subtest: source energy and receiver energy are distinct bounded credits
+ok 6 - source energy and receiver energy are distinct bounded credits
+  ---
+  duration_ms: 9.3526
+  type: 'test'
+  ...
+# Subtest: empty source, equal potential and reverse direction remain zero transfer
+ok 7 - empty source, equal potential and reverse direction remain zero transfer
+  ---
+  duration_ms: 6.9453
+  type: 'test'
+  ...
+# Subtest: invalid geometry, interfaces, nonfinite intervals and duplicate specimen IDs reject atomically
+ok 8 - invalid geometry, interfaces, nonfinite intervals and duplicate specimen IDs reject atomically
+  ---
+  duration_ms: 9.213
+  type: 'test'
+  ...
+# Subtest: repeat evaluation, shared owner reopening and partitioned time preserve settlement
+ok 9 - repeat evaluation, shared owner reopening and partitioned time preserve settlement
+  ---
+  duration_ms: 10.1678
+  type: 'test'
+  ...
+# Subtest: intentional aligned attachment persists after temporary manipulation releases
+ok 10 - intentional aligned attachment persists after temporary manipulation releases
+  ---
+  duration_ms: 17.669
+  type: 'test'
+  ...
+# Subtest: supported load moves both specimens and accounts reaction and signed work
+ok 11 - supported load moves both specimens and accounts reaction and signed work
+  ---
+  duration_ms: 6.5689
+  type: 'test'
+  ...
+# Subtest: intentional disconnect leaves pose and velocity continuous and retains both original identities
+ok 12 - intentional disconnect leaves pose and velocity continuous and retains both original identities
+  ---
+  duration_ms: 8.3286
+  type: 'test'
+  ...
+# Subtest: overload disconnects before unsupported force performs work
+ok 13 - overload disconnects before unsupported force performs work
+  ---
+  duration_ms: 2.1846
+  type: 'test'
+  ...
+# Subtest: bad alignment, different approach velocity and foreign or duplicate specimen reject
+ok 14 - bad alignment, different approach velocity and foreign or duplicate specimen reject
+  ---
+  duration_ms: 6.2756
+  type: 'test'
+  ...
+# Subtest: nonfinite input, invalid interval, skipped or duplicated steps leave budgets unchanged
+ok 15 - nonfinite input, invalid interval, skipped or duplicated steps leave budgets unchanged
+  ---
+  duration_ms: 3.4481
+  type: 'test'
+  ...
+# Subtest: partitioned load keeps equivalent mechanics and reopens the same retained owner
+ok 16 - partitioned load keeps equivalent mechanics and reopens the same retained owner
+  ---
+  duration_ms: 4.1171
+  type: 'test'
+  ...
+# Subtest: release cannot acquire a foreign identity or produce a second recovery
+ok 17 - release cannot acquire a foreign identity or produce a second recovery
+  ---
+  duration_ms: 7.6195
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 753.4355

@@ -1,0 +1,154 @@
+TAP version 13
+# Subtest: one supported series path exactly retains the FL-I01 comparison at 1.0 and 1.6 qF/Ts
+ok 1 - one supported series path exactly retains the FL-I01 comparison at 1.0 and 1.6 qF/Ts
+  ---
+  duration_ms: 31.8923
+  type: 'test'
+  ...
+# Subtest: two paths in parallel share drive and settle their summed transfer once
+ok 2 - two paths in parallel share drive and settle their summed transfer once
+  ---
+  duration_ms: 10.4066
+  type: 'test'
+  ...
+# Subtest: branch interruption and reconnection leave the other branch valid without catch-up
+ok 3 - branch interruption and reconnection leave the other branch valid without catch-up
+  ---
+  duration_ms: 8.4974
+  type: 'test'
+  ...
+# Subtest: interface mismatch isolates one branch and increasing resistance reduces its matched current
+ok 4 - interface mismatch isolates one branch and increasing resistance reduces its matched current
+  ---
+  duration_ms: 5.6452
+  type: 'test'
+  ...
+# Subtest: capacity limiting shortens the shared interval and splits delivery in current proportion
+ok 5 - capacity limiting shortens the shared interval and splits delivery in current proportion
+  ---
+  duration_ms: 3.5274
+  type: 'test'
+  ...
+# Subtest: source energy and receiver energy are distinct bounded credits
+ok 6 - source energy and receiver energy are distinct bounded credits
+  ---
+  duration_ms: 11.939
+  type: 'test'
+  ...
+# Subtest: empty source, equal potential and reverse direction remain zero transfer
+ok 7 - empty source, equal potential and reverse direction remain zero transfer
+  ---
+  duration_ms: 9.78
+  type: 'test'
+  ...
+# Subtest: invalid geometry, interfaces, nonfinite intervals and duplicate specimen IDs reject atomically
+ok 8 - invalid geometry, interfaces, nonfinite intervals and duplicate specimen IDs reject atomically
+  ---
+  duration_ms: 10.8142
+  type: 'test'
+  ...
+# Subtest: repeat evaluation, shared owner reopening and partitioned time preserve settlement
+ok 9 - repeat evaluation, shared owner reopening and partitioned time preserve settlement
+  ---
+  duration_ms: 19.6134
+  type: 'test'
+  ...
+# Subtest: intentional aligned attachment persists after temporary manipulation releases
+ok 10 - intentional aligned attachment persists after temporary manipulation releases
+  ---
+  duration_ms: 24.1524
+  type: 'test'
+  ...
+# Subtest: supported load moves both specimens and accounts reaction and signed work
+ok 11 - supported load moves both specimens and accounts reaction and signed work
+  ---
+  duration_ms: 7.8697
+  type: 'test'
+  ...
+# Subtest: intentional disconnect leaves pose and velocity continuous and retains both original identities
+ok 12 - intentional disconnect leaves pose and velocity continuous and retains both original identities
+  ---
+  duration_ms: 8.1454
+  type: 'test'
+  ...
+# Subtest: overload disconnects before unsupported force performs work
+ok 13 - overload disconnects before unsupported force performs work
+  ---
+  duration_ms: 6.8923
+  type: 'test'
+  ...
+# Subtest: bad alignment, different approach velocity and foreign or duplicate specimen reject
+ok 14 - bad alignment, different approach velocity and foreign or duplicate specimen reject
+  ---
+  duration_ms: 5.7547
+  type: 'test'
+  ...
+# Subtest: nonfinite input, invalid interval, skipped or duplicated steps leave budgets unchanged
+ok 15 - nonfinite input, invalid interval, skipped or duplicated steps leave budgets unchanged
+  ---
+  duration_ms: 27.5991
+  type: 'test'
+  ...
+# Subtest: partitioned load keeps equivalent mechanics and reopens the same retained owner
+ok 16 - partitioned load keeps equivalent mechanics and reopens the same retained owner
+  ---
+  duration_ms: 6.4959
+  type: 'test'
+  ...
+# Subtest: release cannot acquire a foreign identity or produce a second recovery
+ok 17 - release cannot acquire a foreign identity or produce a second recovery
+  ---
+  duration_ms: 10.8631
+  type: 'test'
+  ...
+# Subtest: zero friction and zero prescribed normal load preserve motion
+ok 18 - zero friction and zero prescribed normal load preserve motion
+  ---
+  duration_ms: 8.5524
+  type: 'test'
+  ...
+# Subtest: low and higher friction with different support and dt follow the Coulomb cap
+ok 19 - low and higher friction with different support and dt follow the Coulomb cap
+  ---
+  duration_ms: 19.4417
+  type: 'test'
+  ...
+# Subtest: equal and unequal inertia conserve tangent momentum and account dissipated energy
+ok 20 - equal and unequal inertia conserve tangent momentum and account dissipated energy
+  ---
+  duration_ms: 2.6504
+  type: 'test'
+  ...
+# Subtest: the stopping impulse cannot reverse slip or accelerate a settled pair
+ok 21 - the stopping impulse cannot reverse slip or accelerate a settled pair
+  ---
+  duration_ms: 1.6161
+  type: 'test'
+  ...
+# Subtest: constant support gives partition parity until the pair settles
+ok 22 - constant support gives partition parity until the pair settles
+  ---
+  duration_ms: 3.1009
+  type: 'test'
+  ...
+# Subtest: contact loss and impact exclusion settle nothing and accumulate no catch-up
+ok 23 - contact loss and impact exclusion settle nothing and accumulate no catch-up
+  ---
+  duration_ms: 2.4062
+  type: 'test'
+  ...
+# Subtest: invalid or nonfinite input fails closed
+ok 24 - invalid or nonfinite input fails closed
+  ---
+  duration_ms: 6.1477
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 872.8748

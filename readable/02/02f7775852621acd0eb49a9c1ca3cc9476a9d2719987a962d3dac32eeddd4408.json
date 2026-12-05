@@ -1,0 +1,77 @@
+{
+  "anchors": [
+    {
+      "start": {
+        "at": 26.296,
+        "bracketSeconds": 0.40000000000000213
+      },
+      "end": {
+        "at": 57.39200000000001,
+        "bracketSeconds": 0.8000000000000043
+      },
+      "duration": 83.8,
+      "sourceWallComparisonMs": -1031.999999999989
+    },
+    {
+      "start": {
+        "at": 28.336,
+        "bracketSeconds": 0.1999999999999993
+      },
+      "end": {
+        "at": 72.37200000000001,
+        "bracketSeconds": 0.04999999999999716
+      },
+      "duration": 75.08,
+      "sourceWallComparisonMs": 37.50000000001455
+    },
+    {
+      "start": {
+        "at": 26.695999999999998,
+        "bracketSeconds": 0.1999999999999993
+      },
+      "end": {
+        "at": 57.79200000000001,
+        "bracketSeconds": 0.19999999999999574
+      },
+      "duration": 67.8,
+      "sourceWallComparisonMs": -1414.300000190724
+    }
+  ],
+  "outputTicks": 1504,
+  "estimatedMissedOutputIntervals": 23,
+  "largestOutputIntervalMs": 183.40000000000146,
+  "durationSeconds": 51.036000000000016,
+  "dimensions": [
+    1536,
+    376
+  ],
+  "audio": "No audio captured by Playwright source recorder",
+  "panels": [
+    {
+      "label": "Deep",
+      "driftMsMax": 14.051999809268523,
+      "driftSamples": 918,
+      "decodedFrames": 2505,
+      "droppedDuringDecode": 0,
+      "sourceCaptureDroppedFrames": "unavailable from source encoder"
+    },
+    {
+      "label": "Balanced",
+      "driftMsMax": 146.74599980926217,
+      "driftSamples": 1305,
+      "decodedFrames": 2704,
+      "droppedDuringDecode": 0,
+      "sourceCaptureDroppedFrames": "unavailable from source encoder"
+    },
+    {
+      "label": "Membrane",
+      "driftMsMax": 29.48700019074124,
+      "driftSamples": 918,
+      "decodedFrames": 2550,
+      "droppedDuringDecode": 0,
+      "sourceCaptureDroppedFrames": "unavailable from source encoder"
+    }
+  ],
+  "video": "E:\\BLOB-PARALLEL-CONVERGENCE-WAVE-03\\evidence\\comparisons-final\\DL-EXP-001-input.webm",
+  "bytes": 6193685
+}

@@ -1,0 +1,81 @@
+{
+  "remoteRefsVerified": 75,
+  "protectedPins": {
+    "main": "0bf8ec000d5a8ce0b322713a0dca08f52de25050",
+    "CONNECTION-61": "26e8cda5e8237252a822cba271849076252da1da",
+    "evidence/director-reviews": "a9e2727588a53e904f72d99e4b3bf7bd2ef4e5a8",
+    "integration/in05-p1": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+    "docs/ar05-master-reference-v0.1": "c24775933dc104d3e8fc6eb13945ad9c3c5f09e8",
+    "docs/ar05-act-v-amendments-v0.1": "5d570f57d679790fd245ebfec5d351f7b372f724"
+  },
+  "base": "a9e2727588a53e904f72d99e4b3bf7bd2ef4e5a8",
+  "production": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "manifest": "3aeb413833b60aa158fe267e5b8f86b2c50c77422ac20caf09dcc468528f76cc",
+  "evidenceBlobsMatched": 25,
+  "mf01FilesRecovered": 7,
+  "recoveryFilesVerified": 91,
+  "gate": {
+    "A01-B01-C01-F01": "READY for independent design/audit from exact pinned sources",
+    "D01-v8": "READY for exact existing mounted support fixture and original rejection. No route-entry proof.",
+    "D01-v18-route": "BLOCKED. Existing PI02 fixture omits the required Act1RouteContractSystem instance and active mount ID. No fresh from-entry trial.",
+    "E01": "READY for existing regulator/fixed-pair tests after candidate identity check. GPU verification conditional."
+  },
+  "candidateManifests": {
+    "mechanical": {
+      "candidate": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "parent": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+      "tree": "f1690a85e5c637fa3be1df042197be4ffc8a745e",
+      "files": [
+        {
+          "path": "scripts/testPI08WaitingSite.mjs",
+          "bytes": 34367,
+          "sha256": "7efe8a4dfe6bb7bd763e5b53a90f3f45a8f781d699c273662210bf01cc8e2492"
+        }
+      ],
+      "patchSHA256": "c491f20fd778791e57ba377cc0759dc2df0dca0a229027101fa9782c832f850b",
+      "appliesWith": "git apply --unidiff-zero CANDIDATE.patch",
+      "unchangedRuntimeTrees": {
+        "src": "751e82b8ecf8a7aecd222e029bb620d9837e39c4",
+        "public": "9cea7d6fc92b0d1b9a50a4a1058a8dd87a2c4feb"
+      },
+      "independentlyReconstructed": true
+    },
+    "receiver": {
+      "candidate": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
+      "parent": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+      "tree": "b798553310b5d2fb30d1b53c9b76bf6ae8d24030",
+      "files": [
+        {
+          "path": "scripts/testW15NativeFunctionalReceiver.mjs",
+          "bytes": 12086,
+          "sha256": "9fb2df21423acba6da4fd2561ac366a00ee6b65f56de8cc474422f08d523c044"
+        },
+        {
+          "path": "src/world/RegionalTerritoryExpansion.js",
+          "bytes": 53905,
+          "sha256": "eb66c8e99b8f2bc7e3158f042ef33a2ba9183c646a397faaae23d5f809ddaf85"
+        },
+        {
+          "path": "src/world/SiltShelfFunctionalReceiver.js",
+          "bytes": 3960,
+          "sha256": "6f15f48547216fa3cd24cadd8f39877547d8320c94f7147070fbeb567e70ced5"
+        }
+      ],
+      "patchSHA256": "8a61cdbb2c69dd5a0470034c1371b4068e055119a5cd4e5b67729868b51e7b10",
+      "appliesWith": "git apply --unidiff-zero CANDIDATE.patch",
+      "independentlyReconstructed": true
+    }
+  },
+  "v8": {
+    "source": "2a88d33b7badea72c65efbdc9cf00f2d41f39baa",
+    "calibrationSHA256": "ced5b328f22cecb11a88726b4a566b56cc007f14c96f6d6740f2e9d435f63449",
+    "timeTs": 0.0125,
+    "minNormalCosine": 0.995
+  },
+  "IN06": {
+    "commit": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+    "tree": "1d50d2d8811fb5ae3d0830ea7629c7ad598d4e27",
+    "files": 6,
+    "status": "isolated-only"
+  }
+}

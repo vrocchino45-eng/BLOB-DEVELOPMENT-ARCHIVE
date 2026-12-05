@@ -1,0 +1,69 @@
+// One opt-in, open spherical cup. The grain follows a swept line to the wall
+// and then moves along the sphere at its post-impact tangential speed.
+function resolveWaitingPocket(position, velocity, dt, geometry, inside) {
+  const { center, axis, radius, mouthOffset } = geometry;
+  const start = subtract(position, center);
+  const axial = dot(start, axis);
+  const axialSpeed = dot(velocity, axis);
+  let entry = null;
+  let relative = start;
+  let seconds = dt;
+
+  if (!inside) {
+    if (axial < mouthOffset || axialSpeed >= 0) return null;
+    const entryTime = (mouthOffset - axial) / axialSpeed;
+    if (entryTime < 0 || entryTime > dt) return null;
+    relative = vec(start, scale(velocity, entryTime));
+    if (dot(relative, relative) >= radius ** 2) return null;
+    entry = vec(center, relative);
+    seconds -= entryTime;
+  }
+  const c = dot(relative, relative) - radius ** 2;
+  if (c > CONTACT_EPSILON) return { inside: false, ingress: entry, separated: true };
+  const a = dot(velocity, velocity);
+  const b = dot(relative, velocity);
+  const root = Math.sqrt(Math.max(0, b ** 2 - a * Math.min(c, 0)));
+  const hitTime = a > 0 ? (b > 0 ? -Math.min(c, 0) / (b + root) : (root - b) / a) : Infinity;
+  const exitTime = axialSpeed > 0 ? Math.max(0, (mouthOffset - dot(relative, axis)) / axialSpeed) : Infinity;
+  const unconstrainedEnd = vec(position, scale(velocity, dt));
+  if (exitTime <= Math.min(hitTime, seconds)) {
+    return { inside: false, ingress: entry, separated: true, position: unconstrainedEnd, velocity };
+  }
+  if (hitTime > seconds) {
+    return { inside: true, ingress: entry, position: unconstrainedEnd, velocity };
+  }
+
+  const hit = vec(relative, scale(velocity, hitTime));
+  const n = scale(hit, 1 / length(hit));
+  const outward = Math.max(0, dot(velocity, n));
+  const tangent = subtract(velocity, scale(n, outward));
+  const speed = length(tangent);
+  const remaining = seconds - hitTime;
+  const angle = speed * remaining / radius;
+  const direction = speed ? scale(tangent, 1 / speed) : [0, 0, 0];
+  const normalProjection = dot(n, axis);
+  const tangentProjection = dot(direction, axis);
+  const axialAmplitude = Math.hypot(normalProjection, tangentProjection);
+  // First outward crossing of the mouth on the circular arc.
+  let exitAngle = Infinity;
+  if (angle > 0 && radius * axialAmplitude > mouthOffset) {
+    const peak = Math.atan2(tangentProjection, normalProjection);
+    exitAngle = peak - Math.acos(mouthOffset / (radius * axialAmplitude));
+    if (exitAngle < -1e-12) exitAngle += 2 * Math.PI;
+    exitAngle = Math.max(0, exitAngle);
+  }
+  const separated = exitAngle <= angle;
+  const endAngle = separated ? exitAngle : angle;
+  const endNormal = vec(scale(n, Math.cos(endAngle)), scale(direction, Math.sin(endAngle)));
+  const exitVelocity = scale(vec(scale(n, -Math.sin(endAngle)), scale(direction, Math.cos(endAngle))), speed);
+  const arcEnd = vec(center, scale(endNormal, radius));
+  const end = separated ? vec(arcEnd, scale(exitVelocity, remaining - endAngle * radius / speed)) : arcEnd;
+  const impulse = subtract(exitVelocity, velocity);
+  return { inside: !separated, ingress: entry, separated, position: end, velocity: exitVelocity,
+    impact: { position: vec(center, hit), normal: scale(n, -1), incomingVelocity: velocity,
+      outgoingVelocity: exitVelocity, specificImpulse: impulse, outwardSpeedRemoved: outward,
+      specificKineticChange: (dot(exitVelocity, exitVelocity) - a) / 2,
+      arcLength: endAngle * radius } };
+}
+
+

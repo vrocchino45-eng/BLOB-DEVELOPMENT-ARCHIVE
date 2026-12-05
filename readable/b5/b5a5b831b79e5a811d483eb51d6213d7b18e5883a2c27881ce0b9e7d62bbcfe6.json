@@ -1,0 +1,1289 @@
+{
+  "base": "a38e7401d9f929a96f17bfee84cde7e303fd3456",
+  "checks": [
+    {
+      "earned": true,
+      "baseline": {
+        "step": 0.05,
+        "recoilRate": 0.42,
+        "traceRate": 0.3,
+        "traceBefore": 1,
+        "traceAfter": 1,
+        "traceNativeApplied": 0,
+        "reserveBefore": 0.6,
+        "reserveAfter": 0.5992625814728121,
+        "reserveSpent": 0.0007374185271878941,
+        "recoilRemoved": 0.024149999999999998,
+        "coreMultiplier": 1.15,
+        "worldMultiplier": 1.02628,
+        "appliedMultiplier": 1.15,
+        "earnedDominates": true,
+        "allocatedEarnedTrace": 0.0022499999999999985,
+        "rootMemory": 0.17520000000000002,
+        "physiology": {
+          "pass": "HC-027C",
+          "active": true,
+          "owner": "CoreRadialPerformanceSystem",
+          "sourceOwner": "CoreEmbodimentSystem / spatialCoreChemistry",
+          "law": "radial_anatomy_blends_reserve_control_output_without_changing_3_6_12_engine_geometry",
+          "topologyId": "three_way_balance",
+          "topologyLabel": "Three-Way Balance",
+          "distribution": "1:1:1",
+          "personality": "triadic balance",
+          "dominantZone": "balanced",
+          "weights": {
+            "deep": 0.333,
+            "inner": 0.333,
+            "membrane": 0.333
+          },
+          "traits": {
+            "output": 1.02,
+            "response": 1.053,
+            "enduranceCapacity": 1.107,
+            "recovery": 1.067,
+            "efficiency": 1.063,
+            "stability": 1.017
+          },
+          "endurance": {
+            "reserve01": 0.599,
+            "reservePercent": 60,
+            "demand01": 0.193,
+            "drainPerSecond": 0.0765,
+            "recoveryPerSecond": 0.1067,
+            "fatigueFactor": 0.876,
+            "instabilityRisk01": 0.126,
+            "coordination": {
+              "pass": "PAIRED-DEMAND2",
+              "earnedPhaseCeiling": 3,
+              "eligible": false,
+              "active": false,
+              "factor": 1,
+              "sharedFraction": 0,
+              "baseDrainPerSecond": 0.014748,
+              "effectiveDrainPerSecond": 0.014748,
+              "reserveSavedThisUpdate": 0,
+              "reason": "not_earned",
+              "progressionAuthority": false,
+              "architectureAuthority": false
+            }
+          },
+          "movementModifiers": {
+            "boostAccelerationMultiplier": 0.941,
+            "boostSpeedMultiplier": 0.898,
+            "normalMovementMultiplier": 1,
+            "verbCommitmentMovementMultiplier": 1,
+            "appliesToBoostOnly": false,
+            "normalMovementUnaffectedWhenNoVerbCommitted": true
+          },
+          "verbModifiers": {
+            "pass": "HC-027J2",
+            "law": "radial_physiology_continuously_shapes_verb_output_cost_control_and_recovery",
+            "pulse": {
+              "chargeRateMultiplier": 1.02,
+              "structuralReachMultiplier": 1.017,
+              "responseStrengthMultiplier": 0.899,
+              "recoveryBurdenMultiplier": 0.987,
+              "echoClutterMultiplier": 0.983,
+              "demand01": 0,
+              "costMultiplier": 1.017
+            },
+            "absorb": {
+              "commitment01": 0,
+              "powerMultiplier": 0.941,
+              "progressMultiplier": 0.946,
+              "mobilityMultiplier": 1,
+              "demand01": 0,
+              "costMultiplier": 0.978
+            },
+            "stabilize": {
+              "commitment01": 0,
+              "coherenceMultiplier": 0.901,
+              "mobilityMultiplier": 1,
+              "demand01": 0.193,
+              "costMultiplier": 0.964
+            },
+            "physiologyProfilesAreContinuousBlends": true,
+            "arbitraryZoneBuffTableAdded": false
+          },
+          "topologyChangeCount": 1,
+          "gameplayAuthority": true,
+          "movementAuthority": false,
+          "movementConsumer": "PlayerMovementController",
+          "coreWorkPlacementAuthority": false,
+          "chemistryAuthority": false,
+          "engineArchitectureAuthority": false,
+          "progressionAuthority": false,
+          "growthAuthority": false,
+          "randomFailureEnabled": false,
+          "misfireEnabled": false,
+          "redlineEnabled": false,
+          "lastEvent": "endurance_reserve_recovered",
+          "stabilizeSample": {
+            "pass": "CONNECTION36",
+            "owner": "CoreRadialPerformanceSystem",
+            "sourceOwner": "CoreEmbodimentSystem",
+            "active": true,
+            "sampledFrame": 38,
+            "sampledRuntimeSeconds": 1.900000000000001,
+            "sampledSubstep": 0,
+            "sampledSubstepCount": 1,
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+            "worldMode": true,
+            "mountSequence": 1,
+            "debugAnatomy": false,
+            "topologyId": "three_way_balance",
+            "distribution": "1:1:1",
+            "counts": {
+              "deep_core": 1,
+              "inner_body": 1,
+              "membrane": 1
+            },
+            "coherenceMultiplier": 0.901,
+            "materialAuthority": false,
+            "progressionAuthority": false
+          }
+        },
+        "worldWitness": null,
+        "progression": {
+          "pass": "HC-031A1",
+          "active": true,
+          "owner": "ReturnRegionEngineSystem",
+          "law": "regional_fundamental_x_octave_resonance_doubles_resolution_3_to_6_to_12",
+          "creditCount": 2,
+          "nextThreshold": 6,
+          "unlockedPhaseCount": 3,
+          "phase1": {
+            "grave": true,
+            "vascular": false,
+            "silt": false
+          },
+          "phase2": {
+            "grave": true,
+            "vascular": false,
+            "silt": false
+          },
+          "phase3": {
+            "grave": false,
+            "vascular": false,
+            "silt": false
+          },
+          "phase4": {
+            "grave": false,
+            "vascular": false,
+            "silt": false
+          },
+          "graveLayout": {
+            "routeKey": "grave",
+            "equationId": "return_octave_resonance_v2",
+            "inputs": {
+              "visitPhase": 2,
+              "entryCount": 2,
+              "topology": {
+                "deep": 0.333,
+                "inner": 0.333,
+                "membrane": 0.333
+              },
+              "memoryStrength": 0,
+              "reactivePressure": 0,
+              "traceIntegrity": 0.68,
+              "riskPressure": 0,
+              "chord": "idle",
+              "c0d3GraveIIHostMemory": {
+                "applied": true,
+                "inheritedPressure01": 0.175,
+                "resonanceContribution01": 0.026,
+                "mode": "authentic_vascular_memory_to_grave_ii_existing_resonance_only"
+              }
+            },
+            "octave": {
+              "fundamentalPhaseCount": 3,
+              "octaveRatio": 2,
+              "octavePhaseCount": 6,
+              "resonance01": 0.589,
+              "resonancePhase": 4.206,
+              "harmonicSpread": 1.133
+            },
+            "outputs": {
+              "depthScale": 1.465,
+              "lateralBias": 0.062,
+              "verticalBias": 0,
+              "compression": 0.722,
+              "echoDensity": 0.417,
+              "instability": 0.1,
+              "twist": -0.041,
+              "resonance01": 0.589,
+              "harmonicSpread": 1.133
+            }
+          },
+          "progressionAuthority": true,
+          "engineUnlockAuthority": true,
+          "routeCrossingAuthority": false,
+          "targetingAuthority": false,
+          "verbAuthority": false,
+          "randomGeneration": false,
+          "lastEvent": "grave_phase_2_credited"
+        },
+        "history": {
+          "graveReturned": true,
+          "graveMemoryImprintCommitted": true,
+          "routeStates": {
+            "grave_memory_route": {
+              "entryCount": 2,
+              "returned": true
+            }
+          }
+        },
+        "nodes": {
+          "pass": "HC-031B",
+          "active": true,
+          "owner": "GraveResonanceGameplaySystem",
+          "guidanceStage": "resolved",
+          "guideLine": "The Grave's landmarks hold a shared resonance.",
+          "nextAction": "Grave II resonance is retained. Return through the entry fold when ready.",
+          "law": "touch_one_part_of_the_octave_and_other_parts_answer",
+          "nodes": {
+            "retainedDraw": {
+              "objectId": "residue_silt_cloud_001",
+              "role": "memory_silt",
+              "level01": 0.55,
+              "propagationImpulse01": 0.435,
+              "interactionCount": 1
+            },
+            "coherentPush": {
+              "objectId": "scar_lock_plate_001",
+              "role": "protective_scar",
+              "level01": 0.55,
+              "propagationImpulse01": 0.435,
+              "interactionCount": 1
+            },
+            "heldEquilibrium": {
+              "objectId": "inheritance_seed_remnant_001",
+              "role": "inheritance_remnant",
+              "level01": 0.55,
+              "propagationImpulse01": 0.435,
+              "interactionCount": 1
+            }
+          },
+          "regional": {
+            "mean01": 0.55,
+            "spread01": 0,
+            "variance01": 0,
+            "candidateResolution": "shared_memory",
+            "resolutionHold01": 1
+          },
+          "interactionCount": 3,
+          "touchedNodeCount": 3,
+          "completed": true,
+          "resolutionId": "shared_memory",
+          "lastPropagationEvent": null,
+          "lastEvent": "grave_ii_shared_memory_resolved",
+          "rules": {
+            "exactComboGate": false,
+            "regionalConditionResolution": true,
+            "multipleValidResolutionBands": [
+              "quiet_retention",
+              "shared_memory",
+              "held_contradiction"
+            ],
+            "exitBlocked": false,
+            "newAbilityButtons": 0,
+            "targetingAuthority": false,
+            "routeCrossingAuthority": false,
+            "perObjectReactiveStateAuthority": false
+          }
+        },
+        "returnReady": true,
+        "receipt": {
+          "schemaVersion": 1,
+          "id": "CELL_GRAVE_MEMORY_RESIDUE_BED_001:grave-ii-resolved:1",
+          "sequence": 1,
+          "kind": "grave_ii_regional_resonance_resolved",
+          "sourceCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+          "sourceSystem": "GraveResonanceGameplaySystem",
+          "sourceCompletionSequence": 1,
+          "resolutionId": "shared_memory",
+          "completedAtFrame": 36,
+          "parentVascularEffectId": "CELL_VASCULAR_RHYTHM_ROUTE_001:membrane-load-applied:1",
+          "inheritedVascularMemory": true,
+          "materialTransfer": false,
+          "routeCredit": false,
+          "progressionAuthority": false,
+          "offRouteSimulation": false
+        },
+        "material": 8
+      },
+      "candidate": {
+        "step": 0.05,
+        "recoilRate": 0.42,
+        "traceRate": 0.3,
+        "traceBefore": 1,
+        "traceAfter": 1,
+        "traceNativeApplied": 0,
+        "reserveBefore": 0.6,
+        "reserveAfter": 0.5992625814728121,
+        "reserveSpent": 0.0007374185271878941,
+        "recoilRemoved": 0.026399999999999993,
+        "coreMultiplier": 1.15,
+        "worldMultiplier": 1.02628,
+        "appliedMultiplier": 1.15,
+        "earnedDominates": true,
+        "allocatedEarnedTrace": 0.0022499999999999985,
+        "rootMemory": 0.17520000000000002,
+        "physiology": {
+          "pass": "HC-027C",
+          "active": true,
+          "owner": "CoreRadialPerformanceSystem",
+          "sourceOwner": "CoreEmbodimentSystem / spatialCoreChemistry",
+          "law": "radial_anatomy_blends_reserve_control_output_without_changing_3_6_12_engine_geometry",
+          "topologyId": "three_way_balance",
+          "topologyLabel": "Three-Way Balance",
+          "distribution": "1:1:1",
+          "personality": "triadic balance",
+          "dominantZone": "balanced",
+          "weights": {
+            "deep": 0.333,
+            "inner": 0.333,
+            "membrane": 0.333
+          },
+          "traits": {
+            "output": 1.02,
+            "response": 1.053,
+            "enduranceCapacity": 1.107,
+            "recovery": 1.067,
+            "efficiency": 1.063,
+            "stability": 1.017
+          },
+          "endurance": {
+            "reserve01": 0.599,
+            "reservePercent": 60,
+            "demand01": 0.193,
+            "drainPerSecond": 0.0765,
+            "recoveryPerSecond": 0.1067,
+            "fatigueFactor": 0.876,
+            "instabilityRisk01": 0.126,
+            "coordination": {
+              "pass": "PAIRED-DEMAND2",
+              "earnedPhaseCeiling": 3,
+              "eligible": false,
+              "active": false,
+              "factor": 1,
+              "sharedFraction": 0,
+              "baseDrainPerSecond": 0.014748,
+              "effectiveDrainPerSecond": 0.014748,
+              "reserveSavedThisUpdate": 0,
+              "reason": "not_earned",
+              "progressionAuthority": false,
+              "architectureAuthority": false
+            }
+          },
+          "movementModifiers": {
+            "boostAccelerationMultiplier": 0.941,
+            "boostSpeedMultiplier": 0.898,
+            "normalMovementMultiplier": 1,
+            "verbCommitmentMovementMultiplier": 1,
+            "appliesToBoostOnly": false,
+            "normalMovementUnaffectedWhenNoVerbCommitted": true
+          },
+          "verbModifiers": {
+            "pass": "HC-027J2",
+            "law": "radial_physiology_continuously_shapes_verb_output_cost_control_and_recovery",
+            "pulse": {
+              "chargeRateMultiplier": 1.02,
+              "structuralReachMultiplier": 1.017,
+              "responseStrengthMultiplier": 0.899,
+              "recoveryBurdenMultiplier": 0.987,
+              "echoClutterMultiplier": 0.983,
+              "demand01": 0,
+              "costMultiplier": 1.017
+            },
+            "absorb": {
+              "commitment01": 0,
+              "powerMultiplier": 0.941,
+              "progressMultiplier": 0.946,
+              "mobilityMultiplier": 1,
+              "demand01": 0,
+              "costMultiplier": 0.978
+            },
+            "stabilize": {
+              "commitment01": 0,
+              "coherenceMultiplier": 0.901,
+              "mobilityMultiplier": 1,
+              "demand01": 0.193,
+              "costMultiplier": 0.964
+            },
+            "physiologyProfilesAreContinuousBlends": true,
+            "arbitraryZoneBuffTableAdded": false
+          },
+          "topologyChangeCount": 1,
+          "gameplayAuthority": true,
+          "movementAuthority": false,
+          "movementConsumer": "PlayerMovementController",
+          "coreWorkPlacementAuthority": false,
+          "chemistryAuthority": false,
+          "engineArchitectureAuthority": false,
+          "progressionAuthority": false,
+          "growthAuthority": false,
+          "randomFailureEnabled": false,
+          "misfireEnabled": false,
+          "redlineEnabled": false,
+          "lastEvent": "endurance_reserve_recovered",
+          "stabilizeSample": {
+            "pass": "CONNECTION36",
+            "owner": "CoreRadialPerformanceSystem",
+            "sourceOwner": "CoreEmbodimentSystem",
+            "active": true,
+            "sampledFrame": 38,
+            "sampledRuntimeSeconds": 1.900000000000001,
+            "sampledSubstep": 0,
+            "sampledSubstepCount": 1,
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+            "worldMode": true,
+            "mountSequence": 1,
+            "debugAnatomy": false,
+            "topologyId": "three_way_balance",
+            "distribution": "1:1:1",
+            "counts": {
+              "deep_core": 1,
+              "inner_body": 1,
+              "membrane": 1
+            },
+            "coherenceMultiplier": 0.901,
+            "materialAuthority": false,
+            "progressionAuthority": false
+          }
+        },
+        "worldWitness": null,
+        "progression": {
+          "pass": "HC-031A1",
+          "active": true,
+          "owner": "ReturnRegionEngineSystem",
+          "law": "regional_fundamental_x_octave_resonance_doubles_resolution_3_to_6_to_12",
+          "creditCount": 2,
+          "nextThreshold": 6,
+          "unlockedPhaseCount": 3,
+          "phase1": {
+            "grave": true,
+            "vascular": false,
+            "silt": false
+          },
+          "phase2": {
+            "grave": true,
+            "vascular": false,
+            "silt": false
+          },
+          "phase3": {
+            "grave": false,
+            "vascular": false,
+            "silt": false
+          },
+          "phase4": {
+            "grave": false,
+            "vascular": false,
+            "silt": false
+          },
+          "graveLayout": {
+            "routeKey": "grave",
+            "equationId": "return_octave_resonance_v2",
+            "inputs": {
+              "visitPhase": 2,
+              "entryCount": 2,
+              "topology": {
+                "deep": 0.333,
+                "inner": 0.333,
+                "membrane": 0.333
+              },
+              "memoryStrength": 0,
+              "reactivePressure": 0,
+              "traceIntegrity": 0.68,
+              "riskPressure": 0,
+              "chord": "idle",
+              "c0d3GraveIIHostMemory": {
+                "applied": true,
+                "inheritedPressure01": 0.175,
+                "resonanceContribution01": 0.026,
+                "mode": "authentic_vascular_memory_to_grave_ii_existing_resonance_only"
+              }
+            },
+            "octave": {
+              "fundamentalPhaseCount": 3,
+              "octaveRatio": 2,
+              "octavePhaseCount": 6,
+              "resonance01": 0.589,
+              "resonancePhase": 4.206,
+              "harmonicSpread": 1.133
+            },
+            "outputs": {
+              "depthScale": 1.465,
+              "lateralBias": 0.062,
+              "verticalBias": 0,
+              "compression": 0.722,
+              "echoDensity": 0.417,
+              "instability": 0.1,
+              "twist": -0.041,
+              "resonance01": 0.589,
+              "harmonicSpread": 1.133
+            }
+          },
+          "progressionAuthority": true,
+          "engineUnlockAuthority": true,
+          "routeCrossingAuthority": false,
+          "targetingAuthority": false,
+          "verbAuthority": false,
+          "randomGeneration": false,
+          "lastEvent": "grave_phase_2_credited"
+        },
+        "history": {
+          "graveReturned": true,
+          "graveMemoryImprintCommitted": true,
+          "routeStates": {
+            "grave_memory_route": {
+              "entryCount": 2,
+              "returned": true
+            }
+          }
+        },
+        "nodes": {
+          "pass": "HC-031B",
+          "active": true,
+          "owner": "GraveResonanceGameplaySystem",
+          "guidanceStage": "resolved",
+          "guideLine": "The Grave's landmarks hold a shared resonance.",
+          "nextAction": "Grave II resonance is retained. Return through the entry fold when ready.",
+          "law": "touch_one_part_of_the_octave_and_other_parts_answer",
+          "nodes": {
+            "retainedDraw": {
+              "objectId": "residue_silt_cloud_001",
+              "role": "memory_silt",
+              "level01": 0.55,
+              "propagationImpulse01": 0.435,
+              "interactionCount": 1
+            },
+            "coherentPush": {
+              "objectId": "scar_lock_plate_001",
+              "role": "protective_scar",
+              "level01": 0.55,
+              "propagationImpulse01": 0.435,
+              "interactionCount": 1
+            },
+            "heldEquilibrium": {
+              "objectId": "inheritance_seed_remnant_001",
+              "role": "inheritance_remnant",
+              "level01": 0.55,
+              "propagationImpulse01": 0.435,
+              "interactionCount": 1
+            }
+          },
+          "regional": {
+            "mean01": 0.55,
+            "spread01": 0,
+            "variance01": 0,
+            "candidateResolution": "shared_memory",
+            "resolutionHold01": 1
+          },
+          "interactionCount": 3,
+          "touchedNodeCount": 3,
+          "completed": true,
+          "resolutionId": "shared_memory",
+          "lastPropagationEvent": null,
+          "lastEvent": "grave_ii_shared_memory_resolved",
+          "rules": {
+            "exactComboGate": false,
+            "regionalConditionResolution": true,
+            "multipleValidResolutionBands": [
+              "quiet_retention",
+              "shared_memory",
+              "held_contradiction"
+            ],
+            "exitBlocked": false,
+            "newAbilityButtons": 0,
+            "targetingAuthority": false,
+            "routeCrossingAuthority": false,
+            "perObjectReactiveStateAuthority": false
+          }
+        },
+        "returnReady": true,
+        "receipt": {
+          "schemaVersion": 1,
+          "id": "CELL_GRAVE_MEMORY_RESIDUE_BED_001:grave-ii-resolved:1",
+          "sequence": 1,
+          "kind": "grave_ii_regional_resonance_resolved",
+          "sourceCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+          "sourceSystem": "GraveResonanceGameplaySystem",
+          "sourceCompletionSequence": 1,
+          "resolutionId": "shared_memory",
+          "completedAtFrame": 36,
+          "parentVascularEffectId": "CELL_VASCULAR_RHYTHM_ROUTE_001:membrane-load-applied:1",
+          "inheritedVascularMemory": true,
+          "materialTransfer": false,
+          "routeCredit": false,
+          "progressionAuthority": false,
+          "offRouteSimulation": false
+        },
+        "material": 8
+      },
+      "additionalSettling": 0.002249999999999995,
+      "exactReserveAndWitnessParity": true,
+      "exactResolutionAndProgressionParity": true
+    },
+    {
+      "earned": false,
+      "baseline": {
+        "step": 0.05,
+        "recoilRate": 0.42,
+        "traceRate": 0.3,
+        "traceBefore": 1,
+        "traceAfter": 1,
+        "traceNativeApplied": 0,
+        "reserveBefore": 0.6,
+        "reserveAfter": 0.5992737154154926,
+        "reserveSpent": 0.0007262845845074084,
+        "recoilRemoved": 0.021551880000000002,
+        "coreMultiplier": 1,
+        "worldMultiplier": 1.02628,
+        "appliedMultiplier": 1.02628,
+        "earnedDominates": false,
+        "allocatedEarnedTrace": 0,
+        "rootMemory": 0.17520000000000002,
+        "physiology": {
+          "pass": "HC-027C",
+          "active": true,
+          "owner": "CoreRadialPerformanceSystem",
+          "sourceOwner": "CoreEmbodimentSystem / spatialCoreChemistry",
+          "law": "radial_anatomy_blends_reserve_control_output_without_changing_3_6_12_engine_geometry",
+          "topologyId": "three_way_balance",
+          "topologyLabel": "Three-Way Balance",
+          "distribution": "1:1:1",
+          "personality": "triadic balance",
+          "dominantZone": "balanced",
+          "weights": {
+            "deep": 0.333,
+            "inner": 0.333,
+            "membrane": 0.333
+          },
+          "traits": {
+            "output": 1.02,
+            "response": 1.053,
+            "enduranceCapacity": 1.107,
+            "recovery": 1.067,
+            "efficiency": 1.063,
+            "stability": 1.017
+          },
+          "endurance": {
+            "reserve01": 0.599,
+            "reservePercent": 60,
+            "demand01": 0.19,
+            "drainPerSecond": 0.0765,
+            "recoveryPerSecond": 0.1067,
+            "fatigueFactor": 0.876,
+            "instabilityRisk01": 0.126,
+            "coordination": {
+              "pass": "PAIRED-DEMAND2",
+              "earnedPhaseCeiling": 3,
+              "eligible": false,
+              "active": false,
+              "factor": 1,
+              "sharedFraction": 0,
+              "baseDrainPerSecond": 0.014526,
+              "effectiveDrainPerSecond": 0.014526,
+              "reserveSavedThisUpdate": 0,
+              "reason": "not_earned",
+              "progressionAuthority": false,
+              "architectureAuthority": false
+            }
+          },
+          "movementModifiers": {
+            "boostAccelerationMultiplier": 0.941,
+            "boostSpeedMultiplier": 0.898,
+            "normalMovementMultiplier": 1,
+            "verbCommitmentMovementMultiplier": 1,
+            "appliesToBoostOnly": false,
+            "normalMovementUnaffectedWhenNoVerbCommitted": true
+          },
+          "verbModifiers": {
+            "pass": "HC-027J2",
+            "law": "radial_physiology_continuously_shapes_verb_output_cost_control_and_recovery",
+            "pulse": {
+              "chargeRateMultiplier": 1.02,
+              "structuralReachMultiplier": 1.017,
+              "responseStrengthMultiplier": 0.899,
+              "recoveryBurdenMultiplier": 0.987,
+              "echoClutterMultiplier": 0.983,
+              "demand01": 0,
+              "costMultiplier": 1.017
+            },
+            "absorb": {
+              "commitment01": 0,
+              "powerMultiplier": 0.941,
+              "progressMultiplier": 0.946,
+              "mobilityMultiplier": 1,
+              "demand01": 0,
+              "costMultiplier": 0.978
+            },
+            "stabilize": {
+              "commitment01": 0,
+              "coherenceMultiplier": 0.901,
+              "mobilityMultiplier": 1,
+              "demand01": 0.19,
+              "costMultiplier": 0.964
+            },
+            "physiologyProfilesAreContinuousBlends": true,
+            "arbitraryZoneBuffTableAdded": false
+          },
+          "topologyChangeCount": 1,
+          "gameplayAuthority": true,
+          "movementAuthority": false,
+          "movementConsumer": "PlayerMovementController",
+          "coreWorkPlacementAuthority": false,
+          "chemistryAuthority": false,
+          "engineArchitectureAuthority": false,
+          "progressionAuthority": false,
+          "growthAuthority": false,
+          "randomFailureEnabled": false,
+          "misfireEnabled": false,
+          "redlineEnabled": false,
+          "lastEvent": "endurance_reserve_recovered",
+          "stabilizeSample": {
+            "pass": "CONNECTION36",
+            "owner": "CoreRadialPerformanceSystem",
+            "sourceOwner": "CoreEmbodimentSystem",
+            "active": true,
+            "sampledFrame": 38,
+            "sampledRuntimeSeconds": 1.900000000000001,
+            "sampledSubstep": 0,
+            "sampledSubstepCount": 1,
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+            "worldMode": true,
+            "mountSequence": 1,
+            "debugAnatomy": false,
+            "topologyId": "three_way_balance",
+            "distribution": "1:1:1",
+            "counts": {
+              "deep_core": 1,
+              "inner_body": 1,
+              "membrane": 1
+            },
+            "coherenceMultiplier": 0.901,
+            "materialAuthority": false,
+            "progressionAuthority": false
+          }
+        },
+        "worldWitness": {
+          "owner": "GraveMemoryRouteSystem",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+          "mountSequence": 1,
+          "frame": 38,
+          "substep": 0,
+          "stepSeconds": 0.05,
+          "hostSequence": 1,
+          "vascularEffectId": "CELL_VASCULAR_RHYTHM_ROUTE_001:membrane-load-applied:1",
+          "parentSiltReceiptId": "CELL_SILT_PRESSURE_ROUTE_001:silt-trajectory:3",
+          "subjectId": "silt-grain-02",
+          "memoryPressure": 0.17520000000000002,
+          "recoilReduction": 0.0005518799999999977,
+          "traceRecovery": 0,
+          "baseRecoveryBudget": 0.036
+        },
+        "progression": {
+          "pass": "HC-031A1",
+          "active": true,
+          "owner": "ReturnRegionEngineSystem",
+          "law": "regional_fundamental_x_octave_resonance_doubles_resolution_3_to_6_to_12",
+          "creditCount": 2,
+          "nextThreshold": 6,
+          "unlockedPhaseCount": 3,
+          "phase1": {
+            "grave": true,
+            "vascular": false,
+            "silt": false
+          },
+          "phase2": {
+            "grave": true,
+            "vascular": false,
+            "silt": false
+          },
+          "phase3": {
+            "grave": false,
+            "vascular": false,
+            "silt": false
+          },
+          "phase4": {
+            "grave": false,
+            "vascular": false,
+            "silt": false
+          },
+          "graveLayout": {
+            "routeKey": "grave",
+            "equationId": "return_octave_resonance_v2",
+            "inputs": {
+              "visitPhase": 2,
+              "entryCount": 2,
+              "topology": {
+                "deep": 0.333,
+                "inner": 0.333,
+                "membrane": 0.333
+              },
+              "memoryStrength": 0,
+              "reactivePressure": 0,
+              "traceIntegrity": 0.68,
+              "riskPressure": 0,
+              "chord": "idle",
+              "c0d3GraveIIHostMemory": {
+                "applied": true,
+                "inheritedPressure01": 0.175,
+                "resonanceContribution01": 0.026,
+                "mode": "authentic_vascular_memory_to_grave_ii_existing_resonance_only"
+              }
+            },
+            "octave": {
+              "fundamentalPhaseCount": 3,
+              "octaveRatio": 2,
+              "octavePhaseCount": 6,
+              "resonance01": 0.589,
+              "resonancePhase": 4.206,
+              "harmonicSpread": 1.133
+            },
+            "outputs": {
+              "depthScale": 1.465,
+              "lateralBias": 0.062,
+              "verticalBias": 0,
+              "compression": 0.722,
+              "echoDensity": 0.417,
+              "instability": 0.1,
+              "twist": -0.041,
+              "resonance01": 0.589,
+              "harmonicSpread": 1.133
+            }
+          },
+          "progressionAuthority": true,
+          "engineUnlockAuthority": true,
+          "routeCrossingAuthority": false,
+          "targetingAuthority": false,
+          "verbAuthority": false,
+          "randomGeneration": false,
+          "lastEvent": "grave_phase_2_credited"
+        },
+        "history": {
+          "graveReturned": true,
+          "graveMemoryImprintCommitted": true,
+          "routeStates": {
+            "grave_memory_route": {
+              "entryCount": 2,
+              "returned": true
+            }
+          }
+        },
+        "nodes": {
+          "pass": "HC-031B",
+          "active": true,
+          "owner": "GraveResonanceGameplaySystem",
+          "guidanceStage": "resolved",
+          "guideLine": "The Grave's landmarks hold a shared resonance.",
+          "nextAction": "Grave II resonance is retained. Return through the entry fold when ready.",
+          "law": "touch_one_part_of_the_octave_and_other_parts_answer",
+          "nodes": {
+            "retainedDraw": {
+              "objectId": "residue_silt_cloud_001",
+              "role": "memory_silt",
+              "level01": 0.55,
+              "propagationImpulse01": 0.435,
+              "interactionCount": 1
+            },
+            "coherentPush": {
+              "objectId": "scar_lock_plate_001",
+              "role": "protective_scar",
+              "level01": 0.55,
+              "propagationImpulse01": 0.435,
+              "interactionCount": 1
+            },
+            "heldEquilibrium": {
+              "objectId": "inheritance_seed_remnant_001",
+              "role": "inheritance_remnant",
+              "level01": 0.55,
+              "propagationImpulse01": 0.435,
+              "interactionCount": 1
+            }
+          },
+          "regional": {
+            "mean01": 0.55,
+            "spread01": 0,
+            "variance01": 0,
+            "candidateResolution": "shared_memory",
+            "resolutionHold01": 1
+          },
+          "interactionCount": 3,
+          "touchedNodeCount": 3,
+          "completed": true,
+          "resolutionId": "shared_memory",
+          "lastPropagationEvent": null,
+          "lastEvent": "grave_ii_shared_memory_resolved",
+          "rules": {
+            "exactComboGate": false,
+            "regionalConditionResolution": true,
+            "multipleValidResolutionBands": [
+              "quiet_retention",
+              "shared_memory",
+              "held_contradiction"
+            ],
+            "exitBlocked": false,
+            "newAbilityButtons": 0,
+            "targetingAuthority": false,
+            "routeCrossingAuthority": false,
+            "perObjectReactiveStateAuthority": false
+          }
+        },
+        "returnReady": true,
+        "receipt": {
+          "schemaVersion": 1,
+          "id": "CELL_GRAVE_MEMORY_RESIDUE_BED_001:grave-ii-resolved:1",
+          "sequence": 1,
+          "kind": "grave_ii_regional_resonance_resolved",
+          "sourceCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+          "sourceSystem": "GraveResonanceGameplaySystem",
+          "sourceCompletionSequence": 1,
+          "resolutionId": "shared_memory",
+          "completedAtFrame": 36,
+          "parentVascularEffectId": "CELL_VASCULAR_RHYTHM_ROUTE_001:membrane-load-applied:1",
+          "inheritedVascularMemory": true,
+          "materialTransfer": false,
+          "routeCredit": false,
+          "progressionAuthority": false,
+          "offRouteSimulation": false
+        },
+        "material": 8
+      },
+      "candidate": {
+        "step": 0.05,
+        "recoilRate": 0.42,
+        "traceRate": 0.3,
+        "traceBefore": 1,
+        "traceAfter": 1,
+        "traceNativeApplied": 0,
+        "reserveBefore": 0.6,
+        "reserveAfter": 0.5992737154154926,
+        "reserveSpent": 0.0007262845845074084,
+        "recoilRemoved": 0.021551880000000002,
+        "coreMultiplier": 1,
+        "worldMultiplier": 1.02628,
+        "appliedMultiplier": 1.02628,
+        "earnedDominates": false,
+        "allocatedEarnedTrace": 0,
+        "rootMemory": 0.17520000000000002,
+        "physiology": {
+          "pass": "HC-027C",
+          "active": true,
+          "owner": "CoreRadialPerformanceSystem",
+          "sourceOwner": "CoreEmbodimentSystem / spatialCoreChemistry",
+          "law": "radial_anatomy_blends_reserve_control_output_without_changing_3_6_12_engine_geometry",
+          "topologyId": "three_way_balance",
+          "topologyLabel": "Three-Way Balance",
+          "distribution": "1:1:1",
+          "personality": "triadic balance",
+          "dominantZone": "balanced",
+          "weights": {
+            "deep": 0.333,
+            "inner": 0.333,
+            "membrane": 0.333
+          },
+          "traits": {
+            "output": 1.02,
+            "response": 1.053,
+            "enduranceCapacity": 1.107,
+            "recovery": 1.067,
+            "efficiency": 1.063,
+            "stability": 1.017
+          },
+          "endurance": {
+            "reserve01": 0.599,
+            "reservePercent": 60,
+            "demand01": 0.19,
+            "drainPerSecond": 0.0765,
+            "recoveryPerSecond": 0.1067,
+            "fatigueFactor": 0.876,
+            "instabilityRisk01": 0.126,
+            "coordination": {
+              "pass": "PAIRED-DEMAND2",
+              "earnedPhaseCeiling": 3,
+              "eligible": false,
+              "active": false,
+              "factor": 1,
+              "sharedFraction": 0,
+              "baseDrainPerSecond": 0.014526,
+              "effectiveDrainPerSecond": 0.014526,
+              "reserveSavedThisUpdate": 0,
+              "reason": "not_earned",
+              "progressionAuthority": false,
+              "architectureAuthority": false
+            }
+          },
+          "movementModifiers": {
+            "boostAccelerationMultiplier": 0.941,
+            "boostSpeedMultiplier": 0.898,
+            "normalMovementMultiplier": 1,
+            "verbCommitmentMovementMultiplier": 1,
+            "appliesToBoostOnly": false,
+            "normalMovementUnaffectedWhenNoVerbCommitted": true
+          },
+          "verbModifiers": {
+            "pass": "HC-027J2",
+            "law": "radial_physiology_continuously_shapes_verb_output_cost_control_and_recovery",
+            "pulse": {
+              "chargeRateMultiplier": 1.02,
+              "structuralReachMultiplier": 1.017,
+              "responseStrengthMultiplier": 0.899,
+              "recoveryBurdenMultiplier": 0.987,
+              "echoClutterMultiplier": 0.983,
+              "demand01": 0,
+              "costMultiplier": 1.017
+            },
+            "absorb": {
+              "commitment01": 0,
+              "powerMultiplier": 0.941,
+              "progressMultiplier": 0.946,
+              "mobilityMultiplier": 1,
+              "demand01": 0,
+              "costMultiplier": 0.978
+            },
+            "stabilize": {
+              "commitment01": 0,
+              "coherenceMultiplier": 0.901,
+              "mobilityMultiplier": 1,
+              "demand01": 0.19,
+              "costMultiplier": 0.964
+            },
+            "physiologyProfilesAreContinuousBlends": true,
+            "arbitraryZoneBuffTableAdded": false
+          },
+          "topologyChangeCount": 1,
+          "gameplayAuthority": true,
+          "movementAuthority": false,
+          "movementConsumer": "PlayerMovementController",
+          "coreWorkPlacementAuthority": false,
+          "chemistryAuthority": false,
+          "engineArchitectureAuthority": false,
+          "progressionAuthority": false,
+          "growthAuthority": false,
+          "randomFailureEnabled": false,
+          "misfireEnabled": false,
+          "redlineEnabled": false,
+          "lastEvent": "endurance_reserve_recovered",
+          "stabilizeSample": {
+            "pass": "CONNECTION36",
+            "owner": "CoreRadialPerformanceSystem",
+            "sourceOwner": "CoreEmbodimentSystem",
+            "active": true,
+            "sampledFrame": 38,
+            "sampledRuntimeSeconds": 1.900000000000001,
+            "sampledSubstep": 0,
+            "sampledSubstepCount": 1,
+            "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+            "cellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+            "worldMode": true,
+            "mountSequence": 1,
+            "debugAnatomy": false,
+            "topologyId": "three_way_balance",
+            "distribution": "1:1:1",
+            "counts": {
+              "deep_core": 1,
+              "inner_body": 1,
+              "membrane": 1
+            },
+            "coherenceMultiplier": 0.901,
+            "materialAuthority": false,
+            "progressionAuthority": false
+          }
+        },
+        "worldWitness": {
+          "owner": "GraveMemoryRouteSystem",
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+          "mountSequence": 1,
+          "frame": 38,
+          "substep": 0,
+          "stepSeconds": 0.05,
+          "hostSequence": 1,
+          "vascularEffectId": "CELL_VASCULAR_RHYTHM_ROUTE_001:membrane-load-applied:1",
+          "parentSiltReceiptId": "CELL_SILT_PRESSURE_ROUTE_001:silt-trajectory:3",
+          "subjectId": "silt-grain-02",
+          "memoryPressure": 0.17520000000000002,
+          "recoilReduction": 0.0005518799999999977,
+          "traceRecovery": 0,
+          "baseRecoveryBudget": 0.036
+        },
+        "progression": {
+          "pass": "HC-031A1",
+          "active": true,
+          "owner": "ReturnRegionEngineSystem",
+          "law": "regional_fundamental_x_octave_resonance_doubles_resolution_3_to_6_to_12",
+          "creditCount": 2,
+          "nextThreshold": 6,
+          "unlockedPhaseCount": 3,
+          "phase1": {
+            "grave": true,
+            "vascular": false,
+            "silt": false
+          },
+          "phase2": {
+            "grave": true,
+            "vascular": false,
+            "silt": false
+          },
+          "phase3": {
+            "grave": false,
+            "vascular": false,
+            "silt": false
+          },
+          "phase4": {
+            "grave": false,
+            "vascular": false,
+            "silt": false
+          },
+          "graveLayout": {
+            "routeKey": "grave",
+            "equationId": "return_octave_resonance_v2",
+            "inputs": {
+              "visitPhase": 2,
+              "entryCount": 2,
+              "topology": {
+                "deep": 0.333,
+                "inner": 0.333,
+                "membrane": 0.333
+              },
+              "memoryStrength": 0,
+              "reactivePressure": 0,
+              "traceIntegrity": 0.68,
+              "riskPressure": 0,
+              "chord": "idle",
+              "c0d3GraveIIHostMemory": {
+                "applied": true,
+                "inheritedPressure01": 0.175,
+                "resonanceContribution01": 0.026,
+                "mode": "authentic_vascular_memory_to_grave_ii_existing_resonance_only"
+              }
+            },
+            "octave": {
+              "fundamentalPhaseCount": 3,
+              "octaveRatio": 2,
+              "octavePhaseCount": 6,
+              "resonance01": 0.589,
+              "resonancePhase": 4.206,
+              "harmonicSpread": 1.133
+            },
+            "outputs": {
+              "depthScale": 1.465,
+              "lateralBias": 0.062,
+              "verticalBias": 0,
+              "compression": 0.722,
+              "echoDensity": 0.417,
+              "instability": 0.1,
+              "twist": -0.041,
+              "resonance01": 0.589,
+              "harmonicSpread": 1.133
+            }
+          },
+          "progressionAuthority": true,
+          "engineUnlockAuthority": true,
+          "routeCrossingAuthority": false,
+          "targetingAuthority": false,
+          "verbAuthority": false,
+          "randomGeneration": false,
+          "lastEvent": "grave_phase_2_credited"
+        },
+        "history": {
+          "graveReturned": true,
+          "graveMemoryImprintCommitted": true,
+          "routeStates": {
+            "grave_memory_route": {
+              "entryCount": 2,
+              "returned": true
+            }
+          }
+        },
+        "nodes": {
+          "pass": "HC-031B",
+          "active": true,
+          "owner": "GraveResonanceGameplaySystem",
+          "guidanceStage": "resolved",
+          "guideLine": "The Grave's landmarks hold a shared resonance.",
+          "nextAction": "Grave II resonance is retained. Return through the entry fold when ready.",
+          "law": "touch_one_part_of_the_octave_and_other_parts_answer",
+          "nodes": {
+            "retainedDraw": {
+              "objectId": "residue_silt_cloud_001",
+              "role": "memory_silt",
+              "level01": 0.55,
+              "propagationImpulse01": 0.435,
+              "interactionCount": 1
+            },
+            "coherentPush": {
+              "objectId": "scar_lock_plate_001",
+              "role": "protective_scar",
+              "level01": 0.55,
+              "propagationImpulse01": 0.435,
+              "interactionCount": 1
+            },
+            "heldEquilibrium": {
+              "objectId": "inheritance_seed_remnant_001",
+              "role": "inheritance_remnant",
+              "level01": 0.55,
+              "propagationImpulse01": 0.435,
+              "interactionCount": 1
+            }
+          },
+          "regional": {
+            "mean01": 0.55,
+            "spread01": 0,
+            "variance01": 0,
+            "candidateResolution": "shared_memory",
+            "resolutionHold01": 1
+          },
+          "interactionCount": 3,
+          "touchedNodeCount": 3,
+          "completed": true,
+          "resolutionId": "shared_memory",
+          "lastPropagationEvent": null,
+          "lastEvent": "grave_ii_shared_memory_resolved",
+          "rules": {
+            "exactComboGate": false,
+            "regionalConditionResolution": true,
+            "multipleValidResolutionBands": [
+              "quiet_retention",
+              "shared_memory",
+              "held_contradiction"
+            ],
+            "exitBlocked": false,
+            "newAbilityButtons": 0,
+            "targetingAuthority": false,
+            "routeCrossingAuthority": false,
+            "perObjectReactiveStateAuthority": false
+          }
+        },
+        "returnReady": true,
+        "receipt": {
+          "schemaVersion": 1,
+          "id": "CELL_GRAVE_MEMORY_RESIDUE_BED_001:grave-ii-resolved:1",
+          "sequence": 1,
+          "kind": "grave_ii_regional_resonance_resolved",
+          "sourceCellId": "CELL_GRAVE_MEMORY_RESIDUE_BED_001",
+          "sourceSystem": "GraveResonanceGameplaySystem",
+          "sourceCompletionSequence": 1,
+          "resolutionId": "shared_memory",
+          "completedAtFrame": 36,
+          "parentVascularEffectId": "CELL_VASCULAR_RHYTHM_ROUTE_001:membrane-load-applied:1",
+          "inheritedVascularMemory": true,
+          "materialTransfer": false,
+          "routeCredit": false,
+          "progressionAuthority": false,
+          "offRouteSimulation": false
+        },
+        "material": 8
+      },
+      "additionalSettling": 0,
+      "exactReserveAndWitnessParity": true,
+      "exactResolutionAndProgressionParity": true
+    }
+  ]
+}

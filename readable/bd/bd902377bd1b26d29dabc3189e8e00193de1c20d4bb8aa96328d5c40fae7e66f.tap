@@ -1,0 +1,71 @@
+TAP version 13
+# Subtest: B01 mounted tissue terminals settle an independently accounted closed path
+ok 1 - B01 mounted tissue terminals settle an independently accounted closed path
+  ---
+  duration_ms: 596.324
+  type: 'test'
+  ...
+# ENERGY-SETTLEMENT {"commissioned":{"status":"commissioned","fixture":"w15-v10-fl-i02-native-one-path-1","profile":"nominal","geometry":{"worldOrigin":[0,0,0],"ports":[{"siteId":"silt_catchment_bowl","portId":"w15-v10-catchment-terminal","center":[2.65,-0.9,-10.45],"direction":[-0.7382587156035106,-0.04342698327079476,0.6731182406973184],"pathEndpoint":[2.65,-0.9,-10.45],"gap":0,"facing":0.9999999999041826,"radius":0.032},{"siteId":"silt_porosity_shelf","portId":"w15-v10-shelf-tissue-terminal","center":[-2.45,-0.72,-5.8],"direction":[0.7355999619442841,-0.09519528919278973,-0.6706940829492003],"pathEndpoint":[-2.4499999999999997,-0.7200000000000001,-5.799999999999999],"gap":9.992007221626409e-16,"facing":0.9999999999045277,"radius":0.032}]},"meters":{"source":{"coordinate":0.1,"energy":0.3},"receiver":{"coordinateAccepted":0,"energyAccepted":0,"coordinateAllowance":0.1,"energyAllowance":0.1},"cumulativeLoss":0,"settlements":0}},"traces":[{"status":"settled","settlementId":"w15-v10-fl-i02-native-one-path-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:2:0:w15-v10-catchment-terminal:w15-v10-shelf-tissue-terminal","requestedTransfer":0.07500000000000001,"seconds":0.0125,"rate":2,"coordinate":0.025,"acceptedDelivery":0.025,"bulkLoss":0.037500000000000006,"interfaceLoss":0.0125,"loss":0.05,"residual":6.938893903907228e-18,"hostId":"HOST_ALPHA_WOUNDED_NURSERY","cellId":"CELL_SILT_PRESSURE_ROUTE_001","mountSequence":1,"frame":2,"substep":0,"geometry":{"worldOrigin":[0,0,0],"ports":[{"siteId":"silt_catchment_bowl","portId":"w15-v10-catchment-terminal","center":[2.65,-0.9,-10.45],"direction":[-0.7382587156035106,-0.04342698327079476,0.6731182406973184],"pathEndpoint":[2.65,-0.9,-10.45],"gap":0,"facing":0.9999999999041826,"radius":0.032},{"siteId":"silt_porosity_shelf","portId":"w15-v10-shelf-tissue-terminal","center":[-2.45,-0.72,-5.8],"direction":[0.7355999619442841,-0.09519528919278973,-0.6706940829492003],"pathEndpoint":[-2.4499999999999997,-0.7200000000000001,-5.799999999999999],"gap":9.992007221626409e-16,"facing":0.9999999999045277,"radius":0.032}]},"before":{"source":{"coordinate":0.1,"energy":0.3},"receiver":{"coordinateAccepted":0,"energyAccepted":0,"coordinateAllowance":0.1,"energyAllowance":0.1},"cumulativeLoss":0,"settlements":0},"after":{"source":{"coordinate":0.07500000000000001,"energy":0.22499999999999998},"receiver":{"coordinateAccepted":0.025,"energyAccepted":0.025,"coordinateAllowance":0.1,"energyAllowance":0.1},"cumulativeLoss":0.05,"settlements":1},"debit":0.07500000000000001,"conservationResidual":6.938893903907228e-18},{"status":"settled","settlementId":"w15-v10-fl-i02-native-one-path-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:3:0:w15-v10-catchment-terminal:w15-v10-shelf-tissue-terminal","requestedTransfer":0.07500000000000001,"seconds":0.0125,"rate":2,"coordinate":0.025,"acceptedDelivery":0.025,"bulkLoss":0.037500000000000006,"interfaceLoss":0.0125,"loss":0.05,"residual":6.938893903907228e-18,"hostId":"HOST_ALPHA_WOUNDED_NURSERY","cellId":"CELL_SILT_PRESSURE_ROUTE_001","mountSequence":1,"frame":3,"substep":0,"geometry":{"worldOrigin":[0,0,0],"ports":[{"siteId":"silt_catchment_bowl","portId":"w15-v10-catchment-terminal","center":[2.65,-0.9,-10.45],"direction":[-0.7382587156035106,-0.04342698327079476,0.6731182406973184],"pathEndpoint":[2.65,-0.9,-10.45],"gap":0,"facing":0.9999999999041826,"radius":0.032},{"siteId":"silt_porosity_shelf","portId":"w15-v10-shelf-tissue-terminal","center":[-2.45,-0.72,-5.8],"direction":[0.7355999619442841,-0.09519528919278973,-0.6706940829492003],"pathEndpoint":[-2.4499999999999997,-0.7200000000000001,-5.799999999999999],"gap":9.992007221626409e-16,"facing":0.9999999999045277,"radius":0.032}]},"before":{"source":{"coordinate":0.07500000000000001,"energy":0.22499999999999998},"receiver":{"coordinateAccepted":0.025,"energyAccepted":0.025,"coordinateAllowance":0.1,"energyAllowance":0.1},"cumulativeLoss":0.05,"settlements":1},"after":{"source":{"coordinate":0.05000000000000001,"energy":0.14999999999999997},"receiver":{"coordinateAccepted":0.05,"energyAccepted":0.05,"coordinateAllowance":0.1,"energyAllowance":0.1},"cumulativeLoss":0.1,"settlements":2},"debit":0.07500000000000001,"conservationResidual":6.938893903907228e-18},{"status":"settled","settlementId":"w15-v10-fl-i02-native-one-path-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:4:0:w15-v10-catchment-terminal:w15-v10-shelf-tissue-terminal","requestedTransfer":0.07500000000000001,"seconds":0.0125,"rate":2,"coordinate":0.025,"acceptedDelivery":0.02500000000000001,"bulkLoss":0.037500000000000006,"interfaceLoss":0.0125,"loss":0.05000000000000002,"residual":6.938893903907228e-18,"hostId":"HOST_ALPHA_WOUNDED_NURSERY","cellId":"CELL_SILT_PRESSURE_ROUTE_001","mountSequence":1,"frame":4,"substep":0,"geometry":{"worldOrigin":[0,0,0],"ports":[{"siteId":"silt_catchment_bowl","portId":"w15-v10-catchment-terminal","center":[2.65,-0.9,-10.45],"direction":[-0.7382587156035106,-0.04342698327079476,0.6731182406973184],"pathEndpoint":[2.65,-0.9,-10.45],"gap":0,"facing":0.9999999999041826,"radius":0.032},{"siteId":"silt_porosity_shelf","portId":"w15-v10-shelf-tissue-terminal","center":[-2.45,-0.72,-5.8],"direction":[0.7355999619442841,-0.09519528919278973,-0.6706940829492003],"pathEndpoint":[-2.4499999999999997,-0.7200000000000001,-5.799999999999999],"gap":9.992007221626409e-16,"facing":0.9999999999045277,"radius":0.032}]},"before":{"source":{"coordinate":0.05000000000000001,"energy":0.14999999999999997},"receiver":{"coordinateAccepted":0.05,"energyAccepted":0.05,"coordinateAllowance":0.1,"energyAllowance":0.1},"cumulativeLoss":0.1,"settlements":2},"after":{"source":{"coordinate":0.02500000000000001,"energy":0.07499999999999996},"receiver":{"coordinateAccepted":0.07500000000000001,"energyAccepted":0.07500000000000001,"coordinateAllowance":0.1,"energyAllowance":0.1},"cumulativeLoss":0.15000000000000002,"settlements":3},"debit":0.07500000000000001,"conservationResidual":-1.3877787807814457e-17},{"status":"settled","settlementId":"w15-v10-fl-i02-native-one-path-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:5:0:w15-v10-catchment-terminal:w15-v10-shelf-tissue-terminal","requestedTransfer":0.07500000000000001,"seconds":0.0125,"rate":2,"coordinate":0.025,"acceptedDelivery":0.024999999999999994,"bulkLoss":0.037500000000000006,"interfaceLoss":0.0125,"loss":0.04999999999999999,"residual":6.938893903907228e-18,"hostId":"HOST_ALPHA_WOUNDED_NURSERY","cellId":"CELL_SILT_PRESSURE_ROUTE_001","mountSequence":1,"frame":5,"substep":0,"geometry":{"worldOrigin":[0,0,0],"ports":[{"siteId":"silt_catchment_bowl","portId":"w15-v10-catchment-terminal","center":[2.65,-0.9,-10.45],"direction":[-0.7382587156035106,-0.04342698327079476,0.6731182406973184],"pathEndpoint":[2.65,-0.9,-10.45],"gap":0,"facing":0.9999999999041826,"radius":0.032},{"siteId":"silt_porosity_shelf","portId":"w15-v10-shelf-tissue-terminal","center":[-2.45,-0.72,-5.8],"direction":[0.7355999619442841,-0.09519528919278973,-0.6706940829492003],"pathEndpoint":[-2.4499999999999997,-0.7200000000000001,-5.799999999999999],"gap":9.992007221626409e-16,"facing":0.9999999999045277,"radius":0.032}]},"before":{"source":{"coordinate":0.02500000000000001,"energy":0.07499999999999996},"receiver":{"coordinateAccepted":0.07500000000000001,"energyAccepted":0.07500000000000001,"coordinateAllowance":0.1,"energyAllowance":0.1},"cumulativeLoss":0.15000000000000002,"settlements":3},"after":{"source":{"coordinate":6.938893903907228e-18,"energy":0},"receiver":{"coordinateAccepted":0.1,"energyAccepted":0.1,"coordinateAllowance":0.1,"energyAllowance":0.1},"cumulativeLoss":0.2,"settlements":4},"debit":0.07499999999999996,"conservationResidual":-2.7755575615628914e-17}],"final":{"source":{"coordinate":6.938893903907228e-18,"energy":0},"receiver":{"coordinateAccepted":0.1,"energyAccepted":0.1,"coordinateAllowance":0.1,"energyAllowance":0.1},"cumulativeLoss":0.2,"settlements":4}}
+# Subtest: B02 direction, port order and incorrect native interval fail closed
+ok 2 - B02 direction, port order and incorrect native interval fail closed
+  ---
+  duration_ms: 203.862
+  type: 'test'
+  ...
+# Subtest: B03 identity, carrier mismatch and a physically displaced terminal reject
+ok 3 - B03 identity, carrier mismatch and a physically displaced terminal reject
+  ---
+  duration_ms: 274.3946
+  type: 'test'
+  ...
+# Subtest: B04 insufficient source energy has no partial debit or receiver change
+ok 4 - B04 insufficient source energy has no partial debit or receiver change
+  ---
+  duration_ms: 112.9216
+  type: 'test'
+  ...
+# Subtest: B05 insufficient receiver allowance has no source debit, acceptance or loss
+ok 5 - B05 insufficient receiver allowance has no source debit, acceptance or loss
+  ---
+  duration_ms: 105.4168
+  type: 'test'
+  ...
+# Subtest: B06 open interlock interrupts prepared transfer and requires a new native interval
+ok 6 - B06 open interlock interrupts prepared transfer and requires a new native interval
+  ---
+  duration_ms: 163.4582
+  type: 'test'
+  ...
+# Subtest: B07 host, cell, frame, mount and stale offer reject across remount
+ok 7 - B07 host, cell, frame, mount and stale offer reject across remount
+  ---
+  duration_ms: 149.7293
+  type: 'test'
+  ...
+# Subtest: B08 duplicate prepare, forged copy, repeated settlement and reopen cannot double credit
+ok 8 - B08 duplicate prepare, forged copy, repeated settlement and reopen cannot double credit
+  ---
+  duration_ms: 152.4613
+  type: 'test'
+  ...
+# Subtest: B09 geometry and world-context changes veto an already prepared offer atomically
+ok 9 - B09 geometry and world-context changes veto an already prepared offer atomically
+  ---
+  duration_ms: 248.2273
+  type: 'test'
+  ...
+# Subtest: B10 physical settlement leaves actual F1 delivery, imprint and physiological reserve matched
+ok 10 - B10 physical settlement leaves actual F1 delivery, imprint and physiological reserve matched
+  ---
+  duration_ms: 493.9881
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5715.7533

@@ -1,0 +1,350 @@
+diff --git a/scripts/testPI08NativeAttachment.mjs b/scripts/testPI08NativeAttachment.mjs
+index ffc16268807bb4750c2c81b9d6f6dbeeff129af7..07a3a1a3867d04f34408ea0c77a595cf31f9cb0e 100644
+--- a/scripts/testPI08NativeAttachment.mjs
++++ b/scripts/testPI08NativeAttachment.mjs
+@@ -5,0 +6 @@ import { Vector3 } from 'three';
++import { SiltTrajectoryMemory } from '../src/contact/SiltTrajectoryMemory.js';
+@@ -20 +21,3 @@ const [definition] = readFileSync(fixture, 'utf8').split("\ntest('keyboard and s
+-const source = definition + '\nexport {prepare,commit,releasePulse,grainMesh,receipts,tap};';
++const source = definition
++  .replace('padMode = false, flowExperiment = false', 'padMode = false, flowExperiment = false, dualNormalSupportExperiment = null')
++  .replace('flowExperiment, recipeDataSystem:', 'flowExperiment, dualNormalSupportExperiment, recipeDataSystem:') + '\nexport {prepare,commit,releasePulse,grainMesh,receipts,tap};';
+@@ -232,0 +236,195 @@ test.after(() => {
++
++const shelfRecipe = JSON.parse(readFileSync(new URL('../public/data/routes/siltPressureRouteCircuit_HC012A.json', import.meta.url)));
++const authoredShelf = shelfRecipe.hcCrawlableSurfaceProof.surfaces.find(surface => surface.id === SURFACE);
++const calibrationSurface = Object.freeze({ id: SURFACE, center: authoredShelf.position, radii: authoredShelf.scale });
++const zero = () => [0, 0, 0];
++const normals = [[1, 0, 0], [0, 0, 1]];
++const stamp = (frame, changes = {}) => ({ hostId: HOST, cellId: CELL, mountCount: 1, mountSequence: 1, generation: 0,
++  frame, substep: 0, ...changes });
++const close = (actual, expected, tolerance = 1e-10) => assert.ok(Math.abs(actual - expected) <= tolerance,
++  String(actual) + ' versus ' + expected);
++
++// Isolated solver inputs. No result, position or velocity is written after
++// native release and ingress, and no mounted material is staged this way.
++function analyticalPair(mode) {
++  const owner = new SiltTrajectoryMemory();
++  const points = normals.map((axis, i) => vector(calibrationSurface.center)
++    .addScaledVector(vector(axis), calibrationSurface.radii[i === 0 ? 0 : 2] + 0.003).toArray());
++  for (const [i, id] of IDS.entries()) {
++    assert.equal(owner.beginHold(id, points[i]), true);
++    assert.ok(owner.release(id, points[i], { directedPulse: { direction: vector(normals[i]).negate().toArray(), displacement: 0 },
++      freeContactSource: stamp(10) }));
++    owner.advance(id, H, points[i], null, { surface: calibrationSurface, step: stamp(10) });
++  }
++  assert.deepEqual(owner.freeContacts.map(hit => hit.unitId), IDS);
++  function entries(frame, last = []) {
++    return IDS.map((id, i) => {
++      const record = owner.free.get(id);
++      const normal = vector(record.position.map((n, axis) =>
++        (n - calibrationSurface.center[axis]) / calibrationSurface.radii[axis] ** 2)).normalize().toArray();
++      return { id, nativePoint: points[i], contact: { surface: calibrationSurface, step: stamp(frame) },
++        support: { config: { unitId: id, generation: 0, h: H, mass: i ? 3 : 1, stepError: 1e-12,
++          normalError: 1e-8, patchDistance: 0.15, gap: 0.002, penetration: 1e-7, normalCosine: 0.995,
++          surfaceError: 1e-9, balanceError: 1e-10, rawWorkError: 0.015, revision: 'w15-v12-pi08-dual-independent-support-1' },
++        request: { normal, force: -4, releaseSequence: record.freeContact.releaseSequence },
++        mode, last: last[i], confirmBoundary: zero } };
++    });
++  }
++  return { owner, entries };
++}
++
++function pairState(owner) {
++  return structuredClone({ snapshot: owner.snapshot(), free: [...owner.free] });
++}
++
++test('dual owner settles independent supported/free analytical intervals and aggregate accounting', t => {
++  const arms = ['supported', 'free-control'].map(mode => {
++    const { owner, entries } = analyticalPair(mode);
++    const trace = [];
++    let last;
++    for (let frame = 11; frame <= 14; frame++) {
++      const requests = entries(frame, last);
++      const result = owner.advanceDualNormalSupport(H, requests);
++      assert.equal(result.reason, 'settled', JSON.stringify(result));
++      assert.equal(result.motions.size, 2);
++      assert.deepEqual(result.settlements.map(row => row.unitId), IDS);
++      assert.deepEqual(result.settlements.map(row => row.mass), [1, 3]);
++      close(result.combined.workResidual, 0);
++      close(vector(result.combined.momentumResidual).length(), 0);
++      for (const row of result.settlements) {
++        close(row.workResidual, 0);
++        close(vector(row.momentumResidual).length(), 0);
++        close(vector(row.appliedForce).dot(vector(row.displacement)), row.appliedWork);
++        close(vector(row.reactionImpulse).length(), mode === 'supported' ? Math.abs(vector(row.trialVelocity)
++          .sub(vector(row.outgoingVelocity)).length() * row.mass) : 0);
++        if (mode === 'supported') assert.ok(vector(row.reactionForce).length() > 0);
++      }
++      const state = pairState(owner);
++      assert.equal(owner.advanceDualNormalSupport(H, requests).reason, 'stale-or-duplicate-endpoint');
++      assert.deepEqual(pairState(owner), state);
++      last = result.settlements;
++      trace.push({ settlements: last, combined: result.combined });
++    }
++    close(trace.reduce((n, row) => n + row.combined.seconds, 0), 0.05);
++    return { mode, trace };
++  });
++  for (let i = 0; i < IDS.length; i++) {
++    const a = arms[0].trace[0].settlements[i], b = arms[1].trace[0].settlements[i];
++    assert.deepEqual(a.startPosition, b.startPosition);
++    assert.deepEqual(a.appliedImpulse, b.appliedImpulse);
++    assert.ok(vector(b.displacement).dot(vector(b.normal)) < vector(a.displacement).dot(vector(a.normal)));
++  }
++  t.diagnostic('ISOLATED-DUAL ' + JSON.stringify({ classification: 'isolated trajectory authority, no mounted overlap', arms }));
++});
++
++for (const [name, reason, change] of [
++  ['duplicate endpoint', 'invalid-dual-request', rows => { rows[1] = rows[0]; }],
++  ['stale endpoint identity', 'unsupported-contact', rows => { rows[1].support.request.releaseSequence--; }],
++  ['wrong generation', 'stale-or-duplicate-endpoint', rows => { rows[1].contact.step.generation++; }],
++  ['wrong mount', 'stale-or-duplicate-endpoint', rows => { rows[1].contact.step.mountSequence++; }],
++  ['different step within batch', 'incompatible-dual-scope', rows => { rows[1].contact.step.frame++; }],
++  ['missing boundary', 'unsupported-contact', rows => { rows[1].contact.surface = null; }],
++  ['invalid second normal', 'invalid-normal', rows => { rows[1].support.request.normal = [0, 1, 0]; }],
++  ['second contact interrupts before final commit', 'interrupted', rows => {
++    let calls = 0;
++    rows[1].support.confirmBoundary = () => ++calls === 1 ? zero() : null;
++  }]
++]) {
++  test('dual owner rejects ' + name + ' without partial settlement; valid retry recovers once', () => {
++    const { owner, entries } = analyticalPair('supported');
++    const before = pairState(owner);
++    const requests = entries(11);
++    change(requests);
++    assert.equal(owner.advanceDualNormalSupport(H, requests).reason, reason);
++    assert.deepEqual(pairState(owner), before);
++    const valid = entries(11);
++    assert.equal(owner.advanceDualNormalSupport(H, valid).reason, 'settled');
++    assert.equal(owner.advanceDualNormalSupport(H, valid).reason, 'stale-or-duplicate-endpoint');
++  });
++}
++
++function nativeRequests(game) {
++  const { route, frame } = game;
++  const { center, radii } = route.freeMaterialSurface;
++  return IDS.map(id => {
++    const current = route.siltTrajectory.free.get(id);
++    const normal = current ? vector(current.position.map((v, i) => (v - center[i]) / radii[i] ** 2)).normalize().toArray() : null;
++    return { unitId: id, hostId: HOST, cellId: CELL, generation: 0, mountCount: route.mountCount,
++      mountSequence: frame.firstSliceRuntimeMount.mountSequence, frame: frame.frame + 1, substep: 0,
++      releaseSequence: current?.freeContact?.releaseSequence, receiverId: SURFACE, normal, force: -4 };
++  });
++}
++
++test('frozen reverse-order local handoff requires natural second grain in live grip range at first ingress', t => {
++  const { game } = rig.prepare(t, { padMode: true, flowExperiment: true, dualNormalSupportExperiment: 'supported' });
++  const { route } = game;
++  const prior = route.dualNormalSupport;
++  assert.ok(prior);
++  rig.tap(game, 'interact');
++  assert.equal(route.siltGrip.heldId, null);
++  game.stabilize(false);
++  const first = route.livingCycle.units.find(unit => unit.id === IDS[1]);
++  for (let i = 0; i < 1200 && !PHASES.includes(first.phase); i++) game.step();
++  assert.equal(first.generation, 0);
++  acquireFromShelfSide(game, first);
++  const launch = carryAndLaunch(game, first);
++  for (let i = 0; i < 120 && !route.siltTrajectory.freeContacts.some(hit => hit.unitId === first.id); i++) game.step();
++  const ingress = route.siltTrajectory.freeContacts.find(hit => hit.unitId === first.id);
++  assert.ok(ingress);
++  const second = route.livingCycle.units.find(unit => unit.id === IDS[0]);
++  const body = rig.grainMesh(game, second);
++  const distance = route.root.localToWorld(body.position.clone()).distanceTo(game.playerRoot.position);
++  const eligible = second.generation === 0 && PHASES.includes(second.phase) && body.visible && distance <= route.siltGrip.range;
++  const evaluation = { first: launch, ingress, second: { id: second.id, phase: second.phase,
++    generation: second.generation, visible: body.visible, distanceLw: distance, maximumGripLw: route.siltGrip.range },
++    eligible, nativeLoadedIntervals: 0, inventoryQ: route.materialIdentity.totalMass() };
++  if (eligible) {
++    game.stabilize(true);
++    game.aimAt(body.position.toArray());
++    game.step();
++    if (game.frame.siltMaterialAim.candidateId === second.id) rig.tap(game, 'interact');
++    if (route.siltGrip.heldId === second.id) {
++      const shelf = route.territoryExpansion.readFlowPatch(game.frame);
++      game.aimAt(route.root.worldToLocal(shelf.center.clone()).toArray());
++      game.pulse(true);
++      game.steps(48);
++      evaluation.secondLaunch = rig.commit(game);
++      rig.releasePulse(game);
++      game.stabilize(false);
++      for (let i = 0; i < 120; i++) {
++        if (readiness(game).every(endpoint => endpoint.fresh)) {
++          evaluation.settlements = [];
++          for (let step = 0; step < 4; step++) {
++            assert.equal(route.requestDualNormalSupportInterval(nativeRequests(game)), true);
++            game.step(H);
++            if (!prior.result.settlements) break;
++            evaluation.settlements.push(prior.result.settlements);
++          }
++          evaluation.nativeLoadedIntervals = evaluation.settlements.length;
++          break;
++        }
++        game.step(H);
++      }
++    }
++  }
++  assert.equal(route.materialIdentity.totalMass(), 8);
++  t.diagnostic('NATIVE-LOCAL-HANDOFF ' + JSON.stringify(evaluation));
++});
++
++test('mounted dual routing rejects duplicates, absent endpoint release and retired mounts', t => {
++  const { game } = rig.prepare(t, { padMode: true, dualNormalSupportExperiment: 'supported' });
++  const f = game.route.dualNormalSupport;
++  const request = nativeRequests(game);
++  assert.equal(game.route.requestDualNormalSupportInterval([request[0], request[0]]), false);
++  assert.equal(game.route.requestDualNormalSupportInterval(request), true);
++  assert.equal(game.route.requestDualNormalSupportInterval(request), false);
++  game.step(H);
++  assert.equal(f.result.reason, 'endpoint-custody-or-motion');
++  assert.equal(f.last, null);
++  assert.equal(f.next, 0);
++  game.mount('CELL_SIGNAL_CHORUS_NERVE_001');
++  game.step();
++  assert.equal(f.retired, true);
++  assert.equal(game.route.requestDualNormalSupportInterval(request), false);
++  assert.equal(game.route.materialIdentity.totalMass(), 8);
++});
+diff --git a/src/contact/SiltTrajectoryMemory.js b/src/contact/SiltTrajectoryMemory.js
+index fdb2fb916817d4338382122e31cb5eee16db39cb..00de76532940d30f44fe29aeb897e3f2704a9a3c 100644
+--- a/src/contact/SiltTrajectoryMemory.js
++++ b/src/contact/SiltTrajectoryMemory.js
+@@ -403,0 +404,60 @@ export class SiltTrajectoryMemory {
++  advanceDualNormalSupport(seconds, entries) {
++    if (seconds !== 0.0125 || !Array.isArray(entries) || entries.length !== 2
++      || new Set(entries.map(entry => entry.id)).size !== 2 || this.pairFixture) return { reason: 'invalid-dual-request' };
++    const members = [];
++    for (const { id, contact, support, resistance, nativePoint } of entries) {
++      const record = this.free.get(id);
++      const previous = record?.freeContact?.step;
++      const { step, surface } = contact ?? {};
++      if (!record || !previous || !step || !surface || !support || !finite3(nativePoint)) {
++        return { reason: 'unsupported-contact' };
++      }
++      const sameScope = ['hostId', 'cellId', 'mountCount', 'mountSequence', 'generation']
++        .every(key => previous[key] === step[key]);
++      const later = step.frame > previous.frame || (step.frame === previous.frame && step.substep > previous.substep);
++      if (!sameScope || !later) return { reason: 'stale-or-duplicate-endpoint' };
++      if (members.length) {
++        const first = members[0];
++        if (first.surface !== surface || first.support.mode !== support.mode
++          || !['hostId', 'cellId', 'mountCount', 'mountSequence', 'frame', 'substep'].every(key => first.step[key] === step[key])) {
++          return { reason: 'incompatible-dual-scope' };
++        }
++      }
++      const native = this.nativeVelocity(record, nativePoint, resistance, resistance ? resistance.radius ** 2 : 0, seconds);
++      const result = this.resolveNormalSupport(record, id, surface, step, seconds, native, support);
++      if (!result.settlement) return { reason: result.reason, rejectedUnitId: id };
++      members.push({ id, record, step, surface, nativePoint, support, settlement: result.settlement });
++    }
++    const [a, b] = members;
++    const sum = key => vec(a.settlement[key], b.settlement[key]);
++    const momentumChange = sum('momentumChange');
++    const appliedImpulse = sum('appliedImpulse');
++    const nativeImpulse = sum('nativeImpulse');
++    const reactionImpulse = sum('reactionImpulse');
++    const momentumResidual = subtract(momentumChange, vec(vec(nativeImpulse, appliedImpulse), reactionImpulse));
++    const sumScalar = key => a.settlement[key] + b.settlement[key];
++    const appliedWork = sumScalar('appliedWork');
++    const supportWork = sumScalar('supportWork');
++    const kineticChange = sumScalar('kineticChange');
++    const nativeMidpointWork = sumScalar('nativeMidpointWork');
++    const discreteWorkAdjustment = sumScalar('discreteWorkAdjustment');
++    const workResidual = kineticChange - nativeMidpointWork - appliedWork - supportWork - discreteWorkAdjustment;
++    if (length(momentumResidual) > a.support.config.balanceError || Math.abs(workResidual) > a.support.config.balanceError) {
++      return { reason: 'dual-mechanical-accounting' };
++    }
++    // Recheck both contacts after both solves. Neither trajectory has changed.
++    if (members.some(member => !member.support.confirmBoundary())) return { reason: 'interrupted' };
++    const motions = new Map();
++    for (const { id, record, step, nativePoint, settlement } of members) {
++      record.freeContact.step = step;
++      record.position = settlement.endPosition;
++      record.velocity = settlement.outgoingVelocity;
++      record.seconds += seconds;
++      this.history.get(id).travelDistance += length(settlement.displacement);
++      motions.set(id, this.finishAdvance(id, record, nativePoint));
++    }
++    return { reason: 'settled', settlements: members.map(member => member.settlement), motions,
++      combined: { seconds, momentumChange, nativeImpulse, appliedImpulse, reactionImpulse, momentumResidual,
++        appliedWork, supportWork, kineticChange, nativeMidpointWork, discreteWorkAdjustment, workResidual } };
++  }
++
+diff --git a/src/routes/SiltPressureRouteSystem.js b/src/routes/SiltPressureRouteSystem.js
+index 5fa96f8199d41dc2d43220b87f52f467b7107abb..4a4838bf83aa5a4ab6ceee3e71e09197f3688200 100644
+--- a/src/routes/SiltPressureRouteSystem.js
++++ b/src/routes/SiltPressureRouteSystem.js
+@@ -39,0 +40,7 @@ const NORMAL_SUPPORT_REFINED = Object.freeze({
++const DUAL_SUPPORT = Object.freeze([
++  Object.freeze({ ...NORMAL_SUPPORT_REFINED, revision: 'w15-v12-pi08-dual-independent-support-1',
++    loads: NORMAL_SUPPORT_REFINED.freeLoads }),
++  Object.freeze({ ...NORMAL_SUPPORT_REFINED, revision: 'w15-v12-pi08-dual-independent-support-1',
++    unitId: 'silt-grain-02', mass: 3, loads: NORMAL_SUPPORT_REFINED.freeLoads })
++]);
++
+@@ -50 +57 @@ export class SiltPressureRouteSystem {
+-    normalSupportExperiment = null, normalSupportStepSeconds = NORMAL_SUPPORT.h }) {
++    normalSupportExperiment = null, normalSupportStepSeconds = NORMAL_SUPPORT.h, dualNormalSupportExperiment = null }) {
+@@ -54,0 +62,2 @@ export class SiltPressureRouteSystem {
++    this.dualNormalSupport = !this.normalSupportExperiment && ['supported', 'free-control'].includes(dualNormalSupportExperiment)
++      ? { mode: dualNormalSupportExperiment, pending: null, last: null, result: null, next: 0, retired: false } : null;
+@@ -284,0 +294,4 @@ export class SiltPressureRouteSystem {
++    if (this.dualNormalSupport) {
++      this.dualNormalSupport.pending = null;
++      this.dualNormalSupport.retired = true;
++    }
+@@ -2056,0 +2070,51 @@ export class SiltPressureRouteSystem {
++  requestDualNormalSupportInterval(requests) {
++    const fixture = this.dualNormalSupport;
++    if (!fixture || fixture.retired || fixture.pending || !Array.isArray(requests) || requests.length !== 2
++      || !DUAL_SUPPORT.every(config => requests.some(request => request?.unitId === config.unitId))) return false;
++    fixture.pending = requests.map(request => ({ ...request,
++      normal: Array.isArray(request.normal) ? [...request.normal] : null }));
++    return true;
++  }
++
++  advanceDualSiltSupport(dt, frameState, step, resistance) {
++    const fixture = this.dualNormalSupport;
++    if (!fixture?.pending || fixture.retired) return null;
++    const requests = fixture.pending;
++    fixture.pending = null;
++    const reject = (reason, retired = false) => {
++      fixture.result = { reason };
++      fixture.retired = retired;
++      return null;
++    };
++    if (this.freeMaterialSurface?.id !== NORMAL_SUPPORT_REFINED.receiverId) return reject('removed-support', true);
++    if (!step || siltFlowUnavailableReason(frameState) || this.siltTrajectory.pairFixture) return reject('interrupted', true);
++
++    const entries = [];
++    for (const config of DUAL_SUPPORT) {
++      const index = this.livingCycle.units.findIndex(unit => unit.id === config.unitId);
++      const unit = this.livingCycle.units[index];
++      if (!unit || !this.siltTrajectory.has(unit.id) || this.siltGrip.heldId === unit.id
++        || this.siltPlateSeat.isSeated(unit.id) || this.materialIdentity.get(unit.id)?.owner !== 'environment') {
++        return reject('endpoint-custody-or-motion');
++      }
++      const contact = { surface: this.freeMaterialSurface, step: { ...step, generation: unit.generation } };
++      const local = { config, mode: fixture.mode, next: fixture.next,
++        last: fixture.last?.find(row => row.unitId === unit.id),
++        pending: requests.find(request => request.unitId === unit.id) };
++      const support = this.readNormalSupportInterval(local, unit, contact, dt, frameState);
++      if (!support) return reject(local.result.reason, local.retired);
++      entries.push({ id: unit.id, contact, support, nativePoint: this.copyNativeGrainPosition(unit, index, this.livingMatterV).toArray(),
++        resistance: resistance?.receiverId === unit.id ? resistance : null });
++    }
++    const result = this.siltTrajectory.advanceDualNormalSupport(dt, entries);
++    fixture.result = result;
++    if (!result.settlements) {
++      if (result.reason === 'interrupted') fixture.retired = true;
++      return null;
++    }
++    fixture.last = result.settlements;
++    fixture.next++;
++    fixture.retired = fixture.next === DUAL_SUPPORT[0].loads.length;
++    return result.motions;
++  }
++
+@@ -2063,0 +2128,2 @@ export class SiltPressureRouteSystem {
++    const dual = this.advanceDualSiltSupport(dt, frameState, step, resistance);
++    if (dual) for (const [id, motion] of dual) resolved.set(id, motion);

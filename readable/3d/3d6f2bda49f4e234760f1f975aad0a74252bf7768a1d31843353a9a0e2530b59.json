@@ -1,0 +1,154 @@
+[
+  {
+    "args": [
+      "--test",
+      "--test-reporter=tap",
+      "scripts/testPI02DirectedSiltLaunch.mjs"
+    ],
+    "exit": 0,
+    "tap": {
+      "tests": 11,
+      "pass": 11,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "file": "launch-focused.tap"
+  },
+  {
+    "args": [
+      "node_modules/vite/bin/vite.js",
+      "build",
+      "--outDir",
+      "E:/BLOB-PARALLEL-CONVERGENCE-WAVE-02/track-a/evidence/dist"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "production-build.log"
+  },
+  {
+    "args": [
+      "--test",
+      "--test-reporter=tap",
+      "--test-concurrency=2",
+      "scripts/testB5FlowReserveSettlement.mjs",
+      "scripts/testB5GraveCoreFeedback.mjs",
+      "scripts/testC2CascadeVisuals.mjs",
+      "scripts/testC2ContextualLabels.mjs",
+      "scripts/testC63RouteReadiness.mjs",
+      "scripts/testCC01VascularResidualRecovery.mjs",
+      "scripts/testCH01VascularRecovery.mjs",
+      "scripts/testCH02SiltShelfConsequence.mjs",
+      "scripts/testCH03GraveRecoilSettling.mjs",
+      "scripts/testF1SiltFlow.mjs",
+      "scripts/testLocalSiltEcologicalResistance.mjs",
+      "scripts/testLocalSiltSeepExchange.mjs",
+      "scripts/testSiltHeldMotionReporting.mjs",
+      "scripts/testT1ReturnReadout.mjs",
+      "scripts/testWave1CoreEngine.mjs",
+      "scripts/testWave1FeedbackState.mjs",
+      "scripts/testWave1HostResponse.mjs",
+      "scripts/testWave1TargetLifecycle.mjs",
+      "scripts/testWave1VerbInteraction.mjs",
+      "scripts/testWC01VascularCaption.mjs",
+      "scripts/testWC01VascularReadability.mjs"
+    ],
+    "exit": 0,
+    "tap": {
+      "tests": 245,
+      "pass": 245,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "file": "maintained.tap"
+  },
+  {
+    "args": [
+      "scripts/verifyWave1CoreProfiles.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "verifyWave1CoreProfiles.log"
+  },
+  {
+    "args": [
+      "scripts/checkC63HubRouteAccess.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "checkC63HubRouteAccess.log"
+  },
+  {
+    "args": [
+      "scripts/validateRecipeDataLoad.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "validateRecipeDataLoad.log"
+  },
+  {
+    "args": [
+      "scripts/smokeHC031W1StabilizedAimLocalContact.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "smokeHC031W1StabilizedAimLocalContact.log"
+  },
+  {
+    "args": [
+      "scripts/smokeHC031U21RelationshipIntentLatch.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "smokeHC031U21RelationshipIntentLatch.log"
+  },
+  {
+    "args": [
+      "scripts/validateLS1BLivingSiltMaterialCycle.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "validateLS1BLivingSiltMaterialCycle.log"
+  },
+  {
+    "args": [
+      "scripts/validateHC016QTenderCompanion.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "validateHC016QTenderCompanion.log"
+  },
+  {
+    "args": [
+      "scripts/validateHC031C2FragmentFieldCapture.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "validateHC031C2FragmentFieldCapture.log"
+  },
+  {
+    "args": [
+      "scripts/validateHC031DRuptureConsequence.mjs"
+    ],
+    "exit": 0,
+    "tap": {},
+    "file": "validateHC031DRuptureConsequence.log"
+  },
+  {
+    "args": [
+      "scripts/smokeLS1E1.mjs"
+    ],
+    "exit": 1,
+    "tap": {},
+    "file": "smokeLS1E1.log"
+  },
+  {
+    "args": [
+      "scripts/smokeLS1E2.mjs"
+    ],
+    "exit": 1,
+    "tap": {},
+    "file": "smokeLS1E2.log"
+  }
+]

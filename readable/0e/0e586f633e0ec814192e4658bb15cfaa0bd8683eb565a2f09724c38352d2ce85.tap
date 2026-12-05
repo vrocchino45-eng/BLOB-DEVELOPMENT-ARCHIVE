@@ -1,0 +1,222 @@
+TAP version 13
+# Subtest: eligible neutral coherence settles only the residual with measured physical response
+ok 1 - eligible neutral coherence settles only the residual with measured physical response
+  ---
+  duration_ms: 633.026
+  type: 'test'
+  ...
+# {"factor":1,"before":0.085267,"remaining":0.06226699999999999,"removed":0.023000000000000007,"integrity":0.91,"previous":{"swirl":0.013152983359458855,"viscosity":0.30355610001090555,"pressure":0.5732807500163583,"acceleration":1.02976796},"actual":{"swirl":0.009605085377032436,"viscosity":0.2980361000109055,"pressure":0.5696007500163582,"acceleration":1.0325279600000001},"ordinaryReserve":0.9973090277777777}
+# Subtest: eligible maximum coherence settles only the residual with measured physical response
+ok 2 - eligible maximum coherence settles only the residual with measured physical response
+  ---
+  duration_ms: 358.0425
+  type: 'test'
+  ...
+# {"factor":1.1,"before":0.085267,"remaining":0.05996699999999999,"removed":0.025300000000000003,"integrity":0.91,"previous":{"swirl":0.013152983359458855,"viscosity":0.30355610001090555,"pressure":0.5732807500163583,"acceleration":1.02976796},"actual":{"swirl":0.009250295578789768,"viscosity":0.29748410001090553,"pressure":0.5692327500163582,"acceleration":1.03280396},"ordinaryReserve":0.9996087803816768}
+# Subtest: zero residual matches the original ineligible return exactly
+ok 3 - zero residual matches the original ineligible return exactly
+  ---
+  duration_ms: 197.7869
+  type: 'test'
+  ...
+# Subtest: Stabilize released matches the original ineligible return exactly
+ok 4 - Stabilize released matches the original ineligible return exactly
+  ---
+  duration_ms: 201.626
+  type: 'test'
+  ...
+# Subtest: invalid current distance matches the original ineligible return exactly
+ok 5 - invalid current distance matches the original ineligible return exactly
+  ---
+  duration_ms: 201.7077
+  type: 'test'
+  ...
+# Subtest: outside authored current but inside the native fringe matches the original ineligible return exactly
+ok 6 - outside authored current but inside the native fringe matches the original ineligible return exactly
+  ---
+  duration_ms: 175.4633
+  type: 'test'
+  ...
+# Subtest: outside authored interaction range matches the original ineligible return exactly
+ok 7 - outside authored interaction range matches the original ineligible return exactly
+  ---
+  duration_ms: 160.5489
+  type: 'test'
+  ...
+# Subtest: forming topology matches the original ineligible return exactly
+ok 8 - forming topology matches the original ineligible return exactly
+  ---
+  duration_ms: 151.0821
+  type: 'test'
+  ...
+# Subtest: topology identity mismatch matches the original ineligible return exactly
+ok 9 - topology identity mismatch matches the original ineligible return exactly
+  ---
+  duration_ms: 188.9147
+  type: 'test'
+  ...
+# Subtest: debug anatomy in the sample matches the original ineligible return exactly
+ok 10 - debug anatomy in the sample matches the original ineligible return exactly
+  ---
+  duration_ms: 173.8115
+  type: 'test'
+  ...
+# Subtest: debug growth flag matches the original ineligible return exactly
+ok 11 - debug growth flag matches the original ineligible return exactly
+  ---
+  duration_ms: 135.8637
+  type: 'test'
+  ...
+# Subtest: missing earned return record matches the original ineligible return exactly
+ok 12 - missing earned return record matches the original ineligible return exactly
+  ---
+  duration_ms: 137.7696
+  type: 'test'
+  ...
+# Subtest: wrong return owner matches the original ineligible return exactly
+ok 13 - wrong return owner matches the original ineligible return exactly
+  ---
+  duration_ms: 170.2915
+  type: 'test'
+  ...
+# Subtest: never crossed the return matches the original ineligible return exactly
+ok 14 - never crossed the return matches the original ineligible return exactly
+  ---
+  duration_ms: 152.77
+  type: 'test'
+  ...
+# Subtest: missing original route completion matches the original ineligible return exactly
+ok 15 - missing original route completion matches the original ineligible return exactly
+  ---
+  duration_ms: 136.1938
+  type: 'test'
+  ...
+# Subtest: unready return matches the original ineligible return exactly
+ok 16 - unready return matches the original ineligible return exactly
+  ---
+  duration_ms: 135.7651
+  type: 'test'
+  ...
+# Subtest: unearned growth matches the original ineligible return exactly
+ok 17 - unearned growth matches the original ineligible return exactly
+  ---
+  duration_ms: 130.6972
+  type: 'test'
+  ...
+# Subtest: foreign Host sample matches the original ineligible return exactly
+ok 18 - foreign Host sample matches the original ineligible return exactly
+  ---
+  duration_ms: 206.4897
+  type: 'test'
+  ...
+# Subtest: foreign cell sample matches the original ineligible return exactly
+ok 19 - foreign cell sample matches the original ineligible return exactly
+  ---
+  duration_ms: 147.355
+  type: 'test'
+  ...
+# Subtest: stale mount sample matches the original ineligible return exactly
+ok 20 - stale mount sample matches the original ineligible return exactly
+  ---
+  duration_ms: 145.6024
+  type: 'test'
+  ...
+# Subtest: inactive runtime mount matches the original ineligible return exactly
+ok 21 - inactive runtime mount matches the original ineligible return exactly
+  ---
+  duration_ms: 149.0686
+  type: 'test'
+  ...
+# Subtest: stale frame sample matches the original ineligible return exactly
+ok 22 - stale frame sample matches the original ineligible return exactly
+  ---
+  duration_ms: 184.7119
+  type: 'test'
+  ...
+# Subtest: stale substep sample matches the original ineligible return exactly
+ok 23 - stale substep sample matches the original ineligible return exactly
+  ---
+  duration_ms: 390.0093
+  type: 'test'
+  ...
+# Subtest: stale sample time matches the original ineligible return exactly
+ok 24 - stale sample time matches the original ineligible return exactly
+  ---
+  duration_ms: 208.6271
+  type: 'test'
+  ...
+# Subtest: invalid coherence matches the original ineligible return exactly
+ok 25 - invalid coherence matches the original ineligible return exactly
+  ---
+  duration_ms: 186.8957
+  type: 'test'
+  ...
+# Subtest: Core Work input matches the original ineligible return exactly
+ok 26 - Core Work input matches the original ineligible return exactly
+  ---
+  duration_ms: 156.6506
+  type: 'test'
+  ...
+# Subtest: Core Work entry matches the original ineligible return exactly
+ok 27 - Core Work entry matches the original ineligible return exactly
+  ---
+  duration_ms: 134.731
+  type: 'test'
+  ...
+# Subtest: inspection matches the original ineligible return exactly
+ok 28 - inspection matches the original ineligible return exactly
+  ---
+  duration_ms: 169.5353
+  type: 'test'
+  ...
+# Subtest: held Core Work piece matches the original ineligible return exactly
+ok 29 - held Core Work piece matches the original ineligible return exactly
+  ---
+  duration_ms: 145.4217
+  type: 'test'
+  ...
+# Subtest: open Status Page matches the original ineligible return exactly
+ok 30 - open Status Page matches the original ineligible return exactly
+  ---
+  duration_ms: 162.7311
+  type: 'test'
+  ...
+# Subtest: Native cadence and recovery are identical before completion and on the completion step
+ok 31 - Native cadence and recovery are identical before completion and on the completion step
+  ---
+  duration_ms: 10933.003
+  type: 'test'
+  ...
+# Subtest: Actual removal clips to zero and subsequent holds show no new recovery
+ok 32 - Actual removal clips to zero and subsequent holds show no new recovery
+  ---
+  duration_ms: 91.12
+  type: 'test'
+  ...
+# Subtest: One prior sample can settle at most once per frame/substep even if replayed as a copy
+ok 33 - One prior sample can settle at most once per frame/substep even if replayed as a copy
+  ---
+  duration_ms: 88.8126
+  type: 'test'
+  ...
+# Subtest: Unmount and remount preserve residual and require a new mounted prior sample
+ok 34 - Unmount and remount preserve residual and require a new mounted prior sample
+  ---
+  duration_ms: 128.6116
+  type: 'test'
+  ...
+# Subtest: Two fixed steps equal two catch-up substeps with distinct recovery witnesses
+ok 35 - Two fixed steps equal two catch-up substeps with distinct recovery witnesses
+  ---
+  duration_ms: 176.7577
+  type: 'test'
+  ...
+1..35
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 20363.8242

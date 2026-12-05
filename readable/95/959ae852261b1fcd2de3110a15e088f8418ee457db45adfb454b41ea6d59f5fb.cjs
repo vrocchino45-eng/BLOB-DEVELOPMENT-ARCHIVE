@@ -1,0 +1,47 @@
+const q={"root":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10","base":"462f1278ea069b41b4c0216335f4bb9363ee38af","pi03":"1c86d1f5a2466e218bc667d4a969a24d2be08797","dl":"bd8622941baac6fc74cc09f47438d205862bb053","prior":"fca9ae3af6bdbd7a2ed26984091251308c0f591b","uiSha":"c68944ae723976273d5f2577c4d6c48d529c7362","uiRev":"133c979aa0fd420eeede40d51df55c7bda668663","ci03":"c8c9136f4f4d2387a1f02f71c88908f1c5f4a65b","chromium":"bdbabf733c40fa36cbd44b2e9c7eb3472dd7b97d","baseline":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-07/baseline","old":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09","oldEvidence":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/evidence","uiOld":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-08/ui","ciOld":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-08/ci","pinBrowser":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-07/browser-cache","w7":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-07","repo":"vrocchino45-eng/BLOB-HOST-CORE","url":"https://github.com/vrocchino45-eng/BLOB-HOST-CORE.git","evidence":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/evidence","runtime":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/runtime","ui":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/ui","ci":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/ci","publication":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/publication","tmp":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/tmp","npm-cache":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/npm-cache","vite-cache":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/vite-cache","architecture":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/architecture","prevPub":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-08/evidence/wave08-published/fresh-remote/EVIDENCE/director/wave-08/v1","ci04":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/ci04","runtimeHead":"18c891838a1e8710e32c550b936341e42466cbe1","ciFinal":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-09/ci04-final","original":"C:/Users/vrocc_000/Documents/GitHub/BLOB-HOST-CORE","maint":"2ced7acdb5a3f6a30629c0a824e97890abcc52b8","reg":"dd77f2d813b252e2cbb5f88749d2faaa8e230075","blue":"docs/architecture/universal/BLOB_Universal_Physics_and_Organization_Blueprint_v1.md","ciHead":"e6688a95d3e2bcb04dd098a40743b84764c49307","repoDir":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/pi04","combined":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/in02","uiWork":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/ui04","pub":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/publication","dHead":"18491dcdd608d5e06868a7da573de106ba25647d","ciWork":"E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-10/ci05"};
+const fs=require('node:fs'),p=require('node:path'),cp=require('node:child_process'),a=require('node:assert/strict'),c=require('node:crypto');
+const e=(...x)=>p.join(q.evidence,...x),r=(...x)=>p.join(q.ciWork,...x);
+const raw=(...args)=>cp.execFileSync('git',['--no-optional-locks','-C',q.ciWork,...args],{maxBuffer:72e6,windowsHide:true,stdio:['ignore','pipe','inherit']});
+const git=(...args)=>raw(...args).toString().trimEnd();
+const h=x=>c.createHash('sha256').update(x).digest('hex');
+const parse=x=>new Map(x.trim().split(/\r?\n/).filter(Boolean).map(s=>s.split('\t').reverse()));
+const read=x=>JSON.parse(fs.readFileSync(e(x)));
+const before=read('CI05-tooling-manifest.json');
+const hosted=read('CI05-deterministic-hosted.json');
+a.equal(hosted.run.conclusion,'failure');a.equal(hosted.source,before.commit);
+a.equal(git('rev-parse','HEAD'),before.commit);a.equal(git('status','--porcelain=v1','-uall'),'');
+const oldPlan=r('scripts','ci05-plan.json'), plan=JSON.parse(fs.readFileSync(oldPlan));
+const ids=['ui03-owner-traces','director-revision-3','director-revision-4','conservation-accounting'];
+for(const row of plan.filter(x=>ids.includes(x.id))){
+ a.equal(row.args[0],'--test');a.ok(!row.args.some(x=>x.startsWith('--test-reporter')));
+ row.args.splice(1,0,'--test-reporter=tap');
+}
+a.equal(plan.filter(x=>ids.includes(x.id)).length,4);
+fs.writeFileSync(oldPlan,JSON.stringify(plan,null,2)+'\n');
+const seed='BLOB_BOT_SERIES1/director/numerics/MP03-P1-admission.json';
+const content=fs.readFileSync(r('src','contact','siltPairAdmission.json'));
+a.equal(h(content),read('preflight.json').pi04.admission);
+a.ok(content.equals(fs.readFileSync(p.join(q.oldEvidence,'MP03-P1-admission.json'))));
+fs.writeFileSync(r(seed),content,{flag:'wx'});
+const expectedDelta=[seed,'scripts/ci05-plan.json'].sort();
+raw('add','--',...expectedDelta);raw('diff','--cached','--check');
+a.deepEqual(git('diff','--cached','--name-only').split(/\r?\n/).sort(),expectedDelta);
+raw('-c','core.hooksPath='+q.root+'/no-hooks','commit','-m','test(ci05): supply admitted fixture and explicit TAP reporters');
+const head=git('rev-parse','HEAD');a.equal(git('rev-parse','HEAD^'),before.commit);
+const filePaths=git('diff','--name-only',q.dHead,head).split(/\r?\n/).sort();
+a.deepEqual(filePaths,[...before.files.map(x=>x.path),seed].sort());
+const fixed={...before,commit:head,files:filePaths.map(path=>({path,sha256:h(raw('cat-file','blob','HEAD:'+path))})),
+ initial:before.commit,repair:{paths:expectedDelta,reporterCounts:[5,3,5,4],missingTestInput:seed,initialHosted:hosted.run}};
+fs.copyFileSync(e('CI05-tooling-manifest.json'),e('CI05-tooling-initial.json'));
+fs.copyFileSync(e('CI05-tooling.patch'),e('CI05-tooling-initial.patch'));
+fs.writeFileSync(e('CI05-tooling.patch'),raw('diff','--binary',q.dHead,head));
+fs.writeFileSync(e('CI05-tooling-manifest.json'),JSON.stringify(fixed,null,2)+'\n');
+const all=()=>parse(git('ls-remote','--refs',q.url));
+const expected=parse(fs.readFileSync(e('remote-before.txt'),'utf8'));
+const target='refs/heads/'+fixed.branch;expected.set('refs/heads/integration/pi04-p1',q.runtimeHead);expected.set(target,before.commit);
+a.deepEqual(all(),expected);
+raw('-c','push.followTags=false','push','--porcelain',q.url,head+':'+target);
+expected.set(target,head);a.deepEqual(all(),expected);
+raw('fetch','--no-tags',q.url,target);a.equal(git('rev-parse','FETCH_HEAD'),head);
+fs.writeFileSync(e('CI05-final-publication.json'),JSON.stringify({commit:head,parent:q.dHead,freshFetch:true,branch:fixed.branch,initial:before.commit},null,2)+'\n',{flag:'wx'});
+console.log(head);

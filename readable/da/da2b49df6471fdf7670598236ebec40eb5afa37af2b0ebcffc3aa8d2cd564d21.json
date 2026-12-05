@@ -1,0 +1,22 @@
+{
+  "stepSeconds": 0.05,
+  "recoilRate": 0.42,
+  "traceRate": 0.3,
+  "existingEarnedMultiplier": 1.15,
+  "actualNativeTraceApplied": 0,
+  "earnedTracePortionAtFullTrace": 0.0022499999999999985,
+  "nativeRecoil": 0.024149999999999998,
+  "redirectedRecoil": 0.002249999999999995,
+  "totalRecoil": 0.026399999999999993,
+  "maximumAppliedAfterNative": 0.0008500000000000035,
+  "traceAfter": 1,
+  "budgetOwner": "GraveMemoryRouteSystem.updateInteractions",
+  "multiplierOwner": "coreGraveRecoveryCoupling",
+  "invariants": [
+    "Trace must start full so the native clamp applies zero trace gain.",
+    "coreContributing requires the earned factor to beat the authenticated-world factor.",
+    "B5 can emit a witness only when the authenticated-world factor beats the earned factor.",
+    "Native recovery and the B5 comparison are performed before residual recoil settling.",
+    "The existing zero floor clips discarded capacity against actual recoil remaining."
+  ]
+}

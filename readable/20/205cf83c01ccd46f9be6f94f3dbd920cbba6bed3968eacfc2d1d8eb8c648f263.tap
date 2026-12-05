@@ -1,0 +1,175 @@
+TAP version 13
+# Subtest: mounted ingress, two consecutive settlements, load change, unload, interruption and matched free control
+not ok 1 - mounted ingress, two consecutive settlements, load change, unload, interruption and matched free control
+  ---
+  duration_ms: 1203.8476
+  type: 'test'
+  location: 'E:\\BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7\\candidate\\scripts\\testW15SiltNormalSupport.mjs:125:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"reason":"normal-sweep-out-of-range","measuredCosine":0.9927299101697695,"minimumCosine":0.995,"startGap":0.000017040654475650442,"trialNormalTravel":0.0028049913013379144,"normal":[-0.3733506108095129,0.262167315771548,0.889875058617391],"endNormal":[-0.36825118747704577,0.3759632228935949,0.8503191859256186]}
+    + actual - expected
+    
+    + 'normal-sweep-out-of-range'
+    - 'settled'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'settled'
+  actual: 'normal-sweep-out-of-range'
+  operator: 'strictEqual'
+  stack: |-
+    verify (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:97:10)
+    file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:134:12
+    Array.map (<anonymous>)
+    TestContext.<anonymous> (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:133:42)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.start (node:internal/test_runner/test:1015:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+  ...
+# Subtest: mounted free-load control advances the native specimen by the calibrated load
+ok 2 - mounted free-load control advances the native specimen by the calibrated load
+  ---
+  duration_ms: 812.354
+  type: 'test'
+  ...
+# FREE-CONTROL {"fixture":"w15-v7-silt-normal-support-1","mode":"free-control","hostId":"HOST_ALPHA_WOUNDED_NURSERY","cellId":"CELL_SILT_PRESSURE_ROUTE_001","mountSequence":1,"mountCount":1,"frame":266,"substep":0,"generation":0,"microstep":0,"receiverId":"SILT_ENTRY_SEDIMENT_SHELF_D11B","unitId":"silt-grain-01","releaseSequence":3,"ingressId":"HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:265:0:0:silt-grain-01:0:3:SILT_ENTRY_SEDIMENT_SHELF_D11B","id":"w15-v7-silt-normal-support-1:HOST_ALPHA_WOUNDED_NURSERY:CELL_SILT_PRESSURE_ROUTE_001:1:1:0:silt-grain-01:3:266:0:0:SILT_ENTRY_SEDIMENT_SHELF_D11B","seconds":0.025,"mass":1,"normal":[-0.3733506108095129,0.262167315771548,0.889875058617391],"startGap":0.000017040654475650442,"endLevel":0.9941718313754467,"appliedForce":[1.4934024432380515,-1.048669263086192,-3.559500234469564],"appliedImpulse":[0.03733506108095129,-0.026216731577154803,-0.0889875058617391],"reactionForce":[0,0,0],"reactionImpulse":[0,0,0],"startPosition":[-0.8699372458320223,-0.7346882010338845,-1.8356681284656617],"endPosition":[-0.8833347243068018,-0.728007211448021,-1.847069940732575],"velocityBefore":[-0.5877381197302192,0.29407029012423386,-0.32449086140424577],"nativeVelocity":[-0.5732342000721355,0.29345631501169434,-0.3670849848147943],"trialVelocity":[-0.5358991389911842,0.2672395834345395,-0.4560724906765334],"outgoingVelocity":[-0.5358991389911842,0.2672395834345395,-0.4560724906765334],"nativeImpulse":[0.01450391965808362,-0.0006139751125395221,-0.04259412341054852],"momentumChange":[0.05183898073903492,-0.02683070668969434,-0.13158162927228761],"momentumResidual":[1.3877787807814457e-17,-1.3877787807814457e-17,0],"displacement":[-0.013397478474779607,0.006680989585863488,-0.011401812266913336],"boundaryDisplacement":[0,0,0],"appliedWork":0.013570777924296912,"supportWork":0,"specimenReactionWork":0,"kineticChange":0.014699623412510743,"nativeMidpointWork":0.008302818465083898,"rawWorkDifference":-0.007173972976870068,"discreteWorkAdjustment":-0.007173972976870044,"workResidual":-2.42861286636753e-17}
+# Subtest: unsupported contact
+ok 3 - unsupported contact
+  ---
+  duration_ms: 652.6882
+  type: 'test'
+  ...
+# Subtest: incorrect material generation
+ok 4 - incorrect material generation
+  ---
+  duration_ms: 624.1162
+  type: 'test'
+  ...
+# Subtest: mount mismatch
+ok 5 - mount mismatch
+  ---
+  duration_ms: 727.6715
+  type: 'test'
+  ...
+# Subtest: invalid normal
+ok 6 - invalid normal
+  ---
+  duration_ms: 645.8716
+  type: 'test'
+  ...
+# Subtest: stale interval
+ok 7 - stale interval
+  ---
+  duration_ms: 716.8536
+  type: 'test'
+  ...
+# Subtest: duplicate settlement
+not ok 8 - duplicate settlement
+  ---
+  duration_ms: 673.2145
+  type: 'test'
+  location: 'E:\\BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7\\candidate\\scripts\\testW15SiltNormalSupport.mjs:239:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"reason":"normal-sweep-out-of-range","measuredCosine":0.9927299101697695,"minimumCosine":0.995,"startGap":0.000017040654475650442,"trialNormalTravel":0.0028049913013379144,"normal":[-0.3733506108095129,0.262167315771548,0.889875058617391],"endNormal":[-0.36825118747704577,0.3759632228935949,0.8503191859256186]}
+    + actual - expected
+    
+    + 'normal-sweep-out-of-range'
+    - 'settled'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'settled'
+  actual: 'normal-sweep-out-of-range'
+  operator: 'strictEqual'
+  stack: |-
+    verify (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:97:10)
+    TestContext.<anonymous> (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:242:19)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: removed support
+not ok 9 - removed support
+  ---
+  duration_ms: 586.5924
+  type: 'test'
+  location: 'E:\\BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7\\candidate\\scripts\\testW15SiltNormalSupport.mjs:252:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"reason":"normal-sweep-out-of-range","measuredCosine":0.9927299101697695,"minimumCosine":0.995,"startGap":0.000017040654475650442,"trialNormalTravel":0.0028049913013379144,"normal":[-0.3733506108095129,0.262167315771548,0.889875058617391],"endNormal":[-0.36825118747704577,0.3759632228935949,0.8503191859256186]}
+    + actual - expected
+    
+    + 'normal-sweep-out-of-range'
+    - 'settled'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'settled'
+  actual: 'normal-sweep-out-of-range'
+  operator: 'strictEqual'
+  stack: |-
+    verify (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:97:10)
+    TestContext.<anonymous> (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:254:3)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: load outside the authorized direction
+ok 10 - load outside the authorized direction
+  ---
+  duration_ms: 550.9054
+  type: 'test'
+  ...
+# Subtest: unsupported load magnitude
+ok 11 - unsupported load magnitude
+  ---
+  duration_ms: 661.7742
+  type: 'test'
+  ...
+# Subtest: interruption during settlement
+not ok 12 - interruption during settlement
+  ---
+  duration_ms: 567.7386
+  type: 'test'
+  location: 'E:\\BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7\\candidate\\scripts\\testW15SiltNormalSupport.mjs:268:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    {"reason":"normal-sweep-out-of-range","measuredCosine":0.9927299101697695,"minimumCosine":0.995,"startGap":0.000017040654475650442,"trialNormalTravel":0.0028049913013379144,"normal":[-0.3733506108095129,0.262167315771548,0.889875058617391],"endNormal":[-0.36825118747704577,0.3759632228935949,0.8503191859256186]}
+    + actual - expected
+    
+    + 'normal-sweep-out-of-range'
+    - 'settled'
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'settled'
+  actual: 'normal-sweep-out-of-range'
+  operator: 'strictEqual'
+  stack: |-
+    verify (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:97:10)
+    TestContext.<anonymous> (file:///E:/BLOB-PARALLEL-DEVELOPMENT-WAVE-15-V7/candidate/scripts/testW15SiltNormalSupport.mjs:270:3)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 8
+# fail 4
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10842.4223

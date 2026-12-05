@@ -1,0 +1,121 @@
+{
+  "verdict": "PASS_RETAINED_OBSERVATIONS",
+  "baseline": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "pair": {
+    "source": "286da835ab8ef6cfbcf5a58e7d2a68e8f3d39b56",
+    "sourceSHA256": "2ab7ce7bdd986665ddcf339b51b263b00a4cecf9be1daf696a2dd477f226b0bd",
+    "case": "pi06:mu0-e05-one-to-three",
+    "identity": [
+      {
+        "id": "silt-grain-01",
+        "generation": 0,
+        "releaseSequence": 1,
+        "releaseFrame": 223,
+        "releaseSubstep": 0,
+        "mass": 1
+      },
+      {
+        "id": "silt-grain-02",
+        "generation": 0,
+        "releaseSequence": 3,
+        "releaseFrame": 558,
+        "releaseSubstep": 0,
+        "mass": 3
+      }
+    ],
+    "scope": {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "mountCount": 1,
+      "frame": 570,
+      "substep": 0,
+      "microstep": 0
+    },
+    "normal": [
+      0.9448004465583141,
+      0.15735869258252044,
+      0.28738538246043394
+    ],
+    "impulse": 1.3619088338732068,
+    "impulseUnits": "Mr·Lw/Ts",
+    "slipAfter": 0.5640586318077906,
+    "receiptHashEqual": true,
+    "remountNoNewImpact": true,
+    "Q": 8,
+    "transfer": false,
+    "progressionCredit": false,
+    "hostReceipt": false,
+    "sustainedSupport": "unverified. Archive is an impulse record"
+  },
+  "shelf": {
+    "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+    "sourceSHA256": "217bfa36aba545f5dc6ea7e06a2147c26e7527d0fa7e83623c41dbb7412eaa96",
+    "receiver": "silt_porosity_shelf_front",
+    "scenarios": [
+      {
+        "step": 18,
+        "reason": "current_accepted",
+        "acceptedCurrent01": 0.14450376357698017,
+        "acceptedPressure01": 0.1011526345038861,
+        "actualFlowDebit": 0.00009218331720195483
+      },
+      {
+        "step": 19,
+        "reason": "align_core",
+        "acceptedCurrent01": 0,
+        "acceptedPressure01": 0,
+        "actualFlowDebit": 0
+      }
+    ],
+    "physicalEnergyUnits": "unverified. Normalized gameplay observation"
+  },
+  "mp10": {
+    "stages": [
+      {
+        "name": "01-unconnected",
+        "sha256": "c2b9b6aabc1c9c4f1125362c10f6d6f1190050a0e2a4fb7ae1e935b79a678316",
+        "classification": "Native staged renderer"
+      },
+      {
+        "name": "02-contact",
+        "sha256": "1513de43bfb64e7f98039f67dc66604f555dda80bd6aeb466e2eb3bddc5470a9",
+        "classification": "Native staged renderer"
+      },
+      {
+        "name": "03-attachment",
+        "sha256": "a6be5278382384e6cc6b7c7972be151b5ba1fe4e4438b4a92cd8227fa8e15927",
+        "classification": "Isolated axial attachment schematic"
+      },
+      {
+        "name": "04-supported-load",
+        "sha256": "9ce63f528cecc9a7cd73b4cb4aab80528e8cd7a314b5df8a715d31d1a1afbdf4",
+        "classification": "Isolated axial attachment schematic"
+      },
+      {
+        "name": "05-energetic-connection",
+        "sha256": "57526bcc34861d9e0d5029a39074a458667993a45aa95871c34913e3648d34aa",
+        "classification": "Isolated FL-I02 ledger schematic"
+      },
+      {
+        "name": "06-flow-operation",
+        "sha256": "e5a2927ddb778238391916e91580561249222840e385c46996871c8a92ce4585",
+        "classification": "Native staged renderer"
+      },
+      {
+        "name": "07-interruption",
+        "sha256": "ad8a0faa8fd0d742f52e8a94c653ee411f29a56b82088fafadaac8e1fd6158d4",
+        "classification": "Isolated FL-I02 ledger schematic"
+      },
+      {
+        "name": "08-release",
+        "sha256": "db24efb767bb1f8f5b6003ecb2d5b8a43b67ef86056fd7fc8dbff49e15c6061f",
+        "classification": "Isolated axial attachment schematic"
+      }
+    ],
+    "verified": 8,
+    "physicalController": "pending Director scheduling",
+    "runSheetMinutes": 23,
+    "capMinutes": 25
+  }
+}

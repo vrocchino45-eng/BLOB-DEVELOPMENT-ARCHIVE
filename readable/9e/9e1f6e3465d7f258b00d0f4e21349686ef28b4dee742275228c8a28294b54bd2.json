@@ -1,0 +1,33 @@
+{
+  "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "tool": {
+    "node": "v24.14.0",
+    "playwright": "1.62.1",
+    "vite": "7.1.0",
+    "chromium": "151.0.7922.34"
+  },
+  "profile": {
+    "freshContext": true,
+    "headless": true,
+    "viewport": [
+      960,
+      540
+    ],
+    "deviceScaleFactor": 1,
+    "launchFlags": [
+      "--enable-gpu",
+      "--use-gl=angle",
+      "--use-angle=d3d11",
+      "--disable-dev-shm-usage"
+    ],
+    "experimentalFlags": [],
+    "video": false,
+    "mode": "ordinary dev build with telemetry reads, no in-game debug probes, fixture seeding or timed capture"
+  },
+  "runs": [],
+  "pageErrors": [],
+  "viteReadyMs": 2270.0579,
+  "browserReadyMs": 73576.3396,
+  "result": "unavailable",
+  "error": "page.goto: Timeout 60000ms exceeded.\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:5174/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+}

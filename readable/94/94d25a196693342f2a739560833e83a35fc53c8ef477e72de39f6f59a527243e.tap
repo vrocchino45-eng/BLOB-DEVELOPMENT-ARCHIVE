@@ -1,0 +1,46 @@
+TAP version 13
+# Subtest: default remains a passthrough
+ok 1 - default remains a passthrough
+  ---
+  duration_ms: 16.4529
+  type: 'test'
+  ...
+# Subtest: a fresh explicit lock claims only an established, unclaimed offer
+ok 2 - a fresh explicit lock claims only an established, unclaimed offer
+  ---
+  duration_ms: 2.7935
+  type: 'test'
+  ...
+# Subtest: no delivery continues after locking until a low sample and genuinely fresh action
+ok 3 - no delivery continues after locking until a low sample and genuinely fresh action
+  ---
+  duration_ms: 3.7299
+  type: 'test'
+  ...
+# Subtest: look is irrelevant to receiver identity and target conflicts suspend without switching
+ok 4 - look is irrelevant to receiver identity and target conflicts suspend without switching
+  ---
+  duration_ms: 7.0301
+  type: 'test'
+  ...
+# Subtest: native rejection suspends a request and movement alone cannot restart it
+ok 5 - native rejection suspends a request and movement alone cannot restart it
+  ---
+  duration_ms: 1.9056
+  type: 'test'
+  ...
+# Subtest: duplicate steps, context cancellation, changed mount and explicit release all prevent stale demand
+ok 6 - duplicate steps, context cancellation, changed mount and explicit release all prevent stale demand
+  ---
+  duration_ms: 8.4012
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1009.1058

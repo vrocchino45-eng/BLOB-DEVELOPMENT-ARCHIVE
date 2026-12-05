@@ -1,0 +1,1159 @@
+{
+  "source": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "tool": {
+    "node": "v24.14.0",
+    "playwright": "1.62.1",
+    "vite": "7.1.0",
+    "chromium": "151.0.7922.34"
+  },
+  "profile": {
+    "freshContext": true,
+    "headless": true,
+    "viewport": [
+      960,
+      540
+    ],
+    "deviceScaleFactor": 1,
+    "launchFlags": [
+      "--enable-gpu",
+      "--use-gl=angle",
+      "--use-angle=d3d11",
+      "--disable-dev-shm-usage"
+    ],
+    "experimentalFlags": [],
+    "video": false,
+    "mode": "ordinary dev build with telemetry reads, no in-game debug probes, fixture seeding or timed capture"
+  },
+  "runs": [
+    {
+      "mode": "neutral",
+      "start": {
+        "frames": 29,
+        "wallSeconds": 6.934,
+        "simSeconds": 2.425,
+        "discardedSeconds": 4.509,
+        "simToWallRatio": 0.35,
+        "callbackRateHz": 4.182,
+        "maxGapMs": 2963.8,
+        "gapCounts": {
+          "over100ms": 5,
+          "over250ms": 3,
+          "over1000ms": 1
+        },
+        "simulationCatchUp": {
+          "multiSubstepFrames": 28,
+          "recoveredBeyondLegacyCapSeconds": 1.025,
+          "maxStepSeconds": 0.05,
+          "maxCatchUpSeconds": 0.15,
+          "maxSubsteps": 3
+        },
+        "visibility": {
+          "hiddenFrames": 0,
+          "unfocusedFrames": 0,
+          "transitionsObserved": 0
+        }
+      },
+      "end": {
+        "frames": 268,
+        "wallSeconds": 31.266,
+        "simSeconds": 25.714,
+        "discardedSeconds": 5.553,
+        "simToWallRatio": 0.822,
+        "callbackRateHz": 8.572,
+        "maxGapMs": 2963.8,
+        "gapCounts": {
+          "over100ms": 102,
+          "over250ms": 4,
+          "over1000ms": 1
+        },
+        "simulationCatchUp": {
+          "multiSubstepFrames": 267,
+          "recoveredBeyondLegacyCapSeconds": 12.364,
+          "maxStepSeconds": 0.05,
+          "maxCatchUpSeconds": 0.15,
+          "maxSubsteps": 3
+        },
+        "visibility": {
+          "hiddenFrames": 0,
+          "unfocusedFrames": 0,
+          "transitionsObserved": 0
+        }
+      },
+      "decision": "retain fully contained observer windows",
+      "before": {
+        "LayoutDuration": 0.155261,
+        "RecalcStyleDuration": 0.016926,
+        "ScriptDuration": 6.158473,
+        "TaskDuration": 8.020709,
+        "JSHeapUsedSize": 40304584,
+        "JSHeapTotalSize": 53149696
+      },
+      "after": {
+        "LayoutDuration": 0.454904,
+        "RecalcStyleDuration": 0.106453,
+        "ScriptDuration": 29.057398,
+        "TaskDuration": 32.199604,
+        "JSHeapUsedSize": 60243144,
+        "JSHeapTotalSize": 80150528
+      },
+      "observerWindows": [
+        {
+          "firstFrame": 71,
+          "lastFrame": 187,
+          "cellId": "CELL_MEMBRANE_NURSERY_001",
+          "frames": 117,
+          "wallSeconds": 10.024,
+          "simSeconds": 10.001,
+          "discardedSeconds": 0.023,
+          "simToWallRatio": 0.998,
+          "callbackRateHz": 11.672,
+          "frameIntervalMs": {
+            "p50": 80,
+            "p95": 141.1,
+            "max": 163.6
+          },
+          "gapCounts": {
+            "over100ms": 21,
+            "over250ms": 0,
+            "over1000ms": 0
+          },
+          "simulationCatchUp": {
+            "p50Substeps": 2,
+            "p95Substeps": 3,
+            "maxSubsteps": 3,
+            "multiSubstepFrames": 117,
+            "recoveredBeyondLegacyCapSeconds": 4.151
+          },
+          "visibility": {
+            "hiddenFrames": 0,
+            "unfocusedFrames": 0,
+            "transitionsObserved": 0
+          },
+          "stageMs": {
+            "registry": {
+              "p50": 26.6,
+              "p95": 53.9
+            },
+            "otherUpdateAndCamera": {
+              "p50": 1.4,
+              "p95": 2.5
+            },
+            "simulationRegistry": {
+              "p50": 26.6,
+              "p95": 53.9
+            },
+            "presentationUpdate": {
+              "p50": 0.2,
+              "p95": 0.3
+            },
+            "cameraUpdate": {
+              "p50": 1.1,
+              "p95": 2.1
+            },
+            "transitionUpdate": {
+              "p50": 0.2,
+              "p95": 0.4
+            },
+            "render": {
+              "p50": 44.5,
+              "p95": 66.5
+            }
+          },
+          "lastRendererInfo": {
+            "calls": 295,
+            "triangles": 101124,
+            "points": 73,
+            "lines": 260,
+            "pulseFronts": 0,
+            "pulseFrontBudget": 3,
+            "pulseContours": 0,
+            "pulseContourSegments": 0,
+            "pulseReturnMotes": 0,
+            "contactFlashes": 0,
+            "transparentZeroCulled": 10,
+            "transparentRenderCandidates": 646,
+            "residencyMode": "none",
+            "residencyRootsCulled": 0,
+            "hubFoundationActive": false,
+            "hubSceneGraphRefreshIntervalSeconds": 0,
+            "hubSpatialReadabilityRefreshIntervalSeconds": 0,
+            "hubCachedSceneRoots": 0,
+            "hubFullSceneMatrixUpdateAvoided": false,
+            "surfaceCandidates": 10,
+            "surfaceBroadPhaseCandidates": 5,
+            "simulationSubsteps": 3,
+            "simulationRecoveredBeyondLegacyCapMs": 81.70000000298023,
+            "simulationDroppedMs": 0,
+            "simulationRegistryMs": 38.400000005960464,
+            "presentationUpdateMs": 0.20000000298023224,
+            "cameraUpdateMs": 1.0999999940395355,
+            "transitionUpdateMs": 0.20000000298023224,
+            "transitionWarmupPass": "HC-031W2A5",
+            "transitionWarmupPolicy": "actual_scene_target_incremental_per_root",
+            "transitionWarmupPreparedRoots": 18,
+            "transitionWarmupCompiledRoots": 0,
+            "transitionWarmupPendingRoots": 18,
+            "transitionWarmupTargetSceneCompiles": 0,
+            "transitionWarmupGeometryBoundsPrepared": 0,
+            "transitionWarmupYieldedIdleSlots": 0,
+            "transitionWarmupFailedRoots": 0,
+            "transitionWarmupLastRootName": "none",
+            "transitionWarmupLastStatus": "not_started",
+            "transitionWarmupLastDurationMs": 0,
+            "transitionGpuPrimingPass": "HC-031W2A5.3",
+            "transitionGpuPrimingPolicy": "early_offscreen_draw_before_shader_warmup_one_shared_renderable_per_idle_slot",
+            "transitionGpuPrimingTargetSize": 1,
+            "transitionGpuPrimingRootLevelStagingRetired": true,
+            "transitionGpuPrimingActiveBoundary": "surface_to_guide",
+            "transitionGpuPrimingQueuedRenderables": 87,
+            "transitionGpuPrimingPrimedRenderables": 16,
+            "transitionGpuPrimingFailedRenderables": 0,
+            "transitionGpuPrimingSequence": 16,
+            "transitionGpuPrimingLastRenderableName": "guide_threshold_current_mote_02",
+            "transitionGpuPrimingLastRootName": "guide_threshold_layered_interaction_HC006F",
+            "transitionGpuPrimingLastBoundary": "surface_to_guide",
+            "transitionGpuPrimingLastDurationMs": 4.399999991059303,
+            "transitionGpuPrimingLastStatus": "primed_offscreen_draw",
+            "transitionGpuPrimingPeakDurationMs": 77.3999999910593,
+            "transitionGpuPrimingPeakRenderableName": "guide_threshold_current_strand_01",
+            "transitionGpuPrimingPeakRootName": "guide_threshold_layered_interaction_HC006F",
+            "transitionLiveAdmissionPass": "HC-031W2A5.4",
+            "transitionLiveAdmissionPolicy": "primed_secondary_child_render_admission_authored_visibility_restored_each_callback",
+            "transitionLiveAdmissionMaxPerFrame": 8,
+            "transitionLiveAdmissionRecoveryMaxPerFrame": 3,
+            "transitionLiveAdmissionRenderBudgetMs": 90,
+            "transitionLiveAdmissionHardStallMs": 250,
+            "transitionLiveAdmissionActiveBoundary": "none",
+            "transitionLiveAdmissionSequence": 0,
+            "transitionLiveAdmissionAdmittedThisRender": 0,
+            "transitionLiveAdmissionEssentialThisRender": 0,
+            "transitionLiveAdmissionHiddenThisRender": 0,
+            "transitionLiveAdmissionDeferredPrimedThisRender": 0,
+            "transitionLiveAdmissionDeferredUnprimedThisRender": 0,
+            "transitionLiveAdmissionTotalAdmitted": 0,
+            "transitionLiveAdmissionTotalDeferredByBudget": 0,
+            "transitionLiveAdmissionTotalDeferredUnprimed": 0,
+            "transitionLiveAdmissionLastAdmittedRenderableName": "none",
+            "transitionLiveAdmissionLastAdmittedRootName": "none",
+            "transitionLiveAdmissionLastAdmittedBoundary": "none",
+            "transitionLiveAdmissionLastRenderMs": 59.79999999701977,
+            "transitionLiveDrawPass": "HC-031W2A5.4",
+            "transitionLiveDrawPolicy": "post_admission_pre_render_newly_drawable_child_attribution",
+            "transitionLiveDrawSequence": 0,
+            "transitionLiveDrawBoundary": "none",
+            "transitionLiveDrawNewlyDrawableCount": 0,
+            "transitionLiveDrawUnprimedCount": 0,
+            "transitionLiveDrawOverflowCount": 0,
+            "transitionLiveDrawItems": [],
+            "transitionActivationPass": "HC-031W2A5.2",
+            "transitionActivationPolicy": "root_level_first_draw_staging_retired_gpu_priming_prepares_renderables_offscreen",
+            "transitionActivationBoundary": "none",
+            "transitionActivationRenderBudgetMs": 0,
+            "transitionActivationPreparedRoots": 18,
+            "transitionActivationActivatedRoots": 0,
+            "transitionActivationPendingRequestedRoots": 0,
+            "transitionActivationDeferredByBudgetCount": 0,
+            "transitionActivationActivatedThisCallback": false,
+            "transitionActivationRootName": "none",
+            "transitionActivationLastRootName": "none",
+            "transitionActivationSequence": 0,
+            "transitionActivationLastRenderMs": 59.79999999701977,
+            "transitionActivationLastActivationRenderMs": 0,
+            "transitionActivationPeakRenderMs": 0,
+            "transitionActivationPeakRootName": "none",
+            "transitionActivationHiddenThisRender": 0,
+            "canvasWidth": 960,
+            "canvasHeight": 540,
+            "devicePixelRatio": 1
+          },
+          "lastRenderOwnerCensus": {
+            "pass": "HC-031W2A3",
+            "sampledAtRuntimeSeconds": 14.254,
+            "visibleRenderables": 254,
+            "estimatedDrawCalls": 254,
+            "estimatedTriangles": 73484,
+            "estimatedLineSegments": 260,
+            "wireframeRenderables": null,
+            "transparentZeroRenderables": 10,
+            "topOwners": [
+              {
+                "owner": "surface_wake_visual_embodiment_HC008C",
+                "renderables": 47,
+                "estimatedDrawCalls": 47,
+                "estimatedTriangles": 5276,
+                "estimatedLineSegments": 1,
+                "wireframeRenderables": null,
+                "transparentZeroRenderables": 10
+              },
+              {
+                "owner": "host_contact_shelf_HC031I4",
+                "renderables": 31,
+                "estimatedDrawCalls": 31,
+                "estimatedTriangles": 17232,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "scar_contamination_plate_001",
+                "renderables": 23,
+                "estimatedDrawCalls": 23,
+                "estimatedTriangles": 2276,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "membrane_pocket_surface_001",
+                "renderables": 21,
+                "estimatedDrawCalls": 21,
+                "estimatedTriangles": 12508,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "debug_player_core_001",
+                "renderables": 16,
+                "estimatedDrawCalls": 16,
+                "estimatedTriangles": 1660,
+                "estimatedLineSegments": 216,
+                "wireframeRenderables": null,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "guide_orbiter_folded_lantern_001",
+                "renderables": 13,
+                "estimatedDrawCalls": 13,
+                "estimatedTriangles": 4536,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "nursery_membrane_tender_001",
+                "renderables": 13,
+                "estimatedDrawCalls": 13,
+                "estimatedTriangles": 3968,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "flux_current_ribbon_001",
+                "renderables": 12,
+                "estimatedDrawCalls": 12,
+                "estimatedTriangles": 3312,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "player_seed_fluid_wake",
+                "renderables": 12,
+                "estimatedDrawCalls": 12,
+                "estimatedTriangles": 672,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "surface_wake_living_nursery_circuit_HC009C",
+                "renderables": 11,
+                "estimatedDrawCalls": 11,
+                "estimatedTriangles": 600,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "host_alpha_distant_silhouette_001",
+                "renderables": 10,
+                "estimatedDrawCalls": 10,
+                "estimatedTriangles": 4632,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "membrane_watcher_001",
+                "renderables": 10,
+                "estimatedDrawCalls": 10,
+                "estimatedTriangles": 2508,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              }
+            ]
+          },
+          "lastSlowestSampledSystems": [
+            {
+              "id": "coreGrowthSystem",
+              "lastMs": 3.3
+            },
+            {
+              "id": "coreSurfaceTruthSystem",
+              "lastMs": 3
+            },
+            {
+              "id": "surfaceWakeEcologicalCausalitySystem",
+              "lastMs": 1.4
+            },
+            {
+              "id": "guidePromptSystem",
+              "lastMs": 1.3
+            },
+            {
+              "id": "coreTendrilSurfaceContactSystem",
+              "lastMs": 0.9
+            }
+          ]
+        },
+        {
+          "firstFrame": 188,
+          "lastFrame": 260,
+          "cellId": "CELL_MEMBRANE_NURSERY_001",
+          "frames": 73,
+          "wallSeconds": 10.057,
+          "simSeconds": 9.09,
+          "discardedSeconds": 0.967,
+          "simToWallRatio": 0.904,
+          "callbackRateHz": 7.259,
+          "frameIntervalMs": {
+            "p50": 119,
+            "p95": 230.3,
+            "max": 279.1
+          },
+          "gapCounts": {
+            "over100ms": 64,
+            "over250ms": 1,
+            "over1000ms": 0
+          },
+          "simulationCatchUp": {
+            "p50Substeps": 3,
+            "p95Substeps": 3,
+            "maxSubsteps": 3,
+            "multiSubstepFrames": 73,
+            "recoveredBeyondLegacyCapSeconds": 5.44
+          },
+          "visibility": {
+            "hiddenFrames": 0,
+            "unfocusedFrames": 0,
+            "transitionsObserved": 0
+          },
+          "stageMs": {
+            "registry": {
+              "p50": 53,
+              "p95": 93.5
+            },
+            "otherUpdateAndCamera": {
+              "p50": 1.6,
+              "p95": 3.3
+            },
+            "simulationRegistry": {
+              "p50": 53,
+              "p95": 93.5
+            },
+            "presentationUpdate": {
+              "p50": 0.2,
+              "p95": 0.7
+            },
+            "cameraUpdate": {
+              "p50": 1.1,
+              "p95": 2.2
+            },
+            "transitionUpdate": {
+              "p50": 0.2,
+              "p95": 0.5
+            },
+            "render": {
+              "p50": 60.4,
+              "p95": 119.4
+            }
+          },
+          "lastRendererInfo": {
+            "calls": 273,
+            "triangles": 95036,
+            "points": 73,
+            "lines": 260,
+            "pulseFronts": 0,
+            "pulseFrontBudget": 3,
+            "pulseContours": 0,
+            "pulseContourSegments": 0,
+            "pulseReturnMotes": 0,
+            "contactFlashes": 0,
+            "transparentZeroCulled": 10,
+            "transparentRenderCandidates": 646,
+            "residencyMode": "none",
+            "residencyRootsCulled": 0,
+            "hubFoundationActive": false,
+            "hubSceneGraphRefreshIntervalSeconds": 0,
+            "hubSpatialReadabilityRefreshIntervalSeconds": 0,
+            "hubCachedSceneRoots": 0,
+            "hubFullSceneMatrixUpdateAvoided": false,
+            "surfaceCandidates": 10,
+            "surfaceBroadPhaseCandidates": 5,
+            "simulationSubsteps": 3,
+            "simulationRecoveredBeyondLegacyCapMs": 68.20000000298022,
+            "simulationDroppedMs": 0,
+            "simulationRegistryMs": 58.400000005960464,
+            "presentationUpdateMs": 0.19999998807907104,
+            "cameraUpdateMs": 1,
+            "transitionUpdateMs": 0.10000000894069672,
+            "transitionWarmupPass": "HC-031W2A5",
+            "transitionWarmupPolicy": "actual_scene_target_incremental_per_root",
+            "transitionWarmupPreparedRoots": 18,
+            "transitionWarmupCompiledRoots": 0,
+            "transitionWarmupPendingRoots": 18,
+            "transitionWarmupTargetSceneCompiles": 0,
+            "transitionWarmupGeometryBoundsPrepared": 0,
+            "transitionWarmupYieldedIdleSlots": 0,
+            "transitionWarmupFailedRoots": 0,
+            "transitionWarmupLastRootName": "none",
+            "transitionWarmupLastStatus": "not_started",
+            "transitionWarmupLastDurationMs": 0,
+            "transitionGpuPrimingPass": "HC-031W2A5.3",
+            "transitionGpuPrimingPolicy": "early_offscreen_draw_before_shader_warmup_one_shared_renderable_per_idle_slot",
+            "transitionGpuPrimingTargetSize": 1,
+            "transitionGpuPrimingRootLevelStagingRetired": true,
+            "transitionGpuPrimingActiveBoundary": "surface_to_guide",
+            "transitionGpuPrimingQueuedRenderables": 66,
+            "transitionGpuPrimingPrimedRenderables": 37,
+            "transitionGpuPrimingFailedRenderables": 0,
+            "transitionGpuPrimingSequence": 37,
+            "transitionGpuPrimingLastRenderableName": "visual_composer_fallback",
+            "transitionGpuPrimingLastRootName": "pressure_fold_current_001",
+            "transitionGpuPrimingLastBoundary": "surface_to_guide",
+            "transitionGpuPrimingLastDurationMs": 1.4000000059604645,
+            "transitionGpuPrimingLastStatus": "primed_offscreen_draw",
+            "transitionGpuPrimingPeakDurationMs": 153.5,
+            "transitionGpuPrimingPeakRenderableName": "visual_composer_fallback",
+            "transitionGpuPrimingPeakRootName": "scar_memory_fleck_001",
+            "transitionLiveAdmissionPass": "HC-031W2A5.4",
+            "transitionLiveAdmissionPolicy": "primed_secondary_child_render_admission_authored_visibility_restored_each_callback",
+            "transitionLiveAdmissionMaxPerFrame": 8,
+            "transitionLiveAdmissionRecoveryMaxPerFrame": 3,
+            "transitionLiveAdmissionRenderBudgetMs": 90,
+            "transitionLiveAdmissionHardStallMs": 250,
+            "transitionLiveAdmissionActiveBoundary": "none",
+            "transitionLiveAdmissionSequence": 0,
+            "transitionLiveAdmissionAdmittedThisRender": 0,
+            "transitionLiveAdmissionEssentialThisRender": 0,
+            "transitionLiveAdmissionHiddenThisRender": 0,
+            "transitionLiveAdmissionDeferredPrimedThisRender": 0,
+            "transitionLiveAdmissionDeferredUnprimedThisRender": 0,
+            "transitionLiveAdmissionTotalAdmitted": 0,
+            "transitionLiveAdmissionTotalDeferredByBudget": 0,
+            "transitionLiveAdmissionTotalDeferredUnprimed": 0,
+            "transitionLiveAdmissionLastAdmittedRenderableName": "none",
+            "transitionLiveAdmissionLastAdmittedRootName": "none",
+            "transitionLiveAdmissionLastAdmittedBoundary": "none",
+            "transitionLiveAdmissionLastRenderMs": 49.70000000298023,
+            "transitionLiveDrawPass": "HC-031W2A5.4",
+            "transitionLiveDrawPolicy": "post_admission_pre_render_newly_drawable_child_attribution",
+            "transitionLiveDrawSequence": 0,
+            "transitionLiveDrawBoundary": "none",
+            "transitionLiveDrawNewlyDrawableCount": 0,
+            "transitionLiveDrawUnprimedCount": 0,
+            "transitionLiveDrawOverflowCount": 0,
+            "transitionLiveDrawItems": [],
+            "transitionActivationPass": "HC-031W2A5.2",
+            "transitionActivationPolicy": "root_level_first_draw_staging_retired_gpu_priming_prepares_renderables_offscreen",
+            "transitionActivationBoundary": "none",
+            "transitionActivationRenderBudgetMs": 0,
+            "transitionActivationPreparedRoots": 18,
+            "transitionActivationActivatedRoots": 0,
+            "transitionActivationPendingRequestedRoots": 0,
+            "transitionActivationDeferredByBudgetCount": 0,
+            "transitionActivationActivatedThisCallback": false,
+            "transitionActivationRootName": "none",
+            "transitionActivationLastRootName": "none",
+            "transitionActivationSequence": 0,
+            "transitionActivationLastRenderMs": 49.70000000298023,
+            "transitionActivationLastActivationRenderMs": 0,
+            "transitionActivationPeakRenderMs": 0,
+            "transitionActivationPeakRootName": "none",
+            "transitionActivationHiddenThisRender": 0,
+            "canvasWidth": 960,
+            "canvasHeight": 540,
+            "devicePixelRatio": 1
+          },
+          "lastRenderOwnerCensus": {
+            "pass": "HC-031W2A3",
+            "sampledAtRuntimeSeconds": 24.492,
+            "visibleRenderables": 242,
+            "estimatedDrawCalls": 242,
+            "estimatedTriangles": 69276,
+            "estimatedLineSegments": 260,
+            "wireframeRenderables": null,
+            "transparentZeroRenderables": 10,
+            "topOwners": [
+              {
+                "owner": "surface_wake_visual_embodiment_HC008C",
+                "renderables": 47,
+                "estimatedDrawCalls": 47,
+                "estimatedTriangles": 5276,
+                "estimatedLineSegments": 1,
+                "wireframeRenderables": null,
+                "transparentZeroRenderables": 10
+              },
+              {
+                "owner": "scar_contamination_plate_001",
+                "renderables": 23,
+                "estimatedDrawCalls": 23,
+                "estimatedTriangles": 2276,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "host_contact_shelf_HC031I4",
+                "renderables": 22,
+                "estimatedDrawCalls": 22,
+                "estimatedTriangles": 14208,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "membrane_pocket_surface_001",
+                "renderables": 21,
+                "estimatedDrawCalls": 21,
+                "estimatedTriangles": 12508,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "debug_player_core_001",
+                "renderables": 16,
+                "estimatedDrawCalls": 16,
+                "estimatedTriangles": 1660,
+                "estimatedLineSegments": 216,
+                "wireframeRenderables": null,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "guide_orbiter_folded_lantern_001",
+                "renderables": 13,
+                "estimatedDrawCalls": 13,
+                "estimatedTriangles": 4536,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "nursery_membrane_tender_001",
+                "renderables": 13,
+                "estimatedDrawCalls": 13,
+                "estimatedTriangles": 3968,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "flux_current_ribbon_001",
+                "renderables": 12,
+                "estimatedDrawCalls": 12,
+                "estimatedTriangles": 3312,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "player_seed_fluid_wake",
+                "renderables": 12,
+                "estimatedDrawCalls": 12,
+                "estimatedTriangles": 672,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "host_alpha_distant_silhouette_001",
+                "renderables": 10,
+                "estimatedDrawCalls": 10,
+                "estimatedTriangles": 4632,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "membrane_watcher_001",
+                "renderables": 10,
+                "estimatedDrawCalls": 10,
+                "estimatedTriangles": 2508,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "surface_wake_living_nursery_circuit_HC009C",
+                "renderables": 9,
+                "estimatedDrawCalls": 9,
+                "estimatedTriangles": 568,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              }
+            ]
+          },
+          "lastSlowestSampledSystems": [
+            {
+              "id": "coreSurfaceTruthSystem",
+              "lastMs": 5
+            },
+            {
+              "id": "surfaceWakeEcologicalCausalitySystem",
+              "lastMs": 1.5
+            },
+            {
+              "id": "coreGrowthSystem",
+              "lastMs": 1.2
+            },
+            {
+              "id": "playtestHudSystem",
+              "lastMs": 0.6
+            },
+            {
+              "id": "guidePromptSystem",
+              "lastMs": 0.5
+            }
+          ]
+        }
+      ],
+      "movementAndEventCounts": [
+        8,
+        53,
+        10,
+        28
+      ],
+      "raf": {
+        "samples": 236,
+        "p50": 83.39999999999782,
+        "p95": 183.40000000000146,
+        "p99": 249.89999999999418,
+        "max": 283.3000000000029,
+        "source": "separate browser RAF observer"
+      },
+      "buildId": "HC-031W1"
+    },
+    {
+      "mode": "ordinary-keyboard",
+      "start": {
+        "frames": 270,
+        "wallSeconds": 31.602,
+        "simSeconds": 26.014,
+        "discardedSeconds": 5.589,
+        "simToWallRatio": 0.823,
+        "callbackRateHz": 8.544,
+        "maxGapMs": 2963.8,
+        "gapCounts": {
+          "over100ms": 104,
+          "over250ms": 4,
+          "over1000ms": 1
+        },
+        "simulationCatchUp": {
+          "multiSubstepFrames": 269,
+          "recoveredBeyondLegacyCapSeconds": 12.564,
+          "maxStepSeconds": 0.05,
+          "maxCatchUpSeconds": 0.15,
+          "maxSubsteps": 3
+        },
+        "visibility": {
+          "hiddenFrames": 0,
+          "unfocusedFrames": 0,
+          "transitionsObserved": 0
+        }
+      },
+      "end": {
+        "frames": 551,
+        "wallSeconds": 60.252,
+        "simSeconds": 54.018,
+        "discardedSeconds": 6.235,
+        "simToWallRatio": 0.897,
+        "callbackRateHz": 9.145,
+        "maxGapMs": 2963.8,
+        "gapCounts": {
+          "over100ms": 232,
+          "over250ms": 5,
+          "over1000ms": 1
+        },
+        "simulationCatchUp": {
+          "multiSubstepFrames": 550,
+          "recoveredBeyondLegacyCapSeconds": 26.518,
+          "maxStepSeconds": 0.05,
+          "maxCatchUpSeconds": 0.15,
+          "maxSubsteps": 3
+        },
+        "visibility": {
+          "hiddenFrames": 0,
+          "unfocusedFrames": 0,
+          "transitionsObserved": 0
+        }
+      },
+      "decision": "retain fully contained observer windows",
+      "before": {
+        "LayoutDuration": 0.461281,
+        "RecalcStyleDuration": 0.108357,
+        "ScriptDuration": 29.500109,
+        "TaskDuration": 32.775958,
+        "JSHeapUsedSize": 51193376,
+        "JSHeapTotalSize": 80150528
+      },
+      "after": {
+        "LayoutDuration": 0.842134,
+        "RecalcStyleDuration": 0.21124,
+        "ScriptDuration": 56.211993,
+        "TaskDuration": 61.073382,
+        "JSHeapUsedSize": 63360564,
+        "JSHeapTotalSize": 88276992
+      },
+      "observerWindows": [
+        {
+          "firstFrame": 343,
+          "lastFrame": 433,
+          "cellId": "CELL_MEMBRANE_NURSERY_001",
+          "frames": 91,
+          "wallSeconds": 10.079,
+          "simSeconds": 9.842,
+          "discardedSeconds": 0.237,
+          "simToWallRatio": 0.976,
+          "callbackRateHz": 9.028,
+          "frameIntervalMs": {
+            "p50": 106.6,
+            "p95": 158,
+            "max": 294.6
+          },
+          "gapCounts": {
+            "over100ms": 57,
+            "over250ms": 1,
+            "over1000ms": 0
+          },
+          "simulationCatchUp": {
+            "p50Substeps": 3,
+            "p95Substeps": 3,
+            "maxSubsteps": 3,
+            "multiSubstepFrames": 91,
+            "recoveredBeyondLegacyCapSeconds": 5.292
+          },
+          "visibility": {
+            "hiddenFrames": 0,
+            "unfocusedFrames": 0,
+            "transitionsObserved": 0
+          },
+          "stageMs": {
+            "registry": {
+              "p50": 48.5,
+              "p95": 83.7
+            },
+            "otherUpdateAndCamera": {
+              "p50": 1.3,
+              "p95": 2.2
+            },
+            "simulationRegistry": {
+              "p50": 48.5,
+              "p95": 83.7
+            },
+            "presentationUpdate": {
+              "p50": 0.2,
+              "p95": 0.3
+            },
+            "cameraUpdate": {
+              "p50": 1,
+              "p95": 1.8
+            },
+            "transitionUpdate": {
+              "p50": 0.1,
+              "p95": 0.3
+            },
+            "render": {
+              "p50": 49.5,
+              "p95": 79.1
+            }
+          },
+          "lastRendererInfo": {
+            "calls": 293,
+            "triangles": 97256,
+            "points": 73,
+            "lines": 261,
+            "pulseFronts": 0,
+            "pulseFrontBudget": 3,
+            "pulseContours": 0,
+            "pulseContourSegments": 0,
+            "pulseReturnMotes": 0,
+            "contactFlashes": 0,
+            "transparentZeroCulled": 13,
+            "transparentRenderCandidates": 646,
+            "residencyMode": "none",
+            "residencyRootsCulled": 0,
+            "hubFoundationActive": false,
+            "hubSceneGraphRefreshIntervalSeconds": 0,
+            "hubSpatialReadabilityRefreshIntervalSeconds": 0,
+            "hubCachedSceneRoots": 0,
+            "hubFullSceneMatrixUpdateAvoided": false,
+            "surfaceCandidates": 10,
+            "surfaceBroadPhaseCandidates": 6,
+            "simulationSubsteps": 3,
+            "simulationRecoveredBeyondLegacyCapMs": 58.79999999701976,
+            "simulationDroppedMs": 0,
+            "simulationRegistryMs": 51.5,
+            "presentationUpdateMs": 0.19999998807907104,
+            "cameraUpdateMs": 0.9000000059604645,
+            "transitionUpdateMs": 0.20000000298023224,
+            "transitionWarmupPass": "HC-031W2A5",
+            "transitionWarmupPolicy": "actual_scene_target_incremental_per_root",
+            "transitionWarmupPreparedRoots": 18,
+            "transitionWarmupCompiledRoots": 0,
+            "transitionWarmupPendingRoots": 18,
+            "transitionWarmupTargetSceneCompiles": 0,
+            "transitionWarmupGeometryBoundsPrepared": 0,
+            "transitionWarmupYieldedIdleSlots": 0,
+            "transitionWarmupFailedRoots": 0,
+            "transitionWarmupLastRootName": "none",
+            "transitionWarmupLastStatus": "not_started",
+            "transitionWarmupLastDurationMs": 0,
+            "transitionGpuPrimingPass": "HC-031W2A5.3",
+            "transitionGpuPrimingPolicy": "early_offscreen_draw_before_shader_warmup_one_shared_renderable_per_idle_slot",
+            "transitionGpuPrimingTargetSize": 1,
+            "transitionGpuPrimingRootLevelStagingRetired": true,
+            "transitionGpuPrimingActiveBoundary": "surface_to_guide",
+            "transitionGpuPrimingQueuedRenderables": 22,
+            "transitionGpuPrimingPrimedRenderables": 81,
+            "transitionGpuPrimingFailedRenderables": 0,
+            "transitionGpuPrimingSequence": 81,
+            "transitionGpuPrimingLastRenderableName": "Mesh",
+            "transitionGpuPrimingLastRootName": "guide_threshold_gameplay_fill_HC007B",
+            "transitionGpuPrimingLastBoundary": "surface_to_guide",
+            "transitionGpuPrimingLastDurationMs": 2.9000000059604645,
+            "transitionGpuPrimingLastStatus": "primed_offscreen_draw",
+            "transitionGpuPrimingPeakDurationMs": 157.09999999403954,
+            "transitionGpuPrimingPeakRenderableName": "split_protective_seed_shell_petal",
+            "transitionGpuPrimingPeakRootName": "guide_threshold_flux_mote_001",
+            "transitionLiveAdmissionPass": "HC-031W2A5.4",
+            "transitionLiveAdmissionPolicy": "primed_secondary_child_render_admission_authored_visibility_restored_each_callback",
+            "transitionLiveAdmissionMaxPerFrame": 8,
+            "transitionLiveAdmissionRecoveryMaxPerFrame": 3,
+            "transitionLiveAdmissionRenderBudgetMs": 90,
+            "transitionLiveAdmissionHardStallMs": 250,
+            "transitionLiveAdmissionActiveBoundary": "none",
+            "transitionLiveAdmissionSequence": 0,
+            "transitionLiveAdmissionAdmittedThisRender": 0,
+            "transitionLiveAdmissionEssentialThisRender": 0,
+            "transitionLiveAdmissionHiddenThisRender": 0,
+            "transitionLiveAdmissionDeferredPrimedThisRender": 0,
+            "transitionLiveAdmissionDeferredUnprimedThisRender": 0,
+            "transitionLiveAdmissionTotalAdmitted": 0,
+            "transitionLiveAdmissionTotalDeferredByBudget": 0,
+            "transitionLiveAdmissionTotalDeferredUnprimed": 0,
+            "transitionLiveAdmissionLastAdmittedRenderableName": "none",
+            "transitionLiveAdmissionLastAdmittedRootName": "none",
+            "transitionLiveAdmissionLastAdmittedBoundary": "none",
+            "transitionLiveAdmissionLastRenderMs": 41.29999999701977,
+            "transitionLiveDrawPass": "HC-031W2A5.4",
+            "transitionLiveDrawPolicy": "post_admission_pre_render_newly_drawable_child_attribution",
+            "transitionLiveDrawSequence": 0,
+            "transitionLiveDrawBoundary": "none",
+            "transitionLiveDrawNewlyDrawableCount": 0,
+            "transitionLiveDrawUnprimedCount": 0,
+            "transitionLiveDrawOverflowCount": 0,
+            "transitionLiveDrawItems": [],
+            "transitionActivationPass": "HC-031W2A5.2",
+            "transitionActivationPolicy": "root_level_first_draw_staging_retired_gpu_priming_prepares_renderables_offscreen",
+            "transitionActivationBoundary": "none",
+            "transitionActivationRenderBudgetMs": 0,
+            "transitionActivationPreparedRoots": 18,
+            "transitionActivationActivatedRoots": 0,
+            "transitionActivationPendingRequestedRoots": 0,
+            "transitionActivationDeferredByBudgetCount": 0,
+            "transitionActivationActivatedThisCallback": false,
+            "transitionActivationRootName": "none",
+            "transitionActivationLastRootName": "none",
+            "transitionActivationSequence": 0,
+            "transitionActivationLastRenderMs": 41.29999999701977,
+            "transitionActivationLastActivationRenderMs": 0,
+            "transitionActivationPeakRenderMs": 0,
+            "transitionActivationPeakRootName": "none",
+            "transitionActivationHiddenThisRender": 0,
+            "canvasWidth": 960,
+            "canvasHeight": 540,
+            "devicePixelRatio": 1
+          },
+          "lastRenderOwnerCensus": {
+            "pass": "HC-031W2A3",
+            "sampledAtRuntimeSeconds": 42.969,
+            "visibleRenderables": 260,
+            "estimatedDrawCalls": 260,
+            "estimatedTriangles": 70748,
+            "estimatedLineSegments": 260,
+            "wireframeRenderables": null,
+            "transparentZeroRenderables": 13,
+            "topOwners": [
+              {
+                "owner": "surface_wake_visual_embodiment_HC008C",
+                "renderables": 47,
+                "estimatedDrawCalls": 47,
+                "estimatedTriangles": 5276,
+                "estimatedLineSegments": 1,
+                "wireframeRenderables": null,
+                "transparentZeroRenderables": 10
+              },
+              {
+                "owner": "host_contact_shelf_HC031I4",
+                "renderables": 32,
+                "estimatedDrawCalls": 32,
+                "estimatedTriangles": 14568,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 3
+              },
+              {
+                "owner": "scar_contamination_plate_001",
+                "renderables": 23,
+                "estimatedDrawCalls": 23,
+                "estimatedTriangles": 2276,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "membrane_pocket_surface_001",
+                "renderables": 21,
+                "estimatedDrawCalls": 21,
+                "estimatedTriangles": 12508,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "debug_player_core_001",
+                "renderables": 16,
+                "estimatedDrawCalls": 16,
+                "estimatedTriangles": 1660,
+                "estimatedLineSegments": 216,
+                "wireframeRenderables": null,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "guide_orbiter_folded_lantern_001",
+                "renderables": 13,
+                "estimatedDrawCalls": 13,
+                "estimatedTriangles": 4536,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "nursery_membrane_tender_001",
+                "renderables": 13,
+                "estimatedDrawCalls": 13,
+                "estimatedTriangles": 3968,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "flux_current_ribbon_001",
+                "renderables": 12,
+                "estimatedDrawCalls": 12,
+                "estimatedTriangles": 3312,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "player_seed_fluid_wake",
+                "renderables": 12,
+                "estimatedDrawCalls": 12,
+                "estimatedTriangles": 672,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "surface_wake_living_nursery_circuit_HC009C",
+                "renderables": 11,
+                "estimatedDrawCalls": 11,
+                "estimatedTriangles": 1328,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "host_alpha_distant_silhouette_001",
+                "renderables": 10,
+                "estimatedDrawCalls": 10,
+                "estimatedTriangles": 4632,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              },
+              {
+                "owner": "membrane_watcher_001",
+                "renderables": 10,
+                "estimatedDrawCalls": 10,
+                "estimatedTriangles": 2508,
+                "estimatedLineSegments": 0,
+                "wireframeRenderables": 0,
+                "transparentZeroRenderables": 0
+              }
+            ]
+          },
+          "lastSlowestSampledSystems": [
+            {
+              "id": "coreSurfaceTruthSystem",
+              "lastMs": 4.1
+            },
+            {
+              "id": "surfaceWakeEcologicalCausalitySystem",
+              "lastMs": 1.9
+            },
+            {
+              "id": "coreGrowthSystem",
+              "lastMs": 0.7
+            },
+            {
+              "id": "playtestHudSystem",
+              "lastMs": 0.7
+            },
+            {
+              "id": "surfaceWakeGameplaySystem",
+              "lastMs": 0.6
+            }
+          ]
+        }
+      ],
+      "movementAndEventCounts": [
+        54,
+        107,
+        28,
+        112
+      ],
+      "raf": {
+        "samples": 277,
+        "p50": 100,
+        "p95": 150,
+        "p99": 216.6999999999971,
+        "max": 300,
+        "source": "separate browser RAF observer"
+      },
+      "buildId": "HC-031W1"
+    }
+  ],
+  "pageErrors": [],
+  "viteReadyMs": 357.1055000000006,
+  "browserReadyMs": 5001.3133,
+  "domReadyMs": 68901.731,
+  "appProbeReadyMs": 70820.1054,
+  "webgl": {
+    "drawingBuffer": [
+      960,
+      540
+    ],
+    "vendor": "Google Inc. (NVIDIA)",
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce GTX 1070 Ti (0x00001B82) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "visible": true,
+    "focused": true
+  },
+  "result": "measured-limited-surface-only"
+}

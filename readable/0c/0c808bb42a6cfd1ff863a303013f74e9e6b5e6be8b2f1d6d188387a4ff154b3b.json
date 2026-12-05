@@ -1,0 +1,167 @@
+{
+  "base": "4d375086969984b4d962c4864ebb97e44022bb9c",
+  "files": [
+    {
+      "path": "src/routes/VascularRhythmRouteSystem.js",
+      "change": "modified",
+      "sha256": "afab93dba57a328625dc9d5d6dd4f1abcf87de73684be3acbeb047c138fd7a67",
+      "blob": "8007c5132af2a5951365a43a4b4aa369ba816677"
+    },
+    {
+      "path": "scripts/testCC01VascularEligibilityJourney.mjs",
+      "change": "added",
+      "sha256": "3247b8b1787efc6c3a5e636aa359e67a01e43fa39ed907f398ff55da605f1bcd",
+      "blob": "87895f29e4219c5bb71379a8b6898b371dd5049d"
+    },
+    {
+      "path": "scripts/testCC01VascularResidualRecovery.mjs",
+      "change": "added",
+      "sha256": "a0cb9c865f6b6462569d10c00b8a87812139741abbe13a1d03a5d09ce18e7d99",
+      "blob": "df65f7a2724686937554fe847e931bd46fd00120"
+    }
+  ],
+  "patch": "E:\\BLOB-CC01-I2\\evidence\\CC01-I2-only.patch",
+  "patchSHA256": "b4bccafd84e820c18b3c3982314001d0ede40169e4d53bd0e3e2d03320f4519a",
+  "verifiedAgainstBaseIndex": true,
+  "parity": {
+    "maintained": {
+      "tests": 210,
+      "pass": 210,
+      "fail": 0,
+      "skipped": 0,
+      "todo": 0
+    },
+    "supplemental": [
+      {
+        "name": "verifyWave1CoreProfiles",
+        "exit": 0,
+        "signal": null,
+        "tail": [
+          "┌──────────┬────────┬──────────┬───────────┐",
+          "│ (index)  │ charge │ recovery │ endurance │",
+          "├──────────┼────────┼──────────┼───────────┤",
+          "│ deep     │ 0.86   │ 1.5      │ 1.55      │",
+          "│ inner    │ 1.02   │ 1.05     │ 1.05      │",
+          "│ membrane │ 1.18   │ 0.65     │ 0.72      │",
+          "│ balanced │ 1.02   │ 1.067    │ 1.107     │",
+          "└──────────┴────────┴──────────┴───────────┘"
+        ]
+      },
+      {
+        "name": "checkC63HubRouteAccess",
+        "exit": 0,
+        "signal": null,
+        "tail": [
+          "C63 static route contract: PASS (5 assertions)"
+        ]
+      },
+      {
+        "name": "validateRecipeDataLoad",
+        "exit": 0,
+        "signal": null,
+        "tail": [
+          "RecipeDataSystem loadAll validation passed. Build: HC-015N"
+        ]
+      },
+      {
+        "name": "smokeHC031W1StabilizedAimLocalContact",
+        "exit": 0,
+        "signal": null,
+        "tail": [
+          "HC031W1 stabilized aim + local contact smoke PASS",
+          "- pre-entry remote Gathering Ground relationship preserved",
+          "- local Watcher/Relay nouns share camera targeting vocabulary",
+          "- LT+RS deliberately redirects Stabilize relationship between local organisms",
+          "- far macro relationship suppressed after territory entry",
+          "- 3 authored Gathering Ground crawlable surfaces visible to CoreSurfaceTruthSystem"
+        ]
+      },
+      {
+        "name": "smokeHC031U21RelationshipIntentLatch",
+        "exit": 0,
+        "signal": null,
+        "tail": [
+          "HC031U2.1 relationship intent latch smoke PASS",
+          "- LIFE 6/6",
+          "- LOOP 2",
+          "- MEM coherent",
+          "- Watcher interruptions 1"
+        ]
+      },
+      {
+        "name": "validateLS1BLivingSiltMaterialCycle",
+        "exit": 0,
+        "signal": null,
+        "tail": [
+          "[LS1B] 20-minute conserved cycle: 128 releases, 122 refills, 946 bounded events; first route absorption triggered once",
+          "[LS1B] pulses, garden Stabilize, in-cell-only time, stable instances, no duplicate credits, region mount/unmount PASS"
+        ]
+      },
+      {
+        "name": "validateHC016QTenderCompanion",
+        "exit": 0,
+        "signal": null,
+        "tail": [
+          "[HC016Q] Nursery Membrane Tender identified + care companion role PASS",
+          "[HC016Q] Guide navigation authority remains separate PASS"
+        ]
+      },
+      {
+        "name": "validateHC031C2FragmentFieldCapture",
+        "exit": 0,
+        "signal": null,
+        "tail": [
+          "HC031C2 fragment field capture PASS (numerical contact at 0.500s)"
+        ]
+      },
+      {
+        "name": "validateHC031DRuptureConsequence",
+        "exit": 0,
+        "signal": null,
+        "tail": [
+          "HC031D rupture consequence PASS"
+        ]
+      }
+    ],
+    "mountedHub": 18,
+    "connected": 25,
+    "receipt": {
+      "expected": 18,
+      "passed": 18,
+      "failed": 0,
+      "complete": true
+    },
+    "build": {
+      "files": 541,
+      "unchangedStatic": 536,
+      "changedGenerated": [
+        "assets/ChemistryDebugPanel.js",
+        "assets/index.js",
+        "assets/RecipeDebugOverlay.js",
+        "assets/RuntimeDiagnosticSummary.js"
+      ],
+      "entryChanged": true
+    }
+  },
+  "lifecycle": [
+    {
+      "report": "E:\\BLOB-CC01-I2\\evidence\\lifecycle-verified-deep.json",
+      "checks": 34,
+      "layout": "deep"
+    },
+    {
+      "report": "E:\\BLOB-CC01-I2\\evidence\\lifecycle-verified-neutral.json",
+      "checks": 34,
+      "layout": "neutral"
+    },
+    {
+      "report": "E:\\BLOB-CC01-I2\\evidence\\lifecycle-verified-deep-swap.json",
+      "checks": 34,
+      "layout": "deep-swap"
+    }
+  ],
+  "sourceChanges": [
+    "src/routes/VascularRhythmRouteSystem.js"
+  ],
+  "originalConflictEvidence": "E:\\BLOB-CC01-I2\\evidence\\CC01-I1-original-conflict.json"
+}

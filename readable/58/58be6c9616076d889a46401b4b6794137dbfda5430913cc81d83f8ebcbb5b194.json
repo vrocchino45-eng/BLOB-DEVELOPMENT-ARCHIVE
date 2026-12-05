@@ -1,0 +1,1628 @@
+{
+  "baseline": "8a15b59530733fdccc61118b4d8f14174f49566a",
+  "ancestry": [
+    "8a15b59530733fdccc61118b4d8f14174f49566a",
+    "4d375086969984b4d962c4864ebb97e44022bb9c",
+    "a38e7401d9f929a96f17bfee84cde7e303fd3456",
+    "f6d2ef390a62fabe2331cd2d8744dc5e8460b3a5",
+    "e574d8b7f8c65b1ef20b6abed3425a760e9201ce",
+    "0f756ffc65d2881ddfe326b8e66347474a0e4659",
+    "a23981a17e2fbaf5a40c3ec97a06c56d8b555c87"
+  ],
+  "manifestSHA256": "ed0224acdfab06efbbcbb73495748959eb58536d09fe82ea96fea6a911e17858",
+  "approved": [
+    {
+      "path": "src/routes/VascularRhythmRouteSystem.js",
+      "change": "modified",
+      "sha256": "afab93dba57a328625dc9d5d6dd4f1abcf87de73684be3acbeb047c138fd7a67",
+      "blob": "8007c5132af2a5951365a43a4b4aa369ba816677"
+    },
+    {
+      "path": "scripts/testCC01VascularEligibilityJourney.mjs",
+      "change": "added",
+      "sha256": "3247b8b1787efc6c3a5e636aa359e67a01e43fa39ed907f398ff55da605f1bcd",
+      "blob": "87895f29e4219c5bb71379a8b6898b371dd5049d"
+    },
+    {
+      "path": "scripts/testCC01VascularResidualRecovery.mjs",
+      "change": "added",
+      "sha256": "a0cb9c865f6b6462569d10c00b8a87812139741abbe13a1d03a5d09ce18e7d99",
+      "blob": "df65f7a2724686937554fe847e931bd46fd00120"
+    }
+  ],
+  "remote": {
+    "heads": [
+      [
+        "9ce089355a808b1418277e11530cdd12780582a3",
+        "refs/heads/BLOB-BOT0"
+      ],
+      [
+        "561f491d452a7e2d8584786ec93bd35005631f5f",
+        "refs/heads/BLOB-C0D0"
+      ],
+      [
+        "a3494c416e8377b079c28049133b48f5df7e12b2",
+        "refs/heads/BLOB-C0E1"
+      ],
+      [
+        "df1f20b63a771d04fd8306bd167cf6db110219f8",
+        "refs/heads/BLOB-COC"
+      ],
+      [
+        "26e8cda5e8237252a822cba271849076252da1da",
+        "refs/heads/CONNECTION-61"
+      ],
+      [
+        "aa1cb341b077cbdb6f00da039d3685c1271c3589",
+        "refs/heads/GSL-4E2G+"
+      ],
+      [
+        "abdbaae2fcd755655ca03d56c0982e6d9acafc40",
+        "refs/heads/HC031K-Surface-Contact-Intent-Lock"
+      ],
+      [
+        "8e595ad46e0839ba693fb6af22aaea01bce49e10",
+        "refs/heads/HC031N1-Physical-Language-Casual-Continuity"
+      ],
+      [
+        "991b711ec0fb7620a9136f5cf7fceb099ac670b2",
+        "refs/heads/HC031N1-Physical-Language-Casual-Continuity-"
+      ],
+      [
+        "790db59253233cd9f7b22e29e4f0295e54cc1a6f",
+        "refs/heads/HC031N2-Reaquire-Closure"
+      ],
+      [
+        "22eafefd9c856888669c93f5340f27587304970b",
+        "refs/heads/HC031O-Host-Continuation-first-Route-Legibility"
+      ],
+      [
+        "f7d5e3d2f996e4b191c77a2865fd107357245f5d",
+        "refs/heads/HC031P-First-Host-Destination-Commitment"
+      ],
+      [
+        "470d173bdcca1e6027f662ddb3764c926d005672",
+        "refs/heads/HC031P1-First-Destination-Commitment-Unblock"
+      ],
+      [
+        "353384f0c41ec01a29cc9e2784277734b3a0ec88",
+        "refs/heads/HC031Q-Return-Consequence-Canonicalization"
+      ],
+      [
+        "de10cf3df2c681048726e76241aaa31d27f5588e",
+        "refs/heads/HC031R-Vascular-Relationship-Currentization"
+      ],
+      [
+        "51369fa86f3bbea45039e020cf0c3edd3a50f3c5",
+        "refs/heads/HC031S-HC031T-Combined"
+      ],
+      [
+        "0c3b06e265e138be90ea6f54e28858fd1ac8c21f",
+        "refs/heads/HC031U-Gathering-Ground-Alive-Pass-1"
+      ],
+      [
+        "9211d78ff608c38f71ca914a28e18c7eb5cf8a54",
+        "refs/heads/HC031V-Living-Response-Readability-Telemetry-Truth"
+      ],
+      [
+        "44db037390f4cf96e371f5ea8358636a813d019d",
+        "refs/heads/HC031W-Controller-Targeting-Surface-Interaction-Audit"
+      ],
+      [
+        "1dbcd2a6bfd0f269763d9b4ea687913868cce114",
+        "refs/heads/LS1A-Silt-Habitat-Foundation"
+      ],
+      [
+        "0f756ffc65d2881ddfe326b8e66347474a0e4659",
+        "refs/heads/baseline/wc01-admitted-v1"
+      ],
+      [
+        "0bf8ec000d5a8ce0b322713a0dca08f52de25050",
+        "refs/heads/experiment/hc031h-planted-contact-support"
+      ],
+      [
+        "aa83e2fddd654138a2fa08006b0a854f551c57f5",
+        "refs/heads/feature/hc031i-host-contact-ecology"
+      ],
+      [
+        "0bf8ec000d5a8ce0b322713a0dca08f52de25050",
+        "refs/heads/feature/hc032a-surface-wake-contact-ecology"
+      ],
+      [
+        "29c528fb7afc415962470ef434a444a883de3888",
+        "refs/heads/feature/w1-core-engine"
+      ],
+      [
+        "0dbc61f88b0103b40fd1c88448b4c3d530529996",
+        "refs/heads/feature/w1-feedback-state"
+      ],
+      [
+        "6a82239dd864f7bef95afd559bbe135e7240c8e7",
+        "refs/heads/feature/w1-host-response"
+      ],
+      [
+        "c9e9370d8f8d96e462547e80faf218d412d4a9fa",
+        "refs/heads/feature/w1-verb-interaction"
+      ],
+      [
+        "d7517ee78361bed2c50dc726472b9a2aa099331a",
+        "refs/heads/integration/wave-1"
+      ],
+      [
+        "0bf8ec000d5a8ce0b322713a0dca08f52de25050",
+        "refs/heads/main"
+      ]
+    ],
+    "trackingMatches": 30,
+    "method": "git ls-remote --heads; no fetch",
+    "headCount": 30,
+    "trackingMismatches": []
+  },
+  "states": {
+    "E:\\BLOB-CC01-I3\\repository": {
+      "head": "8a15b59530733fdccc61118b4d8f14174f49566a",
+      "branch": "integration/cc01-p1",
+      "refs": [
+        "refs/heads/integration/cc01-p1 8a15b59530733fdccc61118b4d8f14174f49566a",
+        "refs/heads/integration/ch03-p1 4d375086969984b4d962c4864ebb97e44022bb9c",
+        "refs/remotes/origin/integration/ch03-p1 4d375086969984b4d962c4864ebb97e44022bb9c"
+      ],
+      "worktrees": "worktree E:/BLOB-CC01-I3/repository\nHEAD 8a15b59530733fdccc61118b4d8f14174f49566a\nbranch refs/heads/integration/cc01-p1",
+      "index": "84fe9104227a01a9395f4a39e98635581533e18cc4e5550ffdacdf7ef5704e38",
+      "status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dirty": []
+    },
+    "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-HOST-CORE": {
+      "head": "d7517ee78361bed2c50dc726472b9a2aa099331a",
+      "branch": "feature/f1-flow-silt-circuit",
+      "refs": [
+        "refs/heads/BACKUP-HC031N1-WRONG-PARENT 991b711ec0fb7620a9136f5cf7fceb099ac670b2",
+        "refs/heads/BLOB-BOT0 a1d676d13d7a0d771c7a42a70c9407379689f787",
+        "refs/heads/BLOB-C0D0 561f491d452a7e2d8584786ec93bd35005631f5f",
+        "refs/heads/BLOB-C0E1 a3494c416e8377b079c28049133b48f5df7e12b2",
+        "refs/heads/BLOB-COC df1f20b63a771d04fd8306bd167cf6db110219f8",
+        "refs/heads/CONNECTION-61 26e8cda5e8237252a822cba271849076252da1da",
+        "refs/heads/GSL-4E2G+ aa1cb341b077cbdb6f00da039d3685c1271c3589",
+        "refs/heads/HC031K-Surface-Contact-Intent-Lock abdbaae2fcd755655ca03d56c0982e6d9acafc40",
+        "refs/heads/HC031N1-Physical-Language-Casual-Continuity 8e595ad46e0839ba693fb6af22aaea01bce49e10",
+        "refs/heads/HC031N1-Physical-Language-Casual-Continuity- 991b711ec0fb7620a9136f5cf7fceb099ac670b2",
+        "refs/heads/HC031N2-Reaquire-Closure 790db59253233cd9f7b22e29e4f0295e54cc1a6f",
+        "refs/heads/HC031O-Host-Continuation-first-Route-Legibility 22eafefd9c856888669c93f5340f27587304970b",
+        "refs/heads/HC031P-First-Host-Destination-Commitment f7d5e3d2f996e4b191c77a2865fd107357245f5d",
+        "refs/heads/HC031P1-First-Destination-Commitment-Unblock 470d173bdcca1e6027f662ddb3764c926d005672",
+        "refs/heads/HC031Q-Return-Consequence-Canonicalization 353384f0c41ec01a29cc9e2784277734b3a0ec88",
+        "refs/heads/HC031R-Vascular-Relationship-Currentization de10cf3df2c681048726e76241aaa31d27f5588e",
+        "refs/heads/HC031S-HC031T-Combined 51369fa86f3bbea45039e020cf0c3edd3a50f3c5",
+        "refs/heads/HC031U-Gathering-Ground-Alive-Pass-1 0c3b06e265e138be90ea6f54e28858fd1ac8c21f",
+        "refs/heads/HC031V-Living-Response-Readability-Telemetry-Truth 9211d78ff608c38f71ca914a28e18c7eb5cf8a54",
+        "refs/heads/HC031W-Controller-Targeting-Surface-Interaction-Audit 44db037390f4cf96e371f5ea8358636a813d019d",
+        "refs/heads/LS1A-Silt-Habitat-Foundation 1dbcd2a6bfd0f269763d9b4ea687913868cce114",
+        "refs/heads/experiment/hc031h-planted-contact-support 0bf8ec000d5a8ce0b322713a0dca08f52de25050",
+        "refs/heads/feature/f1-flow-silt-circuit d7517ee78361bed2c50dc726472b9a2aa099331a",
+        "refs/heads/feature/hc031i-host-contact-ecology aa83e2fddd654138a2fa08006b0a854f551c57f5",
+        "refs/heads/feature/hc032a-surface-wake-contact-ecology 0bf8ec000d5a8ce0b322713a0dca08f52de25050",
+        "refs/heads/feature/w1-core-engine 29c528fb7afc415962470ef434a444a883de3888",
+        "refs/heads/feature/w1-feedback-state 0dbc61f88b0103b40fd1c88448b4c3d530529996",
+        "refs/heads/feature/w1-host-response 6a82239dd864f7bef95afd559bbe135e7240c8e7",
+        "refs/heads/feature/w1-verb-interaction 9721c416383e5b8cecbf82f29f74332ca68028e8",
+        "refs/heads/integration/wave-1 d7517ee78361bed2c50dc726472b9a2aa099331a",
+        "refs/heads/main 0bf8ec000d5a8ce0b322713a0dca08f52de25050",
+        "refs/remotes/origin/BLOB-BOT0 9ce089355a808b1418277e11530cdd12780582a3",
+        "refs/remotes/origin/BLOB-C0D0 561f491d452a7e2d8584786ec93bd35005631f5f",
+        "refs/remotes/origin/BLOB-C0E1 a3494c416e8377b079c28049133b48f5df7e12b2",
+        "refs/remotes/origin/BLOB-COC df1f20b63a771d04fd8306bd167cf6db110219f8",
+        "refs/remotes/origin/CONNECTION-61 26e8cda5e8237252a822cba271849076252da1da",
+        "refs/remotes/origin/GSL-4E2G+ aa1cb341b077cbdb6f00da039d3685c1271c3589",
+        "refs/remotes/origin/HC031K-Surface-Contact-Intent-Lock abdbaae2fcd755655ca03d56c0982e6d9acafc40",
+        "refs/remotes/origin/HC031N1-Physical-Language-Casual-Continuity 8e595ad46e0839ba693fb6af22aaea01bce49e10",
+        "refs/remotes/origin/HC031N1-Physical-Language-Casual-Continuity- 991b711ec0fb7620a9136f5cf7fceb099ac670b2",
+        "refs/remotes/origin/HC031N2-Reaquire-Closure 790db59253233cd9f7b22e29e4f0295e54cc1a6f",
+        "refs/remotes/origin/HC031O-Host-Continuation-first-Route-Legibility 22eafefd9c856888669c93f5340f27587304970b",
+        "refs/remotes/origin/HC031P-First-Host-Destination-Commitment f7d5e3d2f996e4b191c77a2865fd107357245f5d",
+        "refs/remotes/origin/HC031P1-First-Destination-Commitment-Unblock 470d173bdcca1e6027f662ddb3764c926d005672",
+        "refs/remotes/origin/HC031Q-Return-Consequence-Canonicalization 353384f0c41ec01a29cc9e2784277734b3a0ec88",
+        "refs/remotes/origin/HC031R-Vascular-Relationship-Currentization de10cf3df2c681048726e76241aaa31d27f5588e",
+        "refs/remotes/origin/HC031S-HC031T-Combined 51369fa86f3bbea45039e020cf0c3edd3a50f3c5",
+        "refs/remotes/origin/HC031U-Gathering-Ground-Alive-Pass-1 0c3b06e265e138be90ea6f54e28858fd1ac8c21f",
+        "refs/remotes/origin/HC031V-Living-Response-Readability-Telemetry-Truth 9211d78ff608c38f71ca914a28e18c7eb5cf8a54",
+        "refs/remotes/origin/HC031W-Controller-Targeting-Surface-Interaction-Audit 44db037390f4cf96e371f5ea8358636a813d019d",
+        "refs/remotes/origin/HEAD 0bf8ec000d5a8ce0b322713a0dca08f52de25050",
+        "refs/remotes/origin/LS1A-Silt-Habitat-Foundation 1dbcd2a6bfd0f269763d9b4ea687913868cce114",
+        "refs/remotes/origin/baseline/wc01-admitted-v1 0f756ffc65d2881ddfe326b8e66347474a0e4659",
+        "refs/remotes/origin/experiment/hc031h-planted-contact-support 0bf8ec000d5a8ce0b322713a0dca08f52de25050",
+        "refs/remotes/origin/feature/hc031i-host-contact-ecology aa83e2fddd654138a2fa08006b0a854f551c57f5",
+        "refs/remotes/origin/feature/hc032a-surface-wake-contact-ecology 0bf8ec000d5a8ce0b322713a0dca08f52de25050",
+        "refs/remotes/origin/feature/w1-core-engine 29c528fb7afc415962470ef434a444a883de3888",
+        "refs/remotes/origin/feature/w1-feedback-state 0dbc61f88b0103b40fd1c88448b4c3d530529996",
+        "refs/remotes/origin/feature/w1-host-response 6a82239dd864f7bef95afd559bbe135e7240c8e7",
+        "refs/remotes/origin/feature/w1-verb-interaction c9e9370d8f8d96e462547e80faf218d412d4a9fa",
+        "refs/remotes/origin/integration/wave-1 d7517ee78361bed2c50dc726472b9a2aa099331a",
+        "refs/remotes/origin/main 0bf8ec000d5a8ce0b322713a0dca08f52de25050",
+        "refs/stash 130bde162d0134d6f15a943368b914c9bbbf4b5c"
+      ],
+      "worktrees": "worktree C:/Users/vrocc_000/Documents/GitHub/BLOB-HOST-CORE\nHEAD d7517ee78361bed2c50dc726472b9a2aa099331a\nbranch refs/heads/feature/f1-flow-silt-circuit",
+      "index": "f5e3ff928274fce485b969bbce99f10beaae4a1801df7dee06b8bb19a29bca3a",
+      "status": "1b8c977fb80d20efc157d2b5fbd59b4528bda1b2cc26fc086e1fa7a2a48e9322",
+      "dirty": [
+        {
+          "status": " M",
+          "path": "index.html",
+          "sha256": "7195aaae3a428ca0d567639249670e85895949b3ebe0a926c75c0f1c600f15ca"
+        },
+        {
+          "status": " M",
+          "path": "src/contact/SiltTrajectoryMemory.js",
+          "sha256": "1de5c25bbd50d869b79a8fd040a332b5b837a5bea320e0a68e1fcbc39fd4790a"
+        },
+        {
+          "status": " M",
+          "path": "src/core/GameRuntime.js",
+          "sha256": "ad1b2eaae073386d7f9689e821adf63e7f2a9bcec6156d95618dc80d25594c68"
+        },
+        {
+          "status": " M",
+          "path": "src/core/SessionTelemetrySystem.js",
+          "sha256": "5937791f5a19f532b8a8a6057061df5f21cf7d58dc2eb8049bf6a254ac3557af"
+        },
+        {
+          "status": " M",
+          "path": "src/debug/WorldObjectCensusSystem.js",
+          "sha256": "0c72ad910e7b126dfca003b1bc8e2572bd794fbb3545050cd6ab03ae187d6bd0"
+        },
+        {
+          "status": " M",
+          "path": "src/hub/HubChamberFoundationSystem.js",
+          "sha256": "604d1dea3113d2c10afc17adf055b702602ce19e3e5c30c9e2d39a5de84c59a6"
+        },
+        {
+          "status": " M",
+          "path": "src/input/InputSystem.js",
+          "sha256": "178f4a90cc5a71313ff0504dfe7d6a8390e7078976855d14c290e082d2b14b9c"
+        },
+        {
+          "status": " M",
+          "path": "src/main.js",
+          "sha256": "e716160e99559948e9d3177826b00dfc51d84c0e5c38bef114000f92454e19ab"
+        },
+        {
+          "status": " M",
+          "path": "src/morph/LocalCellBoundaryMorphSystem.js",
+          "sha256": "9f2550989edce742af91129c0124c12d058774453d219c0f818705b5d0f0c256"
+        },
+        {
+          "status": " M",
+          "path": "src/player/CoreRadialPerformanceSystem.js",
+          "sha256": "9f6ad9b0aff44be1cacdfa123a0e01f96352bc80bbb94d1a56ae993c49c3e04d"
+        },
+        {
+          "status": " M",
+          "path": "src/routes/GraveMemoryRouteSystem.js",
+          "sha256": "701dcbf25c2b39e3e8f89db996ff3ec0d6cf17e7d18ee3e7c01fcfa9d3e0bad5"
+        },
+        {
+          "status": " M",
+          "path": "src/routes/SiltPressureRouteSystem.js",
+          "sha256": "9d245e41fd5beaf9860d9b57524498ff22544434aab430089687d76d7d2f3b11"
+        },
+        {
+          "status": " M",
+          "path": "src/routes/VascularRhythmRouteSystem.js",
+          "sha256": "44dab480f6514db9d5b3c8c9670ab27c9e43839a7d2b8a8f64c2814974c74c5c"
+        },
+        {
+          "status": " M",
+          "path": "src/targeting/TargetingSystem.js",
+          "sha256": "db3deb3c75ebe9b95e81ae8f6599c06ac0e252d61de95e65085e20cb959b0068"
+        },
+        {
+          "status": " M",
+          "path": "src/ui/PlaytestHudSystem.js",
+          "sha256": "f88a91a2d8ed50386f6555a2f336fe2c3542315d08490d5918400980dcd39ab8"
+        },
+        {
+          "status": " M",
+          "path": "src/ui/QuickLookInspectorSystem.js",
+          "sha256": "a3748a16f62c6ce935d8bae4754e520689c93a3eae2d5456f3d78e672a4f6e5d"
+        },
+        {
+          "status": " M",
+          "path": "src/ui/StatusPageSystem.js",
+          "sha256": "5b037acdb1e43c220d1af9f3844252a6db617b8ed53ba0790b98da5821a1d64b"
+        },
+        {
+          "status": " M",
+          "path": "src/world/RegionalTerritoryDefinitions.js",
+          "sha256": "74e36f349a363effd3dc7f5037b3436f2499f6437f89000e545fbc8669de3413"
+        },
+        {
+          "status": " M",
+          "path": "src/world/RegionalTerritoryExpansion.js",
+          "sha256": "b655726d7a456ee65fab4b0544004f278d3466fa7d467d43d5c04aae2643102b"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/README.md",
+          "sha256": "be6b1fd39355c288294d577c15216f4429ba9c409aa54027d169b3faefef52e5"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/github/README.md",
+          "sha256": "f063b557c6bd46fb67a1b7a463b1d9355a78696bf4df61f0c220c58666cf5162"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/github/issues/P01-A-shelf-connector.md",
+          "sha256": "dfcc1fa6f4d815a75ce16a5725ad87bd4c872b0b95b7f59e401b437c83577e99"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/github/issues/P01-B-shelf-cues.md",
+          "sha256": "69bc230d9314bda8042eb94424c36895b5fa1eb69141001bfde494d6392bd202"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/github/issues/P02-vascular.md",
+          "sha256": "3891df834c0f1a6a42d94b17c7efdf113bac53efc0c853b3d62fa3e19ae1aafa"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/github/issues/P03-hub.md",
+          "sha256": "7882d2e4ac9a94e571bd6ac76b38b2e0fd2a26b889f45ac96a01e6bf9f1b4788"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/github/issues/canon-rfis.md",
+          "sha256": "54c862dadae02f2e078287ab3528755babdf3e93fc73916eb903f7ca59dc0b8f"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/github/issues/census-follow-up.md",
+          "sha256": "3eaec9d34efde34d6eed812cac7994d92dbaf6759070cfde7befeb25c118bf8d"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/github/issues/design-rfis.md",
+          "sha256": "1434dd3a222271837fe6cc9ebb2d1360305fed6437a6a2d29c789c4ee7ecc9e9"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/github/pull-requests/INTEGRATION_PR.md",
+          "sha256": "c526a4e1256943749a81345a25cc93be90d6d83653d26e772ab00dc9cc2fe94e"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/github/pull-requests/TRADE_PR.md",
+          "sha256": "1fdef1f530edf02d6ce766884eceaaf6305668c36cde6aa3beaed9773f0bf5bd"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/inspectors/EXPERIENCE_INSPECTOR.md",
+          "sha256": "c9fe796f57e798c88b6241ccc175e1ebb2d000d3a0712191838ddb1f31766dbc"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/inspectors/INSPECTION_REPORT_TEMPLATE.md",
+          "sha256": "776aa2b85ef1323d6de980139579a35743efda40c46ebaf82f87458b7fd36f1e"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/inspectors/INTEGRATION_INSPECTOR.md",
+          "sha256": "72a3cb9d52cecc5a96697a5444f422dfb165b9a359324b57ed1a2abc11e72b17"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/inspectors/TRADE_INSPECTOR.md",
+          "sha256": "745f6897884202c684881af3bfbabf5ed68cec2e947229657ddc297dddca1f25"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/manifests/baseline-verification.json",
+          "sha256": "17669e7a6e0f63576e51f5cacea28877c95278b2ad482f7604615ca85d20985c"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/manifests/baseline.json",
+          "sha256": "7828a7bb220fc0514bb554793b712cbafc4773fb170fc24fd2370be664663b6d"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/manifests/design-release-status.json",
+          "sha256": "add3650311d8e3477ede3b5ac019ef9637ede0b67455a7d3aef4afd69165950d"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/manifests/durable-files.json",
+          "sha256": "8e672277435b8a8e91249a81cf0744253763c48ae36a149c6136702aec36616f"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/manifests/reference-source-v0.1.json",
+          "sha256": "0aa93a6e0d9378d546095ddb3dda6fe04ba629b2ab64089bd4ee39c0eb9a5ac5"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/manifests/reference-source-v0.2.json",
+          "sha256": "baf6608ecf1188bd3f18fff5ab8351b798724d5d4b7dbe7f498473891369998b"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/manifests/repository-reconciliation.json",
+          "sha256": "c2791614701a35ddfa7681578c3c8048399e1edfc51d2246db1005aa3fe4eac5"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/manifests/snapshot-digest.json",
+          "sha256": "f123cd086518e7ca911263f0949a11fba58df7b38e669cefb99103d20c3b291c"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/manifests/working-tree-changes.json",
+          "sha256": "0a421718e2bfa34bf355136c91f09f633048f6e28f65a2c4580264e8482c2171"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/operations/AUTHORIZATION_MATRIX.md",
+          "sha256": "57650f5a7b955b7746d9b16f5050dcefa65da44b9930c884a5500c0beaa570ab"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/operations/BASELINE_PUBLICATION.md",
+          "sha256": "800f413ba115a2af1645dbee1455a3d43b98fa520550dc97a86d2f6ee9f4fdb7"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/operations/ENVIRONMENTS.md",
+          "sha256": "b0712ac47e1c92a26aba29cfddbbda6f8cc4d261e098af867f6435986edfe14f"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/operations/INSPECTION_WORKFLOW.md",
+          "sha256": "9d352e65add76695ec5d41bd8a00314ae3da77c62e44cdf3f46274a896291ce2"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/operations/REPOSITORY_RECONCILIATION.md",
+          "sha256": "8e665a53718a5197e8e9403767570d936b94b79651f6ab5ba17c648653d09b34"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/DESIGN_AND_CANON_REVIEW.md",
+          "sha256": "ac3b8b7f3287ca699f0c4ab02bf08b8d06350b27b6435673e2c546233fe7c004"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/DESIGN_BRIEFS.md",
+          "sha256": "1fcdeb5a8f539bc96da268a0309c3c95fea50e50875ef9ccac3da2a045d91a35"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/DESIGN_RFI_REGISTER.md",
+          "sha256": "6f47f8a38a03e547f8c999b3da3ca189a7d0b092353e851dfc2149cf48cefd66"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/ENTITY_AND_LANDMARK_SCHEDULE.md",
+          "sha256": "b6829e506ed634b1ce15d4b821df50d32777bc033519838dce3442d7a5c1e848"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/INSPECTION_AND_ACCEPTANCE_PLAN.md",
+          "sha256": "f7d09da2dec9b77c173f210a5b677a5780f1dea2adeb220414973b25d5a5059b"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/INTERFACE_AND_DEPENDENCY_REGISTER.md",
+          "sha256": "9c31e33cb52057b8b82353daa373a98e31922638a8e9d2dd2e26b3835afc0c26"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/MASTER_WORLD_CENSUS.md",
+          "sha256": "c97b7e33090b2e7cb96eba9de64f139bd06d9ab68a1a2f0792ba96f9d143182b"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/REGION_BLUEPRINTS/CELL_BLOOM_RESIDUE_FORK_001.md",
+          "sha256": "b8ea686123ccc5c290a6a69415e45449945be3317b603d33663651d0d0e1db8c"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/REGION_BLUEPRINTS/CELL_GRAVE_SCAR_MEMORY_SEAM_001.md",
+          "sha256": "4e3749aed312c3c9cdb695307d25c4759ebdb2078760b58d7ffcbc3f3c674232"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/REGION_BLUEPRINTS/README.md",
+          "sha256": "9e8df18b4be9d31063b8388111a7c17c077c52d4e8830bd2a36e831fddffcd87"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/REGION_BLUEPRINTS/aperture_fields.md",
+          "sha256": "cce1faf470aefc18f514de3c005e05fb31432e7a558d57c59904dabb5c1cf487"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/REGION_BLUEPRINTS/comb_threshold.md",
+          "sha256": "78296cddd4765249504371fa66cb843eded4bc45a77ca08cb7aaecdc2c559862"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/REGION_BLUEPRINTS/grave_memory_route.md",
+          "sha256": "fa4f0162c9ba8d15cf8c35cfcb8e8f6edc64b0aa5edb446f1c92f861ee039ed4"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/REGION_BLUEPRINTS/guide_threshold.md",
+          "sha256": "5139321a9b87ec58425d779b599c712176fcba08d479f972ee3749a449eda7c8"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/REGION_BLUEPRINTS/hub_chamber.md",
+          "sha256": "662b642fa11cdd0758740ffc33aace43ce657904a9b6ff20bcd65ad5e9206789"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/REGION_BLUEPRINTS/silt_burrow_route.md",
+          "sha256": "d6b7df4b1f253cddf62ac9ef5248348c7bf1be3723bd973d4b59b66725c63624"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/REGION_BLUEPRINTS/surface_wake.md",
+          "sha256": "5d5aab8e5f57ac84f2d926d1689a2fcf762c461f9d94fecc5863eefafe9091c1"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/REGION_BLUEPRINTS/vascular_route.md",
+          "sha256": "fa442cb36a6e5061930e5b19838050b68be9d0659245c1fbd5cab41ed3defa31"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/TRADE_SCOPE_MATRIX.md",
+          "sha256": "755a5e8a79c99e53252d44804844666f649b666caf0d8c723d9b7727ed613b4a"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/reference/WORK_PACKAGE_BACKLOG.md",
+          "sha256": "a1bbd9c93fe2ea80eda6a83033d1c22dcb7dbff32148d83ad3841febfc4cd7ac"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/tools/run-wc01-gates.ps1",
+          "sha256": "5e6b887af3ddd8c6d0e7457b31a598405e9f1a7fa79c2e65aa876bb66019438f"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/tools/verify-overlay.mjs",
+          "sha256": "f25221de577761bd53e9163aa6b0f8ccad7394c8267e7ea67d8abce7fa298986"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/trades/P01/WORK_ORDER.md",
+          "sha256": "3a8736c3afbbe8faca94c61d295cbe1130fa24e73bc5d3d13957acf07f0ae7c2"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/trades/P01/allowlist.json",
+          "sha256": "7ac8cc046e16997f75e78dee12f7fd18d7c4b14599e46288592f158d5bd19dc6"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/trades/P02/WORK_ORDER.md",
+          "sha256": "239e3959a652a3ec58e31deeadf014cadb3c6650828a062577c91548970044ab"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/trades/P02/allowlist.json",
+          "sha256": "2c0e2209a40aba3b47d493181ad19763d776794dcb2d282592d8f6c5ad40f04d"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/trades/P03/WORK_ORDER.md",
+          "sha256": "0345e432e4f95fafcd6a5f3ddb0b9be4dd35b237347c6e78dce86fd41703cc03"
+        },
+        {
+          "status": "??",
+          "path": "docs/construction/WC01/trades/P03/allowlist.json",
+          "sha256": "d251e52a5a41f79971df2591d8040611fb168d398c462b7a89776adef6a23fc8"
+        },
+        {
+          "status": "??",
+          "path": "scripts/testB5FlowReserveSettlement.mjs",
+          "sha256": "fdbf11f586f4dbe89610790290da3de3dafd55d2827a272b029f08a77e80aefb"
+        },
+        {
+          "status": "??",
+          "path": "scripts/testB5GraveCoreFeedback.mjs",
+          "sha256": "0479fb684e23887e2b2c003e26c8c6b4b299022af1ea8fdb5d12ce9c0f47ba33"
+        },
+        {
+          "status": "??",
+          "path": "scripts/testC2CascadeVisuals.mjs",
+          "sha256": "f227bda3bc4c095fe296dd7cdb86621e72c5293855594a309b2fd7ef8c9068d3"
+        },
+        {
+          "status": "??",
+          "path": "scripts/testC2ContextualLabels.mjs",
+          "sha256": "5dbafe71ada897f2c81b753da4bf0743894fc96c48d2c7c05bae904a5f89766d"
+        },
+        {
+          "status": "??",
+          "path": "scripts/testF1SiltFlow.mjs",
+          "sha256": "4b23c587b50d59396a9bab543f5fa278832bef9b896de5cf33db743532672988"
+        },
+        {
+          "status": "??",
+          "path": "scripts/testLocalSiltEcologicalResistance.mjs",
+          "sha256": "2599576e9db1a941964118eda2d0e56983ae11c6936b5474fe6e9f8aa9e35d6d"
+        },
+        {
+          "status": "??",
+          "path": "scripts/testLocalSiltSeepExchange.mjs",
+          "sha256": "67f8b2153af6e18697dc935fd8dd49dd258e3e73453365dd4da6b17d11c7edb3"
+        },
+        {
+          "status": "??",
+          "path": "scripts/testSiltHeldMotionReporting.mjs",
+          "sha256": "23bc639cc1ef62e7cbe3ce35e72bd21956f83511747f94522a7eba4c715c074e"
+        },
+        {
+          "status": "??",
+          "path": "scripts/testT1ReturnReadout.mjs",
+          "sha256": "fdc0181c94e7ab7be8ecb372a39f0c195ca09cd25dfda9dd57fee91af51e3356"
+        },
+        {
+          "status": "??",
+          "path": "src/camera/NearWorldFraming.js",
+          "sha256": "85e6fe0d3a56953a5dede17fd9db90eeb8a329223bad35430dcaa57c3521ddd2"
+        },
+        {
+          "status": "??",
+          "path": "src/interaction/SiltFlowContract.js",
+          "sha256": "95df6416653da4c68c04280a20163e7f8a1dd7edd5780887ba50fb2ae3f27ade"
+        },
+        {
+          "status": "??",
+          "path": "src/player/CoreFlowSystem.js",
+          "sha256": "17a540ae70b2defe1279f2854ebe0b757b6dc5b57e0fd567869ba66771c217d2"
+        },
+        {
+          "status": "??",
+          "path": "src/ui/ContextualWorldLabels.js",
+          "sha256": "d8e8b9a689a40eacaa393356473e1bc59192e1e586296faae371c39a4e5caef8"
+        },
+        {
+          "status": "??",
+          "path": "src/visual/CascadeCrests.js",
+          "sha256": "20f62f1a215fbedb57968cb72287356a4e5591229889f7cd80031b0adcdb4827"
+        }
+      ]
+    },
+    "E:\\BLOB-CH03-P1\\repository": {
+      "head": "4d375086969984b4d962c4864ebb97e44022bb9c",
+      "branch": "integration/ch03-p1",
+      "refs": [
+        "refs/heads/integration/ch02-p1 a38e7401d9f929a96f17bfee84cde7e303fd3456",
+        "refs/heads/integration/ch03-p1 4d375086969984b4d962c4864ebb97e44022bb9c",
+        "refs/remotes/ch02-reference/integration/ch02-p1 a38e7401d9f929a96f17bfee84cde7e303fd3456"
+      ],
+      "worktrees": "worktree E:/BLOB-CH03-P1/repository\nHEAD 4d375086969984b4d962c4864ebb97e44022bb9c\nbranch refs/heads/integration/ch03-p1",
+      "index": "135d3770c5b9ad67d7086572b2f0607f3db4afe60b236409720f6d631b8f3279",
+      "status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dirty": []
+    },
+    "E:\\BLOB-CC01-I2\\repository": {
+      "head": "4d375086969984b4d962c4864ebb97e44022bb9c",
+      "branch": "",
+      "refs": [
+        "refs/heads/integration/ch03-p1 4d375086969984b4d962c4864ebb97e44022bb9c",
+        "refs/remotes/origin/integration/ch03-p1 4d375086969984b4d962c4864ebb97e44022bb9c"
+      ],
+      "worktrees": "worktree E:/BLOB-CC01-I2/repository\nHEAD 4d375086969984b4d962c4864ebb97e44022bb9c\ndetached",
+      "index": "7cd2f11a466183c59eb36f5ba0cead50d82342edca5dc05a42e6522b4548bffd",
+      "status": "ce90076a346c5326a4f965c48cf5ac75d04aacc727d5d7035f34999406c1cd66",
+      "dirty": [
+        {
+          "status": " M",
+          "path": "src/routes/VascularRhythmRouteSystem.js",
+          "sha256": "afab93dba57a328625dc9d5d6dd4f1abcf87de73684be3acbeb047c138fd7a67"
+        },
+        {
+          "status": "??",
+          "path": "scripts/testCC01VascularEligibilityJourney.mjs",
+          "sha256": "3247b8b1787efc6c3a5e636aa359e67a01e43fa39ed907f398ff55da605f1bcd"
+        },
+        {
+          "status": "??",
+          "path": "scripts/testCC01VascularResidualRecovery.mjs",
+          "sha256": "a0cb9c865f6b6462569d10c00b8a87812139741abbe13a1d03a5d09ce18e7d99"
+        }
+      ]
+    },
+    "E:\\BLOB-CC01-I1\\repository": {
+      "head": "4d375086969984b4d962c4864ebb97e44022bb9c",
+      "branch": "",
+      "refs": [
+        "refs/heads/integration/ch03-p1 4d375086969984b4d962c4864ebb97e44022bb9c",
+        "refs/remotes/origin/integration/ch03-p1 4d375086969984b4d962c4864ebb97e44022bb9c"
+      ],
+      "worktrees": "worktree E:/BLOB-CC01-I1/repository\nHEAD 4d375086969984b4d962c4864ebb97e44022bb9c\ndetached",
+      "index": "bd436cba16bd4cc033c78bc56ad47f30ae0f2743fbf8d19e7b21c57d6bf5a1a0",
+      "status": "c8505aea5c1a5dc35a57dd1969a377c5ea197ade8b65b485a3432ca2748af367",
+      "dirty": [
+        {
+          "status": "??",
+          "path": "scripts/testCC01VascularEligibilityJourney.mjs",
+          "sha256": "784352777d26971dd1e39ad50aaf6aee8fff104e71d7dad7158709615dbd0580"
+        }
+      ]
+    },
+    "E:\\BLOB-CH02-P1\\repository": {
+      "head": "a38e7401d9f929a96f17bfee84cde7e303fd3456",
+      "branch": "integration/ch02-p1",
+      "refs": [
+        "refs/heads/integration/ch01-p1 f6d2ef390a62fabe2331cd2d8744dc5e8460b3a5",
+        "refs/heads/integration/ch02-p1 a38e7401d9f929a96f17bfee84cde7e303fd3456",
+        "refs/remotes/ch01-reference/integration/ch01-p1 f6d2ef390a62fabe2331cd2d8744dc5e8460b3a5"
+      ],
+      "worktrees": "worktree E:/BLOB-CH02-P1/repository\nHEAD a38e7401d9f929a96f17bfee84cde7e303fd3456\nbranch refs/heads/integration/ch02-p1",
+      "index": "5fe973e1d684df285edf23d56f961cd6fb83e719b83fd7ff15a5108b116da9fc",
+      "status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dirty": []
+    },
+    "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-CH01-P1\\repository": {
+      "head": "f6d2ef390a62fabe2331cd2d8744dc5e8460b3a5",
+      "branch": "integration/ch01-p1",
+      "refs": [
+        "refs/heads/integration/ch01-p1 f6d2ef390a62fabe2331cd2d8744dc5e8460b3a5"
+      ],
+      "worktrees": "worktree C:/Users/vrocc_000/Documents/GitHub/BLOB-CH01-P1/repository\nHEAD f6d2ef390a62fabe2331cd2d8744dc5e8460b3a5\nbranch refs/heads/integration/ch01-p1",
+      "index": "4f03ff04b4bcd881a00e112b26df2158c11c0dd7b2e6a660d01ab9f3dbdfb04c",
+      "status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dirty": []
+    },
+    "C:\\Users\\vrocc_000\\Documents\\GitHub\\BLOB-WC01-P1\\repository": {
+      "head": "e574d8b7f8c65b1ef20b6abed3425a760e9201ce",
+      "branch": "integration/wc01-p1",
+      "refs": [
+        "refs/heads/baseline/wc01-admitted-v1 0f756ffc65d2881ddfe326b8e66347474a0e4659",
+        "refs/heads/integration/wc01-p1 e574d8b7f8c65b1ef20b6abed3425a760e9201ce",
+        "refs/remotes/wc01-reference/baseline/wc01-admitted-v1 0f756ffc65d2881ddfe326b8e66347474a0e4659"
+      ],
+      "worktrees": "worktree C:/Users/vrocc_000/Documents/GitHub/BLOB-WC01-P1/repository\nHEAD e574d8b7f8c65b1ef20b6abed3425a760e9201ce\nbranch refs/heads/integration/wc01-p1",
+      "index": "ebd275c54e70074bf728e0d15357209ae9404856ee139a3753b4de3562a8d218",
+      "status": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "dirty": []
+    },
+    "E:\\BLOB-CH03-I1\\repository": {
+      "head": "a38e7401d9f929a96f17bfee84cde7e303fd3456",
+      "branch": "",
+      "refs": [
+        "refs/heads/integration/ch02-p1 a38e7401d9f929a96f17bfee84cde7e303fd3456",
+        "refs/remotes/ch02-reference/integration/ch02-p1 a38e7401d9f929a96f17bfee84cde7e303fd3456"
+      ],
+      "worktrees": "worktree E:/BLOB-CH03-I1/repository\nHEAD a38e7401d9f929a96f17bfee84cde7e303fd3456\ndetached",
+      "index": "976c997b84179193023b0b9a2049c1291873c1389f3cf6f3ea2795bb491ea4bc",
+      "status": "51c13eeab03dae9c049dd727fc9b4e49cce49ed60f5ac962a8076ee317b5efda",
+      "dirty": [
+        {
+          "status": " M",
+          "path": "src/routes/GraveMemoryRouteSystem.js",
+          "sha256": "52c9969016daa427ae7b3ad78fcb9bd8ad78c70382f9a145ebe44bcd8589f3e7"
+        },
+        {
+          "status": "??",
+          "path": "scripts/testCH03GraveRecoilSettling.mjs",
+          "sha256": "d9067e916f6d4276ee941b2254cfcac3979ad48907b643ef632d63723817fa5c"
+        }
+      ]
+    }
+  },
+  "rows": [
+    {
+      "path": "index.html",
+      "originalStatus": " M",
+      "originalSHA256": "7195aaae3a428ca0d567639249670e85895949b3ebe0a926c75c0f1c600f15ca",
+      "originalRawBlob": "9c0eaaf4635baa212dfa6da0e87d817dd6461a5f",
+      "originalLFBlob": "9c0eaaf4635baa212dfa6da0e87d817dd6461a5f",
+      "waveOne": "057e9ccb36d9e0aaeacb10a307b78db25605fc61",
+      "publishedWC01": "9c0eaaf4635baa212dfa6da0e87d817dd6461a5f",
+      "overlay": "9c0eaaf4635baa212dfa6da0e87d817dd6461a5f",
+      "cc01": "9c0eaaf4635baa212dfa6da0e87d817dd6461a5f",
+      "cc01SHA256": "7195aaae3a428ca0d567639249670e85895949b3ebe0a926c75c0f1c600f15ca",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "scripts/testB5FlowReserveSettlement.mjs",
+      "originalStatus": "??",
+      "originalSHA256": "fdbf11f586f4dbe89610790290da3de3dafd55d2827a272b029f08a77e80aefb",
+      "originalRawBlob": "1843c202222cc477e402e7a41c1d7c632a37f900",
+      "originalLFBlob": "1843c202222cc477e402e7a41c1d7c632a37f900",
+      "waveOne": null,
+      "publishedWC01": "1843c202222cc477e402e7a41c1d7c632a37f900",
+      "overlay": "1843c202222cc477e402e7a41c1d7c632a37f900",
+      "cc01": "1843c202222cc477e402e7a41c1d7c632a37f900",
+      "cc01SHA256": "fdbf11f586f4dbe89610790290da3de3dafd55d2827a272b029f08a77e80aefb",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "scripts/testB5GraveCoreFeedback.mjs",
+      "originalStatus": "??",
+      "originalSHA256": "0479fb684e23887e2b2c003e26c8c6b4b299022af1ea8fdb5d12ce9c0f47ba33",
+      "originalRawBlob": "73b29e80d198603553048b86b30af5496ed48ef5",
+      "originalLFBlob": "73b29e80d198603553048b86b30af5496ed48ef5",
+      "waveOne": null,
+      "publishedWC01": "73b29e80d198603553048b86b30af5496ed48ef5",
+      "overlay": "73b29e80d198603553048b86b30af5496ed48ef5",
+      "cc01": "73b29e80d198603553048b86b30af5496ed48ef5",
+      "cc01SHA256": "0479fb684e23887e2b2c003e26c8c6b4b299022af1ea8fdb5d12ce9c0f47ba33",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "scripts/testC2CascadeVisuals.mjs",
+      "originalStatus": "??",
+      "originalSHA256": "f227bda3bc4c095fe296dd7cdb86621e72c5293855594a309b2fd7ef8c9068d3",
+      "originalRawBlob": "0ecb6c5e411de204914b3040a67a10799809ae63",
+      "originalLFBlob": "0ecb6c5e411de204914b3040a67a10799809ae63",
+      "waveOne": null,
+      "publishedWC01": "0ecb6c5e411de204914b3040a67a10799809ae63",
+      "overlay": "0ecb6c5e411de204914b3040a67a10799809ae63",
+      "cc01": "0ecb6c5e411de204914b3040a67a10799809ae63",
+      "cc01SHA256": "f227bda3bc4c095fe296dd7cdb86621e72c5293855594a309b2fd7ef8c9068d3",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "scripts/testC2ContextualLabels.mjs",
+      "originalStatus": "??",
+      "originalSHA256": "5dbafe71ada897f2c81b753da4bf0743894fc96c48d2c7c05bae904a5f89766d",
+      "originalRawBlob": "ca1e139359068f14e635405c850cadefb391feba",
+      "originalLFBlob": "ca1e139359068f14e635405c850cadefb391feba",
+      "waveOne": null,
+      "publishedWC01": "ca1e139359068f14e635405c850cadefb391feba",
+      "overlay": "ca1e139359068f14e635405c850cadefb391feba",
+      "cc01": "ca1e139359068f14e635405c850cadefb391feba",
+      "cc01SHA256": "5dbafe71ada897f2c81b753da4bf0743894fc96c48d2c7c05bae904a5f89766d",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "scripts/testCH02SiltShelfConsequence.mjs",
+      "originalStatus": null,
+      "originalSHA256": null,
+      "originalRawBlob": null,
+      "originalLFBlob": null,
+      "waveOne": null,
+      "publishedWC01": null,
+      "overlay": null,
+      "cc01": "8da9039326cf62aa2def202efaca817be819ccba",
+      "cc01SHA256": "13654e281f300c779feaf10702df43f4a8ece82d01e107af10f680d0881b0086",
+      "originalMatchesPublished": false,
+      "originalMatchesCC01": false,
+      "cc01VSPublished": "different"
+    },
+    {
+      "path": "scripts/testF1SiltFlow.mjs",
+      "originalStatus": "??",
+      "originalSHA256": "4b23c587b50d59396a9bab543f5fa278832bef9b896de5cf33db743532672988",
+      "originalRawBlob": "f73a9e47d2eeae54ba720ab9d272f3a3047ce39e",
+      "originalLFBlob": "f73a9e47d2eeae54ba720ab9d272f3a3047ce39e",
+      "waveOne": null,
+      "publishedWC01": "f73a9e47d2eeae54ba720ab9d272f3a3047ce39e",
+      "overlay": "f73a9e47d2eeae54ba720ab9d272f3a3047ce39e",
+      "cc01": "6ba4e4af887ab973172bb1d26e8ccbbc6d51cf13",
+      "cc01SHA256": "0596bfaf5050bbdf478bcade81cfb2c70689cc81e5b226a43767760c8ecad683",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": false,
+      "cc01VSPublished": "different"
+    },
+    {
+      "path": "scripts/testLocalSiltEcologicalResistance.mjs",
+      "originalStatus": "??",
+      "originalSHA256": "2599576e9db1a941964118eda2d0e56983ae11c6936b5474fe6e9f8aa9e35d6d",
+      "originalRawBlob": "e9d9c2a7b6f5f5922b856ae2b6180dc713df52c8",
+      "originalLFBlob": "e9d9c2a7b6f5f5922b856ae2b6180dc713df52c8",
+      "waveOne": null,
+      "publishedWC01": "e9d9c2a7b6f5f5922b856ae2b6180dc713df52c8",
+      "overlay": "e9d9c2a7b6f5f5922b856ae2b6180dc713df52c8",
+      "cc01": "e9d9c2a7b6f5f5922b856ae2b6180dc713df52c8",
+      "cc01SHA256": "2599576e9db1a941964118eda2d0e56983ae11c6936b5474fe6e9f8aa9e35d6d",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "scripts/testLocalSiltSeepExchange.mjs",
+      "originalStatus": "??",
+      "originalSHA256": "67f8b2153af6e18697dc935fd8dd49dd258e3e73453365dd4da6b17d11c7edb3",
+      "originalRawBlob": "a4c86b78bb787e6c7916b749e63dbb965ffe656c",
+      "originalLFBlob": "a4c86b78bb787e6c7916b749e63dbb965ffe656c",
+      "waveOne": null,
+      "publishedWC01": "a4c86b78bb787e6c7916b749e63dbb965ffe656c",
+      "overlay": "a4c86b78bb787e6c7916b749e63dbb965ffe656c",
+      "cc01": "a4c86b78bb787e6c7916b749e63dbb965ffe656c",
+      "cc01SHA256": "67f8b2153af6e18697dc935fd8dd49dd258e3e73453365dd4da6b17d11c7edb3",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "scripts/testSiltHeldMotionReporting.mjs",
+      "originalStatus": "??",
+      "originalSHA256": "23bc639cc1ef62e7cbe3ce35e72bd21956f83511747f94522a7eba4c715c074e",
+      "originalRawBlob": "741f62d4e6c6c19a87977f0e642dd9bf62e40d60",
+      "originalLFBlob": "741f62d4e6c6c19a87977f0e642dd9bf62e40d60",
+      "waveOne": null,
+      "publishedWC01": "741f62d4e6c6c19a87977f0e642dd9bf62e40d60",
+      "overlay": "741f62d4e6c6c19a87977f0e642dd9bf62e40d60",
+      "cc01": "741f62d4e6c6c19a87977f0e642dd9bf62e40d60",
+      "cc01SHA256": "23bc639cc1ef62e7cbe3ce35e72bd21956f83511747f94522a7eba4c715c074e",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "scripts/testT1ReturnReadout.mjs",
+      "originalStatus": "??",
+      "originalSHA256": "fdc0181c94e7ab7be8ecb372a39f0c195ca09cd25dfda9dd57fee91af51e3356",
+      "originalRawBlob": "697aef972f936e333e4e37c809cfc8cc1c8db5e7",
+      "originalLFBlob": "697aef972f936e333e4e37c809cfc8cc1c8db5e7",
+      "waveOne": null,
+      "publishedWC01": "697aef972f936e333e4e37c809cfc8cc1c8db5e7",
+      "overlay": "697aef972f936e333e4e37c809cfc8cc1c8db5e7",
+      "cc01": "28dc10cbc804e8fcbeed18ce519eb4fd7adfa723",
+      "cc01SHA256": "82da4b3ded62a5dd3067a87031bf5abdd8996f3b6bf17b5002b29e0b5165dd06",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": false,
+      "cc01VSPublished": "different"
+    },
+    {
+      "path": "src/camera/NearWorldFraming.js",
+      "originalStatus": "??",
+      "originalSHA256": "85e6fe0d3a56953a5dede17fd9db90eeb8a329223bad35430dcaa57c3521ddd2",
+      "originalRawBlob": "d3b2d4026f22e42d615eb4ab9b799965cf983504",
+      "originalLFBlob": "d3b2d4026f22e42d615eb4ab9b799965cf983504",
+      "waveOne": null,
+      "publishedWC01": "d3b2d4026f22e42d615eb4ab9b799965cf983504",
+      "overlay": "d3b2d4026f22e42d615eb4ab9b799965cf983504",
+      "cc01": "d3b2d4026f22e42d615eb4ab9b799965cf983504",
+      "cc01SHA256": "85e6fe0d3a56953a5dede17fd9db90eeb8a329223bad35430dcaa57c3521ddd2",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/chemistry/BondSystem.js",
+      "originalStatus": null,
+      "originalSHA256": "04eab255905f5380311de0f6f5394250458c92a734fe27c466f9d69e98e54d42",
+      "originalRawBlob": "afe31b49bbf7a39027db83b155c324559cbd0c89",
+      "originalLFBlob": "afe31b49bbf7a39027db83b155c324559cbd0c89",
+      "waveOne": "afe31b49bbf7a39027db83b155c324559cbd0c89",
+      "publishedWC01": "afe31b49bbf7a39027db83b155c324559cbd0c89",
+      "overlay": "afe31b49bbf7a39027db83b155c324559cbd0c89",
+      "cc01": "afe31b49bbf7a39027db83b155c324559cbd0c89",
+      "cc01SHA256": "04eab255905f5380311de0f6f5394250458c92a734fe27c466f9d69e98e54d42",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/contact/SiltTrajectoryMemory.js",
+      "originalStatus": " M",
+      "originalSHA256": "1de5c25bbd50d869b79a8fd040a332b5b837a5bea320e0a68e1fcbc39fd4790a",
+      "originalRawBlob": "abebbeb72ba703b46c5416190b2689566c5ca4cf",
+      "originalLFBlob": "abebbeb72ba703b46c5416190b2689566c5ca4cf",
+      "waveOne": "6c763ae91b534a382c53bbbe741ee9c180d96366",
+      "publishedWC01": "abebbeb72ba703b46c5416190b2689566c5ca4cf",
+      "overlay": "abebbeb72ba703b46c5416190b2689566c5ca4cf",
+      "cc01": "abebbeb72ba703b46c5416190b2689566c5ca4cf",
+      "cc01SHA256": "1de5c25bbd50d869b79a8fd040a332b5b837a5bea320e0a68e1fcbc39fd4790a",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/core/GameRuntime.js",
+      "originalStatus": " M",
+      "originalSHA256": "ad1b2eaae073386d7f9689e821adf63e7f2a9bcec6156d95618dc80d25594c68",
+      "originalRawBlob": "1d8de9a17d6906b80e20913c6f98b533a3ffc258",
+      "originalLFBlob": "fa5210ff859fb52605f51b91fde0c79eb472763e",
+      "waveOne": "23ac480084d51e7ecd3ad3f4ac0c8076ffd414b2",
+      "publishedWC01": "1d8de9a17d6906b80e20913c6f98b533a3ffc258",
+      "overlay": "1d8de9a17d6906b80e20913c6f98b533a3ffc258",
+      "cc01": "1d8de9a17d6906b80e20913c6f98b533a3ffc258",
+      "cc01SHA256": "ad1b2eaae073386d7f9689e821adf63e7f2a9bcec6156d95618dc80d25594c68",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/core/HostConnectionReceiptLedger.js",
+      "originalStatus": null,
+      "originalSHA256": "13c95fd61ccec296ef1942bd7f7c912cfb43f89056b12e58925654162ed0dda6",
+      "originalRawBlob": "de81c45aa79786b06201af9359b2ee653de25800",
+      "originalLFBlob": "de81c45aa79786b06201af9359b2ee653de25800",
+      "waveOne": "de81c45aa79786b06201af9359b2ee653de25800",
+      "publishedWC01": "de81c45aa79786b06201af9359b2ee653de25800",
+      "overlay": "de81c45aa79786b06201af9359b2ee653de25800",
+      "cc01": "de81c45aa79786b06201af9359b2ee653de25800",
+      "cc01SHA256": "13c95fd61ccec296ef1942bd7f7c912cfb43f89056b12e58925654162ed0dda6",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/core/SessionTelemetrySystem.js",
+      "originalStatus": " M",
+      "originalSHA256": "5937791f5a19f532b8a8a6057061df5f21cf7d58dc2eb8049bf6a254ac3557af",
+      "originalRawBlob": "6b5d35d0f275cde7fef34ff46a06cda1bf9b6341",
+      "originalLFBlob": "1246eb9fed401b8fde776b5197de457c53dbefbf",
+      "waveOne": "f057e08ecbd1f957dfaa793cbd4c742ad32b24bb",
+      "publishedWC01": "6b5d35d0f275cde7fef34ff46a06cda1bf9b6341",
+      "overlay": "6b5d35d0f275cde7fef34ff46a06cda1bf9b6341",
+      "cc01": "6b5d35d0f275cde7fef34ff46a06cda1bf9b6341",
+      "cc01SHA256": "5937791f5a19f532b8a8a6057061df5f21cf7d58dc2eb8049bf6a254ac3557af",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/debug/WorldObjectCensusSystem.js",
+      "originalStatus": " M",
+      "originalSHA256": "0c72ad910e7b126dfca003b1bc8e2572bd794fbb3545050cd6ab03ae187d6bd0",
+      "originalRawBlob": "9924fb2da631a73269cb7315d359a765fdc52359",
+      "originalLFBlob": "9924fb2da631a73269cb7315d359a765fdc52359",
+      "waveOne": "82b2a36a5017411eb7c232e02d2da635ce67a6bb",
+      "publishedWC01": "9924fb2da631a73269cb7315d359a765fdc52359",
+      "overlay": "9924fb2da631a73269cb7315d359a765fdc52359",
+      "cc01": "9924fb2da631a73269cb7315d359a765fdc52359",
+      "cc01SHA256": "0c72ad910e7b126dfca003b1bc8e2572bd794fbb3545050cd6ab03ae187d6bd0",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/ecology/MaterialIdentityLedger.js",
+      "originalStatus": null,
+      "originalSHA256": "db46fbde05d64cdafb3bbf68b885bfb84012a0b8ffe225ec07297be05aa63590",
+      "originalRawBlob": "833756689763064d2c873a8bf5a78def5ec494b1",
+      "originalLFBlob": "833756689763064d2c873a8bf5a78def5ec494b1",
+      "waveOne": "833756689763064d2c873a8bf5a78def5ec494b1",
+      "publishedWC01": "833756689763064d2c873a8bf5a78def5ec494b1",
+      "overlay": "833756689763064d2c873a8bf5a78def5ec494b1",
+      "cc01": "833756689763064d2c873a8bf5a78def5ec494b1",
+      "cc01SHA256": "db46fbde05d64cdafb3bbf68b885bfb84012a0b8ffe225ec07297be05aa63590",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/guide/GuidePromptSystem.js",
+      "originalStatus": null,
+      "originalSHA256": "f879d1445f0d5ced15a517e84f7a91615f33ebb9d09ffff278d190bf0c15fa29",
+      "originalRawBlob": "ed489bf88f11658ad5b573da591015c2b2a4ad33",
+      "originalLFBlob": "ed489bf88f11658ad5b573da591015c2b2a4ad33",
+      "waveOne": "ed489bf88f11658ad5b573da591015c2b2a4ad33",
+      "publishedWC01": "ed489bf88f11658ad5b573da591015c2b2a4ad33",
+      "overlay": "ed489bf88f11658ad5b573da591015c2b2a4ad33",
+      "cc01": "ed489bf88f11658ad5b573da591015c2b2a4ad33",
+      "cc01SHA256": "f879d1445f0d5ced15a517e84f7a91615f33ebb9d09ffff278d190bf0c15fa29",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/hub/HubChamberFoundationSystem.js",
+      "originalStatus": " M",
+      "originalSHA256": "604d1dea3113d2c10afc17adf055b702602ce19e3e5c30c9e2d39a5de84c59a6",
+      "originalRawBlob": "39e5fcd3a0255392642769d28fc1479f529f3a23",
+      "originalLFBlob": "39e5fcd3a0255392642769d28fc1479f529f3a23",
+      "waveOne": "798a4f65a7d154b07cb3416fed570a44eecd94f8",
+      "publishedWC01": "39e5fcd3a0255392642769d28fc1479f529f3a23",
+      "overlay": "39e5fcd3a0255392642769d28fc1479f529f3a23",
+      "cc01": "39e5fcd3a0255392642769d28fc1479f529f3a23",
+      "cc01SHA256": "604d1dea3113d2c10afc17adf055b702602ce19e3e5c30c9e2d39a5de84c59a6",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/input/ControlMap.js",
+      "originalStatus": null,
+      "originalSHA256": "97aa4b95d202e79efa5da8a75bf65be6dfad055a71dc0aa5bba95639aa0c9397",
+      "originalRawBlob": "a37adbd67d1cb4b8d87e56f20a95dcc40713fb9f",
+      "originalLFBlob": "a37adbd67d1cb4b8d87e56f20a95dcc40713fb9f",
+      "waveOne": "a37adbd67d1cb4b8d87e56f20a95dcc40713fb9f",
+      "publishedWC01": "a37adbd67d1cb4b8d87e56f20a95dcc40713fb9f",
+      "overlay": "a37adbd67d1cb4b8d87e56f20a95dcc40713fb9f",
+      "cc01": "a37adbd67d1cb4b8d87e56f20a95dcc40713fb9f",
+      "cc01SHA256": "97aa4b95d202e79efa5da8a75bf65be6dfad055a71dc0aa5bba95639aa0c9397",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/input/InputSystem.js",
+      "originalStatus": " M",
+      "originalSHA256": "178f4a90cc5a71313ff0504dfe7d6a8390e7078976855d14c290e082d2b14b9c",
+      "originalRawBlob": "29f0b4efd601f3c79b79bbb4e8e34279be651903",
+      "originalLFBlob": "29f0b4efd601f3c79b79bbb4e8e34279be651903",
+      "waveOne": "29fd4e9e763676c61c774ac46158c87bf5a2a622",
+      "publishedWC01": "29f0b4efd601f3c79b79bbb4e8e34279be651903",
+      "overlay": "29f0b4efd601f3c79b79bbb4e8e34279be651903",
+      "cc01": "29f0b4efd601f3c79b79bbb4e8e34279be651903",
+      "cc01SHA256": "178f4a90cc5a71313ff0504dfe7d6a8390e7078976855d14c290e082d2b14b9c",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/interaction/SiltFlowContract.js",
+      "originalStatus": "??",
+      "originalSHA256": "95df6416653da4c68c04280a20163e7f8a1dd7edd5780887ba50fb2ae3f27ade",
+      "originalRawBlob": "51e07199782f06f14b8fb16ec08677c3a581a1fc",
+      "originalLFBlob": "51e07199782f06f14b8fb16ec08677c3a581a1fc",
+      "waveOne": null,
+      "publishedWC01": "51e07199782f06f14b8fb16ec08677c3a581a1fc",
+      "overlay": "51e07199782f06f14b8fb16ec08677c3a581a1fc",
+      "cc01": "51e07199782f06f14b8fb16ec08677c3a581a1fc",
+      "cc01SHA256": "95df6416653da4c68c04280a20163e7f8a1dd7edd5780887ba50fb2ae3f27ade",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/interaction/VerbCompositionSystem.js",
+      "originalStatus": null,
+      "originalSHA256": "ebaf7e20872b7bf5395c361c1683209f1fb44d1ce9505d046d78cbe7f12a42e5",
+      "originalRawBlob": "2e01f6930918cb63dc0e48d9fd637f5dbf85b94a",
+      "originalLFBlob": "7ab2b4b4a791b6afab03bf1591101db63bc0012e",
+      "waveOne": "7ab2b4b4a791b6afab03bf1591101db63bc0012e",
+      "publishedWC01": "7ab2b4b4a791b6afab03bf1591101db63bc0012e",
+      "overlay": "7ab2b4b4a791b6afab03bf1591101db63bc0012e",
+      "cc01": "7ab2b4b4a791b6afab03bf1591101db63bc0012e",
+      "cc01SHA256": "fabc539f047bbe7d6e29ce78867fa23119853d608a04c00673a92f3db5aa8a95",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/main.js",
+      "originalStatus": " M",
+      "originalSHA256": "e716160e99559948e9d3177826b00dfc51d84c0e5c38bef114000f92454e19ab",
+      "originalRawBlob": "3cdf1a10722b852fc07b897b8142817e83670df1",
+      "originalLFBlob": "fb9a67e25b5eea4c91fa5a0350d5036989ed113f",
+      "waveOne": "815ba41116c8b7b4777deb6127a7ea12312adc5c",
+      "publishedWC01": "3cdf1a10722b852fc07b897b8142817e83670df1",
+      "overlay": "3cdf1a10722b852fc07b897b8142817e83670df1",
+      "cc01": "3cdf1a10722b852fc07b897b8142817e83670df1",
+      "cc01SHA256": "e716160e99559948e9d3177826b00dfc51d84c0e5c38bef114000f92454e19ab",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/morph/GuideThresholdGameplaySystem.js",
+      "originalStatus": null,
+      "originalSHA256": "abc01a5c29cd9bb0426bcd4ca1e7c04341317a679d31a9617de5658a566d157c",
+      "originalRawBlob": "e93f5e9fff79fe247b620ad5ac5f951f3e4b65fe",
+      "originalLFBlob": "a3557a036d1baacc0821c5b07167e73188b0f664",
+      "waveOne": "a3557a036d1baacc0821c5b07167e73188b0f664",
+      "publishedWC01": "a3557a036d1baacc0821c5b07167e73188b0f664",
+      "overlay": "a3557a036d1baacc0821c5b07167e73188b0f664",
+      "cc01": "a3557a036d1baacc0821c5b07167e73188b0f664",
+      "cc01SHA256": "f38b431352d57490cc57b9aca6214e6e4eb268b1ee0135830ce903bb189adf63",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/morph/GuideThresholdLayeredInteractionSystem.js",
+      "originalStatus": null,
+      "originalSHA256": "abba3389185601cbefbe27e3929a5a3f3ea0679225653bb8dc1574978faaec7c",
+      "originalRawBlob": "37591c0e5a478e3687cdd205f974fd6856e0a1f2",
+      "originalLFBlob": "957c1f13bf8f375e27d91e9c9f2800be57d32960",
+      "waveOne": "957c1f13bf8f375e27d91e9c9f2800be57d32960",
+      "publishedWC01": "957c1f13bf8f375e27d91e9c9f2800be57d32960",
+      "overlay": "957c1f13bf8f375e27d91e9c9f2800be57d32960",
+      "cc01": "957c1f13bf8f375e27d91e9c9f2800be57d32960",
+      "cc01SHA256": "1dfacfaf4805518a12d56e67c696bec687c4cc0bacd5cc86213e3bc219d27742",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/morph/LocalCellBoundaryMorphSystem.js",
+      "originalStatus": " M",
+      "originalSHA256": "9f2550989edce742af91129c0124c12d058774453d219c0f818705b5d0f0c256",
+      "originalRawBlob": "d5de35681ceec4ab7b0f4784770594bd78d3b2dd",
+      "originalLFBlob": "d5de35681ceec4ab7b0f4784770594bd78d3b2dd",
+      "waveOne": "113e81cb2d32568a1413acf2ee2d5f7559ab845c",
+      "publishedWC01": "d5de35681ceec4ab7b0f4784770594bd78d3b2dd",
+      "overlay": "d5de35681ceec4ab7b0f4784770594bd78d3b2dd",
+      "cc01": "d5de35681ceec4ab7b0f4784770594bd78d3b2dd",
+      "cc01SHA256": "9f2550989edce742af91129c0124c12d058774453d219c0f818705b5d0f0c256",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/morph/ScarFlowInteractionSystem.js",
+      "originalStatus": null,
+      "originalSHA256": "89bfa783b8aebab0763c9ef05c1c7ddd6b685960ef2abee2335d52a90473ce4f",
+      "originalRawBlob": "aa62707a30cda8176b5350af0b58b6327113ac5a",
+      "originalLFBlob": "aa62707a30cda8176b5350af0b58b6327113ac5a",
+      "waveOne": "aa62707a30cda8176b5350af0b58b6327113ac5a",
+      "publishedWC01": "aa62707a30cda8176b5350af0b58b6327113ac5a",
+      "overlay": "aa62707a30cda8176b5350af0b58b6327113ac5a",
+      "cc01": "aa62707a30cda8176b5350af0b58b6327113ac5a",
+      "cc01SHA256": "89bfa783b8aebab0763c9ef05c1c7ddd6b685960ef2abee2335d52a90473ce4f",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/player/CoreEmbodimentSystem.js",
+      "originalStatus": null,
+      "originalSHA256": "2a7473b24f54aafeacbc6ed5738e678f94bbfea6ff652f908545233176df300e",
+      "originalRawBlob": "62c922ec6f9fabfb5ae957abf9c8fea87010590f",
+      "originalLFBlob": "62c922ec6f9fabfb5ae957abf9c8fea87010590f",
+      "waveOne": "62c922ec6f9fabfb5ae957abf9c8fea87010590f",
+      "publishedWC01": "62c922ec6f9fabfb5ae957abf9c8fea87010590f",
+      "overlay": "62c922ec6f9fabfb5ae957abf9c8fea87010590f",
+      "cc01": "62c922ec6f9fabfb5ae957abf9c8fea87010590f",
+      "cc01SHA256": "2a7473b24f54aafeacbc6ed5738e678f94bbfea6ff652f908545233176df300e",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/player/CoreFlowSystem.js",
+      "originalStatus": "??",
+      "originalSHA256": "17a540ae70b2defe1279f2854ebe0b757b6dc5b57e0fd567869ba66771c217d2",
+      "originalRawBlob": "713f8eb4fdb5269ddb4fad38eaca1b87ab8a7496",
+      "originalLFBlob": "713f8eb4fdb5269ddb4fad38eaca1b87ab8a7496",
+      "waveOne": null,
+      "publishedWC01": "713f8eb4fdb5269ddb4fad38eaca1b87ab8a7496",
+      "overlay": "713f8eb4fdb5269ddb4fad38eaca1b87ab8a7496",
+      "cc01": "433a65c89998de35a4ab45a51bc8594abd415352",
+      "cc01SHA256": "b395b2506dca0b0bafeb859414ccb81468469646ddc0e3ace303df2956e039b2",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": false,
+      "cc01VSPublished": "different"
+    },
+    {
+      "path": "src/player/CoreRadialPerformanceSystem.js",
+      "originalStatus": " M",
+      "originalSHA256": "9f6ad9b0aff44be1cacdfa123a0e01f96352bc80bbb94d1a56ae993c49c3e04d",
+      "originalRawBlob": "43d047c7ac0bf7f87e120e9a5704a00aaaa5a4fd",
+      "originalLFBlob": "43d047c7ac0bf7f87e120e9a5704a00aaaa5a4fd",
+      "waveOne": "3fe8cf983cc23c4a2b41d06ba4ba124ef620c4fa",
+      "publishedWC01": "43d047c7ac0bf7f87e120e9a5704a00aaaa5a4fd",
+      "overlay": "43d047c7ac0bf7f87e120e9a5704a00aaaa5a4fd",
+      "cc01": "43d047c7ac0bf7f87e120e9a5704a00aaaa5a4fd",
+      "cc01SHA256": "9f6ad9b0aff44be1cacdfa123a0e01f96352bc80bbb94d1a56ae993c49c3e04d",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/player/PlayerMovementController.js",
+      "originalStatus": null,
+      "originalSHA256": "0ecfd902afacd878055ab3aa8b55146e5ef7622cc6b5cb10f38a0bc44f5a9c97",
+      "originalRawBlob": "6876b9e78c92e694c3df240bb4705c663a6e5efd",
+      "originalLFBlob": "6876b9e78c92e694c3df240bb4705c663a6e5efd",
+      "waveOne": "6876b9e78c92e694c3df240bb4705c663a6e5efd",
+      "publishedWC01": "6876b9e78c92e694c3df240bb4705c663a6e5efd",
+      "overlay": "6876b9e78c92e694c3df240bb4705c663a6e5efd",
+      "cc01": "6876b9e78c92e694c3df240bb4705c663a6e5efd",
+      "cc01SHA256": "0ecfd902afacd878055ab3aa8b55146e5ef7622cc6b5cb10f38a0bc44f5a9c97",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/routes/GraveMemoryRouteSystem.js",
+      "originalStatus": " M",
+      "originalSHA256": "701dcbf25c2b39e3e8f89db996ff3ec0d6cf17e7d18ee3e7c01fcfa9d3e0bad5",
+      "originalRawBlob": "09500f06cca665b9ddbed4c8695122d0ad5c4f8e",
+      "originalLFBlob": "09500f06cca665b9ddbed4c8695122d0ad5c4f8e",
+      "waveOne": "e19cabf1a275faecb62a182f720ccd32995dc81e",
+      "publishedWC01": "09500f06cca665b9ddbed4c8695122d0ad5c4f8e",
+      "overlay": "09500f06cca665b9ddbed4c8695122d0ad5c4f8e",
+      "cc01": "bdbe86b4fe504abdd0a673f83de3f8dbb95f8a6e",
+      "cc01SHA256": "52c9969016daa427ae7b3ad78fcb9bd8ad78c70382f9a145ebe44bcd8589f3e7",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": false,
+      "cc01VSPublished": "different"
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "originalStatus": " M",
+      "originalSHA256": "9d245e41fd5beaf9860d9b57524498ff22544434aab430089687d76d7d2f3b11",
+      "originalRawBlob": "90a12920f501f056812647d3dc599016ae5c2a19",
+      "originalLFBlob": "22160be01fb8e0fe16b50ba86bd5ee388a1c309f",
+      "waveOne": "f0c9148032992a586669ffd5dd1c4fbd9e2e71bf",
+      "publishedWC01": "90a12920f501f056812647d3dc599016ae5c2a19",
+      "overlay": "90a12920f501f056812647d3dc599016ae5c2a19",
+      "cc01": "90a12920f501f056812647d3dc599016ae5c2a19",
+      "cc01SHA256": "9d245e41fd5beaf9860d9b57524498ff22544434aab430089687d76d7d2f3b11",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/routes/VascularRhythmRouteSystem.js",
+      "originalStatus": " M",
+      "originalSHA256": "44dab480f6514db9d5b3c8c9670ab27c9e43839a7d2b8a8f64c2814974c74c5c",
+      "originalRawBlob": "e06b089a97e84564a90153589ad5718ea78cf04d",
+      "originalLFBlob": "e06b089a97e84564a90153589ad5718ea78cf04d",
+      "waveOne": "e9564ef283ee6135abdca56b79782ff274cf91ff",
+      "publishedWC01": "e06b089a97e84564a90153589ad5718ea78cf04d",
+      "overlay": "e06b089a97e84564a90153589ad5718ea78cf04d",
+      "cc01": "8007c5132af2a5951365a43a4b4aa369ba816677",
+      "cc01SHA256": "afab93dba57a328625dc9d5d6dd4f1abcf87de73684be3acbeb047c138fd7a67",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": false,
+      "cc01VSPublished": "different"
+    },
+    {
+      "path": "src/targeting/TargetingSystem.js",
+      "originalStatus": " M",
+      "originalSHA256": "db3deb3c75ebe9b95e81ae8f6599c06ac0e252d61de95e65085e20cb959b0068",
+      "originalRawBlob": "e9126aef1fe69feca9643226e43dd8f4d8bbdf75",
+      "originalLFBlob": "5d476686eaa4035924569926a8e82e6a8308332f",
+      "waveOne": "0665d691aca2b30fdb85a45d298fd2a178846706",
+      "publishedWC01": "e9126aef1fe69feca9643226e43dd8f4d8bbdf75",
+      "overlay": "e9126aef1fe69feca9643226e43dd8f4d8bbdf75",
+      "cc01": "e9126aef1fe69feca9643226e43dd8f4d8bbdf75",
+      "cc01SHA256": "db3deb3c75ebe9b95e81ae8f6599c06ac0e252d61de95e65085e20cb959b0068",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/ui/ContextualWorldLabels.js",
+      "originalStatus": "??",
+      "originalSHA256": "d8e8b9a689a40eacaa393356473e1bc59192e1e586296faae371c39a4e5caef8",
+      "originalRawBlob": "cce689ac72ce1df55692769837d43ca08e7e4943",
+      "originalLFBlob": "cce689ac72ce1df55692769837d43ca08e7e4943",
+      "waveOne": null,
+      "publishedWC01": "cce689ac72ce1df55692769837d43ca08e7e4943",
+      "overlay": "cce689ac72ce1df55692769837d43ca08e7e4943",
+      "cc01": "492424afb8a92184218b219d33e71a2d929de16d",
+      "cc01SHA256": "36d5972cc2fdd479de6aa76f0063d73301ac1dcef01ac0ee78629dc467377198",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": false,
+      "cc01VSPublished": "different"
+    },
+    {
+      "path": "src/ui/PlaytestHudSystem.js",
+      "originalStatus": " M",
+      "originalSHA256": "f88a91a2d8ed50386f6555a2f336fe2c3542315d08490d5918400980dcd39ab8",
+      "originalRawBlob": "7e94796c7524b4f676bb2dfe11e8394a27571948",
+      "originalLFBlob": "7e94796c7524b4f676bb2dfe11e8394a27571948",
+      "waveOne": "a168f35b28e8da5cf2aa757ad5e3cb9f365d86fc",
+      "publishedWC01": "7e94796c7524b4f676bb2dfe11e8394a27571948",
+      "overlay": "7e94796c7524b4f676bb2dfe11e8394a27571948",
+      "cc01": "7e94796c7524b4f676bb2dfe11e8394a27571948",
+      "cc01SHA256": "f88a91a2d8ed50386f6555a2f336fe2c3542315d08490d5918400980dcd39ab8",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/ui/QuickLookInspectorSystem.js",
+      "originalStatus": " M",
+      "originalSHA256": "a3748a16f62c6ce935d8bae4754e520689c93a3eae2d5456f3d78e672a4f6e5d",
+      "originalRawBlob": "62969e14f4a3f9dceacc4d7c652120f6167afeca",
+      "originalLFBlob": "b1c864bd3612ab16986895e930680b28c52735a1",
+      "waveOne": "3e208328469b5fed5f87b447fcb2b00151340d44",
+      "publishedWC01": "62969e14f4a3f9dceacc4d7c652120f6167afeca",
+      "overlay": "62969e14f4a3f9dceacc4d7c652120f6167afeca",
+      "cc01": "62969e14f4a3f9dceacc4d7c652120f6167afeca",
+      "cc01SHA256": "a3748a16f62c6ce935d8bae4754e520689c93a3eae2d5456f3d78e672a4f6e5d",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/ui/StatusPageSystem.js",
+      "originalStatus": " M",
+      "originalSHA256": "5b037acdb1e43c220d1af9f3844252a6db617b8ed53ba0790b98da5821a1d64b",
+      "originalRawBlob": "4c49037fffb2d458718f25c3c18fd2f5dd2fa2b3",
+      "originalLFBlob": "4c49037fffb2d458718f25c3c18fd2f5dd2fa2b3",
+      "waveOne": "9eaae6e936002ac654b54458ff105a5bf7b802c3",
+      "publishedWC01": "4c49037fffb2d458718f25c3c18fd2f5dd2fa2b3",
+      "overlay": "4c49037fffb2d458718f25c3c18fd2f5dd2fa2b3",
+      "cc01": "7e41d9ec12d48faeb16ae255d916dcce2103d28e",
+      "cc01SHA256": "b7265ece08af5e320e2b46b4dcd27caa65e11893b240a2ca3bee5d51331e6454",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": false,
+      "cc01VSPublished": "different"
+    },
+    {
+      "path": "src/visual/CascadeCrests.js",
+      "originalStatus": "??",
+      "originalSHA256": "20f62f1a215fbedb57968cb72287356a4e5591229889f7cd80031b0adcdb4827",
+      "originalRawBlob": "851dc1f46f7433d3c171c6ce1e8c1fbe7146b1b8",
+      "originalLFBlob": "851dc1f46f7433d3c171c6ce1e8c1fbe7146b1b8",
+      "waveOne": null,
+      "publishedWC01": "851dc1f46f7433d3c171c6ce1e8c1fbe7146b1b8",
+      "overlay": "851dc1f46f7433d3c171c6ce1e8c1fbe7146b1b8",
+      "cc01": "851dc1f46f7433d3c171c6ce1e8c1fbe7146b1b8",
+      "cc01SHA256": "20f62f1a215fbedb57968cb72287356a4e5591229889f7cd80031b0adcdb4827",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/world/RegionalTerritoryDefinitions.js",
+      "originalStatus": " M",
+      "originalSHA256": "74e36f349a363effd3dc7f5037b3436f2499f6437f89000e545fbc8669de3413",
+      "originalRawBlob": "eebbec167b2e66da7425f9aa3e4d4cde83b1a8b2",
+      "originalLFBlob": "eebbec167b2e66da7425f9aa3e4d4cde83b1a8b2",
+      "waveOne": "c4254d782cadf952e2ef96154c279d62e92dfd0f",
+      "publishedWC01": "eebbec167b2e66da7425f9aa3e4d4cde83b1a8b2",
+      "overlay": "eebbec167b2e66da7425f9aa3e4d4cde83b1a8b2",
+      "cc01": "eebbec167b2e66da7425f9aa3e4d4cde83b1a8b2",
+      "cc01SHA256": "74e36f349a363effd3dc7f5037b3436f2499f6437f89000e545fbc8669de3413",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": true,
+      "cc01VSPublished": "same"
+    },
+    {
+      "path": "src/world/RegionalTerritoryExpansion.js",
+      "originalStatus": " M",
+      "originalSHA256": "b655726d7a456ee65fab4b0544004f278d3466fa7d467d43d5c04aae2643102b",
+      "originalRawBlob": "e13e296af9b06947e615ae18e76d96a7f70f3482",
+      "originalLFBlob": "11ae829e0a6af4ef57e98e9c71aadbe7ac968caf",
+      "waveOne": "05aa5b9aead686e4dee55920cfd80068f234b09d",
+      "publishedWC01": "e13e296af9b06947e615ae18e76d96a7f70f3482",
+      "overlay": "e13e296af9b06947e615ae18e76d96a7f70f3482",
+      "cc01": "e885b939350978bd4ab64cf2f9f3c666576c6bd3",
+      "cc01SHA256": "d9d4011fbfa788a4fccb34f464f291de77bd3f26770de691a29636ee841b6497",
+      "originalMatchesPublished": true,
+      "originalMatchesCC01": false,
+      "cc01VSPublished": "different"
+    }
+  ],
+  "counts": {
+    "original": 90,
+    "docs": 57,
+    "operational": 33,
+    "wc01ExactRaw": 33,
+    "wc01LFEquivalent": 0,
+    "originalDocsRawExact": 51
+  },
+  "deltas": {
+    "waveToPublished": [
+      "A\tdocs/construction/WC01/README.md",
+      "A\tdocs/construction/WC01/github/README.md",
+      "A\tdocs/construction/WC01/github/issues/P01-A-shelf-connector.md",
+      "A\tdocs/construction/WC01/github/issues/P01-B-shelf-cues.md",
+      "A\tdocs/construction/WC01/github/issues/P02-vascular.md",
+      "A\tdocs/construction/WC01/github/issues/P03-hub.md",
+      "A\tdocs/construction/WC01/github/issues/canon-rfis.md",
+      "A\tdocs/construction/WC01/github/issues/census-follow-up.md",
+      "A\tdocs/construction/WC01/github/issues/design-rfis.md",
+      "A\tdocs/construction/WC01/github/pull-requests/INTEGRATION_PR.md",
+      "A\tdocs/construction/WC01/github/pull-requests/TRADE_PR.md",
+      "A\tdocs/construction/WC01/inspectors/EXPERIENCE_INSPECTOR.md",
+      "A\tdocs/construction/WC01/inspectors/INSPECTION_REPORT_TEMPLATE.md",
+      "A\tdocs/construction/WC01/inspectors/INTEGRATION_INSPECTOR.md",
+      "A\tdocs/construction/WC01/inspectors/TRADE_INSPECTOR.md",
+      "A\tdocs/construction/WC01/manifests/baseline-verification.json",
+      "A\tdocs/construction/WC01/manifests/baseline.json",
+      "A\tdocs/construction/WC01/manifests/design-release-status.json",
+      "A\tdocs/construction/WC01/manifests/durable-files.json",
+      "A\tdocs/construction/WC01/manifests/reference-source-v0.1.json",
+      "A\tdocs/construction/WC01/manifests/reference-source-v0.2.json",
+      "A\tdocs/construction/WC01/manifests/repository-reconciliation.json",
+      "A\tdocs/construction/WC01/manifests/snapshot-digest.json",
+      "A\tdocs/construction/WC01/manifests/working-tree-changes.json",
+      "A\tdocs/construction/WC01/operations/AUTHORIZATION_MATRIX.md",
+      "A\tdocs/construction/WC01/operations/BASELINE_PUBLICATION.md",
+      "A\tdocs/construction/WC01/operations/ENVIRONMENTS.md",
+      "A\tdocs/construction/WC01/operations/INSPECTION_WORKFLOW.md",
+      "A\tdocs/construction/WC01/operations/REPOSITORY_RECONCILIATION.md",
+      "A\tdocs/construction/WC01/reference/DESIGN_AND_CANON_REVIEW.md",
+      "A\tdocs/construction/WC01/reference/DESIGN_BRIEFS.md",
+      "A\tdocs/construction/WC01/reference/DESIGN_RFI_REGISTER.md",
+      "A\tdocs/construction/WC01/reference/ENTITY_AND_LANDMARK_SCHEDULE.md",
+      "A\tdocs/construction/WC01/reference/INSPECTION_AND_ACCEPTANCE_PLAN.md",
+      "A\tdocs/construction/WC01/reference/INTERFACE_AND_DEPENDENCY_REGISTER.md",
+      "A\tdocs/construction/WC01/reference/MASTER_WORLD_CENSUS.md",
+      "A\tdocs/construction/WC01/reference/REGION_BLUEPRINTS/CELL_BLOOM_RESIDUE_FORK_001.md",
+      "A\tdocs/construction/WC01/reference/REGION_BLUEPRINTS/CELL_GRAVE_SCAR_MEMORY_SEAM_001.md",
+      "A\tdocs/construction/WC01/reference/REGION_BLUEPRINTS/README.md",
+      "A\tdocs/construction/WC01/reference/REGION_BLUEPRINTS/aperture_fields.md",
+      "A\tdocs/construction/WC01/reference/REGION_BLUEPRINTS/comb_threshold.md",
+      "A\tdocs/construction/WC01/reference/REGION_BLUEPRINTS/grave_memory_route.md",
+      "A\tdocs/construction/WC01/reference/REGION_BLUEPRINTS/guide_threshold.md",
+      "A\tdocs/construction/WC01/reference/REGION_BLUEPRINTS/hub_chamber.md",
+      "A\tdocs/construction/WC01/reference/REGION_BLUEPRINTS/silt_burrow_route.md",
+      "A\tdocs/construction/WC01/reference/REGION_BLUEPRINTS/surface_wake.md",
+      "A\tdocs/construction/WC01/reference/REGION_BLUEPRINTS/vascular_route.md",
+      "A\tdocs/construction/WC01/reference/TRADE_SCOPE_MATRIX.md",
+      "A\tdocs/construction/WC01/reference/WORK_PACKAGE_BACKLOG.md",
+      "A\tdocs/construction/WC01/tools/run-wc01-gates.ps1",
+      "A\tdocs/construction/WC01/tools/verify-overlay.mjs",
+      "A\tdocs/construction/WC01/trades/P01/WORK_ORDER.md",
+      "A\tdocs/construction/WC01/trades/P01/allowlist.json",
+      "A\tdocs/construction/WC01/trades/P02/WORK_ORDER.md",
+      "A\tdocs/construction/WC01/trades/P02/allowlist.json",
+      "A\tdocs/construction/WC01/trades/P03/WORK_ORDER.md",
+      "A\tdocs/construction/WC01/trades/P03/allowlist.json",
+      "M\tindex.html",
+      "A\tscripts/testB5FlowReserveSettlement.mjs",
+      "A\tscripts/testB5GraveCoreFeedback.mjs",
+      "A\tscripts/testC2CascadeVisuals.mjs",
+      "A\tscripts/testC2ContextualLabels.mjs",
+      "A\tscripts/testF1SiltFlow.mjs",
+      "A\tscripts/testLocalSiltEcologicalResistance.mjs",
+      "A\tscripts/testLocalSiltSeepExchange.mjs",
+      "A\tscripts/testSiltHeldMotionReporting.mjs",
+      "A\tscripts/testT1ReturnReadout.mjs",
+      "A\tsrc/camera/NearWorldFraming.js",
+      "M\tsrc/contact/SiltTrajectoryMemory.js",
+      "M\tsrc/core/GameRuntime.js",
+      "M\tsrc/core/SessionTelemetrySystem.js",
+      "M\tsrc/debug/WorldObjectCensusSystem.js",
+      "M\tsrc/hub/HubChamberFoundationSystem.js",
+      "M\tsrc/input/InputSystem.js",
+      "A\tsrc/interaction/SiltFlowContract.js",
+      "M\tsrc/main.js",
+      "M\tsrc/morph/LocalCellBoundaryMorphSystem.js",
+      "A\tsrc/player/CoreFlowSystem.js",
+      "M\tsrc/player/CoreRadialPerformanceSystem.js",
+      "M\tsrc/routes/GraveMemoryRouteSystem.js",
+      "M\tsrc/routes/SiltPressureRouteSystem.js",
+      "M\tsrc/routes/VascularRhythmRouteSystem.js",
+      "M\tsrc/targeting/TargetingSystem.js",
+      "A\tsrc/ui/ContextualWorldLabels.js",
+      "M\tsrc/ui/PlaytestHudSystem.js",
+      "M\tsrc/ui/QuickLookInspectorSystem.js",
+      "M\tsrc/ui/StatusPageSystem.js",
+      "A\tsrc/visual/CascadeCrests.js",
+      "M\tsrc/world/RegionalTerritoryDefinitions.js",
+      "M\tsrc/world/RegionalTerritoryExpansion.js"
+    ],
+    "publishedToCC01": [
+      "A\tscripts/testCC01VascularEligibilityJourney.mjs",
+      "A\tscripts/testCC01VascularResidualRecovery.mjs",
+      "A\tscripts/testCH01VascularRecovery.mjs",
+      "A\tscripts/testCH02SiltShelfConsequence.mjs",
+      "A\tscripts/testCH03GraveRecoilSettling.mjs",
+      "M\tscripts/testF1SiltFlow.mjs",
+      "M\tscripts/testT1ReturnReadout.mjs",
+      "A\tscripts/testWC01VascularCaption.mjs",
+      "A\tscripts/testWC01VascularReadability.mjs",
+      "M\tsrc/hub/HubInvestigationGameplaySystem.js",
+      "M\tsrc/player/CoreFlowSystem.js",
+      "M\tsrc/player/CoreStabilizeSample.js",
+      "M\tsrc/routes/GraveMemoryRouteSystem.js",
+      "M\tsrc/routes/VascularRhythmRouteSystem.js",
+      "M\tsrc/ui/ContextualWorldLabels.js",
+      "M\tsrc/ui/StatusPageSystem.js",
+      "M\tsrc/world/RegionalTerritoryExpansion.js"
+    ],
+    "publishedToWC01P1": [
+      "M\tscripts/testF1SiltFlow.mjs",
+      "M\tscripts/testT1ReturnReadout.mjs",
+      "A\tscripts/testWC01VascularCaption.mjs",
+      "A\tscripts/testWC01VascularReadability.mjs",
+      "M\tsrc/hub/HubInvestigationGameplaySystem.js",
+      "M\tsrc/player/CoreFlowSystem.js",
+      "M\tsrc/routes/VascularRhythmRouteSystem.js",
+      "M\tsrc/ui/ContextualWorldLabels.js",
+      "M\tsrc/ui/StatusPageSystem.js"
+    ]
+  }
+}

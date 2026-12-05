@@ -1,0 +1,68 @@
+{
+  "identity": "BLOB-CC01-A1",
+  "sourcePath": "E:/BLOB-CC01-A1",
+  "selectedSourcePaths": [],
+  "selectionNote": "Selected exact checkout changes and development evidence. The inventory covers the source root; this ZIP scope excludes remaining mirrored, generated or individually unreviewed items.",
+  "dispositionsOutsideSelection": {},
+  "archives": [
+    {
+      "filename": "BLOB-CC01-A1--01.zip",
+      "files": 6,
+      "uncompressedBytes": 5647010,
+      "compressedBytes": 1068986,
+      "sha256": "cad5f01e044d32150187659ddba0fd2b3dc021e9dd7da30a064ae252e9eb8c01",
+      "verifiedExtractedMembers": 6,
+      "materializedMemberPaths": [
+        "evidence/AC03-earned-triad-vascular-revisit.json",
+        "evidence/vite-cache/deps/three.js.map"
+      ]
+    }
+  ],
+  "sourceRepositories": [],
+  "files": [
+    {
+      "path": "evidence/AC03-earned-triad-vascular-revisit.json",
+      "bytes": 513282,
+      "sha256": "b23ff0be7cb71ef0fae5f23855ca2ad8f5cf1c2cdd6875de325a38efcbc0a60a",
+      "archive": "BLOB-CC01-A1--01.zip",
+      "readable": "readable/b2/b23ff0be7cb71ef0fae5f23855ca2ad8f5cf1c2cdd6875de325a38efcbc0a60a.json"
+    },
+    {
+      "path": "evidence/AC03-earned-triad.json",
+      "bytes": 511429,
+      "sha256": "da5ae3e0f3d3baa76af4fb9939d8ff384d6c7ccfbc8c0cda6989faffca3f194d",
+      "archive": "BLOB-CC01-A1--01.zip",
+      "readable": "readable/da/da5ae3e0f3d3baa76af4fb9939d8ff384d6c7ccfbc8c0cda6989faffca3f194d.json"
+    },
+    {
+      "path": "evidence/vite-cache/deps/_metadata.json",
+      "bytes": 347,
+      "sha256": "e624a42d78c0a291131b760f81c350b74bdb8307d305b78d250f4b6f09d4ff55",
+      "archive": "BLOB-CC01-A1--01.zip",
+      "readable": "readable/e6/e624a42d78c0a291131b760f81c350b74bdb8307d305b78d250f4b6f09d4ff55.json"
+    },
+    {
+      "path": "evidence/vite-cache/deps/package.json",
+      "bytes": 23,
+      "sha256": "3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a",
+      "archive": "BLOB-CC01-A1--01.zip",
+      "readable": "readable/3c/3ca9d4afd21425087cf31893b8f9f63c81b0b8408db5e343ca76e5f8aa26ab9a.json"
+    },
+    {
+      "path": "evidence/vite-cache/deps/three.js",
+      "bytes": 1617847,
+      "sha256": "d55e4e79adbcbf2e5cc79a4c445b08801c18641f1a19332738d07f71f3ec0174",
+      "archive": "BLOB-CC01-A1--01.zip"
+    },
+    {
+      "path": "evidence/vite-cache/deps/three.js.map",
+      "bytes": 3004082,
+      "sha256": "e0926d302938040de3c1a2cbff05f535d8a2c58d4e8594380b2a6847ec3be1f0",
+      "archive": "BLOB-CC01-A1--01.zip"
+    }
+  ],
+  "publishedReadablePathCount": 4,
+  "exclusions": [],
+  "exclusionCounts": {},
+  "availability": "local-prepared"
+}

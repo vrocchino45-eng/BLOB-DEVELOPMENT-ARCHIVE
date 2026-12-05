@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: intentional aligned attachment persists after temporary manipulation releases
+ok 1 - intentional aligned attachment persists after temporary manipulation releases
+  ---
+  duration_ms: 19.9307
+  type: 'test'
+  ...
+# Subtest: supported load moves both specimens and accounts reaction and signed work
+ok 2 - supported load moves both specimens and accounts reaction and signed work
+  ---
+  duration_ms: 2.6949
+  type: 'test'
+  ...
+# Subtest: intentional disconnect leaves pose and velocity continuous and retains both original identities
+ok 3 - intentional disconnect leaves pose and velocity continuous and retains both original identities
+  ---
+  duration_ms: 5.308
+  type: 'test'
+  ...
+# Subtest: overload disconnects before unsupported force performs work
+ok 4 - overload disconnects before unsupported force performs work
+  ---
+  duration_ms: 3.3208
+  type: 'test'
+  ...
+# Subtest: bad alignment, different approach velocity and foreign or duplicate specimen reject
+ok 5 - bad alignment, different approach velocity and foreign or duplicate specimen reject
+  ---
+  duration_ms: 4.9898
+  type: 'test'
+  ...
+# Subtest: nonfinite input, invalid interval, skipped or duplicated steps leave budgets unchanged
+ok 6 - nonfinite input, invalid interval, skipped or duplicated steps leave budgets unchanged
+  ---
+  duration_ms: 3.2708
+  type: 'test'
+  ...
+# Subtest: partitioned load keeps equivalent mechanics and reopens the same retained owner
+ok 7 - partitioned load keeps equivalent mechanics and reopens the same retained owner
+  ---
+  duration_ms: 2.5042
+  type: 'test'
+  ...
+# Subtest: release cannot acquire a foreign identity or produce a second recovery
+ok 8 - release cannot acquire a foreign identity or produce a second recovery
+  ---
+  duration_ms: 9.1061
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 790.3192

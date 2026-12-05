@@ -1,0 +1,70 @@
+{
+  "identity": "BLOB-FR01-A1",
+  "sourcePath": "E:/BLOB-FR01-A1",
+  "selectedSourcePaths": [],
+  "selectionNote": "Selected exact checkout changes and development evidence. The inventory covers the source root; this ZIP scope excludes remaining mirrored, generated or individually unreviewed items.",
+  "dispositionsOutsideSelection": {},
+  "archives": [
+    {
+      "filename": "BLOB-FR01-A1--01.zip",
+      "files": 6,
+      "uncompressedBytes": 114389,
+      "compressedBytes": 27538,
+      "sha256": "d3898662bdbe9f31c5259d338810c5077bb1a4b5f91d0d8b27cff89d9e18daf7",
+      "verifiedExtractedMembers": 6,
+      "materializedMemberPaths": [
+        "evidence/focused-flow.tap",
+        "evidence/verification.json"
+      ]
+    }
+  ],
+  "sourceRepositories": [],
+  "files": [
+    {
+      "path": "evidence/focused-flow.tap",
+      "bytes": 26691,
+      "sha256": "a32f42a85e36b56aa025f949bb5b2cab2c5a9fbb3b44478192b9a766e985b68a",
+      "archive": "BLOB-FR01-A1--01.zip",
+      "readable": "readable/a3/a32f42a85e36b56aa025f949bb5b2cab2c5a9fbb3b44478192b9a766e985b68a.tap"
+    },
+    {
+      "path": "evidence/FR01-A1.md",
+      "bytes": 4235,
+      "sha256": "538e8ebd7f8a51d3ac1a5aa961c8b0fef13ac8e06a434d7cfacc2c7e4b70cc7a",
+      "archive": "BLOB-FR01-A1--01.zip",
+      "readable": "readable/53/538e8ebd7f8a51d3ac1a5aa961c8b0fef13ac8e06a434d7cfacc2c7e4b70cc7a.md"
+    },
+    {
+      "path": "evidence/flow-git-reconciliation.json",
+      "bytes": 77656,
+      "sha256": "58be6c9616076d889a46401b4b6794137dbfda5430913cc81d83f8ebcbb5b194",
+      "archive": "BLOB-FR01-A1--01.zip",
+      "readable": "readable/58/58be6c9616076d889a46401b4b6794137dbfda5430913cc81d83f8ebcbb5b194.json"
+    },
+    {
+      "path": "evidence/fresh-test-results.json",
+      "bytes": 630,
+      "sha256": "6a28e5357ac5511282286cf5e4bb395d1157fcce1fcfe35bdf195504a3d94d20",
+      "archive": "BLOB-FR01-A1--01.zip",
+      "readable": "readable/6a/6a28e5357ac5511282286cf5e4bb395d1157fcce1fcfe35bdf195504a3d94d20.json"
+    },
+    {
+      "path": "evidence/remote-heads.txt",
+      "bytes": 2462,
+      "sha256": "c7a5710b1135d6dc8fffcacaeb3f183cc3a353a5b63e459efa168c927367d836",
+      "archive": "BLOB-FR01-A1--01.zip",
+      "readable": "readable/c7/c7a5710b1135d6dc8fffcacaeb3f183cc3a353a5b63e459efa168c927367d836.txt"
+    },
+    {
+      "path": "evidence/verification.json",
+      "bytes": 2715,
+      "sha256": "3f1087ddf9a580a71d99270b8ee0958ce36205f5ce83434febce89b3b15e9988",
+      "archive": "BLOB-FR01-A1--01.zip",
+      "readable": "readable/3f/3f1087ddf9a580a71d99270b8ee0958ce36205f5ce83434febce89b3b15e9988.json"
+    }
+  ],
+  "publishedReadablePathCount": 6,
+  "exclusions": [],
+  "exclusionCounts": {},
+  "availability": "local-prepared"
+}

@@ -1,0 +1,87 @@
+diff --git a/scripts/testPI08NativeAttachment.mjs b/scripts/testPI08NativeAttachment.mjs
+index 42987c21cad402625cc81566bd042cb46bc1ef06..ffc16268807bb4750c2c81b9d6f6dbeeff129af7 100644
+--- a/scripts/testPI08NativeAttachment.mjs
++++ b/scripts/testPI08NativeAttachment.mjs
+@@ -2 +2 @@ import assert from 'node:assert/strict';
+-import { readFileSync } from 'node:fs';
++import { readFileSync, writeFileSync } from 'node:fs';
+@@ -115,0 +116,56 @@ function readiness(game) {
++function observeEndpoint(game, match) {
++  const { route } = game;
++  const surface = route.freeMaterialSurface;
++  const record = route.siltTrajectory.free.get(match.id);
++  const owner = route.materialIdentity.get(match.id);
++  const position = record ? [...record.position] : null;
++  const velocity = record ? [...record.velocity] : null;
++  const offset = position ? vector(position).sub(vector(surface.center)) : null;
++  const normalizedRadius = offset ? Math.hypot(...offset.toArray().map((value, i) => value / surface.radii[i])) : null;
++  const gradient = offset ? vector(offset.toArray().map((value, i) => value / surface.radii[i] ** 2)) : null;
++  const normal = gradient?.lengthSq() ? gradient.normalize() : null;
++  const normalVelocity = normal && velocity ? vector(velocity).dot(normal) : null;
++  const tangentVelocity = normal && velocity ? vector(velocity).addScaledVector(normal, -normalVelocity).toArray() : null;
++  const hit = route.siltTrajectory.freeContacts.findLast(row => row.unitId === match.id && row.frame === match.hitFrame
++    && row.releaseSequence === match.release);
++  const patchDistance = hit && position ? vector(position).distanceTo(vector(hit.contactPosition)) : null;
++  let eligibilityReason = 'within-v10-contact-envelope';
++  if (!match.scoped) eligibilityReason = record?.freeContact ? 'scope-or-custody-invalid' : 'no-authenticated-release';
++  else if (!hit) eligibilityReason = 'no-authenticated-ingress';
++  else if (match.gap === null) eligibilityReason = 'local-normal-ray-has-no-admissible-root';
++  else if (match.gap < -1e-7) eligibilityReason = 'penetration-outside-envelope';
++  else if (match.gap > 0.002) eligibilityReason = 'gap-outside-envelope';
++  else if (patchDistance > 0.15) eligibilityReason = 'outside-original-ingress-patch';
++  assert.equal(eligibilityReason === 'within-v10-contact-envelope', match.contact);
++  const support = route.normalSupportExperiment;
++  return { id: match.id, generation: match.generation, phase: match.phase, custody: owner.owner,
++    representation: owner.representation, custodySequence: owner.historySequence, releaseSequence: match.release,
++    releaseStep: record?.freeContact?.source ?? null, ingressFrame: match.hitFrame, position, velocity,
++    signedNormalGap: match.gap,
++    signedCenterRayDistance: normalizedRadius > 0 ? offset.length() * (1 - 1 / normalizedRadius) : null,
++    normal: normal?.toArray() ?? null, normalVelocity, tangentVelocity, patchDistance,
++    scopedRelease: match.scoped, geometricallyEligible: match.contact, eligibilityReason, freshIngress: match.fresh,
++    support: { configured: Boolean(support), pending: support?.pending?.unitId === match.id,
++      settlement: support?.result?.settlement?.unitId === match.id ? support.result.settlement.id : null } };
++}
++
++function measureStep(game, before, dt, matches) {
++  const { frame, route } = game;
++  const after = matches.map(item => observeEndpoint(game, item));
++  const endpoints = after.map((end, i) => {
++    const start = before[i];
++    const displacement = start.position && end.position && start.releaseSequence === end.releaseSequence
++      ? vector(end.position).sub(vector(start.position)) : null;
++    const normalDisplacement = displacement && start.normal ? displacement.dot(vector(start.normal)) : null;
++    return { before: start, after: end, displacement: displacement?.toArray() ?? null, normalDisplacement,
++      tangentDisplacement: normalDisplacement !== null
++        ? displacement.clone().addScaledVector(vector(start.normal), -normalDisplacement).toArray() : null };
++  });
++  return { hostId: frame.activeHostId, cellId: frame.activeCellId, mountCount: route.mountCount,
++    mountSequence: frame.firstSliceRuntimeMount.mountSequence, boundaryId: route.freeMaterialSurface.id,
++    frame: frame.frame, substep: frame.runtimeSimulationSubstepIndex, endSimulationSeconds: frame.runtimeSeconds,
++    seconds: dt, endpoints };
++}
++
++const diagnostics = [];
++
+@@ -126,0 +183 @@ for (const order of [IDS, [...IDS].reverse()]) {
++    const synchronized = [];
+@@ -128,0 +186 @@ for (const order of [IDS, [...IDS].reverse()]) {
++      const before = readiness(game).map(item => observeEndpoint(game, item));
+@@ -130 +188,3 @@ for (const order of [IDS, [...IDS].reverse()]) {
+-      samples.push({ frame: state.frame, dt, endpoints: readiness(game) });
++      const endpoints = readiness(game);
++      samples.push({ frame: state.frame, dt, endpoints });
++      synchronized.push(measureStep(game, before, dt, endpoints));
+@@ -149 +209 @@ for (const order of [IDS, [...IDS].reverse()]) {
+-    assert.ok(scoped.length >= 120);
++    assert.equal(scoped.length, 122);
+@@ -151,0 +212,2 @@ for (const order of [IDS, [...IDS].reverse()]) {
++    diagnostics.push({ order, boundary: structuredClone(route.freeMaterialSurface), launches, actualIngress,
++      bothScopedSamples: scoped.length, simultaneousEligibleSamples: both.length, inventoryQ: 8, samples: synchronized });
+@@ -166 +228,5 @@ for (const order of [IDS, [...IDS].reverse()]) {
+-}
+\ No newline at end of file
++}
++test.after(() => {
++  const output = process.env.BLOB_PI08_SYNCHRONIZED_REPORT;
++  if (output) writeFileSync(output, JSON.stringify({ protocol: 'w15-v11-pi08-contact-observation-1', diagnostics }) + '\n');
++});

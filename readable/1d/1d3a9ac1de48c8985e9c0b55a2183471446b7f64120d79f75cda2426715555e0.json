@@ -1,0 +1,113 @@
+{
+  "maintained": {
+    "tests": 210,
+    "pass": 210,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "supplemental": [
+    {
+      "name": "verifyWave1CoreProfiles",
+      "exit": 0,
+      "signal": null,
+      "tail": [
+        "[Wave 1 Core] PASS: radial topology profiles and bounds",
+        "┌──────────┬────────┬──────────┬───────────┐",
+        "│ (index)  │ charge │ recovery │ endurance │",
+        "├──────────┼────────┼──────────┼───────────┤",
+        "│ deep     │ 0.86   │ 1.5      │ 1.55      │",
+        "│ inner    │ 1.02   │ 1.05     │ 1.05      │",
+        "│ membrane │ 1.18   │ 0.65     │ 0.72      │",
+        "│ balanced │ 1.02   │ 1.067    │ 1.107     │",
+        "└──────────┴────────┴──────────┴───────────┘"
+      ]
+    },
+    {
+      "name": "checkC63HubRouteAccess",
+      "exit": 0,
+      "signal": null,
+      "tail": [
+        "C63 static route contract: PASS (5 assertions)"
+      ]
+    },
+    {
+      "name": "validateRecipeDataLoad",
+      "exit": 0,
+      "signal": null,
+      "tail": [
+        "RecipeDataSystem loadAll validation passed. Build: HC-015N"
+      ]
+    },
+    {
+      "name": "smokeHC031W1StabilizedAimLocalContact",
+      "exit": 0,
+      "signal": null,
+      "tail": [
+        "HC031W1 stabilized aim + local contact smoke PASS",
+        "- pre-entry remote Gathering Ground relationship preserved",
+        "- local Watcher/Relay nouns share camera targeting vocabulary",
+        "- LT+RS deliberately redirects Stabilize relationship between local organisms",
+        "- far macro relationship suppressed after territory entry",
+        "- 3 authored Gathering Ground crawlable surfaces visible to CoreSurfaceTruthSystem"
+      ]
+    },
+    {
+      "name": "smokeHC031U21RelationshipIntentLatch",
+      "exit": 0,
+      "signal": null,
+      "tail": [
+        "HC031U2.1 relationship intent latch smoke PASS",
+        "- LIFE 6/6",
+        "- LOOP 2",
+        "- MEM coherent",
+        "- Watcher interruptions 1"
+      ]
+    },
+    {
+      "name": "validateLS1BLivingSiltMaterialCycle",
+      "exit": 0,
+      "signal": null,
+      "tail": [
+        "[LS1B] 20-minute conserved cycle: 128 releases, 122 refills, 946 bounded events; first route absorption triggered once",
+        "[LS1B] pulses, garden Stabilize, in-cell-only time, stable instances, no duplicate credits, region mount/unmount PASS"
+      ]
+    },
+    {
+      "name": "validateHC016QTenderCompanion",
+      "exit": 0,
+      "signal": null,
+      "tail": [
+        "[HC016Q] Nursery Membrane Tender identified + care companion role PASS",
+        "[HC016Q] Guide navigation authority remains separate PASS"
+      ]
+    },
+    {
+      "name": "validateHC031C2FragmentFieldCapture",
+      "exit": 0,
+      "signal": null,
+      "tail": [
+        "HC031C2 fragment field capture PASS (numerical contact at 0.500s)"
+      ]
+    },
+    {
+      "name": "validateHC031DRuptureConsequence",
+      "exit": 0,
+      "signal": null,
+      "tail": [
+        "HC031D rupture consequence PASS"
+      ]
+    }
+  ],
+  "mountedHub": 18,
+  "connected": 25,
+  "lifecycle": {
+    "name": "lifecycle",
+    "exit": 0,
+    "signal": null,
+    "tail": [
+      "{\"status\":\"PASS\",\"checks\":34,\"stage\":\"binding_core\",\"origin\":\"player_authored_safe_nursery_outcome\",\"finalCell\":\"CELL_SCAR_FLOW_FOLD_001\"}",
+      "CC01-I1 lifecycle passed (34 checks). Evidence: E:\\BLOB-CC01-I1\\evidence\\lifecycle.json"
+    ]
+  }
+}

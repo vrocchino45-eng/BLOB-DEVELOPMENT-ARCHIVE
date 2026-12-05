@@ -1,0 +1,228 @@
+diff --git a/BLOB_BOT_SERIES1/director/build-compatibility.test.mjs b/BLOB_BOT_SERIES1/director/build-compatibility.test.mjs
+index d6bd654..9d96124 100644
+--- a/BLOB_BOT_SERIES1/director/build-compatibility.test.mjs
++++ b/BLOB_BOT_SERIES1/director/build-compatibility.test.mjs
+@@ -5,10 +5,10 @@ import path from 'node:path';
+ import { execFileSync } from 'node:child_process';
+ import { test } from 'node:test';
+ import { buildCompatibility, CHECKPOINT, readBuildIdentity } from './build-compatibility.mjs';
+-import { loadScenario, validateScenario } from './scenario-contract.mjs';
++import { ACTIVE_CHECKPOINT, loadScenario, validateScenario } from './scenario-contract.mjs';
+ 
+ const root = path.resolve(import.meta.dirname, '../..');
+-const actual = readBuildIdentity(root);
++const actual = readBuildIdentity(root, ACTIVE_CHECKPOINT);
+ const scenario = (await loadScenario(new URL('./scenarios/balanced.json', import.meta.url), actual)).scenario;
+ const fixture = fs.mkdtempSync(path.join(os.tmpdir(), 'director-authority-'));
+ const git = (...args) => execFileSync('git', ['-C', fixture, '-c', 'user.name=Fixture', '-c',
+@@ -46,12 +46,16 @@ const dirty = readBuildIdentity(fixture, baseline);
+ write('.env.local', 'VITE_TEST_FLAG=true\n');
+ const ignoredConfig = readBuildIdentity(fixture, baseline);
+ 
+-test('PI02 topology accepts its exact scenario checkpoint and the actual working tree', () => {
+-  assert.equal(actual.gameplayCheckpoint, CHECKPOINT);
++test('the integrated build accepts PI03 and rejects the old gameplay fingerprint', () => {
++  assert.equal(actual.gameplayCheckpoint, ACTIVE_CHECKPOINT);
+   assert.equal(actual.gameplayAncestry, true);
+   assert.deepEqual(actual.workingGameplayDifferences, []);
+   assert.equal(validateScenario(scenario, actual).status, 'PASS');
+-  assert.equal(buildCompatibility({ ...actual, commit: CHECKPOINT }).code, 'EXACT_CHECKPOINT');
++  assert.equal(buildCompatibility({ ...actual, commit: ACTIVE_CHECKPOINT }, ACTIVE_CHECKPOINT).code, 'EXACT_CHECKPOINT');
++  const original = readBuildIdentity(root, CHECKPOINT);
++  const oldScenario = { ...scenario, revision: 1, build: { checkpoint: CHECKPOINT } };
++  assert.equal(validateScenario(oldScenario, original).code, 'GAMEPLAY_FINGERPRINT_MISMATCH');
++  assert.equal(validateScenario({ ...scenario, build: { checkpoint: CHECKPOINT } }, actual).code, 'UNSUPPORTED_SCENARIO_CHECKPOINT');
+   assert.equal(buildCompatibility(before, baseline).code, 'EXACT_CHECKPOINT');
+ });
+ test('compatible descendants preserve the gameplay fingerprint and their own exact source commit', () => {
+@@ -76,7 +80,7 @@ test('diagnostics separate missing identity, unrelated ancestry and unknown scen
+     assert.equal(validateScenario(scenario, { ...actual, gameplayFingerprint: value }).code, 'INVALID_BUILD_IDENTITY');
+   }
+   assert.equal(validateScenario(scenario, { ...actual, gameplayAncestry: false }).code, 'BASELINE_ANCESTRY_MISMATCH');
+-  assert.equal(validateScenario({ ...scenario, revision: 2 }, actual).code, 'UNSUPPORTED_SCENARIO_REVISION');
++  assert.equal(validateScenario({ ...scenario, revision: 3 }, actual).code, 'UNSUPPORTED_SCENARIO_REVISION');
+   assert.equal(validateScenario({ ...scenario, build: { checkpoint: '1'.repeat(40) } }, actual).code, 'UNSUPPORTED_SCENARIO_CHECKPOINT');
+ });
+ 
+diff --git a/BLOB_BOT_SERIES1/director/handoff.mjs b/BLOB_BOT_SERIES1/director/handoff.mjs
+index 3b8dabb..0b6b6cd 100644
+--- a/BLOB_BOT_SERIES1/director/handoff.mjs
++++ b/BLOB_BOT_SERIES1/director/handoff.mjs
+@@ -3,7 +3,7 @@ import fs from 'node:fs/promises';
+ import path from 'node:path';
+ import {createServer} from 'vite';
+ import {chromium} from 'playwright';
+-import {loadScenario} from './scenario-contract.mjs';
++import {ACTIVE_CHECKPOINT,loadScenario} from './scenario-contract.mjs';
+ import {buildCompatibility,readBuildIdentity} from './build-compatibility.mjs';
+ import {verifyStart} from './run.mjs';
+ import {decodeCapture} from './frame-mapping.mjs';
+@@ -13,7 +13,7 @@ const [outputArg,flag]=process.argv.slice(2);
+ const out=path.resolve(outputArg??'');
+ assert.ok(outputArg&&path.relative(root,out).startsWith('..'),'Use a new evidence directory outside the repository');
+ await fs.mkdir(out);
+-const build=readBuildIdentity(root), admission=buildCompatibility(build);
++const build=readBuildIdentity(root,ACTIVE_CHECKPOINT), admission=buildCompatibility(build,ACTIVE_CHECKPOINT);
+ if(admission.status!=='PASS'){
+   await fs.writeFile(path.join(out,'failure.json'),JSON.stringify({...admission,build},null,2)+'\n');
+   throw new Error(admission.code+': '+admission.errors.join(', '));
+diff --git a/BLOB_BOT_SERIES1/director/run.mjs b/BLOB_BOT_SERIES1/director/run.mjs
+index 49620b1..1f50438 100644
+--- a/BLOB_BOT_SERIES1/director/run.mjs
++++ b/BLOB_BOT_SERIES1/director/run.mjs
+@@ -5,7 +5,7 @@ import {pathToFileURL} from 'node:url';
+ import { createServer } from 'vite';
+ import { chromium } from 'playwright';
+ import { sourceIdentity } from '../source-identity.mjs';
+-import { loadScenario } from './scenario-contract.mjs';
++import { ACTIVE_CHECKPOINT, loadScenario } from './scenario-contract.mjs';
+ import { buildCompatibility, readBuildIdentity } from './build-compatibility.mjs';
+ 
+ const root = path.resolve(import.meta.dirname, '../..');
+@@ -233,10 +233,10 @@ async function execute(browser, origin, scenario, mode, out, { playable = false,
+ 
+ async function main() {
+   const { out, mode, layout } = parse(process.argv.slice(2));
+-  const build = readBuildIdentity(root);
++  const build = readBuildIdentity(root, ACTIVE_CHECKPOINT);
+   const { commit: head } = build;
+   await mkdir(out);
+-  const admission = buildCompatibility(build);
++  const admission = buildCompatibility(build, ACTIVE_CHECKPOINT);
+   if (admission.status !== 'PASS') {
+     await write(path.join(out, 'runs.json'), { ...admission, head, build });
+     console.error(admission.code + ': ' + admission.errors.join(', '));
+diff --git a/BLOB_BOT_SERIES1/director/scenario-contract.mjs b/BLOB_BOT_SERIES1/director/scenario-contract.mjs
+index 985dfc2..a073df0 100644
+--- a/BLOB_BOT_SERIES1/director/scenario-contract.mjs
++++ b/BLOB_BOT_SERIES1/director/scenario-contract.mjs
+@@ -4,6 +4,8 @@ import { buildCompatibility, CHECKPOINT, readBuildIdentity } from './build-compa
+ 
+ export const SCHEMA = 'blob.dev-scenario.v1';
+ export { CHECKPOINT };
++export const ACTIVE_CHECKPOINT = '1c86d1f5a2466e218bc667d4a969a24d2be08797';
++const scenarioCheckpoints = Object.freeze({ 1: CHECKPOINT, 2: ACTIVE_CHECKPOINT });
+ const root = path.resolve(import.meta.dirname, '../..');
+ export const OUTCOMES = Object.freeze(['PASS', 'FAIL', 'NOT_EXERCISED', 'INVALID_SETUP', 'INCOMPATIBLE_BUILD']);
+ const text = value => typeof value === 'string' && value.length > 0;
+@@ -42,7 +44,7 @@ function record(checks) {
+ const validateShape = record({
+   schema: exact(SCHEMA),
+   id: value => typeof value === 'string' && /^dl-exp-001\.(deep|balanced|membrane)$/.test(value),
+-  revision: exact(1),
++  revision: oneOf(1, 2),
+   build: record({ checkpoint: sha }),
+   environment: record({
+     host: exact('HOST_ALPHA_WOUNDED_NURSERY'), cell: exact('CELL_SILT_PRESSURE_ROUTE_001'),
+@@ -73,9 +75,9 @@ const validateShape = record({
+   expectedDurationSeconds: integer
+ });
+ 
+-export function validateScenario(scenario, identity = readBuildIdentity(root)) {
+-  if (scenario?.schema !== undefined && scenario.schema !== SCHEMA || scenario?.revision !== undefined && scenario.revision !== 1) {
+-    return { status: 'INVALID_SETUP', code: 'UNSUPPORTED_SCENARIO_REVISION', errors: ['The scenario schema and revision must be blob.dev-scenario.v1 revision 1'] };
++export function validateScenario(scenario, identity = readBuildIdentity(root, ACTIVE_CHECKPOINT)) {
++  if (scenario?.schema !== undefined && scenario.schema !== SCHEMA || scenario?.revision !== undefined && !Object.hasOwn(scenarioCheckpoints, scenario.revision)) {
++    return { status: 'INVALID_SETUP', code: 'UNSUPPORTED_SCENARIO_REVISION', errors: ['The scenario schema must be blob.dev-scenario.v1 with an admitted revision'] };
+   }
+   const errors = [];
+   if (!validateShape(scenario, errors)) return { status: 'INVALID_SETUP', errors };
+@@ -94,7 +96,7 @@ export function validateScenario(scenario, identity = readBuildIdentity(root)) {
+     errors.push('Duration and dose predicates are inconsistent');
+   }
+   if (errors.length) return { status: 'INVALID_SETUP', errors };
+-  if (scenario.build.checkpoint !== CHECKPOINT) {
++  if (scenario.build.checkpoint !== scenarioCheckpoints[scenario.revision]) {
+     return { status: 'INCOMPATIBLE_BUILD', code: 'UNSUPPORTED_SCENARIO_CHECKPOINT', errors: ['Scenario references an unadmitted gameplay checkpoint'] };
+   }
+   return buildCompatibility(identity, scenario.build.checkpoint);
+diff --git a/BLOB_BOT_SERIES1/director/scenario-contract.test.mjs b/BLOB_BOT_SERIES1/director/scenario-contract.test.mjs
+index 314cb80..bfd8fcf 100644
+--- a/BLOB_BOT_SERIES1/director/scenario-contract.test.mjs
++++ b/BLOB_BOT_SERIES1/director/scenario-contract.test.mjs
+@@ -2,13 +2,13 @@ import assert from 'node:assert/strict';
+ import { test } from 'node:test';
+ import path from 'node:path';
+ import { buildCompatibility, readBuildIdentity } from './build-compatibility.mjs';
+-import { CHECKPOINT, OUTCOMES, loadScenario, validateScenario } from './scenario-contract.mjs';
++import { ACTIVE_CHECKPOINT, CHECKPOINT, OUTCOMES, loadScenario, validateScenario } from './scenario-contract.mjs';
+ 
+ const scenarioFile = layout => new URL(`./scenarios/${layout}.json`, import.meta.url);
+-const identity = readBuildIdentity(path.resolve(import.meta.dirname, '../..'));
++const identity = readBuildIdentity(path.resolve(import.meta.dirname, '../..'), ACTIVE_CHECKPOINT);
+ const valid = (await loadScenario(scenarioFile('deep'), identity)).scenario;
+ 
+-test('version one definitions validate on compatible Director ancestry', async () => {
++test('admitted revision-two scenarios validate on PI03 ancestry', async () => {
+   for (const layout of ['deep', 'balanced', 'membrane']) {
+     assert.equal((await loadScenario(scenarioFile(layout), identity)).status, 'PASS');
+   }
+@@ -23,7 +23,7 @@ test('wrong build is incompatible', () => {
+ test('malformed documents fail before setup', async () => {
+   const malformed = [
+     entry => { delete entry.initialize; },
+-    entry => { entry.revision = 2; },
++    entry => { entry.revision = 3; },
+     entry => { entry.id = 'dl-exp-001.membrane'; },
+     entry => { entry.environment.facing = [0, 0, 0]; },
+     entry => { entry.environment.seed = 42; },
+diff --git a/BLOB_BOT_SERIES1/director/scenarios/balanced.json b/BLOB_BOT_SERIES1/director/scenarios/balanced.json
+index 43d0155..d7a8f2a 100644
+--- a/BLOB_BOT_SERIES1/director/scenarios/balanced.json
++++ b/BLOB_BOT_SERIES1/director/scenarios/balanced.json
+@@ -1,9 +1,9 @@
+ {
+   "schema": "blob.dev-scenario.v1",
+   "id": "dl-exp-001.balanced",
+-  "revision": 1,
++  "revision": 2,
+   "build": {
+-    "checkpoint": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe"
++    "checkpoint": "1c86d1f5a2466e218bc667d4a969a24d2be08797"
+   },
+   "environment": {
+     "host": "HOST_ALPHA_WOUNDED_NURSERY",
+diff --git a/BLOB_BOT_SERIES1/director/scenarios/deep.json b/BLOB_BOT_SERIES1/director/scenarios/deep.json
+index 3474adf..7a531f2 100644
+--- a/BLOB_BOT_SERIES1/director/scenarios/deep.json
++++ b/BLOB_BOT_SERIES1/director/scenarios/deep.json
+@@ -1,9 +1,9 @@
+ {
+   "schema": "blob.dev-scenario.v1",
+   "id": "dl-exp-001.deep",
+-  "revision": 1,
++  "revision": 2,
+   "build": {
+-    "checkpoint": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe"
++    "checkpoint": "1c86d1f5a2466e218bc667d4a969a24d2be08797"
+   },
+   "environment": {
+     "host": "HOST_ALPHA_WOUNDED_NURSERY",
+diff --git a/BLOB_BOT_SERIES1/director/scenarios/exp-002-004.json b/BLOB_BOT_SERIES1/director/scenarios/exp-002-004.json
+index e330376..c676c36 100644
+--- a/BLOB_BOT_SERIES1/director/scenarios/exp-002-004.json
++++ b/BLOB_BOT_SERIES1/director/scenarios/exp-002-004.json
+@@ -1,6 +1,6 @@
+ {
+   "schema": "blob.director.mounted.v1",
+-  "base": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
++  "base": "1c86d1f5a2466e218bc667d4a969a24d2be08797",
+   "sourceHash": "8595821fe54361afead3c17541c725088b69048ac605260b3ed574ab57ebbe86",
+   "holdSteps": 48,
+   "layout": {
+diff --git a/BLOB_BOT_SERIES1/director/scenarios/membrane.json b/BLOB_BOT_SERIES1/director/scenarios/membrane.json
+index 6f7cbcb..aa031f7 100644
+--- a/BLOB_BOT_SERIES1/director/scenarios/membrane.json
++++ b/BLOB_BOT_SERIES1/director/scenarios/membrane.json
+@@ -1,9 +1,9 @@
+ {
+   "schema": "blob.dev-scenario.v1",
+   "id": "dl-exp-001.membrane",
+-  "revision": 1,
++  "revision": 2,
+   "build": {
+-    "checkpoint": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe"
++    "checkpoint": "1c86d1f5a2466e218bc667d4a969a24d2be08797"
+   },
+   "environment": {
+     "host": "HOST_ALPHA_WOUNDED_NURSERY",

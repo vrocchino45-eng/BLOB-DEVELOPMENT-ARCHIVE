@@ -1,0 +1,118 @@
+{
+  "revision": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "negativeDefinitionsSource": {
+    "commit": "50e8f5cd8f3a772c56c3fb910e9707b7ce645b80",
+    "path": "EVIDENCE/director/wave-15/v5/ACCEPTANCE-MATRIX.json",
+    "sha256": "f3e4f77583fd9522d6c5c0026defe5e26dea533a87525255431688c3f849428d"
+  },
+  "positive": [
+    {
+      "requirement": "Authenticate and reproduce ingress",
+      "status": "PASS_EXISTING_INGRESS_ONLY"
+    },
+    {
+      "requirement": "Calibrated inward load",
+      "status": "BLOCKED_NO_APPROVED_LOAD"
+    },
+    {
+      "requirement": "Independent normal reaction",
+      "status": "BLOCKED_NO_AUTHORIZED_CONSTRAINT"
+    },
+    {
+      "requirement": "Two consecutive intervals",
+      "status": "UNEXECUTED"
+    },
+    {
+      "requirement": "Bounded load change",
+      "status": "UNEXECUTED"
+    },
+    {
+      "requirement": "Momentum, accepted displacement and signed work",
+      "status": "UNEXECUTED"
+    },
+    {
+      "requirement": "Matched supported and unsupported trials",
+      "status": "UNEXECUTED"
+    },
+    {
+      "requirement": "Unload and interrupt support",
+      "status": "UNEXECUTED"
+    },
+    {
+      "requirement": "Release, identity and custody",
+      "status": "PASS_EXISTING_ROUTE_ONLY"
+    }
+  ],
+  "negative": [
+    {
+      "case": "unsupported contact",
+      "nativeSupport": "DEFERRED_UNEXECUTED",
+      "existingEvidence": "PI03 near miss and PI04 corridor near miss."
+    },
+    {
+      "case": "incorrect material generation",
+      "nativeSupport": "DEFERRED_UNEXECUTED",
+      "existingEvidence": "PI03 and PI04 generation rejection."
+    },
+    {
+      "case": "mount mismatch",
+      "nativeSupport": "DEFERRED_UNEXECUTED",
+      "existingEvidence": "PI03 and PI04 scoped mount checks."
+    },
+    {
+      "case": "invalid normal",
+      "nativeSupport": "DEFERRED_UNEXECUTED",
+      "existingEvidence": "PI07 laboratory geometry validation."
+    },
+    {
+      "case": "stale interval",
+      "nativeSupport": "DEFERRED_UNEXECUTED",
+      "existingEvidence": "PI03/04 ordered release scope and PI07 laboratory stale-step checking."
+    },
+    {
+      "case": "duplicate settlement",
+      "nativeSupport": "DEFERRED_UNEXECUTED",
+      "existingEvidence": "PI03/04 event latch and PI07 laboratory duplicate controls."
+    },
+    {
+      "case": "removed support",
+      "nativeSupport": "DEFERRED_UNEXECUTED",
+      "existingEvidence": "No existing case can measure continuing support removal."
+    },
+    {
+      "case": "load outside the authorized direction",
+      "nativeSupport": "DEFERRED_UNEXECUTED",
+      "existingEvidence": "No authorized direction or calibrated load path."
+    },
+    {
+      "case": "unsupported load magnitude",
+      "nativeSupport": "DEFERRED_UNEXECUTED",
+      "existingEvidence": "PI04 rejects unsupported impact speed at its original scope."
+    },
+    {
+      "case": "interruption during settlement",
+      "nativeSupport": "DEFERRED_UNEXECUTED",
+      "existingEvidence": "PI03 native off-route pause and PI07 isolated interruption."
+    }
+  ],
+  "nativeSupportRuns": 0,
+  "negativeSupportRuns": 0,
+  "supportTraces": {
+    "appliedForce": null,
+    "independentReaction": null,
+    "intervalDuration": null,
+    "momentumChange": null,
+    "acceptedDisplacement": null,
+    "appliedWork": null,
+    "supportWork": null,
+    "declaredLoss": null,
+    "residual": null,
+    "supportedCase": null,
+    "unsupportedCase": null,
+    "loadChange": null,
+    "interruption": null
+  },
+  "qualifiedIntervals": [],
+  "attachmentExecuted": 0,
+  "structuralClosureExecuted": 0
+}

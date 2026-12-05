@@ -1,0 +1,52 @@
+TAP version 13
+# Subtest: series has uniform signed current and accountable component losses
+ok 1 - series has uniform signed current and accountable component losses
+  ---
+  duration_ms: 13.3234
+  type: 'test'
+  ...
+# Subtest: parallel accounts junction current, distinct dissipations and isolation
+ok 2 - parallel accounts junction current, distinct dissipations and isolation
+  ---
+  duration_ms: 1.8229
+  type: 'test'
+  ...
+# Subtest: reversing a passive reciprocal memoryless reference preserves nonnegative work
+ok 3 - reversing a passive reciprocal memoryless reference preserves nonnegative work
+  ---
+  duration_ms: 3.1254
+  type: 'test'
+  ...
+# Subtest: sinusoidal alternating and directional pulses have distinct signed throughput
+ok 4 - sinusoidal alternating and directional pulses have distinct signed throughput
+  ---
+  duration_ms: 5.4988
+  type: 'test'
+  ...
+# Subtest: balanced equal-impedance sinusoidal Wye has sqrt(3) line voltage and zero neutral sum
+ok 5 - balanced equal-impedance sinusoidal Wye has sqrt(3) line voltage and zero neutral sum
+  ---
+  duration_ms: 1.5963
+  type: 'test'
+  ...
+# Subtest: balanced equal-impedance sinusoidal Delta has sqrt(3) line current
+ok 6 - balanced equal-impedance sinusoidal Delta has sqrt(3) line current
+  ---
+  duration_ms: 1.0282
+  type: 'test'
+  ...
+# Subtest: unbalanced Wye can carry neutral current and disconnected ideal source assumptions are explicit
+ok 7 - unbalanced Wye can carry neutral current and disconnected ideal source assumptions are explicit
+  ---
+  duration_ms: 3.1637
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 550.7582

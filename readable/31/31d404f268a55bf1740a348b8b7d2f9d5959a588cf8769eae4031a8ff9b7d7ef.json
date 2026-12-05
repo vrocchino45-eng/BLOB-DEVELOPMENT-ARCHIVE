@@ -1,0 +1,76 @@
+{
+  "maintained": {
+    "tests": 210,
+    "pass": 210,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "focused": {
+    "tests": 35,
+    "pass": 35,
+    "fail": 0,
+    "skipped": 0,
+    "todo": 0
+  },
+  "lifecycleChecks": 102,
+  "crossReplayParity": "PASS",
+  "supplemental": [
+    {
+      "name": "verifyWave1CoreProfiles",
+      "exit": 0
+    },
+    {
+      "name": "checkC63HubRouteAccess",
+      "exit": 0
+    },
+    {
+      "name": "validateRecipeDataLoad",
+      "exit": 0
+    },
+    {
+      "name": "smokeHC031W1StabilizedAimLocalContact",
+      "exit": 0
+    },
+    {
+      "name": "smokeHC031U21RelationshipIntentLatch",
+      "exit": 0
+    },
+    {
+      "name": "validateLS1BLivingSiltMaterialCycle",
+      "exit": 0
+    },
+    {
+      "name": "validateHC016QTenderCompanion",
+      "exit": 0
+    },
+    {
+      "name": "validateHC031C2FragmentFieldCapture",
+      "exit": 0
+    },
+    {
+      "name": "validateHC031DRuptureConsequence",
+      "exit": 0
+    }
+  ],
+  "mountedHub": 18,
+  "connected": 25,
+  "receipt": {
+    "expected": 18,
+    "passed": 18,
+    "failed": 0,
+    "complete": true
+  },
+  "build": {
+    "files": 541,
+    "unchangedStatic": 536,
+    "changedGenerated": [
+      "assets/ChemistryDebugPanel.js",
+      "assets/index.js",
+      "assets/RecipeDebugOverlay.js",
+      "assets/RuntimeDiagnosticSummary.js"
+    ],
+    "entryChanged": true,
+    "byteIdenticalToI2": 541
+  }
+}

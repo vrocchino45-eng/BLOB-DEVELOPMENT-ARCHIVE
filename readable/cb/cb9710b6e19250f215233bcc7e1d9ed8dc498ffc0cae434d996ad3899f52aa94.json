@@ -1,0 +1,335 @@
+{
+  "base": "a38e7401d9f929a96f17bfee84cde7e303fd3456",
+  "cases": [
+    {
+      "id": "deep_knot",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.026399999999999993,
+      "redirected": 0.002249999999999995,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "inner_swap_fixed_counts",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "membrane_swap_fixed_counts",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "pre_resolution",
+      "recoilBefore": 0.6,
+      "traceBefore": 0.45,
+      "baselineRemoved": 0.024150000000000005,
+      "candidateRemoved": 0.024150000000000005,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 0.46725,
+      "receipts": 0
+    },
+    {
+      "id": "missing_authentication",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 0
+    },
+    {
+      "id": "unearned",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.021000000000000005,
+      "candidateRemoved": 0.021000000000000005,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "trace_starts_below_full",
+      "recoilBefore": 0.08,
+      "traceBefore": 0.99,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "unsafe_before_recovery",
+      "recoilBefore": 0.19,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024150000000000005,
+      "candidateRemoved": 0.024150000000000005,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "clipped",
+      "recoilBefore": 0.025,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.025,
+      "redirected": 0.0008500000000000035,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "fully_clipped",
+      "recoilBefore": 0.001,
+      "traceBefore": 1,
+      "baselineRemoved": 0.001,
+      "candidateRemoved": 0.001,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "no_stabilize",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0,
+      "candidateRemoved": 0,
+      "redirected": 0,
+      "reserve": 0.6053333333333333,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "unread_residue",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0,
+      "candidateRemoved": 0,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "unsettled_residue",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0,
+      "candidateRemoved": 0,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "not_in_range",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0,
+      "candidateRemoved": 0,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "return_pending",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "forming",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.59925,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "debug_seeded",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "prior_debug",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "inspection",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.021000000000000005,
+      "candidateRemoved": 0.021000000000000005,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "core_work",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.021000000000000005,
+      "candidateRemoved": 0.021000000000000005,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "modal",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "transition",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "prior_mount_mismatch",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "prior_frame_stale",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "prior_step_mismatch",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "prior_foreign_host",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "prior_foreign_cell",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    },
+    {
+      "id": "receipt_category_mismatch",
+      "recoilBefore": 0.08,
+      "traceBefore": 1,
+      "baselineRemoved": 0.024149999999999998,
+      "candidateRemoved": 0.024149999999999998,
+      "redirected": 0,
+      "reserve": 0.5992625814728121,
+      "traceAfter": 1,
+      "receipts": 1
+    }
+  ],
+  "remount": {
+    "baseline": [
+      {
+        "removed": 0.024149999999999998,
+        "mount": 3
+      },
+      {
+        "removed": 0.024149999999999998,
+        "mount": 3
+      }
+    ],
+    "candidate": [
+      {
+        "removed": 0.024149999999999998,
+        "mount": 3
+      },
+      {
+        "removed": 0.026399999999999993,
+        "mount": 3
+      }
+    ]
+  }
+}

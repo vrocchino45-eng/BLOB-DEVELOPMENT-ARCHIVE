@@ -1,0 +1,46 @@
+{
+  "originalCandidate": "982934a9d2ec076436297a2d67cadd1564f06a09",
+  "anyRevisedCandidate": false,
+  "freshlyExecuted": [
+    {
+      "case": "Frozen v14 neutral observation",
+      "passed": 1,
+      "rawTAPSHA256": "9615d2d67de6f1847036ec38c5f5666ed17c569592bef5002cbc53c0500ae615"
+    },
+    {
+      "case": "Unchanged exact PI08 focus suite",
+      "passed": 13,
+      "rawTAPSHA256": "68696491b0fbf0224c5ba10487ce40909208339bb3ba31839edc3baf8ef9354b"
+    }
+  ],
+  "carriedOnExactPI08": {
+    "v8Support": 13,
+    "retained25msForceSweepRejection": true,
+    "pinned": 107,
+    "separatePI04": 15,
+    "browserTrajectorySeconds": 90,
+    "preparedCrossings": [
+      "Surface → Scar",
+      "Scar → Hub"
+    ],
+    "productionBuild": "PASS",
+    "byteIdenticalBuildFiles": 541,
+    "proof": "../v13/pi08/REGRESSIONS.json"
+  },
+  "carriedOnExactFLI02": {
+    "revision": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+    "priorEvidenceFreshlyVerified": true,
+    "testsFreshlyExecuted": false,
+    "unchangedBoundedAdmission": "../v13/fl-i02/BOUNDED-ADMISSION.json"
+  },
+  "historical": [
+    "CI10",
+    "PF11",
+    "LS1E1",
+    "LS1E2"
+  ],
+  "notExecuted": [
+    "Conditional mounted loaded control or matched-free arm",
+    "Any regulator executable fixture"
+  ]
+}

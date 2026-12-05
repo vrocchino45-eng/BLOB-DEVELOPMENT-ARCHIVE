@@ -1,0 +1,103 @@
+{
+  "baseline": "8a15b59530733fdccc61118b4d8f14174f49566a",
+  "checkpoint": "2f90256a1047b748bf99f7aec39b70b2ed1aeffe",
+  "sourcePathsChecked": 98,
+  "linkedArtifactsChecked": 14,
+  "sourceErrors": [],
+  "linkErrors": [],
+  "snapshotProof": {
+    "track-b": {
+      "files": 1759,
+      "allBytesMatchAdmittedGitBlobs": true
+    },
+    "track-c": {
+      "files": 1759,
+      "allBytesMatchAdmittedGitBlobs": true
+    }
+  },
+  "protectedCheckoutsVerified": 9,
+  "trackA": {
+    "verdict": "PI02-P1 ACCEPTED LOCALLY",
+    "files": 6
+  },
+  "trackB": {
+    "verdict": "ARCHITECTURE CONTRACTS READY",
+    "parityFixtures": {
+      "pass": 7,
+      "fail": 0
+    },
+    "productionChanges": 0
+  },
+  "trackC": {
+    "verdict": "DIRECTOR INFRASTRUCTURE READY FOR IMPLEMENTATION PLANNING",
+    "productionChanges": 0,
+    "experimentExecuted": false,
+    "footageCreated": false
+  },
+  "references": [
+    {
+      "path": "track-a/evidence/PI02-P1.md",
+      "sha256": "728da3db387d3ae01e09e7921d23b053f08680583a09dca9bf58d9f5ef0da2d7"
+    },
+    {
+      "path": "track-b/UI02-C1.md",
+      "sha256": "c5042ac9ab79ac895b0b1033e82a01c58d8417e469050e2760ee08cc1af17376"
+    },
+    {
+      "path": "track-b/IA02-C1.md",
+      "sha256": "6ec8c8d600db70324eb18712c06ab8219c5a8688b89d1859083d30a1687c24d6"
+    },
+    {
+      "path": "track-b/TA02-C1.md",
+      "sha256": "a5788928a54f6275c908fd7b240308bfb72b9ca71a59401b9e379b70d654b1dc"
+    },
+    {
+      "path": "track-c/DS01-A1.md",
+      "sha256": "e5f60983428162103a515f60725fc842f5cb9a5f3931b329b7ee747b67136f0e"
+    },
+    {
+      "path": "track-c/DL01-A1.md",
+      "sha256": "e19f5c7009594667b204a613ca4c2e5d194ede3c0489fc183a7a49d61a3aea09"
+    },
+    {
+      "path": "track-c/PS01-A1.md",
+      "sha256": "9aec1bd68513996f1adf037972fa50092b32faee2a69589e1e75aeb59efb015b"
+    },
+    {
+      "path": "track-c/NV01-A1.md",
+      "sha256": "f1f726b28d4d0ee131e97837c6add4559aabd1141a9613545290c681d5e3bbb0"
+    },
+    {
+      "path": "track-c/DL-EXP-001.md",
+      "sha256": "1371b54a02e67d3298d7c405cc94b60ebe134eab1ef3c8c66436db7dd01a3fb3"
+    },
+    {
+      "path": "SHARED_DEPENDENCY_AND_IMPLEMENTATION_ORDER.md",
+      "sha256": "3c848580bb5e0e0e79da46f746dee947879339d16035a67201674cdf141489b5"
+    },
+    {
+      "path": "audit-admission.json",
+      "sha256": "5889c231da4b43efc2521494b104892b1f832c427769e573bec109628eb6eea5"
+    },
+    {
+      "path": "track-a/evidence/PI02-P1-promotion-manifest.json",
+      "sha256": "8dff1537eb2acb764ff03d8f432cee4a7a20f785c0dd2f8c1f5f978c5ef7ec98"
+    },
+    {
+      "path": "track-a/evidence/promotion-gate.json",
+      "sha256": "c8c083af2673fb0b14eba33945869daca95f218e7154103f20619f91307404ff"
+    },
+    {
+      "path": "track-a/evidence/protected-verification.json",
+      "sha256": "1f8214a92f12a234c5a819fc7aceb08a18e49ec2353065130768888e83c7079c"
+    },
+    {
+      "path": "track-b/contract-parity.mjs",
+      "sha256": "b10d0e36283e92cbe5f8aee976515a1f9047d046385acd7a02ae8cfc54334e58"
+    },
+    {
+      "path": "track-b/contract-parity.tap",
+      "sha256": "a480181c241f0deac58cf2c45d81d2903c8925add7c7a341314b460fd4d8ee19"
+    }
+  ]
+}

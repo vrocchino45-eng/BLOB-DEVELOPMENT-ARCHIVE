@@ -1,0 +1,130 @@
+TAP version 13
+# Subtest: 24 declared oblique fixtures match the reference and preserve normal restitution
+ok 1 - 24 declared oblique fixtures match the reference and preserve normal restitution
+  ---
+  duration_ms: 31.5633
+  type: 'test'
+  ...
+# Subtest: invalid admission, nonfinite configuration and degenerate contact fail closed
+ok 2 - invalid admission, nonfinite configuration and degenerate contact fail closed
+  ---
+  duration_ms: 1.7459
+  type: 'test'
+  ...
+# Subtest: head-on friction fixture adds no tangential impulse or loss
+ok 3 - head-on friction fixture adds no tangential impulse or loss
+  ---
+  duration_ms: 1.536
+  type: 'test'
+  ...
+# Subtest: joint speed-cap rejection leaves both native velocities untouched
+ok 4 - joint speed-cap rejection leaves both native velocities untouched
+  ---
+  duration_ms: 9.4072
+  type: 'test'
+  ...
+# Subtest: invalid step, mount, generation, and fixed surface arbitration retain authority
+ok 5 - invalid step, mount, generation, and fixed surface arbitration retain authority
+  ---
+  duration_ms: 11.5367
+  type: 'test'
+  ...
+# Subtest: disabled and unsupported fixtures publish no pair impulse
+ok 6 - disabled and unsupported fixtures publish no pair impulse
+  ---
+  duration_ms: 1.514
+  type: 'test'
+  ...
+# Subtest: mounted pi06:mu0-e05-equal accepts one response and both identities can be retrieved
+ok 7 - mounted pi06:mu0-e05-equal accepts one response and both identities can be retrieved
+  ---
+  duration_ms: 2003.7343
+  type: 'test'
+  ...
+# Subtest: mounted pi06:mu0-e05-one-to-three accepts one response and both identities can be retrieved
+ok 8 - mounted pi06:mu0-e05-one-to-three accepts one response and both identities can be retrieved
+  ---
+  duration_ms: 1443.1302
+  type: 'test'
+  ...
+# Subtest: mounted pi06:mu01-e05-equal accepts one response and both identities can be retrieved
+ok 9 - mounted pi06:mu01-e05-equal accepts one response and both identities can be retrieved
+  ---
+  duration_ms: 1192.7319
+  type: 'test'
+  ...
+# Subtest: mounted pi06:mu01-e05-one-to-three accepts one response and both identities can be retrieved
+ok 10 - mounted pi06:mu01-e05-one-to-three accepts one response and both identities can be retrieved
+  ---
+  duration_ms: 1189.8568
+  type: 'test'
+  ...
+# Subtest: mounted pi06:mu03-e05-equal accepts one response and both identities can be retrieved
+ok 11 - mounted pi06:mu03-e05-equal accepts one response and both identities can be retrieved
+  ---
+  duration_ms: 1144.6002
+  type: 'test'
+  ...
+# Subtest: mounted pi06:mu03-e05-one-to-three accepts one response and both identities can be retrieved
+ok 12 - mounted pi06:mu03-e05-one-to-three accepts one response and both identities can be retrieved
+  ---
+  duration_ms: 1168.397
+  type: 'test'
+  ...
+# Subtest: mounted pi06:mu1-e05-equal accepts one response and both identities can be retrieved
+ok 13 - mounted pi06:mu1-e05-equal accepts one response and both identities can be retrieved
+  ---
+  duration_ms: 1115.7708
+  type: 'test'
+  ...
+# Subtest: mounted pi06:mu1-e05-one-to-three accepts one response and both identities can be retrieved
+ok 14 - mounted pi06:mu1-e05-one-to-three accepts one response and both identities can be retrieved
+  ---
+  duration_ms: 1186.7159
+  type: 'test'
+  ...
+# Subtest: mounted pi06:mu03-e0-equal accepts one response and both identities can be retrieved
+ok 15 - mounted pi06:mu03-e0-equal accepts one response and both identities can be retrieved
+  ---
+  duration_ms: 1187.5269
+  type: 'test'
+  ...
+# Subtest: mounted pi06:mu03-e0-one-to-three accepts one response and both identities can be retrieved
+ok 16 - mounted pi06:mu03-e0-one-to-three accepts one response and both identities can be retrieved
+  ---
+  duration_ms: 1095.9948
+  type: 'test'
+  ...
+# Subtest: mounted pi06:mu03-e1-equal accepts one response and both identities can be retrieved
+ok 17 - mounted pi06:mu03-e1-equal accepts one response and both identities can be retrieved
+  ---
+  duration_ms: 1078.9737
+  type: 'test'
+  ...
+# Subtest: mounted pi06:mu03-e1-one-to-three accepts one response and both identities can be retrieved
+ok 18 - mounted pi06:mu03-e1-one-to-three accepts one response and both identities can be retrieved
+  ---
+  duration_ms: 1094.3309
+  type: 'test'
+  ...
+# Subtest: native mounted near miss produces no contact or receipt
+ok 19 - native mounted near miss produces no contact or receipt
+  ---
+  duration_ms: 934.2866
+  type: 'test'
+  ...
+# Subtest: the admitted pair rearms only after measured separation with original release identities
+ok 20 - the admitted pair rearms only after measured separation with original release identities
+  ---
+  duration_ms: 17.7095
+  type: 'test'
+  ...
+1..20
+# tests 20
+# suites 0
+# pass 20
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 18982.3451

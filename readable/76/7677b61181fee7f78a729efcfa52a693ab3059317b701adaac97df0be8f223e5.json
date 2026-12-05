@@ -1,0 +1,32 @@
+{
+  "status": "DIRECTOR_ACCEPTED_BOUNDED_PASSIVE_SUPPORT_ONLY",
+  "authorizedBy": "../DIRECTOR-AUTHORIZATION.json",
+  "preservedSource": "10d251e4d766f7e84f2fe6e58bbe54045ae8d442",
+  "v16Evidence": "../../v16/pi08/PLACEMENT-TRACES.json.gz",
+  "v16TraceSHA256": "ca1def1425b1a663781be970995760f3f2cfd190677821970d6e52b720c6c618",
+  "supportedSamples": 161,
+  "unsupportedSamples": 17,
+  "scope": "native reaction and geometric retention in the measured fixture",
+  "massQ": 8,
+  "hostReceiptsUnchanged": true,
+  "originalRemoval": {
+    "verdict": "FAIL",
+    "mayReacquireLw": 2.2,
+    "measuredLw": 2.384952025356762,
+    "phase": "growing",
+    "step": {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "mountCount": 1,
+      "frame": 2280,
+      "substep": 0
+    }
+  },
+  "separateSuccessfulRecovery": {
+    "distanceLw": 1.0499028186890789,
+    "custody": "grip"
+  },
+  "completeV16CandidateQualified": false,
+  "nativeDualSupportQualified": false
+}
