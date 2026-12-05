@@ -1,0 +1,29 @@
+[
+  {
+    "chamberId": "surface_wake_chamber",
+    "regionId": "surface_wake",
+    "name": "Surface Wake Chamber",
+    "type": "nursery_surface",
+    "summary": "The first open wake chamber where the seed core learns movement, feeding, and early chemistry.",
+    "visualProfile": "open nursery bowl with drifting field light",
+    "provisionalSource": "fallback_seed"
+  },
+  {
+    "chamberId": "wake_lattice_chamber",
+    "regionId": "surface_wake",
+    "name": "Wake Lattice Chamber",
+    "type": "suspended_lattice",
+    "summary": "A lighter suspended chamber with more drift behavior, fewer grazers, and stronger tune/seed tendencies.",
+    "visualProfile": "higher suspended chamber with lattice-like paths and lighter airspace",
+    "provisionalSource": "fallback_seed"
+  },
+  {
+    "chamberId": "ridge_seam_chamber",
+    "regionId": "surface_wake",
+    "name": "Ridge Seam Chamber",
+    "type": "ridge_seam",
+    "summary": "A tighter seam-heavy chamber with denser mite clustering and more bind/mend behavior.",
+    "visualProfile": "narrow seam-bound chamber with denser ridge topology",
+    "provisionalSource": "fallback_seed"
+  }
+]

@@ -1,0 +1,872 @@
+[
+  {
+    "affinityId": "bind_rec_001",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "bind",
+    "targetId": "REC-001",
+    "strength": "high",
+    "firstAct": "ACT-01",
+    "firstRegion": "Surface Wake",
+    "notes": "Bind is used by Seam Paste"
+  },
+  {
+    "affinityId": "ridge_salt_shell_bloom_rec_001",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "ridge_salt_shell_bloom",
+    "targetId": "REC-001",
+    "strength": "high",
+    "firstAct": "ACT-01",
+    "firstRegion": "Surface Wake",
+    "notes": "Ridge Salt + Shell Bloom feeds Seam Paste"
+  },
+  {
+    "affinityId": "bind_ridge_salt_shell_bloom",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "bind",
+    "targetId": "ridge_salt_shell_bloom",
+    "strength": "medium",
+    "firstAct": "ACT-01",
+    "firstRegion": "Surface Wake",
+    "notes": "Bind interacts with Ridge Salt + Shell Bloom"
+  },
+  {
+    "affinityId": "rupture_rec_002",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "rupture",
+    "targetId": "REC-002",
+    "strength": "high",
+    "firstAct": "ACT-01",
+    "firstRegion": "Surface Wake",
+    "notes": "Rupture is used by Breach Spur"
+  },
+  {
+    "affinityId": "scar_glass_ridge_salt_rec_002",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "scar_glass_ridge_salt",
+    "targetId": "REC-002",
+    "strength": "high",
+    "firstAct": "ACT-01",
+    "firstRegion": "Surface Wake",
+    "notes": "Scar Glass + Ridge Salt feeds Breach Spur"
+  },
+  {
+    "affinityId": "rupture_scar_glass_ridge_salt",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "rupture",
+    "targetId": "scar_glass_ridge_salt",
+    "strength": "medium",
+    "firstAct": "ACT-01",
+    "firstRegion": "Surface Wake",
+    "notes": "Rupture interacts with Scar Glass + Ridge Salt"
+  },
+  {
+    "affinityId": "tune_rec_003",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "tune",
+    "targetId": "REC-003",
+    "strength": "high",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "notes": "Tune is used by Gradient Lens"
+  },
+  {
+    "affinityId": "signal_pollen_signal_pollen_rec_003",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "signal_pollen_signal_pollen",
+    "targetId": "REC-003",
+    "strength": "high",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "notes": "Signal Pollen + Signal Pollen feeds Gradient Lens"
+  },
+  {
+    "affinityId": "tune_signal_pollen_signal_pollen",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "tune",
+    "targetId": "signal_pollen_signal_pollen",
+    "strength": "medium",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "notes": "Tune interacts with Signal Pollen + Signal Pollen"
+  },
+  {
+    "affinityId": "mend_rec_004",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "mend",
+    "targetId": "REC-004",
+    "strength": "high",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "notes": "Mend is used by Mend Broth"
+  },
+  {
+    "affinityId": "spore_milk_shell_bloom_rec_004",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "spore_milk_shell_bloom",
+    "targetId": "REC-004",
+    "strength": "high",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "notes": "Spore Milk + Shell Bloom feeds Mend Broth"
+  },
+  {
+    "affinityId": "mend_spore_milk_shell_bloom",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "mend",
+    "targetId": "spore_milk_shell_bloom",
+    "strength": "medium",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "notes": "Mend interacts with Spore Milk + Shell Bloom"
+  },
+  {
+    "affinityId": "seed_bind_rec_005",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "seed_bind",
+    "targetId": "REC-005",
+    "strength": "high",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "notes": "Seed + Bind is used by Tether Lure"
+  },
+  {
+    "affinityId": "tendon_sap_trace_binding_mucus_trace_or_spore_milk_signal_pollen_rec_005",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "tendon_sap_trace_binding_mucus_trace_or_spore_milk_signal_pollen",
+    "targetId": "REC-005",
+    "strength": "high",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "notes": "Tendon Sap trace + Binding Mucus trace or Spore Milk + Signal Pollen feeds Tether Lure"
+  },
+  {
+    "affinityId": "seed_bind_tendon_sap_trace_binding_mucus_trace_or_spore_milk_signal_pollen",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "seed_bind",
+    "targetId": "tendon_sap_trace_binding_mucus_trace_or_spore_milk_signal_pollen",
+    "strength": "medium",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "notes": "Seed + Bind interacts with Tendon Sap trace + Binding Mucus trace or Spore Milk + Signal Pollen"
+  },
+  {
+    "affinityId": "bind_mend_rec_006",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "bind_mend",
+    "targetId": "REC-006",
+    "strength": "high",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds",
+    "notes": "Bind + Mend is used by Living Brace"
+  },
+  {
+    "affinityId": "ridge_fiber_coherence_gel_tendon_sap_rec_006",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "ridge_fiber_coherence_gel_tendon_sap",
+    "targetId": "REC-006",
+    "strength": "high",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds",
+    "notes": "Ridge Fiber + Coherence Gel + Tendon Sap feeds Living Brace"
+  },
+  {
+    "affinityId": "bind_mend_ridge_fiber_coherence_gel_tendon_sap",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "bind_mend",
+    "targetId": "ridge_fiber_coherence_gel_tendon_sap",
+    "strength": "medium",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds",
+    "notes": "Bind + Mend interacts with Ridge Fiber + Coherence Gel + Tendon Sap"
+  },
+  {
+    "affinityId": "tune_seed_rec_007",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "tune_seed",
+    "targetId": "REC-007",
+    "strength": "high",
+    "firstAct": "ACT-02",
+    "firstRegion": "Signal Plains",
+    "notes": "Tune + Seed is used by Orbiter Wick"
+  },
+  {
+    "affinityId": "nerve_like_sap_precursor_resonance_dew_old_bond_flake_rec_007",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "nerve_like_sap_precursor_resonance_dew_old_bond_flake",
+    "targetId": "REC-007",
+    "strength": "high",
+    "firstAct": "ACT-02",
+    "firstRegion": "Signal Plains",
+    "notes": "Nerve-like sap precursor + Resonance Dew + Old Bond Flake feeds Orbiter Wick"
+  },
+  {
+    "affinityId": "tune_seed_nerve_like_sap_precursor_resonance_dew_old_bond_flake",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "tune_seed",
+    "targetId": "nerve_like_sap_precursor_resonance_dew_old_bond_flake",
+    "strength": "medium",
+    "firstAct": "ACT-02",
+    "firstRegion": "Signal Plains",
+    "notes": "Tune + Seed interacts with Nerve-like sap precursor + Resonance Dew + Old Bond Flake"
+  },
+  {
+    "affinityId": "seed_tune_bind_rec_008",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "seed_tune_bind",
+    "targetId": "REC-008",
+    "strength": "high",
+    "firstAct": "ACT-02",
+    "firstRegion": "Signal Plains",
+    "notes": "Seed + Tune + Bind is used by Germ Choir"
+  },
+  {
+    "affinityId": "germ_crystal_resonance_dew_shell_bloom_rec_008",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "germ_crystal_resonance_dew_shell_bloom",
+    "targetId": "REC-008",
+    "strength": "high",
+    "firstAct": "ACT-02",
+    "firstRegion": "Signal Plains",
+    "notes": "Germ Crystal + Resonance Dew + Shell Bloom feeds Germ Choir"
+  },
+  {
+    "affinityId": "seed_tune_bind_germ_crystal_resonance_dew_shell_bloom",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "seed_tune_bind",
+    "targetId": "germ_crystal_resonance_dew_shell_bloom",
+    "strength": "medium",
+    "firstAct": "ACT-02",
+    "firstRegion": "Signal Plains",
+    "notes": "Seed + Tune + Bind interacts with Germ Crystal + Resonance Dew + Shell Bloom"
+  },
+  {
+    "affinityId": "tune_rupture_rec_009",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "tune_rupture",
+    "targetId": "REC-009",
+    "strength": "high",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds",
+    "notes": "Tune + Rupture is used by Swarm Disperser"
+  },
+  {
+    "affinityId": "binding_mucus_signal_pollen_ridge_salt_rec_009",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "binding_mucus_signal_pollen_ridge_salt",
+    "targetId": "REC-009",
+    "strength": "high",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds",
+    "notes": "Binding Mucus + Signal Pollen + Ridge Salt feeds Swarm Disperser"
+  },
+  {
+    "affinityId": "tune_rupture_binding_mucus_signal_pollen_ridge_salt",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "tune_rupture",
+    "targetId": "binding_mucus_signal_pollen_ridge_salt",
+    "strength": "medium",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds",
+    "notes": "Tune + Rupture interacts with Binding Mucus + Signal Pollen + Ridge Salt"
+  },
+  {
+    "affinityId": "tune_bind_rec_010",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "tune_bind",
+    "targetId": "REC-010",
+    "strength": "high",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds / relic pockets",
+    "notes": "Tune + Bind is used by Shrine Harmonic"
+  },
+  {
+    "affinityId": "residue_ash_resonance_dew_coherence_gel_rec_010",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "residue_ash_resonance_dew_coherence_gel",
+    "targetId": "REC-010",
+    "strength": "high",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds / relic pockets",
+    "notes": "Residue Ash + Resonance Dew + Coherence Gel feeds Shrine Harmonic"
+  },
+  {
+    "affinityId": "tune_bind_residue_ash_resonance_dew_coherence_gel",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "tune_bind",
+    "targetId": "residue_ash_resonance_dew_coherence_gel",
+    "strength": "medium",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds / relic pockets",
+    "notes": "Tune + Bind interacts with Residue Ash + Resonance Dew + Coherence Gel"
+  },
+  {
+    "affinityId": "rupture_tune_rec_011",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "rupture_tune",
+    "targetId": "REC-011",
+    "strength": "high",
+    "firstAct": "ACT-03",
+    "firstRegion": "Seed Exchange Chamber",
+    "notes": "Rupture + Tune is used by Wound Key"
+  },
+  {
+    "affinityId": "scar_glass_residue_ash_signal_pollen_rec_011",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "scar_glass_residue_ash_signal_pollen",
+    "targetId": "REC-011",
+    "strength": "high",
+    "firstAct": "ACT-03",
+    "firstRegion": "Seed Exchange Chamber",
+    "notes": "Scar Glass + Residue Ash + Signal Pollen feeds Wound Key"
+  },
+  {
+    "affinityId": "rupture_tune_scar_glass_residue_ash_signal_pollen",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "rupture_tune",
+    "targetId": "scar_glass_residue_ash_signal_pollen",
+    "strength": "medium",
+    "firstAct": "ACT-03",
+    "firstRegion": "Seed Exchange Chamber",
+    "notes": "Rupture + Tune interacts with Scar Glass + Residue Ash + Signal Pollen"
+  },
+  {
+    "affinityId": "condense_tune_rec_012",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "condense_tune",
+    "targetId": "REC-012",
+    "strength": "high",
+    "firstAct": "ACT-03",
+    "firstRegion": "Inverted Shelf / grave-linked zones",
+    "notes": "Condense + Tune is used by Grave Thread"
+  },
+  {
+    "affinityId": "residue_ash_marrow_echo_rec_012",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "residue_ash_marrow_echo",
+    "targetId": "REC-012",
+    "strength": "high",
+    "firstAct": "ACT-03",
+    "firstRegion": "Inverted Shelf / grave-linked zones",
+    "notes": "Residue Ash + Marrow Echo feeds Grave Thread"
+  },
+  {
+    "affinityId": "condense_tune_residue_ash_marrow_echo",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "condense_tune",
+    "targetId": "residue_ash_marrow_echo",
+    "strength": "medium",
+    "firstAct": "ACT-03",
+    "firstRegion": "Inverted Shelf / grave-linked zones",
+    "notes": "Condense + Tune interacts with Residue Ash + Marrow Echo"
+  },
+  {
+    "affinityId": "leech_rupture_rec_013",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "leech_rupture",
+    "targetId": "REC-013",
+    "strength": "high",
+    "firstAct": "ACT-03",
+    "firstRegion": "Inorganic Ocean Strings",
+    "notes": "Leech + Rupture is used by Collapse Siphon"
+  },
+  {
+    "affinityId": "collapse_dust_pressure_pearl_rec_013",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "collapse_dust_pressure_pearl",
+    "targetId": "REC-013",
+    "strength": "high",
+    "firstAct": "ACT-03",
+    "firstRegion": "Inorganic Ocean Strings",
+    "notes": "Collapse Dust + Pressure Pearl feeds Collapse Siphon"
+  },
+  {
+    "affinityId": "leech_rupture_collapse_dust_pressure_pearl",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "leech_rupture",
+    "targetId": "collapse_dust_pressure_pearl",
+    "strength": "medium",
+    "firstAct": "ACT-03",
+    "firstRegion": "Inorganic Ocean Strings",
+    "notes": "Leech + Rupture interacts with Collapse Dust + Pressure Pearl"
+  },
+  {
+    "affinityId": "bind_incorrectly_rec_014",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "bind_incorrectly",
+    "targetId": "REC-014",
+    "strength": "high",
+    "firstAct": "ACT-03",
+    "firstRegion": "Mirrored Aperture",
+    "notes": "Bind (incorrectly) is used by False Harmony"
+  },
+  {
+    "affinityId": "pressure_salt_or_pearl_collapse_dust_binding_mucus_drowned_form_rec_014",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "pressure_salt_or_pearl_collapse_dust_binding_mucus_drowned_form",
+    "targetId": "REC-014",
+    "strength": "high",
+    "firstAct": "ACT-03",
+    "firstRegion": "Mirrored Aperture",
+    "notes": "Pressure Salt or Pearl + Collapse Dust + Binding Mucus + Drowned Form feeds False Harmony"
+  },
+  {
+    "affinityId": "bind_incorrectly_pressure_salt_or_pearl_collapse_dust_binding_mucus_drowned_form",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "bind_incorrectly",
+    "targetId": "pressure_salt_or_pearl_collapse_dust_binding_mucus_drowned_form",
+    "strength": "medium",
+    "firstAct": "ACT-03",
+    "firstRegion": "Mirrored Aperture",
+    "notes": "Bind (incorrectly) interacts with Pressure Salt or Pearl + Collapse Dust + Binding Mucus + Drowned Form"
+  },
+  {
+    "affinityId": "tune_hybridize_rec_015",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "tune_hybridize",
+    "targetId": "REC-015",
+    "strength": "high",
+    "firstAct": "ACT-03",
+    "firstRegion": "Octave Spine",
+    "notes": "Tune + Hybridize is used by Veil Walk Draft"
+  },
+  {
+    "affinityId": "veil_spores_nerve_sap_choir_dust_rec_015",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "veil_spores_nerve_sap_choir_dust",
+    "targetId": "REC-015",
+    "strength": "high",
+    "firstAct": "ACT-03",
+    "firstRegion": "Octave Spine",
+    "notes": "Veil Spores + Nerve Sap + Choir Dust feeds Veil Walk Draft"
+  },
+  {
+    "affinityId": "tune_hybridize_veil_spores_nerve_sap_choir_dust",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "tune_hybridize",
+    "targetId": "veil_spores_nerve_sap_choir_dust",
+    "strength": "medium",
+    "firstAct": "ACT-03",
+    "firstRegion": "Octave Spine",
+    "notes": "Tune + Hybridize interacts with Veil Spores + Nerve Sap + Choir Dust"
+  },
+  {
+    "affinityId": "hybridize_condense_rec_016",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "hybridize_condense",
+    "targetId": "REC-016",
+    "strength": "high",
+    "firstAct": "ACT-04",
+    "firstRegion": "Twin Strand Confluence",
+    "notes": "Hybridize + Condense is used by Confluence Reagent"
+  },
+  {
+    "affinityId": "germ_crystal_collapse_dust_gradient_rec_016",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "germ_crystal_collapse_dust_gradient",
+    "targetId": "REC-016",
+    "strength": "high",
+    "firstAct": "ACT-04",
+    "firstRegion": "Twin Strand Confluence",
+    "notes": "Germ Crystal + Collapse Dust + Gradient feeds Confluence Reagent"
+  },
+  {
+    "affinityId": "choir_dust_form_pearl_or_coherence_gel_rec_016",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "choir_dust_form_pearl_or_coherence_gel",
+    "targetId": "REC-016",
+    "strength": "high",
+    "firstAct": "ACT-04",
+    "firstRegion": "Twin Strand Confluence",
+    "notes": "Choir Dust + Form Pearl or Coherence Gel feeds Confluence Reagent"
+  },
+  {
+    "affinityId": "hybridize_condense_germ_crystal_collapse_dust_gradient",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "hybridize_condense",
+    "targetId": "germ_crystal_collapse_dust_gradient",
+    "strength": "medium",
+    "firstAct": "ACT-04",
+    "firstRegion": "Twin Strand Confluence",
+    "notes": "Hybridize + Condense interacts with Germ Crystal + Collapse Dust + Gradient"
+  },
+  {
+    "affinityId": "hybridize_condense_choir_dust_form_pearl_or_coherence_gel",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "hybridize_condense",
+    "targetId": "choir_dust_form_pearl_or_coherence_gel",
+    "strength": "medium",
+    "firstAct": "ACT-04",
+    "firstRegion": "Twin Strand Confluence",
+    "notes": "Hybridize + Condense interacts with Choir Dust + Form Pearl or Coherence Gel"
+  },
+  {
+    "affinityId": "bind_tune_seed_rec_017",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "bind_tune_seed",
+    "targetId": "REC-017",
+    "strength": "high",
+    "firstAct": "ACT-04",
+    "firstRegion": "Great Host Interior",
+    "notes": "Bind + Tune + Seed is used by Host Thread Weave"
+  },
+  {
+    "affinityId": "hardened_surge_fragment_memory_pearl_rec_017",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "hardened_surge_fragment_memory_pearl",
+    "targetId": "REC-017",
+    "strength": "high",
+    "firstAct": "ACT-04",
+    "firstRegion": "Great Host Interior",
+    "notes": "Hardened Surge Fragment + Memory Pearl feeds Host Thread Weave"
+  },
+  {
+    "affinityId": "marrow_echo_nerve_sap_rec_017",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "marrow_echo_nerve_sap",
+    "targetId": "REC-017",
+    "strength": "high",
+    "firstAct": "ACT-04",
+    "firstRegion": "Great Host Interior",
+    "notes": "Marrow Echo + Nerve Sap feeds Host Thread Weave"
+  },
+  {
+    "affinityId": "bind_tune_seed_hardened_surge_fragment_memory_pearl",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "bind_tune_seed",
+    "targetId": "hardened_surge_fragment_memory_pearl",
+    "strength": "medium",
+    "firstAct": "ACT-04",
+    "firstRegion": "Great Host Interior",
+    "notes": "Bind + Tune + Seed interacts with Hardened Surge Fragment + Memory Pearl"
+  },
+  {
+    "affinityId": "bind_tune_seed_marrow_echo_nerve_sap",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "bind_tune_seed",
+    "targetId": "marrow_echo_nerve_sap",
+    "strength": "medium",
+    "firstAct": "ACT-04",
+    "firstRegion": "Great Host Interior",
+    "notes": "Bind + Tune + Seed interacts with Marrow Echo + Nerve Sap"
+  },
+  {
+    "affinityId": "tune_hybridize_rec_018",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "tune_hybridize",
+    "targetId": "REC-018",
+    "strength": "high",
+    "firstAct": "ACT-04",
+    "firstRegion": "Core Choir Fields / Beyond Shell",
+    "notes": "Tune + Hybridize is used by Manyfold Draft"
+  },
+  {
+    "affinityId": "choir_dust_marrow_echo_veil_spores_rec_018",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "choir_dust_marrow_echo_veil_spores",
+    "targetId": "REC-018",
+    "strength": "high",
+    "firstAct": "ACT-04",
+    "firstRegion": "Core Choir Fields / Beyond Shell",
+    "notes": "Choir Dust + Marrow Echo + Veil Spores feeds Manyfold Draft"
+  },
+  {
+    "affinityId": "tune_hybridize_choir_dust_marrow_echo_veil_spores",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "tune_hybridize",
+    "targetId": "choir_dust_marrow_echo_veil_spores",
+    "strength": "medium",
+    "firstAct": "ACT-04",
+    "firstRegion": "Core Choir Fields / Beyond Shell",
+    "notes": "Tune + Hybridize interacts with Choir Dust + Marrow Echo + Veil Spores"
+  },
+  {
+    "affinityId": "tune_seed_rec_019",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "tune_seed",
+    "targetId": "REC-019",
+    "strength": "high",
+    "firstAct": "ACT-04",
+    "firstRegion": "Core Choir Fields",
+    "notes": "Tune + Seed is used by Core Cloud Attuner"
+  },
+  {
+    "affinityId": "core_mist_resonance_dew_prime_germ_trace_rec_019",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "core_mist_resonance_dew_prime_germ_trace",
+    "targetId": "REC-019",
+    "strength": "high",
+    "firstAct": "ACT-04",
+    "firstRegion": "Core Choir Fields",
+    "notes": "Core Mist + Resonance Dew + Prime Germ trace feeds Core Cloud Attuner"
+  },
+  {
+    "affinityId": "tune_seed_core_mist_resonance_dew_prime_germ_trace",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "tune_seed",
+    "targetId": "core_mist_resonance_dew_prime_germ_trace",
+    "strength": "medium",
+    "firstAct": "ACT-04",
+    "firstRegion": "Core Choir Fields",
+    "notes": "Tune + Seed interacts with Core Mist + Resonance Dew + Prime Germ trace"
+  },
+  {
+    "affinityId": "bind_hybridize_mend_tune_rec_020",
+    "affinityType": "verb_to_recipe",
+    "sourceId": "bind_hybridize_mend_tune",
+    "targetId": "REC-020",
+    "strength": "high",
+    "firstAct": "ACT-04",
+    "firstRegion": "Final Integration Route",
+    "notes": "Bind + Hybridize + Mend + Tune is used by Final Integration Weave"
+  },
+  {
+    "affinityId": "confluence_reagent_host_thread_lattice_tide_prime_germ_rec_020",
+    "affinityType": "nutrient_to_recipe",
+    "sourceId": "confluence_reagent_host_thread_lattice_tide_prime_germ",
+    "targetId": "REC-020",
+    "strength": "high",
+    "firstAct": "ACT-04",
+    "firstRegion": "Final Integration Route",
+    "notes": "Confluence Reagent + Host Thread + Lattice Tide + Prime Germ feeds Final Integration Weave"
+  },
+  {
+    "affinityId": "bind_hybridize_mend_tune_confluence_reagent_host_thread_lattice_tide_prime_germ",
+    "affinityType": "verb_to_nutrient",
+    "sourceId": "bind_hybridize_mend_tune",
+    "targetId": "confluence_reagent_host_thread_lattice_tide_prime_germ",
+    "strength": "medium",
+    "firstAct": "ACT-04",
+    "firstRegion": "Final Integration Route",
+    "notes": "Bind + Hybridize + Mend + Tune interacts with Confluence Reagent + Host Thread + Lattice Tide + Prime Germ"
+  },
+  {
+    "affinityId": "bind_surface_wake",
+    "affinityType": "verb_to_region",
+    "sourceId": "bind",
+    "targetId": "surface_wake",
+    "strength": "medium",
+    "firstAct": "ACT-01",
+    "firstRegion": "Surface Wake",
+    "notes": "Bind is emphasized in Surface Wake"
+  },
+  {
+    "affinityId": "tune_guide_threshold",
+    "affinityType": "verb_to_region",
+    "sourceId": "tune",
+    "targetId": "guide_threshold",
+    "strength": "medium",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "notes": "Tune is emphasized in Guide Threshold"
+  },
+  {
+    "affinityId": "tune_graveyard_chamber",
+    "affinityType": "verb_to_region",
+    "sourceId": "tune",
+    "targetId": "graveyard_chamber",
+    "strength": "medium",
+    "firstAct": "ACT-01",
+    "firstRegion": "Graveyard Chamber",
+    "notes": "Tune is emphasized in Graveyard Chamber"
+  },
+  {
+    "affinityId": "condense_graveyard_chamber",
+    "affinityType": "verb_to_region",
+    "sourceId": "condense",
+    "targetId": "graveyard_chamber",
+    "strength": "medium",
+    "firstAct": "ACT-01",
+    "firstRegion": "Graveyard Chamber",
+    "notes": "Condense is emphasized in Graveyard Chamber"
+  },
+  {
+    "affinityId": "seed_aperture_fields",
+    "affinityType": "verb_to_region",
+    "sourceId": "seed",
+    "targetId": "aperture_fields",
+    "strength": "medium",
+    "firstAct": "ACT-01",
+    "firstRegion": "Aperture Fields",
+    "notes": "Seed is emphasized in Aperture Fields"
+  },
+  {
+    "affinityId": "bind_aperture_fields",
+    "affinityType": "verb_to_region",
+    "sourceId": "bind",
+    "targetId": "aperture_fields",
+    "strength": "medium",
+    "firstAct": "ACT-01",
+    "firstRegion": "Aperture Fields",
+    "notes": "Bind is emphasized in Aperture Fields"
+  },
+  {
+    "affinityId": "tune_signal_plains",
+    "affinityType": "verb_to_region",
+    "sourceId": "tune",
+    "targetId": "signal_plains",
+    "strength": "medium",
+    "firstAct": "ACT-02",
+    "firstRegion": "Signal Plains",
+    "notes": "Tune is emphasized in Signal Plains"
+  },
+  {
+    "affinityId": "seed_signal_plains",
+    "affinityType": "verb_to_region",
+    "sourceId": "seed",
+    "targetId": "signal_plains",
+    "strength": "medium",
+    "firstAct": "ACT-02",
+    "firstRegion": "Signal Plains",
+    "notes": "Seed is emphasized in Signal Plains"
+  },
+  {
+    "affinityId": "bind_gathering_grounds",
+    "affinityType": "verb_to_region",
+    "sourceId": "bind",
+    "targetId": "gathering_grounds",
+    "strength": "medium",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds",
+    "notes": "Bind is emphasized in Gathering Grounds"
+  },
+  {
+    "affinityId": "mend_gathering_grounds",
+    "affinityType": "verb_to_region",
+    "sourceId": "mend",
+    "targetId": "gathering_grounds",
+    "strength": "medium",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds",
+    "notes": "Mend is emphasized in Gathering Grounds"
+  },
+  {
+    "affinityId": "seed_helix_vista",
+    "affinityType": "verb_to_region",
+    "sourceId": "seed",
+    "targetId": "helix_vista",
+    "strength": "medium",
+    "firstAct": "ACT-02",
+    "firstRegion": "Helix Vista",
+    "notes": "Seed is emphasized in Helix Vista"
+  },
+  {
+    "affinityId": "tune_helix_vista",
+    "affinityType": "verb_to_region",
+    "sourceId": "tune",
+    "targetId": "helix_vista",
+    "strength": "medium",
+    "firstAct": "ACT-02",
+    "firstRegion": "Helix Vista",
+    "notes": "Tune is emphasized in Helix Vista"
+  },
+  {
+    "affinityId": "bind_helix_vista",
+    "affinityType": "verb_to_region",
+    "sourceId": "bind",
+    "targetId": "helix_vista",
+    "strength": "medium",
+    "firstAct": "ACT-02",
+    "firstRegion": "Helix Vista",
+    "notes": "Bind is emphasized in Helix Vista"
+  },
+  {
+    "affinityId": "rupture_seed_exchange_chamber",
+    "affinityType": "verb_to_region",
+    "sourceId": "rupture",
+    "targetId": "seed_exchange_chamber",
+    "strength": "medium",
+    "firstAct": "ACT-03",
+    "firstRegion": "Seed Exchange Chamber",
+    "notes": "Rupture is emphasized in Seed Exchange Chamber"
+  },
+  {
+    "affinityId": "tune_seed_exchange_chamber",
+    "affinityType": "verb_to_region",
+    "sourceId": "tune",
+    "targetId": "seed_exchange_chamber",
+    "strength": "medium",
+    "firstAct": "ACT-03",
+    "firstRegion": "Seed Exchange Chamber",
+    "notes": "Tune is emphasized in Seed Exchange Chamber"
+  },
+  {
+    "affinityId": "tune_octave_spine",
+    "affinityType": "verb_to_region",
+    "sourceId": "tune",
+    "targetId": "octave_spine",
+    "strength": "medium",
+    "firstAct": "ACT-03",
+    "firstRegion": "Octave Spine",
+    "notes": "Tune is emphasized in Octave Spine"
+  },
+  {
+    "affinityId": "hybridize_octave_spine",
+    "affinityType": "verb_to_region",
+    "sourceId": "hybridize",
+    "targetId": "octave_spine",
+    "strength": "medium",
+    "firstAct": "ACT-03",
+    "firstRegion": "Octave Spine",
+    "notes": "Hybridize is emphasized in Octave Spine"
+  },
+  {
+    "affinityId": "hybridize_twin_strand_confluence",
+    "affinityType": "verb_to_region",
+    "sourceId": "hybridize",
+    "targetId": "twin_strand_confluence",
+    "strength": "medium",
+    "firstAct": "ACT-04",
+    "firstRegion": "Twin Strand Confluence",
+    "notes": "Hybridize is emphasized in Twin Strand Confluence"
+  },
+  {
+    "affinityId": "bind_great_host_interior",
+    "affinityType": "verb_to_region",
+    "sourceId": "bind",
+    "targetId": "great_host_interior",
+    "strength": "medium",
+    "firstAct": "ACT-04",
+    "firstRegion": "Great Host Interior",
+    "notes": "Bind is emphasized in Great Host Interior"
+  },
+  {
+    "affinityId": "tune_great_host_interior",
+    "affinityType": "verb_to_region",
+    "sourceId": "tune",
+    "targetId": "great_host_interior",
+    "strength": "medium",
+    "firstAct": "ACT-04",
+    "firstRegion": "Great Host Interior",
+    "notes": "Tune is emphasized in Great Host Interior"
+  },
+  {
+    "affinityId": "seed_great_host_interior",
+    "affinityType": "verb_to_region",
+    "sourceId": "seed",
+    "targetId": "great_host_interior",
+    "strength": "medium",
+    "firstAct": "ACT-04",
+    "firstRegion": "Great Host Interior",
+    "notes": "Seed is emphasized in Great Host Interior"
+  },
+  {
+    "affinityId": "tune_final_integration_route",
+    "affinityType": "verb_to_region",
+    "sourceId": "tune",
+    "targetId": "final_integration_route",
+    "strength": "medium",
+    "firstAct": "ACT-04",
+    "firstRegion": "Final Integration Route",
+    "notes": "Tune is emphasized in Final Integration Route"
+  },
+  {
+    "affinityId": "hybridize_final_integration_route",
+    "affinityType": "verb_to_region",
+    "sourceId": "hybridize",
+    "targetId": "final_integration_route",
+    "strength": "medium",
+    "firstAct": "ACT-04",
+    "firstRegion": "Final Integration Route",
+    "notes": "Hybridize is emphasized in Final Integration Route"
+  }
+]

@@ -1,0 +1,315 @@
+[
+  {
+    "abilityId": "ABL-01",
+    "abilityName": "Pulse Burst",
+    "primaryPath": "Breaker",
+    "firstBand": "Band 1",
+    "chemistryBasis": "Ridge Salt + Pulse Nectar",
+    "verbs": [
+      "rupture"
+    ],
+    "combatRole": "short-range burst and repel",
+    "traversalRole": "micro-gap crossing",
+    "worldInteraction": "agitates fragile seams",
+    "shadowRisk": "overpressure",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Ridge Salt + Pulse Nectar",
+    "notes": "first clear Flux move",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-02",
+    "abilityName": "Shell Weave",
+    "primaryPath": "Binder",
+    "firstBand": "Band 1",
+    "chemistryBasis": "Shell Bloom + Shell Pith",
+    "verbs": [
+      "bind",
+      "mend"
+    ],
+    "combatRole": "basic shielding",
+    "traversalRole": "minor hazard buffering",
+    "worldInteraction": "stabilizes cracks briefly",
+    "shadowRisk": "shell lock",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Shell Bloom + Shell Pith",
+    "notes": "first Form defensive skill",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-03",
+    "abilityName": "Gradient Sight",
+    "primaryPath": "Channeler",
+    "firstBand": "Band 2",
+    "chemistryBasis": "Signal Pollen + Signal Nectar",
+    "verbs": [
+      "tune"
+    ],
+    "combatRole": "target marking and weakpoint read",
+    "traversalRole": "reveals hidden paths",
+    "worldInteraction": "reads Between seams and route cues",
+    "shadowRisk": "signal burn",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Signal Pollen + Signal Nectar",
+    "notes": "first perception ability",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-04",
+    "abilityName": "Spore Mend",
+    "primaryPath": "Mender",
+    "firstBand": "Band 2",
+    "chemistryBasis": "Spore Milk + Shell Bloom",
+    "verbs": [
+      "mend"
+    ],
+    "combatRole": "slow regeneration field",
+    "traversalRole": "safe movement through attrition zones",
+    "worldInteraction": "repairs living tissue and allies",
+    "shadowRisk": "parasite attraction",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Spore Milk + Shell Bloom",
+    "notes": "body-centered healing",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-05",
+    "abilityName": "Tether Lure",
+    "primaryPath": "Shepherd",
+    "firstBand": "Band 3",
+    "chemistryBasis": "Binding Mucus + Spore Broth",
+    "verbs": [
+      "seed",
+      "bind"
+    ],
+    "combatRole": "redirects nearby entity attention",
+    "traversalRole": "pulls swarms off routes",
+    "worldInteraction": "ecology shaping",
+    "shadowRisk": "wrong swarm attraction",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Binding Mucus + Spore Broth",
+    "notes": "early indirect control",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-06",
+    "abilityName": "Ridge Launch",
+    "primaryPath": "Breaker",
+    "firstBand": "Band 4",
+    "chemistryBasis": "Ridge Fiber + Ridge Salt",
+    "verbs": [
+      "rupture",
+      "condense"
+    ],
+    "combatRole": "impact leap",
+    "traversalRole": "vertical / gap traversal",
+    "worldInteraction": "breaks brittle route blockers",
+    "shadowRisk": "brittle overstrain",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Ridge Fiber + Ridge Salt",
+    "notes": "expansion act mobility",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-07",
+    "abilityName": "Resonance Thread",
+    "primaryPath": "Conductor",
+    "firstBand": "Band 5",
+    "chemistryBasis": "Resonance Dew + Tendon Sap",
+    "verbs": [
+      "tune",
+      "bind"
+    ],
+    "combatRole": "ally synchronization and combo timing",
+    "traversalRole": "route timing windows",
+    "worldInteraction": "activates signal systems",
+    "shadowRisk": "overcoordination",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Resonance Dew + Tendon Sap",
+    "notes": "group-control identity",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-08",
+    "abilityName": "Living Brace",
+    "primaryPath": "Binder / Mender",
+    "firstBand": "Band 5",
+    "chemistryBasis": "Coherence Gel + Tendon Sap",
+    "verbs": [
+      "bind",
+      "mend"
+    ],
+    "combatRole": "fortify and hold zones",
+    "traversalRole": "cross unstable ground",
+    "worldInteraction": "repairs host-compatible structures",
+    "shadowRisk": "false harmony drift",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Coherence Gel + Tendon Sap",
+    "notes": "flexible defense",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-09",
+    "abilityName": "Grave Thread",
+    "primaryPath": "Grave-Reader",
+    "firstBand": "Band 7",
+    "chemistryBasis": "Residue Ash + Marrow Echo",
+    "verbs": [
+      "condense",
+      "tune"
+    ],
+    "combatRole": "memory lash / residue call",
+    "traversalRole": "opens old routes",
+    "worldInteraction": "activates relic memories",
+    "shadowRisk": "residue infection",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Residue Ash + Marrow Echo",
+    "notes": "first deep collapse power",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-10",
+    "abilityName": "Leech Seam",
+    "primaryPath": "Leech",
+    "firstBand": "Band 8",
+    "chemistryBasis": "Scar Matter + entity byproduct",
+    "verbs": [
+      "leech",
+      "rupture"
+    ],
+    "combatRole": "siphon enemies and weaken support systems",
+    "traversalRole": "slips through wounds",
+    "worldInteraction": "drains living structures",
+    "shadowRisk": "dependency / parasitic drift",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Scar Matter + entity byproduct",
+    "notes": "rogue-shadow path",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-11",
+    "abilityName": "Veil Phase",
+    "primaryPath": "Channeler",
+    "firstBand": "Band 8",
+    "chemistryBasis": "Veil Spores + Nerve Sap",
+    "verbs": [
+      "tune",
+      "hybridize"
+    ],
+    "combatRole": "evasion and state shift",
+    "traversalRole": "plane-thin traversal",
+    "worldInteraction": "enter mirrored seams",
+    "shadowRisk": "disorientation",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Veil Spores + Nerve Sap",
+    "notes": "major inversion ability",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-12",
+    "abilityName": "Choir Call",
+    "primaryPath": "Conductor / Shepherd",
+    "firstBand": "Band 9",
+    "chemistryBasis": "Choir Dust + Resonance Dew",
+    "verbs": [
+      "tune",
+      "seed"
+    ],
+    "combatRole": "collective strike or support wave",
+    "traversalRole": "field-scale movement sync",
+    "worldInteraction": "aligns friendly ecologies",
+    "shadowRisk": "self-loss / swarm drift",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Choir Dust + Resonance Dew",
+    "notes": "bridge to Act 4",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-13",
+    "abilityName": "Confluence Shell",
+    "primaryPath": "Integration",
+    "firstBand": "Band 10",
+    "chemistryBasis": "Confluence Reagent + Lattice Tide",
+    "verbs": [
+      "bind",
+      "hybridize"
+    ],
+    "combatRole": "hybrid offense-defense shell",
+    "traversalRole": "survive mixed-state terrain",
+    "worldInteraction": "holds unlike states in balance",
+    "shadowRisk": "false confluence",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Confluence Reagent + Lattice Tide",
+    "notes": "true synthesis move",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-14",
+    "abilityName": "Host Threading",
+    "primaryPath": "Integration / Mender",
+    "firstBand": "Band 11",
+    "chemistryBasis": "Host Thread + Manyfold Draft",
+    "verbs": [
+      "mend",
+      "tune"
+    ],
+    "combatRole": "host-scale repair or disruption",
+    "traversalRole": "opens body-scale traversal",
+    "worldInteraction": "rewires large systems",
+    "shadowRisk": "host backlash",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Host Thread + Manyfold Draft",
+    "notes": "world-scale agency",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  },
+  {
+    "abilityId": "ABL-15",
+    "abilityName": "Prime Germ Invocation",
+    "primaryPath": "Integration",
+    "firstBand": "Band 12",
+    "chemistryBasis": "Prime Germ + Core Mist Condensate",
+    "verbs": [
+      "seed",
+      "tune",
+      "bind"
+    ],
+    "combatRole": "final state shift and endgame expression",
+    "traversalRole": "crosses final thresholds",
+    "worldInteraction": "locks late identity and ending pressure",
+    "shadowRisk": "irreversible path skew",
+    "input": "",
+    "effect": "",
+    "chemistryRelation": "Prime Germ + Core Mist Condensate",
+    "notes": "final becoming ability",
+    "sourceSheet": "Player_Abilities",
+    "truthStatus": "workbook"
+  }
+]

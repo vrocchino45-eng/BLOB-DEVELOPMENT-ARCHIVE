@@ -1,0 +1,492 @@
+{
+  "identity": "BLOB_SANDBOX_V2_CURRENT",
+  "sourcePath": "E:/%E_USER_ROOT%/BLOB_SANDBOX_V2_CURRENT",
+  "selectedSourcePaths": [
+    "E:/%E_USER_ROOT%/BLOB_SANDBOX_V2_CURRENT"
+  ],
+  "selectionNote": "Confirmed nested project snapshot from the DEV-04A E: inventory. Parent is represented as %E_USER_ROOT%; its exact local mapping is recorded on E:.",
+  "dispositionsOutsideSelection": {},
+  "archives": [
+    {
+      "filename": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "files": 66,
+      "uncompressedBytes": 473656,
+      "compressedBytes": 120140,
+      "sha256": "0b5d76e9f6b7a4618e901a870fea4e01b18f0b18221b35117481ce76e13e7bfa",
+      "verifiedExtractedMembers": 66,
+      "materializedMemberPaths": [
+        "README.txt",
+        "tools/buildWorldRegistry.mjs"
+      ]
+    }
+  ],
+  "sourceRepositories": [],
+  "files": [
+    {
+      "path": "README.txt",
+      "bytes": 1023,
+      "sha256": "37ab71508400bf934a3b28bd74c78f66c6a09404a914afbc8cc763144d696125",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/37/37ab71508400bf934a3b28bd74c78f66c6a09404a914afbc8cc763144d696125.txt"
+    },
+    {
+      "path": "UPGRADE_NOTES_V3_STRUCTURED_SHELL.md",
+      "bytes": 995,
+      "sha256": "55ac32eaa9356522e76a36c2fb45565dc10ccc58712c8f93372a7a88239a51ac",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/55/55ac32eaa9356522e76a36c2fb45565dc10ccc58712c8f93372a7a88239a51ac.md"
+    },
+    {
+      "path": "index.html",
+      "bytes": 449,
+      "sha256": "3083a2f97675715130d3344f50040913136b957cf47721629230611e3614d420",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/30/3083a2f97675715130d3344f50040913136b957cf47721629230611e3614d420.html"
+    },
+    {
+      "path": "package.json",
+      "bytes": 730,
+      "sha256": "21c298a7d27466eccac8436fd5434c248e87b34fe29c694beb05c6fedc86e95f",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/21/21c298a7d27466eccac8436fd5434c248e87b34fe29c694beb05c6fedc86e95f.json"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 5700,
+      "sha256": "b0e583bb1923f2d3f3fb0b1c55dee8f9a15b191e22cd06b5a53ae3c02b4858bb",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/b0/b0e583bb1923f2d3f3fb0b1c55dee8f9a15b191e22cd06b5a53ae3c02b4858bb.css"
+    },
+    {
+      "path": "data/abilities/abilities.json",
+      "bytes": 5154,
+      "sha256": "27c2907b4a514f3123c530e578fb4d6678ea1d0adabcb41c3288a4a6c35e7925",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/27/27c2907b4a514f3123c530e578fb4d6678ea1d0adabcb41c3288a4a6c35e7925.json"
+    },
+    {
+      "path": "data/acts/acts.json",
+      "bytes": 1897,
+      "sha256": "7950c425c1fa63acf8fbaec3eb92a026bc175d25a06ecb1796c106bf4fa95508",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/79/7950c425c1fa63acf8fbaec3eb92a026bc175d25a06ecb1796c106bf4fa95508.json"
+    },
+    {
+      "path": "data/chambers/chambers.json",
+      "bytes": 10672,
+      "sha256": "b7e359d68f7335fcbaf1ac277f9859b984f7463ee2af1cce1b2d471e2a19789e",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/b7/b7e359d68f7335fcbaf1ac277f9859b984f7463ee2af1cce1b2d471e2a19789e.json"
+    },
+    {
+      "path": "data/controls/controls.json",
+      "bytes": 334,
+      "sha256": "29dae4f50fbef27ec967b6b24454623aa17beb686715605451efb3b2701e1818",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/29/29dae4f50fbef27ec967b6b24454623aa17beb686715605451efb3b2701e1818.json"
+    },
+    {
+      "path": "data/cores/cores.json",
+      "bytes": 124,
+      "sha256": "6ef0f92398da8214160dfc666376f55fc165e307a68e5e911cfcdf46cbd7b2dd",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/6e/6ef0f92398da8214160dfc666376f55fc165e307a68e5e911cfcdf46cbd7b2dd.json"
+    },
+    {
+      "path": "data/generated/chemistry/affinities.registry.json",
+      "bytes": 29437,
+      "sha256": "645420322154b1ebca640fe696cb7a8932d91b996f1df6cc5c06199fb5c7fca7",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/64/645420322154b1ebca640fe696cb7a8932d91b996f1df6cc5c06199fb5c7fca7.json"
+    },
+    {
+      "path": "data/generated/chemistry/effects.registry.json",
+      "bytes": 7900,
+      "sha256": "c32a981c4a2f78a9d7a242c7e5a6784ecdc23e8b471434b393fc0380f74889e3",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/c3/c32a981c4a2f78a9d7a242c7e5a6784ecdc23e8b471434b393fc0380f74889e3.json"
+    },
+    {
+      "path": "data/generated/chemistry/nutrients.registry.json",
+      "bytes": 6136,
+      "sha256": "d3f15357e4abd5036a71cadd335bdcde76f16d5967392f5e8fc0eb5d5ac9e043",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/d3/d3f15357e4abd5036a71cadd335bdcde76f16d5967392f5e8fc0eb5d5ac9e043.json"
+    },
+    {
+      "path": "data/generated/chemistry/recipes.registry.json",
+      "bytes": 10861,
+      "sha256": "074064cea60efa58d51ee5f6cb016013be6d25036f88530987ec4443784f422d",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/07/074064cea60efa58d51ee5f6cb016013be6d25036f88530987ec4443784f422d.json"
+    },
+    {
+      "path": "data/generated/chemistry/regionChemistry.registry.json",
+      "bytes": 6308,
+      "sha256": "23c629bd1c6026c93c506df26ee40df96bb329d68ea3c0b85a939fc118d746e9",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/23/23c629bd1c6026c93c506df26ee40df96bb329d68ea3c0b85a939fc118d746e9.json"
+    },
+    {
+      "path": "data/generated/chemistry/verbs.registry.json",
+      "bytes": 2512,
+      "sha256": "13ab6e06c45e230a3dba2ce8500933949f317308ae80ae2f5da1f402537ddb57",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/13/13ab6e06c45e230a3dba2ce8500933949f317308ae80ae2f5da1f402537ddb57.json"
+    },
+    {
+      "path": "data/generated/cores/coreGrowth.registry.json",
+      "bytes": 474,
+      "sha256": "a76682dd37608383f87385e0afb89650027a9f358fc258b570ef9d63788e4f1d",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/a7/a76682dd37608383f87385e0afb89650027a9f358fc258b570ef9d63788e4f1d.json"
+    },
+    {
+      "path": "data/generated/cores/playerAbilities.registry.json",
+      "bytes": 413,
+      "sha256": "6a01322111eb9f6648e0c537f9a1ab7cfb70718aa6a21d34130bd7d612e13e8c",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/6a/6a01322111eb9f6648e0c537f9a1ab7cfb70718aa6a21d34130bd7d612e13e8c.json"
+    },
+    {
+      "path": "data/generated/ecology/entities.registry.json",
+      "bytes": 2430,
+      "sha256": "c131c7c13537adb817515fbea6022b283e7337824c22ce4302cff687e97b1046",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/c1/c131c7c13537adb817515fbea6022b283e7337824c22ce4302cff687e97b1046.json"
+    },
+    {
+      "path": "data/generated/ecology/entityBehaviors.registry.json",
+      "bytes": 1788,
+      "sha256": "6b9aa6eb48c1f3b2157fcd291518283d7f09a3370cc86e89c64b3dd3851a865b",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/6b/6b9aa6eb48c1f3b2157fcd291518283d7f09a3370cc86e89c64b3dd3851a865b.json"
+    },
+    {
+      "path": "data/generated/ecology/regionEcology.registry.json",
+      "bytes": 4333,
+      "sha256": "96fa209e4ab077b28537e0954c3e1cf9a0145fdc3caadae7ce587db0e89c8b26",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/96/96fa209e4ab077b28537e0954c3e1cf9a0145fdc3caadae7ce587db0e89c8b26.json"
+    },
+    {
+      "path": "data/generated/orbiters/orbiterAbilities.registry.json",
+      "bytes": 5582,
+      "sha256": "7151c70ccf970812681dfa0a1ca1136da4ccb9b9cd65340d7fe278ee35e2b902",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/71/7151c70ccf970812681dfa0a1ca1136da4ccb9b9cd65340d7fe278ee35e2b902.json"
+    },
+    {
+      "path": "data/generated/orbiters/orbiterLines.registry.json",
+      "bytes": 9107,
+      "sha256": "ae3a1be4f4f550789af71220846caa77a7a3760511781e4558603d3e8989a883",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/ae/ae3a1be4f4f550789af71220846caa77a7a3760511781e4558603d3e8989a883.json"
+    },
+    {
+      "path": "data/generated/orbiters/orbiters.registry.json",
+      "bytes": 6536,
+      "sha256": "82143bebe458b20363eaacfc2fa1eddf1ee6d9d629cdbdb06bac91bf50ce21ed",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/82/82143bebe458b20363eaacfc2fa1eddf1ee6d9d629cdbdb06bac91bf50ce21ed.json"
+    },
+    {
+      "path": "data/generated/workbook/workbook.export.json",
+      "bytes": 68166,
+      "sha256": "60a25958e42128ac0656ef60a15c8195fee2f70275cfeb021a331e40faaf8af1",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/60/60a25958e42128ac0656ef60a15c8195fee2f70275cfeb021a331e40faaf8af1.json"
+    },
+    {
+      "path": "data/generated/world/chambers.registry.json",
+      "bytes": 1144,
+      "sha256": "1b52c33793def35cd6bc010c554e5abe481ed6e24e6a6a8155152ee1e0624fb6",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/1b/1b52c33793def35cd6bc010c554e5abe481ed6e24e6a6a8155152ee1e0624fb6.json"
+    },
+    {
+      "path": "data/generated/world/regionObjectives.registry.json",
+      "bytes": 543,
+      "sha256": "77c72600da3f4c0ca559ba3f4ac89d85f84cad4a76f62acf02e1453c7fa95b3b",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/77/77c72600da3f4c0ca559ba3f4ac89d85f84cad4a76f62acf02e1453c7fa95b3b.json"
+    },
+    {
+      "path": "data/generated/world/regions.registry.json",
+      "bytes": 447,
+      "sha256": "41b0e80e0ad4219c1fcc019f162ba3f09775775f7530dde68eee63cd3abc1e49",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/41/41b0e80e0ad4219c1fcc019f162ba3f09775775f7530dde68eee63cd3abc1e49.json"
+    },
+    {
+      "path": "data/generated/world/world.registry.json",
+      "bytes": 158,
+      "sha256": "ffca73352b4f8e4fc23d0228d747e59d26b5b4e8c7779c099a1031c1cb0574ba",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/ff/ffca73352b4f8e4fc23d0228d747e59d26b5b4e8c7779c099a1031c1cb0574ba.json"
+    },
+    {
+      "path": "data/materials/materials.json",
+      "bytes": 15933,
+      "sha256": "a67c0f53ecc4d6daff2b08234dad5a5248c17bdb1062d501cc6b8e0206ff0b81",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/a6/a67c0f53ecc4d6daff2b08234dad5a5248c17bdb1062d501cc6b8e0206ff0b81.json"
+    },
+    {
+      "path": "data/regions/regions.json",
+      "bytes": 19568,
+      "sha256": "e09da1593b6ffd5fac0c0534467bf58ff0f437d250837d115b092f6557f08df0",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/e0/e09da1593b6ffd5fac0c0534467bf58ff0f437d250837d115b092f6557f08df0.json"
+    },
+    {
+      "path": "data/world/world.json",
+      "bytes": 990,
+      "sha256": "656f5577fffca4ed838f6d6b3dfeaad2f540576114166a851277c1169e9fd089",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/65/656f5577fffca4ed838f6d6b3dfeaad2f540576114166a851277c1169e9fd089.json"
+    },
+    {
+      "path": "src/main.js",
+      "bytes": 426,
+      "sha256": "b5104fd1f08aabb433a757cfe8b36bf9135a39290cdaf692c23b78a952b93713",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/b5/b5104fd1f08aabb433a757cfe8b36bf9135a39290cdaf692c23b78a952b93713.js"
+    },
+    {
+      "path": "src/sandbox/SandboxApp.js",
+      "bytes": 704,
+      "sha256": "1711b335a9c134890eb7a27fc3905c0ae8c3d72bb17c84090a5bd4849095c000",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/17/1711b335a9c134890eb7a27fc3905c0ae8c3d72bb17c84090a5bd4849095c000.js"
+    },
+    {
+      "path": "src/sandbox/SandboxLoader.js",
+      "bytes": 4024,
+      "sha256": "c8d5a2623d47f2369c3c07a195747652446e4240f7858a8d7c69f46e43048f53",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/c8/c8d5a2623d47f2369c3c07a195747652446e4240f7858a8d7c69f46e43048f53.js"
+    },
+    {
+      "path": "src/sandbox/SandboxShell.js",
+      "bytes": 17849,
+      "sha256": "61f787258aa3b211c1f81442f15b65c596108feb45b02a23231d3273896513bf",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/61/61f787258aa3b211c1f81442f15b65c596108feb45b02a23231d3273896513bf.js"
+    },
+    {
+      "path": "src/sandbox/SandboxState.js",
+      "bytes": 13053,
+      "sha256": "630137dfc489c904ccdafdf5e8db4a890bb4da85e46bc6c55f3bdbe67fd83588",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/63/630137dfc489c904ccdafdf5e8db4a890bb4da85e46bc6c55f3bdbe67fd83588.js"
+    },
+    {
+      "path": "src/sandbox/SandboxUI.js",
+      "bytes": 33341,
+      "sha256": "ab746abfdb19f3d501abf7e9d1ecd45c7e6f037c60b5f0a18f76f0ad87b50010",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/ab/ab746abfdb19f3d501abf7e9d1ecd45c7e6f037c60b5f0a18f76f0ad87b50010.js"
+    },
+    {
+      "path": "src/sandbox/SandboxWorld.js",
+      "bytes": 10851,
+      "sha256": "a18b13d0a7742057d68f1b79b53f45589c95f6451e3d0d16751bfe50bc652e4e",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/a1/a18b13d0a7742057d68f1b79b53f45589c95f6451e3d0d16751bfe50bc652e4e.js"
+    },
+    {
+      "path": "src/sandbox/_deprecated/SandboxUI.v2.js",
+      "bytes": 33341,
+      "sha256": "ab746abfdb19f3d501abf7e9d1ecd45c7e6f037c60b5f0a18f76f0ad87b50010",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/ab/ab746abfdb19f3d501abf7e9d1ecd45c7e6f037c60b5f0a18f76f0ad87b50010.js"
+    },
+    {
+      "path": "src/sandbox/systems/CameraSystem.js",
+      "bytes": 3178,
+      "sha256": "31c816a7f3408737f4b01b23e9e32ab01878687ae6305834210073223e88ec04",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/31/31c816a7f3408737f4b01b23e9e32ab01878687ae6305834210073223e88ec04.js"
+    },
+    {
+      "path": "src/sandbox/systems/ChemistrySystem.js",
+      "bytes": 8498,
+      "sha256": "b88df1244a1cc5e1df7a4a28606d0dde81d1991964c5c4a340d9b6fcde6faac5",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/b8/b88df1244a1cc5e1df7a4a28606d0dde81d1991964c5c4a340d9b6fcde6faac5.js"
+    },
+    {
+      "path": "src/sandbox/systems/GamepadInputSystem.js",
+      "bytes": 2856,
+      "sha256": "099bb3baffb7a56975b717042b05c7bc6bbc8eada43f5c4e5fb536fbd61e12bc",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/09/099bb3baffb7a56975b717042b05c7bc6bbc8eada43f5c4e5fb536fbd61e12bc.js"
+    },
+    {
+      "path": "src/sandbox/systems/InputSystem.js",
+      "bytes": 3856,
+      "sha256": "c5563a303eb3e8885bfee3425899e29ef12b71aa510c5249cdcfb33f206215c2",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/c5/c5563a303eb3e8885bfee3425899e29ef12b71aa510c5249cdcfb33f206215c2.js"
+    },
+    {
+      "path": "src/sandbox/systems/LightingBlendSystem.js",
+      "bytes": 886,
+      "sha256": "dc574cdcbbec6e41d214029eb128b19d3413616f7ae5c0031f176cff6f85bf32",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/dc/dc574cdcbbec6e41d214029eb128b19d3413616f7ae5c0031f176cff6f85bf32.js"
+    },
+    {
+      "path": "src/sandbox/systems/OrbiterSystem.js",
+      "bytes": 5450,
+      "sha256": "d80da88d93de92dd0c2bdd2d18440c0cf0fb7d707773ecb17eacc8bed80adb25",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/d8/d80da88d93de92dd0c2bdd2d18440c0cf0fb7d707773ecb17eacc8bed80adb25.js"
+    },
+    {
+      "path": "src/sandbox/systems/PlayerCoreSystem.js",
+      "bytes": 8144,
+      "sha256": "4d6a0a897a404b68cc987ed83dda0ab4c3754e5a7a8ad73ace77e55dad63dd4e",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/4d/4d6a0a897a404b68cc987ed83dda0ab4c3754e5a7a8ad73ace77e55dad63dd4e.js"
+    },
+    {
+      "path": "src/sandbox/systems/RecipeSystem.js",
+      "bytes": 2714,
+      "sha256": "2f786f05627bae7a52843a57264d801ad1363eed977fac41e54bc22ddd58f033",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/2f/2f786f05627bae7a52843a57264d801ad1363eed977fac41e54bc22ddd58f033.js"
+    },
+    {
+      "path": "src/sandbox/systems/RegionStageSystem.js",
+      "bytes": 13970,
+      "sha256": "ef4cbdbfa73fce6e089adf9877ca449231f3261b67941aaa9ed5483d8ee9bb67",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/ef/ef4cbdbfa73fce6e089adf9877ca449231f3261b67941aaa9ed5483d8ee9bb67.js"
+    },
+    {
+      "path": "src/sandbox/systems/SpawnSystem.js",
+      "bytes": 9281,
+      "sha256": "ebe8d7948ddb884d40c909e681e91d158c22c1e9cde7ef28498b5d511e0c8815",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/eb/ebe8d7948ddb884d40c909e681e91d158c22c1e9cde7ef28498b5d511e0c8815.js"
+    },
+    {
+      "path": "src/sandbox/ui/tabs/CameraTab.js",
+      "bytes": 3227,
+      "sha256": "e2180eaab8d416d14751861c0a32c1cd0f4d37a6f776ac65bd493e0ac5688271",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/e2/e2180eaab8d416d14751861c0a32c1cd0f4d37a6f776ac65bd493e0ac5688271.js"
+    },
+    {
+      "path": "src/sandbox/ui/tabs/ChamberTab.js",
+      "bytes": 3919,
+      "sha256": "d31bd6ad642801ac1058b097db4b26202a150c10670c56e95f26913b8394e787",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/d3/d31bd6ad642801ac1058b097db4b26202a150c10670c56e95f26913b8394e787.js"
+    },
+    {
+      "path": "src/sandbox/ui/tabs/ChemistryTab.js",
+      "bytes": 5105,
+      "sha256": "a0ab90a6f0480622b1ccf13048ca56efd9676287588303ad724fae4dea46d52d",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/a0/a0ab90a6f0480622b1ccf13048ca56efd9676287588303ad724fae4dea46d52d.js"
+    },
+    {
+      "path": "src/sandbox/ui/tabs/ControlsTab.js",
+      "bytes": 4788,
+      "sha256": "83e8adefcb2814b33306aa9db37c13c21fd6a36c2a45e90e2bbb6fc9f69c6ba1",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/83/83e8adefcb2814b33306aa9db37c13c21fd6a36c2a45e90e2bbb6fc9f69c6ba1.js"
+    },
+    {
+      "path": "src/sandbox/ui/tabs/CoreTab.js",
+      "bytes": 4481,
+      "sha256": "6750de748f53ba5d6c8284fdeca6d8d03636360f94838fbc792d9d64662d25bd",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/67/6750de748f53ba5d6c8284fdeca6d8d03636360f94838fbc792d9d64662d25bd.js"
+    },
+    {
+      "path": "src/sandbox/ui/tabs/EcologyTab.js",
+      "bytes": 5999,
+      "sha256": "2675dc214bf3ecdf24f47c534e31b99fe9dbbba2d59fe5b90a94b40238b360cf",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/26/2675dc214bf3ecdf24f47c534e31b99fe9dbbba2d59fe5b90a94b40238b360cf.js"
+    },
+    {
+      "path": "src/sandbox/ui/tabs/OrbitersTab.js",
+      "bytes": 5480,
+      "sha256": "3ef0bd5c23a994aed097b1c89de49c9974c1e5d2bf9ba3e1b294f21a153e0490",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/3e/3ef0bd5c23a994aed097b1c89de49c9974c1e5d2bf9ba3e1b294f21a153e0490.js"
+    },
+    {
+      "path": "src/sandbox/ui/tabs/RegionTab.js",
+      "bytes": 2625,
+      "sha256": "57e675b32cf9677927c8467812304f2bb2ea59b928b7b68b3d0b526ae0b8237f",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/57/57e675b32cf9677927c8467812304f2bb2ea59b928b7b68b3d0b526ae0b8237f.js"
+    },
+    {
+      "path": "src/sandbox/ui/tabs/RuntimeTab.js",
+      "bytes": 1710,
+      "sha256": "41855a95219b2cd70132fd640231e20985a7bc2578b9af75392875cac82808f6",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/41/41855a95219b2cd70132fd640231e20985a7bc2578b9af75392875cac82808f6.js"
+    },
+    {
+      "path": "src/sandbox/ui/tabs/ValidationTab.js",
+      "bytes": 661,
+      "sha256": "4fc3537e983347498d7fc2b12ceb57e4c2b6775e09cfa70fb08df4f4da35a953",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/4f/4fc3537e983347498d7fc2b12ceb57e4c2b6775e09cfa70fb08df4f4da35a953.js"
+    },
+    {
+      "path": "src/sandbox/ui/tabs/WorldTab.js",
+      "bytes": 4328,
+      "sha256": "9713a8bb3abadfe42f1877f22305bf1745a812db416ece731948615610c29016",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/97/9713a8bb3abadfe42f1877f22305bf1745a812db416ece731948615610c29016.js"
+    },
+    {
+      "path": "tools/README_WORKBOOK_TRUTH.md",
+      "bytes": 1117,
+      "sha256": "c32b55dd9c0325fb99a6e79db494c0d9458203406ed3415d0822cc39c853cb52",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/c3/c32b55dd9c0325fb99a6e79db494c0d9458203406ed3415d0822cc39c853cb52.md"
+    },
+    {
+      "path": "tools/buildChemistryRegistry.mjs",
+      "bytes": 10729,
+      "sha256": "95449e366027690f7fcaef4ca894d9b697238ae5151bf47d67872b6ae994e595",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/95/95449e366027690f7fcaef4ca894d9b697238ae5151bf47d67872b6ae994e595.mjs"
+    },
+    {
+      "path": "tools/buildEcologyRegistry.mjs",
+      "bytes": 6414,
+      "sha256": "f9a4c975e2c4852fdcd14b6a87a5a71d5911353606f12189a588dd4172e58a30",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/f9/f9a4c975e2c4852fdcd14b6a87a5a71d5911353606f12189a588dd4172e58a30.mjs"
+    },
+    {
+      "path": "tools/buildOrbiterRegistry.mjs",
+      "bytes": 6321,
+      "sha256": "90052e36306486cabe7ed62da302c653091a3e5fc7d19222f98c42737e348826",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/90/90052e36306486cabe7ed62da302c653091a3e5fc7d19222f98c42737e348826.mjs"
+    },
+    {
+      "path": "tools/buildWorldRegistry.mjs",
+      "bytes": 6486,
+      "sha256": "e26b85a1551922e2c42df14fdf7703c9798926fa3cc67543f509227a822ce0cf",
+      "archive": "BLOB_SANDBOX_V2_CURRENT--01.zip",
+      "readable": "readable/e2/e26b85a1551922e2c42df14fdf7703c9798926fa3cc67543f509227a822ce0cf.mjs"
+    }
+  ],
+  "publishedReadablePathCount": 66,
+  "exclusions": [],
+  "exclusionCounts": {},
+  "availability": "local-prepared"
+}

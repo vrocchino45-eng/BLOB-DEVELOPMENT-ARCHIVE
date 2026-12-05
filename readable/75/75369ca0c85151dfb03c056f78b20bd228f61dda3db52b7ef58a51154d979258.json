@@ -1,0 +1,21 @@
+[
+  {
+    "presetId": "preset_openworld_default_001",
+    "name": "Openworld Default",
+    "coreId": "core_starter_001",
+    "controlProfileId": "controls_default_001",
+    "quadrantOverrides": []
+  },
+  {
+    "presetId": "preset_wider_crossovers_001",
+    "name": "Wider Crossovers",
+    "coreId": "core_resonant_001",
+    "controlProfileId": "controls_default_001",
+    "quadrantOverrides": [
+      { "id": "Q1", "radius": 78, "falloff": 1.2 },
+      { "id": "Q2", "radius": 78, "falloff": 1.2 },
+      { "id": "Q3", "radius": 78, "falloff": 1.2 },
+      { "id": "Q4", "radius": 78, "falloff": 1.2 }
+    ]
+  }
+]

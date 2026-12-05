@@ -1,8 +1,8 @@
 # Coverage and material retained locally
 
 The uploaded files are the selected, scanned development package. Whole-source coverage remains partial.
-The E: census found 59 matching roots, 1,348,300 entries and 111,805,852,869 logical bytes before exclusions.
-Selected archive scope has 30,790 paths across 52 roots. Other paths remain at their original locations.
+The E: census found 71 roots, 1,349,722 entries and 111,826,473,099 logical bytes before exclusions.
+Selected archive scope has 32,157 paths across 64 roots. Other paths remain at their original locations.
 
 ## Material outside the uploaded scope
 

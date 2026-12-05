@@ -1,0 +1,1352 @@
+[
+  {
+    "ecologyId": "ECO-001",
+    "regionId": "RGN-001",
+    "actId": "ACT-01",
+    "regionName": "Surface Wake",
+    "chamberId": "rgn_001_chamber",
+    "chamberName": "Surface Wake Chamber",
+    "entityId": "ENT-002",
+    "entityName": "Shell Mites",
+    "entityBand": "micro / nursery",
+    "spawnCount": 4,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach first life scale and safe harvesting",
+    "socialBehavior": "loose clustering",
+    "threatSupportProfile": "mostly support with minor hazard",
+    "resourceLink": [
+      "Ridge Salt",
+      "Shell Bloom"
+    ],
+    "relicRelation": [
+      "none / proto"
+    ],
+    "notes": "player first reads world as living chamber",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-002",
+    "regionId": "RGN-001",
+    "actId": "ACT-01",
+    "regionName": "Surface Wake",
+    "chamberId": "rgn_001_chamber",
+    "chamberName": "Surface Wake Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "micro / nursery",
+    "spawnCount": 4,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach first life scale and safe harvesting",
+    "socialBehavior": "loose clustering",
+    "threatSupportProfile": "mostly support with minor hazard",
+    "resourceLink": [
+      "Ridge Salt",
+      "Shell Bloom"
+    ],
+    "relicRelation": [
+      "none / proto"
+    ],
+    "notes": "player first reads world as living chamber",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-003",
+    "regionId": "RGN-001",
+    "actId": "ACT-01",
+    "regionName": "Surface Wake",
+    "chamberId": "rgn_001_chamber",
+    "chamberName": "Surface Wake Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "micro / nursery",
+    "spawnCount": 4,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach first life scale and safe harvesting",
+    "socialBehavior": "loose clustering",
+    "threatSupportProfile": "mostly support with minor hazard",
+    "resourceLink": [
+      "Ridge Salt",
+      "Shell Bloom"
+    ],
+    "relicRelation": [
+      "none / proto"
+    ],
+    "notes": "player first reads world as living chamber",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-004",
+    "regionId": "RGN-002",
+    "actId": "ACT-01",
+    "regionName": "Guide Threshold",
+    "chamberId": "rgn_002_chamber",
+    "chamberName": "Guide Threshold Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "local adaptive",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach route pressure and directional movement",
+    "socialBehavior": "packlets and lane-following",
+    "threatSupportProfile": "mixed support and obstruction",
+    "resourceLink": [
+      "Signal Pollen",
+      "Spore Broth"
+    ],
+    "relicRelation": [
+      "trace clue residue"
+    ],
+    "notes": "space has intention and guided tension",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-005",
+    "regionId": "RGN-002",
+    "actId": "ACT-01",
+    "regionName": "Guide Threshold",
+    "chamberId": "rgn_002_chamber",
+    "chamberName": "Guide Threshold Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "local adaptive",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach route pressure and directional movement",
+    "socialBehavior": "packlets and lane-following",
+    "threatSupportProfile": "mixed support and obstruction",
+    "resourceLink": [
+      "Signal Pollen",
+      "Spore Broth"
+    ],
+    "relicRelation": [
+      "trace clue residue"
+    ],
+    "notes": "space has intention and guided tension",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-006",
+    "regionId": "RGN-002",
+    "actId": "ACT-01",
+    "regionName": "Guide Threshold",
+    "chamberId": "rgn_002_chamber",
+    "chamberName": "Guide Threshold Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "local adaptive",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach route pressure and directional movement",
+    "socialBehavior": "packlets and lane-following",
+    "threatSupportProfile": "mixed support and obstruction",
+    "resourceLink": [
+      "Signal Pollen",
+      "Spore Broth"
+    ],
+    "relicRelation": [
+      "trace clue residue"
+    ],
+    "notes": "space has intention and guided tension",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-007",
+    "regionId": "RGN-003",
+    "actId": "ACT-01",
+    "regionName": "Hub Chamber",
+    "chamberId": "rgn_003_chamber",
+    "chamberName": "Hub Chamber Chamber",
+    "entityId": "ENT-010",
+    "entityName": "Carriers",
+    "entityBand": "social / caste",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "introduce branching social world",
+    "socialBehavior": "role-based and observational",
+    "threatSupportProfile": "mostly neutral until provoked",
+    "resourceLink": [
+      "Dormant Kernel traces"
+    ],
+    "relicRelation": [
+      "first shrine-like fragments"
+    ],
+    "notes": "player sees multiple possible readings",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-008",
+    "regionId": "RGN-003",
+    "actId": "ACT-01",
+    "regionName": "Hub Chamber",
+    "chamberId": "rgn_003_chamber",
+    "chamberName": "Hub Chamber Chamber",
+    "entityId": "ENT-009",
+    "entityName": "Watchers",
+    "entityBand": "social / caste",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "introduce branching social world",
+    "socialBehavior": "role-based and observational",
+    "threatSupportProfile": "mostly neutral until provoked",
+    "resourceLink": [
+      "Dormant Kernel traces"
+    ],
+    "relicRelation": [
+      "first shrine-like fragments"
+    ],
+    "notes": "player sees multiple possible readings",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-009",
+    "regionId": "RGN-003",
+    "actId": "ACT-01",
+    "regionName": "Hub Chamber",
+    "chamberId": "rgn_003_chamber",
+    "chamberName": "Hub Chamber Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "social / caste",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "introduce branching social world",
+    "socialBehavior": "role-based and observational",
+    "threatSupportProfile": "mostly neutral until provoked",
+    "resourceLink": [
+      "Dormant Kernel traces"
+    ],
+    "relicRelation": [
+      "first shrine-like fragments"
+    ],
+    "notes": "player sees multiple possible readings",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-010",
+    "regionId": "RGN-004",
+    "actId": "ACT-01",
+    "regionName": "Silt Burrows",
+    "chamberId": "rgn_004_chamber",
+    "chamberName": "Silt Burrows Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "appetite ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach hunger, compression, dense growth",
+    "socialBehavior": "pack-hierarchy",
+    "threatSupportProfile": "predatory pressure",
+    "resourceLink": [
+      "Burrow Fat",
+      "Scar Glass"
+    ],
+    "relicRelation": [
+      "minimal"
+    ],
+    "notes": "foreshadows tyrant and leech paths",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-011",
+    "regionId": "RGN-004",
+    "actId": "ACT-01",
+    "regionName": "Silt Burrows",
+    "chamberId": "rgn_004_chamber",
+    "chamberName": "Silt Burrows Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "appetite ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach hunger, compression, dense growth",
+    "socialBehavior": "pack-hierarchy",
+    "threatSupportProfile": "predatory pressure",
+    "resourceLink": [
+      "Burrow Fat",
+      "Scar Glass"
+    ],
+    "relicRelation": [
+      "minimal"
+    ],
+    "notes": "foreshadows tyrant and leech paths",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-012",
+    "regionId": "RGN-004",
+    "actId": "ACT-01",
+    "regionName": "Silt Burrows",
+    "chamberId": "rgn_004_chamber",
+    "chamberName": "Silt Burrows Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "appetite ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach hunger, compression, dense growth",
+    "socialBehavior": "pack-hierarchy",
+    "threatSupportProfile": "predatory pressure",
+    "resourceLink": [
+      "Burrow Fat",
+      "Scar Glass"
+    ],
+    "relicRelation": [
+      "minimal"
+    ],
+    "notes": "foreshadows tyrant and leech paths",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-013",
+    "regionId": "RGN-005",
+    "actId": "ACT-01",
+    "regionName": "Vascular",
+    "chamberId": "rgn_005_chamber",
+    "chamberName": "Vascular Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "signal ecology",
+    "spawnCount": 5,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach rhythm and timing",
+    "socialBehavior": "coordinated line movement",
+    "threatSupportProfile": "supportive if timed correctly",
+    "resourceLink": [
+      "Vascular Sap",
+      "Signal Nectar"
+    ],
+    "relicRelation": [
+      "signal node traces"
+    ],
+    "notes": "core can sync rather than only break",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-014",
+    "regionId": "RGN-005",
+    "actId": "ACT-01",
+    "regionName": "Vascular",
+    "chamberId": "rgn_005_chamber",
+    "chamberName": "Vascular Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "signal ecology",
+    "spawnCount": 5,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach rhythm and timing",
+    "socialBehavior": "coordinated line movement",
+    "threatSupportProfile": "supportive if timed correctly",
+    "resourceLink": [
+      "Vascular Sap",
+      "Signal Nectar"
+    ],
+    "relicRelation": [
+      "signal node traces"
+    ],
+    "notes": "core can sync rather than only break",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-015",
+    "regionId": "RGN-005",
+    "actId": "ACT-01",
+    "regionName": "Vascular",
+    "chamberId": "rgn_005_chamber",
+    "chamberName": "Vascular Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "signal ecology",
+    "spawnCount": 5,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach rhythm and timing",
+    "socialBehavior": "coordinated line movement",
+    "threatSupportProfile": "supportive if timed correctly",
+    "resourceLink": [
+      "Vascular Sap",
+      "Signal Nectar"
+    ],
+    "relicRelation": [
+      "signal node traces"
+    ],
+    "notes": "core can sync rather than only break",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-016",
+    "regionId": "RGN-006",
+    "actId": "ACT-01",
+    "regionName": "Graveyard",
+    "chamberId": "rgn_006_chamber",
+    "chamberName": "Graveyard Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "memory ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach remains, recurrence, unfinished becoming",
+    "socialBehavior": "ritual clustering",
+    "threatSupportProfile": "high interpretive risk, moderate threat",
+    "resourceLink": [
+      "Grave Mycel",
+      "Old Bond Flake"
+    ],
+    "relicRelation": [
+      "strong relic pull"
+    ],
+    "notes": "player learns world remembers",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-017",
+    "regionId": "RGN-006",
+    "actId": "ACT-01",
+    "regionName": "Graveyard",
+    "chamberId": "rgn_006_chamber",
+    "chamberName": "Graveyard Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "memory ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach remains, recurrence, unfinished becoming",
+    "socialBehavior": "ritual clustering",
+    "threatSupportProfile": "high interpretive risk, moderate threat",
+    "resourceLink": [
+      "Grave Mycel",
+      "Old Bond Flake"
+    ],
+    "relicRelation": [
+      "strong relic pull"
+    ],
+    "notes": "player learns world remembers",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-018",
+    "regionId": "RGN-006",
+    "actId": "ACT-01",
+    "regionName": "Graveyard",
+    "chamberId": "rgn_006_chamber",
+    "chamberName": "Graveyard Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "memory ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach remains, recurrence, unfinished becoming",
+    "socialBehavior": "ritual clustering",
+    "threatSupportProfile": "high interpretive risk, moderate threat",
+    "resourceLink": [
+      "Grave Mycel",
+      "Old Bond Flake"
+    ],
+    "relicRelation": [
+      "strong relic pull"
+    ],
+    "notes": "player learns world remembers",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-019",
+    "regionId": "RGN-008",
+    "actId": "ACT-01",
+    "regionName": "Aperture Fields",
+    "chamberId": "rgn_008_chamber",
+    "chamberName": "Aperture Fields Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "field emergent",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "introduce ecology field readability",
+    "socialBehavior": "looser flocking",
+    "threatSupportProfile": "mixed, exploratory",
+    "resourceLink": [
+      "Bloom Milk",
+      "early Ridge Fiber"
+    ],
+    "relicRelation": [
+      "first field shrines"
+    ],
+    "notes": "transition from chamber to ecosystem logic",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-020",
+    "regionId": "RGN-008",
+    "actId": "ACT-01",
+    "regionName": "Aperture Fields",
+    "chamberId": "rgn_008_chamber",
+    "chamberName": "Aperture Fields Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "field emergent",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "introduce ecology field readability",
+    "socialBehavior": "looser flocking",
+    "threatSupportProfile": "mixed, exploratory",
+    "resourceLink": [
+      "Bloom Milk",
+      "early Ridge Fiber"
+    ],
+    "relicRelation": [
+      "first field shrines"
+    ],
+    "notes": "transition from chamber to ecosystem logic",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-021",
+    "regionId": "RGN-008",
+    "actId": "ACT-01",
+    "regionName": "Aperture Fields",
+    "chamberId": "rgn_008_chamber",
+    "chamberName": "Aperture Fields Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "field emergent",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "introduce ecology field readability",
+    "socialBehavior": "looser flocking",
+    "threatSupportProfile": "mixed, exploratory",
+    "resourceLink": [
+      "Bloom Milk",
+      "early Ridge Fiber"
+    ],
+    "relicRelation": [
+      "first field shrines"
+    ],
+    "notes": "transition from chamber to ecosystem logic",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-022",
+    "regionId": "RGN-009",
+    "actId": "ACT-02",
+    "regionName": "Arrival Shelf Fields",
+    "chamberId": "rgn_009_chamber",
+    "chamberName": "Arrival Shelf Fields Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "open ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "decompress into open movement and observation",
+    "socialBehavior": "herd and migration",
+    "threatSupportProfile": "mostly neutral with opportunist predators",
+    "resourceLink": [
+      "Ridge Fiber",
+      "Coherence Gel"
+    ],
+    "relicRelation": [
+      "weak relic scatter"
+    ],
+    "notes": "teaches outer-host field life",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-023",
+    "regionId": "RGN-009",
+    "actId": "ACT-02",
+    "regionName": "Arrival Shelf Fields",
+    "chamberId": "rgn_009_chamber",
+    "chamberName": "Arrival Shelf Fields Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "open ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "decompress into open movement and observation",
+    "socialBehavior": "herd and migration",
+    "threatSupportProfile": "mostly neutral with opportunist predators",
+    "resourceLink": [
+      "Ridge Fiber",
+      "Coherence Gel"
+    ],
+    "relicRelation": [
+      "weak relic scatter"
+    ],
+    "notes": "teaches outer-host field life",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-024",
+    "regionId": "RGN-009",
+    "actId": "ACT-02",
+    "regionName": "Arrival Shelf Fields",
+    "chamberId": "rgn_009_chamber",
+    "chamberName": "Arrival Shelf Fields Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "open ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "decompress into open movement and observation",
+    "socialBehavior": "herd and migration",
+    "threatSupportProfile": "mostly neutral with opportunist predators",
+    "resourceLink": [
+      "Ridge Fiber",
+      "Coherence Gel"
+    ],
+    "relicRelation": [
+      "weak relic scatter"
+    ],
+    "notes": "teaches outer-host field life",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-025",
+    "regionId": "RGN-010",
+    "actId": "ACT-02",
+    "regionName": "Signal Plains",
+    "chamberId": "rgn_010_chamber",
+    "chamberName": "Signal Plains Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "communication ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "route communication and field tuning",
+    "socialBehavior": "choral / coordinated",
+    "threatSupportProfile": "supportive if read correctly",
+    "resourceLink": [
+      "Resonance Dew",
+      "Germ Crystal"
+    ],
+    "relicRelation": [
+      "signal relics"
+    ],
+    "notes": "chemistry becomes communication",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-026",
+    "regionId": "RGN-010",
+    "actId": "ACT-02",
+    "regionName": "Signal Plains",
+    "chamberId": "rgn_010_chamber",
+    "chamberName": "Signal Plains Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "communication ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "route communication and field tuning",
+    "socialBehavior": "choral / coordinated",
+    "threatSupportProfile": "supportive if read correctly",
+    "resourceLink": [
+      "Resonance Dew",
+      "Germ Crystal"
+    ],
+    "relicRelation": [
+      "signal relics"
+    ],
+    "notes": "chemistry becomes communication",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-027",
+    "regionId": "RGN-010",
+    "actId": "ACT-02",
+    "regionName": "Signal Plains",
+    "chamberId": "rgn_010_chamber",
+    "chamberName": "Signal Plains Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "communication ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "route communication and field tuning",
+    "socialBehavior": "choral / coordinated",
+    "threatSupportProfile": "supportive if read correctly",
+    "resourceLink": [
+      "Resonance Dew",
+      "Germ Crystal"
+    ],
+    "relicRelation": [
+      "signal relics"
+    ],
+    "notes": "chemistry becomes communication",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-028",
+    "regionId": "RGN-011",
+    "actId": "ACT-02",
+    "regionName": "Gathering Grounds",
+    "chamberId": "rgn_011_chamber",
+    "chamberName": "Gathering Grounds Chamber",
+    "entityId": "ENT-008",
+    "entityName": "Tenders",
+    "entityBand": "social/caste ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "show local economy and organization",
+    "socialBehavior": "clear caste behavior",
+    "threatSupportProfile": "mixed alliance territory",
+    "resourceLink": [
+      "Tendon Sap",
+      "Binding Mucus",
+      "Gatherer's Mash"
+    ],
+    "relicRelation": [
+      "relic-as-center"
+    ],
+    "notes": "best act for entity culture legibility",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-029",
+    "regionId": "RGN-011",
+    "actId": "ACT-02",
+    "regionName": "Gathering Grounds",
+    "chamberId": "rgn_011_chamber",
+    "chamberName": "Gathering Grounds Chamber",
+    "entityId": "ENT-010",
+    "entityName": "Carriers",
+    "entityBand": "social/caste ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "show local economy and organization",
+    "socialBehavior": "clear caste behavior",
+    "threatSupportProfile": "mixed alliance territory",
+    "resourceLink": [
+      "Tendon Sap",
+      "Binding Mucus",
+      "Gatherer's Mash"
+    ],
+    "relicRelation": [
+      "relic-as-center"
+    ],
+    "notes": "best act for entity culture legibility",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-030",
+    "regionId": "RGN-011",
+    "actId": "ACT-02",
+    "regionName": "Gathering Grounds",
+    "chamberId": "rgn_011_chamber",
+    "chamberName": "Gathering Grounds Chamber",
+    "entityId": "ENT-011",
+    "entityName": "Recyclers",
+    "entityBand": "social/caste ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "show local economy and organization",
+    "socialBehavior": "clear caste behavior",
+    "threatSupportProfile": "mixed alliance territory",
+    "resourceLink": [
+      "Tendon Sap",
+      "Binding Mucus",
+      "Gatherer's Mash"
+    ],
+    "relicRelation": [
+      "relic-as-center"
+    ],
+    "notes": "best act for entity culture legibility",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-031",
+    "regionId": "RGN-011",
+    "actId": "ACT-02",
+    "regionName": "Gathering Grounds",
+    "chamberId": "rgn_011_chamber",
+    "chamberName": "Gathering Grounds Chamber",
+    "entityId": "ENT-012",
+    "entityName": "Shrine Keepers",
+    "entityBand": "social/caste ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "show local economy and organization",
+    "socialBehavior": "clear caste behavior",
+    "threatSupportProfile": "mixed alliance territory",
+    "resourceLink": [
+      "Tendon Sap",
+      "Binding Mucus",
+      "Gatherer's Mash"
+    ],
+    "relicRelation": [
+      "relic-as-center"
+    ],
+    "notes": "best act for entity culture legibility",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-032",
+    "regionId": "RGN-012",
+    "actId": "ACT-02",
+    "regionName": "Helix Vista",
+    "chamberId": "rgn_012_chamber",
+    "chamberName": "Helix Vista Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "macro foreshadow",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach scale and recurrence",
+    "socialBehavior": "low direct contact",
+    "threatSupportProfile": "awe more than combat",
+    "resourceLink": [
+      "rare Choir Dust preview"
+    ],
+    "relicRelation": [
+      "macro relic traces"
+    ],
+    "notes": "later returns at higher cosmological readability",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-033",
+    "regionId": "RGN-012",
+    "actId": "ACT-02",
+    "regionName": "Helix Vista",
+    "chamberId": "rgn_012_chamber",
+    "chamberName": "Helix Vista Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "macro foreshadow",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach scale and recurrence",
+    "socialBehavior": "low direct contact",
+    "threatSupportProfile": "awe more than combat",
+    "resourceLink": [
+      "rare Choir Dust preview"
+    ],
+    "relicRelation": [
+      "macro relic traces"
+    ],
+    "notes": "later returns at higher cosmological readability",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-034",
+    "regionId": "RGN-012",
+    "actId": "ACT-02",
+    "regionName": "Helix Vista",
+    "chamberId": "rgn_012_chamber",
+    "chamberName": "Helix Vista Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "macro foreshadow",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach scale and recurrence",
+    "socialBehavior": "low direct contact",
+    "threatSupportProfile": "awe more than combat",
+    "resourceLink": [
+      "rare Choir Dust preview"
+    ],
+    "relicRelation": [
+      "macro relic traces"
+    ],
+    "notes": "later returns at higher cosmological readability",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-035",
+    "regionId": "RGN-013",
+    "actId": "ACT-03",
+    "regionName": "Inverted Shelf",
+    "chamberId": "rgn_013_chamber",
+    "chamberName": "Inverted Shelf Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "mirrored onboarding",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach familiar ecology under wrong laws",
+    "socialBehavior": "counter-role mimicry",
+    "threatSupportProfile": "destabilizing but readable",
+    "resourceLink": [
+      "Collapse Manna",
+      "Drowned Form traces"
+    ],
+    "relicRelation": [
+      "wrong-reading relics"
+    ],
+    "notes": "the same but not the same",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-036",
+    "regionId": "RGN-013",
+    "actId": "ACT-03",
+    "regionName": "Inverted Shelf",
+    "chamberId": "rgn_013_chamber",
+    "chamberName": "Inverted Shelf Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "mirrored onboarding",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach familiar ecology under wrong laws",
+    "socialBehavior": "counter-role mimicry",
+    "threatSupportProfile": "destabilizing but readable",
+    "resourceLink": [
+      "Collapse Manna",
+      "Drowned Form traces"
+    ],
+    "relicRelation": [
+      "wrong-reading relics"
+    ],
+    "notes": "the same but not the same",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-037",
+    "regionId": "RGN-013",
+    "actId": "ACT-03",
+    "regionName": "Inverted Shelf",
+    "chamberId": "rgn_013_chamber",
+    "chamberName": "Inverted Shelf Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "mirrored onboarding",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "teach familiar ecology under wrong laws",
+    "socialBehavior": "counter-role mimicry",
+    "threatSupportProfile": "destabilizing but readable",
+    "resourceLink": [
+      "Collapse Manna",
+      "Drowned Form traces"
+    ],
+    "relicRelation": [
+      "wrong-reading relics"
+    ],
+    "notes": "the same but not the same",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-038",
+    "regionId": "RGN-015",
+    "actId": "ACT-03",
+    "regionName": "Inorganic Ocean Strings",
+    "chamberId": "rgn_015_chamber",
+    "chamberName": "Inorganic Ocean Strings Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "worker ecosystem",
+    "spawnCount": 4,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "show opposite-material social body",
+    "socialBehavior": "distributed duty chains",
+    "threatSupportProfile": "supportive only inside system logic",
+    "resourceLink": [
+      "Pressure Pearl",
+      "Nerve Sap"
+    ],
+    "relicRelation": [
+      "host-linked residues"
+    ],
+    "notes": "strong strand-B identity",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-039",
+    "regionId": "RGN-015",
+    "actId": "ACT-03",
+    "regionName": "Inorganic Ocean Strings",
+    "chamberId": "rgn_015_chamber",
+    "chamberName": "Inorganic Ocean Strings Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "worker ecosystem",
+    "spawnCount": 4,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "show opposite-material social body",
+    "socialBehavior": "distributed duty chains",
+    "threatSupportProfile": "supportive only inside system logic",
+    "resourceLink": [
+      "Pressure Pearl",
+      "Nerve Sap"
+    ],
+    "relicRelation": [
+      "host-linked residues"
+    ],
+    "notes": "strong strand-B identity",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-040",
+    "regionId": "RGN-015",
+    "actId": "ACT-03",
+    "regionName": "Inorganic Ocean Strings",
+    "chamberId": "rgn_015_chamber",
+    "chamberName": "Inorganic Ocean Strings Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "worker ecosystem",
+    "spawnCount": 4,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "show opposite-material social body",
+    "socialBehavior": "distributed duty chains",
+    "threatSupportProfile": "supportive only inside system logic",
+    "resourceLink": [
+      "Pressure Pearl",
+      "Nerve Sap"
+    ],
+    "relicRelation": [
+      "host-linked residues"
+    ],
+    "notes": "strong strand-B identity",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-041",
+    "regionId": "RGN-016",
+    "actId": "ACT-03",
+    "regionName": "Seed Exchange Chamber",
+    "chamberId": "rgn_016_chamber",
+    "chamberName": "Seed Exchange Chamber Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "threshold / exchange ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "mediate cross-state transfer",
+    "socialBehavior": "ritual / guarded",
+    "threatSupportProfile": "high consequence support",
+    "resourceLink": [
+      "Seed catalysts",
+      "Marrow Echo"
+    ],
+    "relicRelation": [
+      "exchange relics central"
+    ],
+    "notes": "major counterpart chemistry region",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-042",
+    "regionId": "RGN-016",
+    "actId": "ACT-03",
+    "regionName": "Seed Exchange Chamber",
+    "chamberId": "rgn_016_chamber",
+    "chamberName": "Seed Exchange Chamber Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "threshold / exchange ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "mediate cross-state transfer",
+    "socialBehavior": "ritual / guarded",
+    "threatSupportProfile": "high consequence support",
+    "resourceLink": [
+      "Seed catalysts",
+      "Marrow Echo"
+    ],
+    "relicRelation": [
+      "exchange relics central"
+    ],
+    "notes": "major counterpart chemistry region",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-043",
+    "regionId": "RGN-016",
+    "actId": "ACT-03",
+    "regionName": "Seed Exchange Chamber",
+    "chamberId": "rgn_016_chamber",
+    "chamberName": "Seed Exchange Chamber Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "threshold / exchange ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "mediate cross-state transfer",
+    "socialBehavior": "ritual / guarded",
+    "threatSupportProfile": "high consequence support",
+    "resourceLink": [
+      "Seed catalysts",
+      "Marrow Echo"
+    ],
+    "relicRelation": [
+      "exchange relics central"
+    ],
+    "notes": "major counterpart chemistry region",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-044",
+    "regionId": "RGN-018",
+    "actId": "ACT-04",
+    "regionName": "Twin Strand Confluence",
+    "chamberId": "rgn_018_chamber",
+    "chamberName": "Twin Strand Confluence Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "integrated ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "show living mediation rather than purity",
+    "socialBehavior": "mixed-caste collaboration",
+    "threatSupportProfile": "supportive but sensitive to imbalance",
+    "resourceLink": [
+      "Confluence Reagent",
+      "Lattice Tide"
+    ],
+    "relicRelation": [
+      "paired relics active"
+    ],
+    "notes": "true integration ecology",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-045",
+    "regionId": "RGN-018",
+    "actId": "ACT-04",
+    "regionName": "Twin Strand Confluence",
+    "chamberId": "rgn_018_chamber",
+    "chamberName": "Twin Strand Confluence Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "integrated ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "show living mediation rather than purity",
+    "socialBehavior": "mixed-caste collaboration",
+    "threatSupportProfile": "supportive but sensitive to imbalance",
+    "resourceLink": [
+      "Confluence Reagent",
+      "Lattice Tide"
+    ],
+    "relicRelation": [
+      "paired relics active"
+    ],
+    "notes": "true integration ecology",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-046",
+    "regionId": "RGN-018",
+    "actId": "ACT-04",
+    "regionName": "Twin Strand Confluence",
+    "chamberId": "rgn_018_chamber",
+    "chamberName": "Twin Strand Confluence Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "integrated ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "show living mediation rather than purity",
+    "socialBehavior": "mixed-caste collaboration",
+    "threatSupportProfile": "supportive but sensitive to imbalance",
+    "resourceLink": [
+      "Confluence Reagent",
+      "Lattice Tide"
+    ],
+    "relicRelation": [
+      "paired relics active"
+    ],
+    "notes": "true integration ecology",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-047",
+    "regionId": "RGN-019",
+    "actId": "ACT-04",
+    "regionName": "Core Choir Fields",
+    "chamberId": "rgn_019_chamber",
+    "chamberName": "Core Choir Fields Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "collective / metaphysical",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "show becoming as distributed field",
+    "socialBehavior": "collective resonance",
+    "threatSupportProfile": "supportive but overwhelming",
+    "resourceLink": [
+      "Core Mist Condensate",
+      "Manyfold Draft"
+    ],
+    "relicRelation": [
+      "choir fragments"
+    ],
+    "notes": "high-order social intelligence",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-048",
+    "regionId": "RGN-019",
+    "actId": "ACT-04",
+    "regionName": "Core Choir Fields",
+    "chamberId": "rgn_019_chamber",
+    "chamberName": "Core Choir Fields Chamber",
+    "entityId": "ENT-015",
+    "entityName": "Cloud Feeders",
+    "entityBand": "collective / metaphysical",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "show becoming as distributed field",
+    "socialBehavior": "collective resonance",
+    "threatSupportProfile": "supportive but overwhelming",
+    "resourceLink": [
+      "Core Mist Condensate",
+      "Manyfold Draft"
+    ],
+    "relicRelation": [
+      "choir fragments"
+    ],
+    "notes": "high-order social intelligence",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-049",
+    "regionId": "RGN-019",
+    "actId": "ACT-04",
+    "regionName": "Core Choir Fields",
+    "chamberId": "rgn_019_chamber",
+    "chamberName": "Core Choir Fields Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "collective / metaphysical",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "show becoming as distributed field",
+    "socialBehavior": "collective resonance",
+    "threatSupportProfile": "supportive but overwhelming",
+    "resourceLink": [
+      "Core Mist Condensate",
+      "Manyfold Draft"
+    ],
+    "relicRelation": [
+      "choir fragments"
+    ],
+    "notes": "high-order social intelligence",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-050",
+    "regionId": "RGN-021",
+    "actId": "ACT-04",
+    "regionName": "Great Host Interior",
+    "chamberId": "rgn_021_chamber",
+    "chamberName": "Great Host Interior Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "deep organism ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "reveal full body-scale living totality",
+    "socialBehavior": "systemic role logic",
+    "threatSupportProfile": "mixed support, huge consequence",
+    "resourceLink": [
+      "Host Thread",
+      "Silent Marrow"
+    ],
+    "relicRelation": [
+      "host marks and deep relics"
+    ],
+    "notes": "player understands body/world unity",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-051",
+    "regionId": "RGN-021",
+    "actId": "ACT-04",
+    "regionName": "Great Host Interior",
+    "chamberId": "rgn_021_chamber",
+    "chamberName": "Great Host Interior Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "deep organism ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "reveal full body-scale living totality",
+    "socialBehavior": "systemic role logic",
+    "threatSupportProfile": "mixed support, huge consequence",
+    "resourceLink": [
+      "Host Thread",
+      "Silent Marrow"
+    ],
+    "relicRelation": [
+      "host marks and deep relics"
+    ],
+    "notes": "player understands body/world unity",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "ecologyId": "ECO-052",
+    "regionId": "RGN-021",
+    "actId": "ACT-04",
+    "regionName": "Great Host Interior",
+    "chamberId": "rgn_021_chamber",
+    "chamberName": "Great Host Interior Chamber",
+    "entityId": "ENT-001",
+    "entityName": "Filament Drifters",
+    "entityBand": "deep organism ecology",
+    "spawnCount": 3,
+    "spawnPattern": "hover_cluster",
+    "encounterRole": "reveal full body-scale living totality",
+    "socialBehavior": "systemic role logic",
+    "threatSupportProfile": "mixed support, huge consequence",
+    "resourceLink": [
+      "Host Thread",
+      "Silent Marrow"
+    ],
+    "relicRelation": [
+      "host marks and deep relics"
+    ],
+    "notes": "player understands body/world unity",
+    "sourceSheet": "Entities_by_Region",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  }
+]

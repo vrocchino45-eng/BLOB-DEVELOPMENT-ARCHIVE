@@ -1,0 +1,48 @@
+{
+  "worldId": "world_open_001",
+  "name": "Open Sandbox World",
+  "worldSize": 240,
+  "playerSpawn": { "x": 0, "z": 0 },
+  "quadrants": [
+    {
+      "id": "Q1",
+      "center": { "x": -45, "z": -45 },
+      "radius": 60,
+      "falloff": 1.0,
+      "regionId": "region_q1_surface",
+      "chamberId": "chamber_q1_open",
+      "materialId": "material_q1_soft",
+      "lightingId": "lighting_q1_dawn"
+    },
+    {
+      "id": "Q2",
+      "center": { "x": 45, "z": -45 },
+      "radius": 60,
+      "falloff": 1.0,
+      "regionId": "region_q2_field",
+      "chamberId": "chamber_q2_growth",
+      "materialId": "material_q2_field",
+      "lightingId": "lighting_q2_noon"
+    },
+    {
+      "id": "Q3",
+      "center": { "x": -45, "z": 45 },
+      "radius": 60,
+      "falloff": 1.0,
+      "regionId": "region_q3_inversion",
+      "chamberId": "chamber_q3_counterpart",
+      "materialId": "material_q3_mirror",
+      "lightingId": "lighting_q3_shadow"
+    },
+    {
+      "id": "Q4",
+      "center": { "x": 45, "z": 45 },
+      "radius": 60,
+      "falloff": 1.0,
+      "regionId": "region_q4_confluence",
+      "chamberId": "chamber_q4_relation",
+      "materialId": "material_q4_synthesis",
+      "lightingId": "lighting_q4_glow"
+    }
+  ]
+}

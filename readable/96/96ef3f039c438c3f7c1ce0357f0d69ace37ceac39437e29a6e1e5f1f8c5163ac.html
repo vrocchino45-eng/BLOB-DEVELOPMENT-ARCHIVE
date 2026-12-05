@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BLOB V3</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.179.1/build/three.module.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="appShell">
+      <canvas id="gameCanvas"></canvas>
+      <div id="hud">
+        <div id="stageName">BLOB V3</div>
+        <div id="hintText">Press Enter to begin</div>
+        <div id="objectiveText"></div>
+      </div>
+      <div id="titleScreen"></div>
+      <div id="fadeOverlay"></div>
+      <div id="debugOverlay"></div>
+      <div id="devPanel"></div>
+    </div>
+
+    
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

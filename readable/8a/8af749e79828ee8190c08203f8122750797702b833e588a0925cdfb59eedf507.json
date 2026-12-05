@@ -1,0 +1,154 @@
+[
+  {
+    "routeGateId": "route_gate_seam_gate",
+    "gateRequirement": "Seam Gate",
+    "type": "Physical / chemistry gate",
+    "whatItBlocks": "Early chamber exits or pressure routes",
+    "readableSigns": "Hairline seams, Ridge Salt crust, shell flex",
+    "primaryRequirement": "Basic rupture chemistry",
+    "supportingRequirement": "Shell reinforcement so breach does not injure player",
+    "failureOutcome": "Threshold Blowback or route collapse",
+    "narrativeFunction": "Teaches that movement is state-work, not just collision",
+    "regionExample": "Guide Threshold",
+    "regionExamples": [
+      "Surface Wake",
+      "Guide Threshold"
+    ],
+    "requiredNutrients": 3,
+    "requiredAbsorptions": 3,
+    "requiredInteraction": true,
+    "activationRadius": 4.5,
+    "sourceSheet": "Route_Gates_and_Requirements",
+    "truthStatus": "workbook_route_gate_runtime_active"
+  },
+  {
+    "routeGateId": "route_gate_memory_gate",
+    "gateRequirement": "Memory Gate",
+    "type": "Relic / interpretation gate",
+    "whatItBlocks": "Old routes, shrine doors, grave access",
+    "readableSigns": "Muted whispering, iridescent flakes, incomplete symbols",
+    "primaryRequirement": "Relic trace plus correct reading",
+    "supportingRequirement": "Orbiter hint or memory packet recall",
+    "failureOutcome": "Awakens wrong residue or false clue path",
+    "narrativeFunction": "Teaches that history is a lock and a key",
+    "regionExample": "Graveyard; Grave Expanse",
+    "regionExamples": [
+      "Graveyard",
+      "Grave Expanse"
+    ],
+    "requiredNutrients": 4,
+    "requiredAbsorptions": 4,
+    "requiredInteraction": true,
+    "activationRadius": 4.5,
+    "sourceSheet": "Route_Gates_and_Requirements",
+    "truthStatus": "workbook_route_gate_runtime_active"
+  },
+  {
+    "routeGateId": "route_gate_signal_gate",
+    "gateRequirement": "Signal Gate",
+    "type": "Between / resonance gate",
+    "whatItBlocks": "Hidden paths, orbiter lines, spectral crossings",
+    "readableSigns": "Pollen drift, resonance dew, harmonic pulse",
+    "primaryRequirement": "Tune-based recipe or ability",
+    "supportingRequirement": "Stabilizing form compound to avoid signal burn",
+    "failureOutcome": "False path or Signal Fever escalation",
+    "narrativeFunction": "Teaches that perception changes traversal",
+    "regionExample": "Signal Plains; Mirrored Aperture",
+    "regionExamples": [
+      "Signal Plains",
+      "Mirrored Aperture"
+    ],
+    "requiredNutrients": 4,
+    "requiredAbsorptions": 4,
+    "requiredInteraction": true,
+    "activationRadius": 4.5,
+    "sourceSheet": "Route_Gates_and_Requirements",
+    "truthStatus": "workbook_route_gate_runtime_active"
+  },
+  {
+    "routeGateId": "route_gate_ecology_gate",
+    "gateRequirement": "Ecology Gate",
+    "type": "Living-system gate",
+    "whatItBlocks": "Migration bands, symbiotic passage, brood routes",
+    "readableSigns": "Entity gatherings, mucus patterns, pollination spirals",
+    "primaryRequirement": "Correct ecological lure or calm",
+    "supportingRequirement": "Non-hostile entity standing in region",
+    "failureOutcome": "Swarm aggro or ecological backlash",
+    "narrativeFunction": "Teaches that some routes are social/ecological, not mechanical",
+    "regionExample": "Gathering Grounds",
+    "regionExamples": [
+      "Gathering Grounds"
+    ],
+    "requiredNutrients": 3,
+    "requiredAbsorptions": 3,
+    "requiredInteraction": true,
+    "activationRadius": 4.5,
+    "sourceSheet": "Route_Gates_and_Requirements",
+    "truthStatus": "workbook_route_gate_runtime_active"
+  },
+  {
+    "routeGateId": "route_gate_threshold_rite_gate",
+    "gateRequirement": "Threshold Rite Gate",
+    "type": "Ceremonial / orbiter gate",
+    "whatItBlocks": "One-way transition points between bands",
+    "readableSigns": "Ritual geometry, attendant orbiters, atmospheric hush",
+    "primaryRequirement": "Rite sequence or offering",
+    "supportingRequirement": "Threshold-compatible chemistry state",
+    "failureOutcome": "Refusal by line or partial rite consequence",
+    "narrativeFunction": "Teaches that movement can be permission-based",
+    "regionExample": "Comb Threshold; Reverse Threshold Organ",
+    "regionExamples": [
+      "Comb Threshold",
+      "Reverse Threshold Organ"
+    ],
+    "requiredNutrients": 3,
+    "requiredAbsorptions": 3,
+    "requiredInteraction": true,
+    "activationRadius": 4.5,
+    "sourceSheet": "Route_Gates_and_Requirements",
+    "truthStatus": "workbook_route_gate_runtime_active"
+  },
+  {
+    "routeGateId": "route_gate_counterpart_gate",
+    "gateRequirement": "Counterpart Gate",
+    "type": "Act 3 inversion gate",
+    "whatItBlocks": "Mirror-state access or strand crossings",
+    "readableSigns": "Symbol inversion, doubled horizon, wrong-way shadows",
+    "primaryRequirement": "Counterpart-aligned chemistry",
+    "supportingRequirement": "Orbiter or relic pairing understanding",
+    "failureOutcome": "Player enters misread state or wrong inversion",
+    "narrativeFunction": "Teaches that later traversal depends on reinterpretation",
+    "regionExample": "B-Strand Threshold; Seed Exchange Chamber",
+    "regionExamples": [
+      "B-Strand Threshold",
+      "Seed Exchange Chamber"
+    ],
+    "requiredNutrients": 4,
+    "requiredAbsorptions": 4,
+    "requiredInteraction": true,
+    "activationRadius": 4.5,
+    "sourceSheet": "Route_Gates_and_Requirements",
+    "truthStatus": "workbook_route_gate_runtime_active"
+  },
+  {
+    "routeGateId": "route_gate_confluence_gate",
+    "gateRequirement": "Confluence Gate",
+    "type": "Integration gate",
+    "whatItBlocks": "Late synthesis routes and host-scale transitions",
+    "readableSigns": "Flux and Form both present but unresolved",
+    "primaryRequirement": "Confluence reagent or lattice-balanced state",
+    "supportingRequirement": "Stable path identity and no active catastrophic failure",
+    "failureOutcome": "False Confluence or Host Thread rupture",
+    "narrativeFunction": "Tests whether the player can hold unlike truths together",
+    "regionExample": "Twin Strand Confluence",
+    "regionExamples": [
+      "Twin Strand Confluence"
+    ],
+    "requiredNutrients": 6,
+    "requiredAbsorptions": 6,
+    "requiredInteraction": true,
+    "activationRadius": 4.5,
+    "sourceSheet": "Route_Gates_and_Requirements",
+    "truthStatus": "workbook_route_gate_runtime_active"
+  }
+]

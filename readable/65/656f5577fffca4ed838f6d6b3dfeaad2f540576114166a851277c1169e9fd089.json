@@ -1,0 +1,48 @@
+{
+  "worldId": "blob_sandbox_rebuild_v1",
+  "name": "BLOB Sandbox Rebuild",
+  "activeActId": "ACT-01",
+  "activeRegionId": "RGN-001",
+  "spawnRegionId": "RGN-001",
+  "playerSpawn": {
+    "x": 0,
+    "y": 1.5,
+    "z": 8
+  },
+  "sandboxViewMode": "single",
+  "activeSceneSlotId": "slot_a",
+  "sceneSlots": [
+    {
+      "slotId": "slot_a",
+      "label": "Slot A",
+      "enabled": true,
+      "actId": "ACT-01",
+      "regionId": "RGN-001",
+      "chamberId": "CH-001"
+    },
+    {
+      "slotId": "slot_b",
+      "label": "Slot B",
+      "enabled": false,
+      "actId": "ACT-02",
+      "regionId": "RGN-009",
+      "chamberId": "CH-009"
+    },
+    {
+      "slotId": "slot_c",
+      "label": "Slot C",
+      "enabled": false,
+      "actId": "ACT-03",
+      "regionId": "RGN-013",
+      "chamberId": "CH-013"
+    },
+    {
+      "slotId": "slot_d",
+      "label": "Slot D",
+      "enabled": false,
+      "actId": "ACT-04",
+      "regionId": "RGN-018",
+      "chamberId": "CH-018"
+    }
+  ]
+}

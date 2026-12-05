@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BLOB — V1 Current Project</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="appShell">
+    <canvas id="gameCanvas"></canvas>
+
+    <aside id="hud">
+      <div class="panel">
+        <h1>BLOB</h1>
+        <p id="stageName">Loading...</p>
+        <p id="objectiveText">Objective</p>
+        <p id="hintText">Hint</p>
+      </div>
+
+      <div class="panel">
+        <h2>Controls</h2>
+        <p>WASD / Arrows = move</p>
+        <p>Shift = sprint</p>
+        <p>Mouse drag / J / L = camera</p>
+        <p>C = cycle camera</p>
+        <p>E = use threshold / final node</p>
+        <p>4 = blade</p>
+        <p>5 = pulse</p>
+        <p>8 = shield</p>
+        <p>Space = vacuum</p>
+        <p>Enter = ending summary</p>
+      </div>
+
+      <div class="panel">
+        <h2>Xbox</h2>
+        <p>Left stick = move</p>
+        <p>Right stick = camera</p>
+        <p>A = use threshold</p>
+        <p>X = pulse</p>
+        <p>RB = blade</p>
+        <p>Y = shield</p>
+        <p>RT = vacuum</p>
+        <p>L3 = sprint</p>
+        <p>R3 = cycle camera</p>
+      </div>
+    </aside>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+
+  <script type="module" src="./src/app/bootstrap/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,281 @@
+[
+  {
+    "regionId": "region_surface_wake",
+    "actId": "act_1",
+    "name": "Surface Wake",
+    "stageType": "open_plateau",
+    "runtimeQuadrantId": "Q1",
+    "defaultChamberId": "ch_surface_wake",
+    "tags": []
+  },
+  {
+    "regionId": "region_guide_threshold",
+    "actId": "act_1",
+    "name": "Guide Threshold",
+    "stageType": "threshold_lane",
+    "runtimeQuadrantId": "Q1",
+    "defaultChamberId": "ch_guide_threshold",
+    "tags": []
+  },
+  {
+    "regionId": "region_hub_chamber",
+    "actId": "act_1",
+    "name": "Hub Chamber",
+    "stageType": "hub_basin",
+    "runtimeQuadrantId": "Q1",
+    "defaultChamberId": "ch_hub_chamber",
+    "tags": []
+  },
+  {
+    "regionId": "region_vascular_descent",
+    "actId": "act_1",
+    "name": "Vascular Descent",
+    "stageType": "descent_channel",
+    "runtimeQuadrantId": "Q1",
+    "defaultChamberId": "ch_vascular_descent",
+    "tags": []
+  },
+  {
+    "regionId": "region_graveyard_chamber",
+    "actId": "act_1",
+    "name": "Graveyard Chamber",
+    "stageType": "grave_basin",
+    "runtimeQuadrantId": "Q1",
+    "defaultChamberId": "ch_graveyard_chamber",
+    "tags": []
+  },
+  {
+    "regionId": "region_comb_threshold",
+    "actId": "act_1",
+    "name": "Comb Threshold",
+    "stageType": "threshold_bridge",
+    "runtimeQuadrantId": "Q1",
+    "defaultChamberId": "ch_comb_threshold",
+    "tags": []
+  },
+  {
+    "regionId": "region_aperture_fields",
+    "actId": "act_1",
+    "name": "Aperture Fields",
+    "stageType": "open_field",
+    "runtimeQuadrantId": "Q1",
+    "defaultChamberId": "ch_aperture_fields",
+    "tags": []
+  },
+  {
+    "regionId": "region_arrival_shelf_fields",
+    "actId": "act_2",
+    "name": "Arrival Shelf Fields",
+    "stageType": "open_field",
+    "runtimeQuadrantId": "Q2",
+    "defaultChamberId": "ch_arrival_shelf_fields",
+    "tags": []
+  },
+  {
+    "regionId": "region_signal_plains",
+    "actId": "act_2",
+    "name": "Signal Plains",
+    "stageType": "signal_field",
+    "runtimeQuadrantId": "Q2",
+    "defaultChamberId": "ch_signal_plains",
+    "tags": []
+  },
+  {
+    "regionId": "region_membrane_ridges",
+    "actId": "act_2",
+    "name": "Membrane Ridges",
+    "stageType": "ridge_field",
+    "runtimeQuadrantId": "Q2",
+    "defaultChamberId": "ch_membrane_ridges",
+    "tags": []
+  },
+  {
+    "regionId": "region_gathering_grounds",
+    "actId": "act_2",
+    "name": "Gathering Grounds",
+    "stageType": "gathering_field",
+    "runtimeQuadrantId": "Q2",
+    "defaultChamberId": "ch_gathering_grounds",
+    "tags": []
+  },
+  {
+    "regionId": "region_bloom_storm_basin",
+    "actId": "act_2",
+    "name": "Bloom Storm Basin",
+    "stageType": "volatile_basin",
+    "runtimeQuadrantId": "Q2",
+    "defaultChamberId": "ch_bloom_storm_basin",
+    "tags": []
+  },
+  {
+    "regionId": "region_charge_span",
+    "actId": "act_2",
+    "name": "Charge Span",
+    "stageType": "charged_span",
+    "runtimeQuadrantId": "Q2",
+    "defaultChamberId": "ch_charge_span",
+    "tags": []
+  },
+  {
+    "regionId": "region_grave_expanse",
+    "actId": "act_2",
+    "name": "Grave Expanse",
+    "stageType": "grave_field",
+    "runtimeQuadrantId": "Q2",
+    "defaultChamberId": "ch_grave_expanse",
+    "tags": []
+  },
+  {
+    "regionId": "region_host_route_overlook",
+    "actId": "act_2",
+    "name": "Host Route Overlook",
+    "stageType": "macro_route",
+    "runtimeQuadrantId": "Q2",
+    "defaultChamberId": "ch_host_route_overlook",
+    "tags": []
+  },
+  {
+    "regionId": "region_helix_vista",
+    "actId": "act_2",
+    "name": "Helix Vista",
+    "stageType": "vista_field",
+    "runtimeQuadrantId": "Q2",
+    "defaultChamberId": "ch_helix_vista",
+    "tags": []
+  },
+  {
+    "regionId": "region_inverted_shelf",
+    "actId": "act_3",
+    "name": "Inverted Shelf",
+    "stageType": "inverted_plateau",
+    "runtimeQuadrantId": "Q3",
+    "defaultChamberId": "ch_inverted_shelf",
+    "tags": []
+  },
+  {
+    "regionId": "region_b_strand_threshold",
+    "actId": "act_3",
+    "name": "B-Strand Threshold",
+    "stageType": "mirrored_threshold",
+    "runtimeQuadrantId": "Q3",
+    "defaultChamberId": "ch_b_strand_threshold",
+    "tags": []
+  },
+  {
+    "regionId": "region_inorganic_ocean_strings",
+    "actId": "act_3",
+    "name": "Inorganic Ocean Strings",
+    "stageType": "string_field",
+    "runtimeQuadrantId": "Q3",
+    "defaultChamberId": "ch_inorganic_ocean_strings",
+    "tags": []
+  },
+  {
+    "regionId": "region_worker_tendril_route",
+    "actId": "act_3",
+    "name": "Worker Tendril Route",
+    "stageType": "route_field",
+    "runtimeQuadrantId": "Q3",
+    "defaultChamberId": "ch_worker_tendril_route",
+    "tags": []
+  },
+  {
+    "regionId": "region_shadow_host_basin",
+    "actId": "act_3",
+    "name": "Shadow Host Basin",
+    "stageType": "shadow_basin",
+    "runtimeQuadrantId": "Q3",
+    "defaultChamberId": "ch_shadow_host_basin",
+    "tags": []
+  },
+  {
+    "regionId": "region_seed_exchange_chamber",
+    "actId": "act_3",
+    "name": "Seed Exchange Chamber",
+    "stageType": "exchange_chamber",
+    "runtimeQuadrantId": "Q3",
+    "defaultChamberId": "ch_seed_exchange_chamber",
+    "tags": []
+  },
+  {
+    "regionId": "region_reverse_threshold_organ",
+    "actId": "act_3",
+    "name": "Reverse Threshold Organ",
+    "stageType": "threshold_organ",
+    "runtimeQuadrantId": "Q3",
+    "defaultChamberId": "ch_reverse_threshold_organ",
+    "tags": []
+  },
+  {
+    "regionId": "region_mirrored_aperture",
+    "actId": "act_3",
+    "name": "Mirrored Aperture",
+    "stageType": "mirrored_field",
+    "runtimeQuadrantId": "Q3",
+    "defaultChamberId": "ch_mirrored_aperture",
+    "tags": []
+  },
+  {
+    "regionId": "region_octave_spine",
+    "actId": "act_3",
+    "name": "Octave Spine",
+    "stageType": "octave_route",
+    "runtimeQuadrantId": "Q3",
+    "defaultChamberId": "ch_octave_spine",
+    "tags": []
+  },
+  {
+    "regionId": "region_twin_strand_confluence",
+    "actId": "act_4",
+    "name": "Twin Strand Confluence",
+    "stageType": "confluence_field",
+    "runtimeQuadrantId": "Q4",
+    "defaultChamberId": "ch_twin_strand_confluence",
+    "tags": []
+  },
+  {
+    "regionId": "region_octave_lattice",
+    "actId": "act_4",
+    "name": "Octave Lattice",
+    "stageType": "lattice_field",
+    "runtimeQuadrantId": "Q4",
+    "defaultChamberId": "ch_octave_lattice",
+    "tags": []
+  },
+  {
+    "regionId": "region_core_choir_fields",
+    "actId": "act_4",
+    "name": "Core Choir Fields",
+    "stageType": "choir_field",
+    "runtimeQuadrantId": "Q4",
+    "defaultChamberId": "ch_core_choir_fields",
+    "tags": []
+  },
+  {
+    "regionId": "region_beyond_shell",
+    "actId": "act_4",
+    "name": "Beyond Shell",
+    "stageType": "beyond_threshold",
+    "runtimeQuadrantId": "Q4",
+    "defaultChamberId": "ch_beyond_shell",
+    "tags": []
+  },
+  {
+    "regionId": "region_great_host_interior",
+    "actId": "act_4",
+    "name": "Great Host Interior",
+    "stageType": "host_interior",
+    "runtimeQuadrantId": "Q4",
+    "defaultChamberId": "ch_great_host_interior",
+    "tags": []
+  },
+  {
+    "regionId": "region_final_integration_route",
+    "actId": "act_4",
+    "name": "Final Integration Route",
+    "stageType": "integration_route",
+    "runtimeQuadrantId": "Q4",
+    "defaultChamberId": "ch_final_integration_route",
+    "tags": []
+  }
+]

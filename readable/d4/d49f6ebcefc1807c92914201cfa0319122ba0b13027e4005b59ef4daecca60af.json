@@ -1,0 +1,86 @@
+[
+  {
+    "branchRuleId": "signal_branch",
+    "branchName": "signal",
+    "dominantCurrency": "resonance",
+    "secondaryCurrency": "structure",
+    "resultMood": "signal",
+    "resultTraversalBias": "precision",
+    "resultPressureBias": "responsive",
+    "bodyLean": "signal_shell",
+    "abilityLean": "Pulse Burst / Resonance Thread",
+    "orbiterLean": "Pulse-Tender",
+    "preferredArchetypes": [
+      "Channeler",
+      "Conductor"
+    ],
+    "implementationStatus": "planned",
+    "validationStatus": "ok",
+    "notes": "Precision, timing, route-reading, and orchestration heavy.",
+    "sourceSheet": "Growth_Branch_Rules",
+    "truthStatus": "workbook"
+  },
+  {
+    "branchRuleId": "grave_branch",
+    "branchName": "grave",
+    "dominantCurrency": "memory",
+    "secondaryCurrency": "structure",
+    "resultMood": "grave",
+    "resultTraversalBias": "balanced",
+    "resultPressureBias": "heavy",
+    "bodyLean": "grave_shell",
+    "abilityLean": "Grave Thread",
+    "orbiterLean": "Witness / Grave Listener",
+    "preferredArchetypes": [
+      "Grave-Reader",
+      "Binder"
+    ],
+    "implementationStatus": "planned",
+    "validationStatus": "ok",
+    "notes": "Interpretation, remains, and unfinished becoming heavy.",
+    "sourceSheet": "Growth_Branch_Rules",
+    "truthStatus": "workbook"
+  },
+  {
+    "branchRuleId": "bloom_branch",
+    "branchName": "bloom",
+    "dominantCurrency": "bloom",
+    "secondaryCurrency": "mass",
+    "resultMood": "bloom",
+    "resultTraversalBias": "growth",
+    "resultPressureBias": "stable",
+    "bodyLean": "bloom_shell",
+    "abilityLean": "Spore Mend / Living Brace",
+    "orbiterLean": "Bloom Reader",
+    "preferredArchetypes": [
+      "Mender",
+      "Shepherd"
+    ],
+    "implementationStatus": "planned",
+    "validationStatus": "ok",
+    "notes": "Growth, tending, ecology, and host-compatible healing heavy.",
+    "sourceSheet": "Growth_Branch_Rules",
+    "truthStatus": "workbook"
+  },
+  {
+    "branchRuleId": "pressure_branch",
+    "branchName": "pressure",
+    "dominantCurrency": "pressure",
+    "secondaryCurrency": "mass",
+    "resultMood": "pressure",
+    "resultTraversalBias": "aggressive",
+    "resultPressureBias": "volatile",
+    "bodyLean": "breaker_shell",
+    "abilityLean": "Leech Seam / Ridge Launch",
+    "orbiterLean": "Burrower / Silt Reader",
+    "preferredArchetypes": [
+      "Breaker",
+      "Leech"
+    ],
+    "implementationStatus": "planned",
+    "validationStatus": "ok",
+    "notes": "Predation, rupture, breach, and force heavy.",
+    "sourceSheet": "Growth_Branch_Rules",
+    "truthStatus": "workbook"
+  }
+]

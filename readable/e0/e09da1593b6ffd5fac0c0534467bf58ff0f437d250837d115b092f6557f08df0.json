@@ -1,0 +1,772 @@
+[
+  {
+    "regionId": "RGN-001",
+    "actId": "ACT-01",
+    "name": "Surface Wake",
+    "regionType": "Awakening Chamber",
+    "oneSentenceRole": "Birth chamber and first binding.",
+    "stageType": "surface_wake",
+    "footprint": {
+      "shape": "ellipse",
+      "width": 90,
+      "depth": 82,
+      "heightRange": [
+        0,
+        11
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-001"
+    },
+    "outerMaterialId": "MAT-001",
+    "midMaterialId": "MAT-001",
+    "coreMaterialId": "MAT-001",
+    "runtimeRadius": 66,
+    "spawnCount": 5,
+    "visualIntensity": 1.02,
+    "lightingId": "light_surface_wake",
+    "resourceProfileId": "res_surface_wake",
+    "chemistryProfileId": "chem_surface_wake",
+    "defaultChamberId": "CH-001",
+    "chamberIds": [
+      "CH-001"
+    ]
+  },
+  {
+    "regionId": "RGN-002",
+    "actId": "ACT-01",
+    "name": "Guide Threshold",
+    "regionType": "Transitional Threshold",
+    "oneSentenceRole": "Directed passage and first threshold.",
+    "stageType": "threshold_arc",
+    "footprint": {
+      "shape": "corridor",
+      "width": 100,
+      "depth": 94,
+      "heightRange": [
+        0,
+        14
+      ]
+    },
+    "perimeter": {
+      "type": "gate_arc",
+      "closureMode": "open",
+      "boundaryMaterialId": "MAT-003"
+    },
+    "outerMaterialId": "MAT-003",
+    "midMaterialId": "MAT-003",
+    "coreMaterialId": "MAT-003",
+    "runtimeRadius": 74,
+    "spawnCount": 6,
+    "visualIntensity": 1.1400000000000001,
+    "lightingId": "light_threshold_arc",
+    "resourceProfileId": "res_guide_threshold",
+    "chemistryProfileId": "chem_guide_threshold",
+    "defaultChamberId": "CH-002",
+    "chamberIds": [
+      "CH-002"
+    ]
+  },
+  {
+    "regionId": "RGN-003",
+    "actId": "ACT-01",
+    "name": "Hub Chamber",
+    "regionType": "Awakening Chamber",
+    "oneSentenceRole": "First world reveal and route choice.",
+    "stageType": "hub_basin",
+    "footprint": {
+      "shape": "basin",
+      "width": 110,
+      "depth": 106,
+      "heightRange": [
+        0,
+        17
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-007"
+    },
+    "outerMaterialId": "MAT-007",
+    "midMaterialId": "MAT-007",
+    "coreMaterialId": "MAT-007",
+    "runtimeRadius": 82,
+    "spawnCount": 4,
+    "visualIntensity": 1.26,
+    "lightingId": "light_hub_basin",
+    "resourceProfileId": "res_hub_chamber",
+    "chemistryProfileId": "chem_hub_chamber",
+    "defaultChamberId": "CH-003",
+    "chamberIds": [
+      "CH-003"
+    ]
+  },
+  {
+    "regionId": "RGN-004",
+    "actId": "ACT-01",
+    "name": "Silt Burrows",
+    "regionType": "Specialized Pocket",
+    "oneSentenceRole": "Appetite, pressure, unstable growth.",
+    "stageType": "surface_wake",
+    "footprint": {
+      "shape": "ellipse",
+      "width": 120,
+      "depth": 70,
+      "heightRange": [
+        0,
+        8
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-004"
+    },
+    "outerMaterialId": "MAT-004",
+    "midMaterialId": "MAT-004",
+    "coreMaterialId": "MAT-004",
+    "runtimeRadius": 58,
+    "spawnCount": 5,
+    "visualIntensity": 0.9,
+    "lightingId": "light_surface_wake",
+    "resourceProfileId": "res_silt_burrows",
+    "chemistryProfileId": "chem_silt_burrows",
+    "defaultChamberId": "CH-004",
+    "chamberIds": [
+      "CH-004"
+    ]
+  },
+  {
+    "regionId": "RGN-005",
+    "actId": "ACT-01",
+    "name": "Vascular",
+    "regionType": "Specialized Pocket",
+    "oneSentenceRole": "Rhythm, signal, charge, flow.",
+    "stageType": "surface_wake",
+    "footprint": {
+      "shape": "ellipse",
+      "width": 80,
+      "depth": 82,
+      "heightRange": [
+        0,
+        11
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-005"
+    },
+    "outerMaterialId": "MAT-005",
+    "midMaterialId": "MAT-005",
+    "coreMaterialId": "MAT-005",
+    "runtimeRadius": 66,
+    "spawnCount": 6,
+    "visualIntensity": 1.02,
+    "lightingId": "light_surface_wake",
+    "resourceProfileId": "res_vascular",
+    "chemistryProfileId": "chem_vascular",
+    "defaultChamberId": "CH-005",
+    "chamberIds": [
+      "CH-005"
+    ]
+  },
+  {
+    "regionId": "RGN-006",
+    "actId": "ACT-01",
+    "name": "Graveyard",
+    "regionType": "Specialized Pocket",
+    "oneSentenceRole": "Memory, remains, unfinished becoming.",
+    "stageType": "surface_wake",
+    "footprint": {
+      "shape": "ellipse",
+      "width": 90,
+      "depth": 94,
+      "heightRange": [
+        0,
+        14
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-005"
+    },
+    "outerMaterialId": "MAT-005",
+    "midMaterialId": "MAT-005",
+    "coreMaterialId": "MAT-005",
+    "runtimeRadius": 74,
+    "spawnCount": 4,
+    "visualIntensity": 1.1400000000000001,
+    "lightingId": "light_surface_wake",
+    "resourceProfileId": "res_graveyard",
+    "chemistryProfileId": "chem_graveyard",
+    "defaultChamberId": "CH-006",
+    "chamberIds": [
+      "CH-006"
+    ]
+  },
+  {
+    "regionId": "RGN-007",
+    "actId": "ACT-01",
+    "name": "Comb Threshold",
+    "regionType": "Transitional Threshold",
+    "oneSentenceRole": "Ceremony and threshold proof.",
+    "stageType": "threshold_arc",
+    "footprint": {
+      "shape": "corridor",
+      "width": 100,
+      "depth": 106,
+      "heightRange": [
+        0,
+        17
+      ]
+    },
+    "perimeter": {
+      "type": "gate_arc",
+      "closureMode": "open",
+      "boundaryMaterialId": "MAT-007"
+    },
+    "outerMaterialId": "MAT-007",
+    "midMaterialId": "MAT-007",
+    "coreMaterialId": "MAT-007",
+    "runtimeRadius": 82,
+    "spawnCount": 5,
+    "visualIntensity": 1.26,
+    "lightingId": "light_threshold_arc",
+    "resourceProfileId": "res_comb_threshold",
+    "chemistryProfileId": "chem_comb_threshold",
+    "defaultChamberId": "CH-007",
+    "chamberIds": [
+      "CH-007"
+    ]
+  },
+  {
+    "regionId": "RGN-008",
+    "actId": "ACT-01",
+    "name": "Aperture Fields",
+    "regionType": "Ecology Field",
+    "oneSentenceRole": "First true open ecology and bridge to larger world logic.",
+    "stageType": "surface_wake",
+    "footprint": {
+      "shape": "ellipse",
+      "width": 110,
+      "depth": 70,
+      "heightRange": [
+        0,
+        8
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-008"
+    },
+    "outerMaterialId": "MAT-008",
+    "midMaterialId": "MAT-008",
+    "coreMaterialId": "MAT-008",
+    "runtimeRadius": 58,
+    "spawnCount": 6,
+    "visualIntensity": 0.9,
+    "lightingId": "light_surface_wake",
+    "resourceProfileId": "res_aperture_fields",
+    "chemistryProfileId": "chem_aperture_fields",
+    "defaultChamberId": "CH-008",
+    "chamberIds": [
+      "CH-008"
+    ]
+  },
+  {
+    "regionId": "RGN-009",
+    "actId": "ACT-02",
+    "name": "Arrival Shelf Fields",
+    "regionType": "Ecology Field",
+    "oneSentenceRole": "Open-field decompression and ecology readability.",
+    "stageType": "inverted_shelf",
+    "footprint": {
+      "shape": "ring",
+      "width": 120,
+      "depth": 82,
+      "heightRange": [
+        0,
+        11
+      ]
+    },
+    "perimeter": {
+      "type": "broken_arc",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-008"
+    },
+    "outerMaterialId": "MAT-008",
+    "midMaterialId": "MAT-008",
+    "coreMaterialId": "MAT-008",
+    "runtimeRadius": 66,
+    "spawnCount": 4,
+    "visualIntensity": 1.02,
+    "lightingId": "light_inverted_shelf",
+    "resourceProfileId": "res_arrival_shelf_fields",
+    "chemistryProfileId": "chem_arrival_shelf_fields",
+    "defaultChamberId": "CH-009",
+    "chamberIds": [
+      "CH-009"
+    ]
+  },
+  {
+    "regionId": "RGN-010",
+    "actId": "ACT-02",
+    "name": "Signal Plains",
+    "regionType": "Ecology Field",
+    "oneSentenceRole": "Tone, communication, and route signaling.",
+    "stageType": "surface_wake",
+    "footprint": {
+      "shape": "ellipse",
+      "width": 80,
+      "depth": 94,
+      "heightRange": [
+        0,
+        14
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-012"
+    },
+    "outerMaterialId": "MAT-012",
+    "midMaterialId": "MAT-012",
+    "coreMaterialId": "MAT-012",
+    "runtimeRadius": 74,
+    "spawnCount": 5,
+    "visualIntensity": 1.1400000000000001,
+    "lightingId": "light_surface_wake",
+    "resourceProfileId": "res_signal_plains",
+    "chemistryProfileId": "chem_signal_plains",
+    "defaultChamberId": "CH-010",
+    "chamberIds": [
+      "CH-010"
+    ]
+  },
+  {
+    "regionId": "RGN-011",
+    "actId": "ACT-02",
+    "name": "Gathering Grounds",
+    "regionType": "Ecology Field",
+    "oneSentenceRole": "Social and ecological organization.",
+    "stageType": "surface_wake",
+    "footprint": {
+      "shape": "ellipse",
+      "width": 90,
+      "depth": 106,
+      "heightRange": [
+        0,
+        17
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-010"
+    },
+    "outerMaterialId": "MAT-010",
+    "midMaterialId": "MAT-010",
+    "coreMaterialId": "MAT-010",
+    "runtimeRadius": 82,
+    "spawnCount": 6,
+    "visualIntensity": 1.26,
+    "lightingId": "light_surface_wake",
+    "resourceProfileId": "res_gathering_grounds",
+    "chemistryProfileId": "chem_gathering_grounds",
+    "defaultChamberId": "CH-011",
+    "chamberIds": [
+      "CH-011"
+    ]
+  },
+  {
+    "regionId": "RGN-012",
+    "actId": "ACT-02",
+    "name": "Helix Vista",
+    "regionType": "Cosmic / Beyond Region",
+    "oneSentenceRole": "First macro reveal and octave/helix foreshadow.",
+    "stageType": "signal_plains",
+    "footprint": {
+      "shape": "plateau",
+      "width": 100,
+      "depth": 70,
+      "heightRange": [
+        0,
+        8
+      ]
+    },
+    "perimeter": {
+      "type": "hard_wall",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-012"
+    },
+    "outerMaterialId": "MAT-012",
+    "midMaterialId": "MAT-012",
+    "coreMaterialId": "MAT-012",
+    "runtimeRadius": 58,
+    "spawnCount": 4,
+    "visualIntensity": 0.9,
+    "lightingId": "light_signal_plains",
+    "resourceProfileId": "res_helix_vista",
+    "chemistryProfileId": "chem_helix_vista",
+    "defaultChamberId": "CH-012",
+    "chamberIds": [
+      "CH-012"
+    ]
+  },
+  {
+    "regionId": "RGN-013",
+    "actId": "ACT-03",
+    "name": "Inverted Shelf",
+    "regionType": "Mirrored / Inversion Region",
+    "oneSentenceRole": "Mirrored onboarding.",
+    "stageType": "inverted_shelf",
+    "footprint": {
+      "shape": "ring",
+      "width": 110,
+      "depth": 82,
+      "heightRange": [
+        0,
+        11
+      ]
+    },
+    "perimeter": {
+      "type": "broken_arc",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-015"
+    },
+    "outerMaterialId": "MAT-015",
+    "midMaterialId": "MAT-015",
+    "coreMaterialId": "MAT-015",
+    "runtimeRadius": 66,
+    "spawnCount": 5,
+    "visualIntensity": 1.02,
+    "lightingId": "light_inverted_shelf",
+    "resourceProfileId": "res_inverted_shelf",
+    "chemistryProfileId": "chem_inverted_shelf",
+    "defaultChamberId": "CH-013",
+    "chamberIds": [
+      "CH-013"
+    ]
+  },
+  {
+    "regionId": "RGN-014",
+    "actId": "ACT-03",
+    "name": "B-Strand Threshold",
+    "regionType": "Mirrored / Inversion Region",
+    "oneSentenceRole": "Formal mirrored entry.",
+    "stageType": "threshold_arc",
+    "footprint": {
+      "shape": "corridor",
+      "width": 120,
+      "depth": 94,
+      "heightRange": [
+        0,
+        14
+      ]
+    },
+    "perimeter": {
+      "type": "gate_arc",
+      "closureMode": "open",
+      "boundaryMaterialId": "MAT-017"
+    },
+    "outerMaterialId": "MAT-017",
+    "midMaterialId": "MAT-017",
+    "coreMaterialId": "MAT-017",
+    "runtimeRadius": 74,
+    "spawnCount": 6,
+    "visualIntensity": 1.1400000000000001,
+    "lightingId": "light_threshold_arc",
+    "resourceProfileId": "res_b_strand_threshold",
+    "chemistryProfileId": "chem_b_strand_threshold",
+    "defaultChamberId": "CH-014",
+    "chamberIds": [
+      "CH-014"
+    ]
+  },
+  {
+    "regionId": "RGN-015",
+    "actId": "ACT-03",
+    "name": "Inorganic Ocean Strings",
+    "regionType": "Mirrored / Inversion Region",
+    "oneSentenceRole": "Opposite-material host-worker ecosystem.",
+    "stageType": "surface_wake",
+    "footprint": {
+      "shape": "ellipse",
+      "width": 80,
+      "depth": 106,
+      "heightRange": [
+        0,
+        17
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-019"
+    },
+    "outerMaterialId": "MAT-019",
+    "midMaterialId": "MAT-019",
+    "coreMaterialId": "MAT-019",
+    "runtimeRadius": 82,
+    "spawnCount": 4,
+    "visualIntensity": 1.26,
+    "lightingId": "light_surface_wake",
+    "resourceProfileId": "res_inorganic_ocean_strings",
+    "chemistryProfileId": "chem_inorganic_ocean_strings",
+    "defaultChamberId": "CH-015",
+    "chamberIds": [
+      "CH-015"
+    ]
+  },
+  {
+    "regionId": "RGN-016",
+    "actId": "ACT-03",
+    "name": "Seed Exchange Chamber",
+    "regionType": "Mirrored / Inversion Region",
+    "oneSentenceRole": "Strands exchange forms and futures.",
+    "stageType": "surface_wake",
+    "footprint": {
+      "shape": "ellipse",
+      "width": 90,
+      "depth": 70,
+      "heightRange": [
+        0,
+        8
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-016"
+    },
+    "outerMaterialId": "MAT-016",
+    "midMaterialId": "MAT-016",
+    "coreMaterialId": "MAT-016",
+    "runtimeRadius": 58,
+    "spawnCount": 5,
+    "visualIntensity": 0.9,
+    "lightingId": "light_surface_wake",
+    "resourceProfileId": "res_seed_exchange_chamber",
+    "chemistryProfileId": "chem_seed_exchange_chamber",
+    "defaultChamberId": "CH-016",
+    "chamberIds": [
+      "CH-016"
+    ]
+  },
+  {
+    "regionId": "RGN-017",
+    "actId": "ACT-03",
+    "name": "Octave Spine",
+    "regionType": "Mirrored / Inversion Region",
+    "oneSentenceRole": "Recurrence with transformation.",
+    "stageType": "signal_plains",
+    "footprint": {
+      "shape": "plateau",
+      "width": 100,
+      "depth": 82,
+      "heightRange": [
+        0,
+        11
+      ]
+    },
+    "perimeter": {
+      "type": "hard_wall",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-021"
+    },
+    "outerMaterialId": "MAT-021",
+    "midMaterialId": "MAT-021",
+    "coreMaterialId": "MAT-021",
+    "runtimeRadius": 66,
+    "spawnCount": 6,
+    "visualIntensity": 1.02,
+    "lightingId": "light_signal_plains",
+    "resourceProfileId": "res_octave_spine",
+    "chemistryProfileId": "chem_octave_spine",
+    "defaultChamberId": "CH-017",
+    "chamberIds": [
+      "CH-017"
+    ]
+  },
+  {
+    "regionId": "RGN-018",
+    "actId": "ACT-04",
+    "name": "Twin Strand Confluence",
+    "regionType": "Cosmic / Beyond Region",
+    "oneSentenceRole": "Both strands legible together.",
+    "stageType": "twin_strand_confluence",
+    "footprint": {
+      "shape": "double_lobe",
+      "width": 110,
+      "depth": 94,
+      "heightRange": [
+        0,
+        14
+      ]
+    },
+    "perimeter": {
+      "type": "braided_edge",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-022"
+    },
+    "outerMaterialId": "MAT-022",
+    "midMaterialId": "MAT-022",
+    "coreMaterialId": "MAT-022",
+    "runtimeRadius": 74,
+    "spawnCount": 4,
+    "visualIntensity": 1.1400000000000001,
+    "lightingId": "light_twin_strand_confluence",
+    "resourceProfileId": "res_twin_strand_confluence",
+    "chemistryProfileId": "chem_twin_strand_confluence",
+    "defaultChamberId": "CH-018",
+    "chamberIds": [
+      "CH-018"
+    ]
+  },
+  {
+    "regionId": "RGN-019",
+    "actId": "ACT-04",
+    "name": "Core Choir Fields",
+    "regionType": "Cosmic / Beyond Region",
+    "oneSentenceRole": "Collective intelligence and social resonance.",
+    "stageType": "surface_wake",
+    "footprint": {
+      "shape": "ellipse",
+      "width": 120,
+      "depth": 106,
+      "heightRange": [
+        0,
+        17
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-024"
+    },
+    "outerMaterialId": "MAT-024",
+    "midMaterialId": "MAT-024",
+    "coreMaterialId": "MAT-024",
+    "runtimeRadius": 82,
+    "spawnCount": 5,
+    "visualIntensity": 1.26,
+    "lightingId": "light_surface_wake",
+    "resourceProfileId": "res_core_choir_fields",
+    "chemistryProfileId": "chem_core_choir_fields",
+    "defaultChamberId": "CH-019",
+    "chamberIds": [
+      "CH-019"
+    ]
+  },
+  {
+    "regionId": "RGN-020",
+    "actId": "ACT-04",
+    "name": "Beyond Shell",
+    "regionType": "Cosmic / Beyond Region",
+    "oneSentenceRole": "Final threshold before deepest entry.",
+    "stageType": "surface_wake",
+    "footprint": {
+      "shape": "ellipse",
+      "width": 80,
+      "depth": 70,
+      "heightRange": [
+        0,
+        8
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-020"
+    },
+    "outerMaterialId": "MAT-020",
+    "midMaterialId": "MAT-020",
+    "coreMaterialId": "MAT-020",
+    "runtimeRadius": 58,
+    "spawnCount": 6,
+    "visualIntensity": 0.9,
+    "lightingId": "light_surface_wake",
+    "resourceProfileId": "res_beyond_shell",
+    "chemistryProfileId": "chem_beyond_shell",
+    "defaultChamberId": "CH-020",
+    "chamberIds": [
+      "CH-020"
+    ]
+  },
+  {
+    "regionId": "RGN-021",
+    "actId": "ACT-04",
+    "name": "Great Host Interior",
+    "regionType": "Cosmic / Beyond Region",
+    "oneSentenceRole": "Larger organismal whole revealed from within.",
+    "stageType": "surface_wake",
+    "footprint": {
+      "shape": "ellipse",
+      "width": 90,
+      "depth": 82,
+      "heightRange": [
+        0,
+        11
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-023"
+    },
+    "outerMaterialId": "MAT-023",
+    "midMaterialId": "MAT-023",
+    "coreMaterialId": "MAT-023",
+    "runtimeRadius": 66,
+    "spawnCount": 4,
+    "visualIntensity": 1.02,
+    "lightingId": "light_surface_wake",
+    "resourceProfileId": "res_great_host_interior",
+    "chemistryProfileId": "chem_great_host_interior",
+    "defaultChamberId": "CH-021",
+    "chamberIds": [
+      "CH-021"
+    ]
+  },
+  {
+    "regionId": "RGN-022",
+    "actId": "ACT-04",
+    "name": "Final Integration Route",
+    "regionType": "Cosmic / Beyond Region",
+    "oneSentenceRole": "Resolve what kind of participant the player has become.",
+    "stageType": "surface_wake",
+    "footprint": {
+      "shape": "ellipse",
+      "width": 100,
+      "depth": 94,
+      "heightRange": [
+        0,
+        14
+      ]
+    },
+    "perimeter": {
+      "type": "soft_ring",
+      "closureMode": "bounded",
+      "boundaryMaterialId": "MAT-027"
+    },
+    "outerMaterialId": "MAT-027",
+    "midMaterialId": "MAT-027",
+    "coreMaterialId": "MAT-027",
+    "runtimeRadius": 74,
+    "spawnCount": 5,
+    "visualIntensity": 1.1400000000000001,
+    "lightingId": "light_surface_wake",
+    "resourceProfileId": "res_final_integration_route",
+    "chemistryProfileId": "chem_final_integration_route",
+    "defaultChamberId": "CH-022",
+    "chamberIds": [
+      "CH-022"
+    ]
+  }
+]

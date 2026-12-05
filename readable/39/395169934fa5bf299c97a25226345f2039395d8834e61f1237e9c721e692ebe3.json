@@ -1,0 +1,480 @@
+[
+  {
+    "recipeId": "REC-001",
+    "name": "Seam Paste",
+    "bandId": "BND-01",
+    "firstAct": "ACT-01",
+    "firstRegion": "Surface Wake",
+    "recipeType": "Self / World",
+    "inputs": [
+      "Ridge Salt",
+      "Shell Bloom"
+    ],
+    "verbs": [
+      "Bind"
+    ],
+    "outputsOrEffects": "Repairs minor cracks, reinforces fragile shell edges, stabilizes short routes",
+    "target": "Self + local world",
+    "pathLean": "Binder / Mender",
+    "riskSignature": "Rigidity if overused",
+    "notes": "Foundational Act 1 mediation recipe.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-002",
+    "name": "Breach Spur",
+    "bandId": "BND-01",
+    "firstAct": "ACT-01",
+    "firstRegion": "Surface Wake",
+    "recipeType": "Self / World",
+    "inputs": [
+      "Scar Glass",
+      "Ridge Salt"
+    ],
+    "verbs": [
+      "Rupture"
+    ],
+    "outputsOrEffects": "Directional burst that breaks brittle barriers or disrupts rigid enemies",
+    "target": "Self + local world",
+    "pathLean": "Breaker",
+    "riskSignature": "Overpressure",
+    "notes": "Teaches aggressive crack chemistry.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-003",
+    "name": "Gradient Lens",
+    "bandId": "BND-02",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "recipeType": "Perception",
+    "inputs": [
+      "Signal Pollen",
+      "Signal Pollen"
+    ],
+    "verbs": [
+      "Tune"
+    ],
+    "outputsOrEffects": "Reveals hidden seams, orbiter traces, and tuned pathways",
+    "target": "Self perception",
+    "pathLean": "Channeler / Conductor",
+    "riskSignature": "Signal burn",
+    "notes": "First true Between-reading tool.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-004",
+    "name": "Mend Broth",
+    "bandId": "BND-01",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "recipeType": "Self / Ecology",
+    "inputs": [
+      "Spore Milk",
+      "Shell Bloom"
+    ],
+    "verbs": [
+      "Mend"
+    ],
+    "outputsOrEffects": "Restores living tissue and calms minor host instability",
+    "target": "Self + local ecology",
+    "pathLean": "Mender",
+    "riskSignature": "Overfeeding parasites",
+    "notes": "Organic-feeling restoration recipe.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-005",
+    "name": "Tether Lure",
+    "bandId": "BND-02",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "recipeType": "Ecology",
+    "inputs": [
+      "Tendon Sap trace",
+      "Binding Mucus trace or Spore Milk",
+      "Signal Pollen"
+    ],
+    "verbs": [
+      "Seed",
+      "Bind"
+    ],
+    "outputsOrEffects": "Attracts or redirects simple entity groups toward a point",
+    "target": "Entities",
+    "pathLean": "Shepherd",
+    "riskSignature": "Wrong entities respond",
+    "notes": "Early ecological control preview.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-006",
+    "name": "Living Brace",
+    "bandId": "BND-05",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds",
+    "recipeType": "Self / World",
+    "inputs": [
+      "Ridge Fiber",
+      "Coherence Gel",
+      "Tendon Sap"
+    ],
+    "verbs": [
+      "Bind",
+      "Mend"
+    ],
+    "outputsOrEffects": "Flexible reinforcement that supports movement and route stability without full rigidity",
+    "target": "Self + local world",
+    "pathLean": "Binder / Mender",
+    "riskSignature": "Fails under extreme pressure if not retuned",
+    "notes": "Embodies healthy mediation between Flux and Form.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-007",
+    "name": "Orbiter Wick",
+    "bandId": "BND-05",
+    "firstAct": "ACT-02",
+    "firstRegion": "Signal Plains",
+    "recipeType": "Threshold / Orbiter",
+    "inputs": [
+      "Nerve-like sap precursor",
+      "Resonance Dew",
+      "Old Bond Flake"
+    ],
+    "verbs": [
+      "Tune",
+      "Seed"
+    ],
+    "outputsOrEffects": "Draws orbiter attention, opens guided synthesis options, briefly inherits orbiter insight",
+    "target": "Self + orbiter relation",
+    "pathLean": "Channeler / Conductor / Grave-Reader",
+    "riskSignature": "Wrong orbiter line may answer",
+    "notes": "Early sacred/strange chemistry.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-008",
+    "name": "Germ Choir",
+    "bandId": "BND-06",
+    "firstAct": "ACT-02",
+    "firstRegion": "Signal Plains",
+    "recipeType": "Self-State",
+    "inputs": [
+      "Germ Crystal",
+      "Resonance Dew",
+      "Shell Bloom"
+    ],
+    "verbs": [
+      "Seed",
+      "Tune",
+      "Bind"
+    ],
+    "outputsOrEffects": "Temporarily heightens developmental potential and amplifies path leaning",
+    "target": "Self becoming",
+    "pathLean": "Any / especially Channeler, Shepherd, Conductor",
+    "riskSignature": "Misgermination",
+    "notes": "Act 2 transition into true becoming chemistry.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-009",
+    "name": "Swarm Disperser",
+    "bandId": "BND-05",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds",
+    "recipeType": "Ecology",
+    "inputs": [
+      "Binding Mucus",
+      "Signal Pollen",
+      "Ridge Salt"
+    ],
+    "verbs": [
+      "Tune",
+      "Rupture"
+    ],
+    "outputsOrEffects": "Breaks coordinated swarm movement and opens escape or re-routing windows",
+    "target": "Entities + local world",
+    "pathLean": "Mender / Breaker / Conductor",
+    "riskSignature": "Ecological backlash",
+    "notes": "Useful against Pack Tyrant style threats.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-010",
+    "name": "Shrine Harmonic",
+    "bandId": "BND-05",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds / relic pockets",
+    "recipeType": "Relic / Ecology",
+    "inputs": [
+      "Residue Ash",
+      "Resonance Dew",
+      "Coherence Gel"
+    ],
+    "verbs": [
+      "Tune",
+      "Bind"
+    ],
+    "outputsOrEffects": "Temporarily harmonizes a relic site, unlocking safe interpretation or local buffs",
+    "target": "Relic site",
+    "pathLean": "Channeler / Mender / Grave-Reader",
+    "riskSignature": "Residue agitation",
+    "notes": "A safer relic recipe before Act 3 deep use.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-011",
+    "name": "Wound Key",
+    "bandId": "BND-08",
+    "firstAct": "ACT-03",
+    "firstRegion": "Seed Exchange Chamber",
+    "recipeType": "Threshold / World",
+    "inputs": [
+      "Scar Glass",
+      "Residue Ash",
+      "Signal Pollen"
+    ],
+    "verbs": [
+      "Rupture",
+      "Tune"
+    ],
+    "outputsOrEffects": "Opens sealed thresholds ordinary force or ordinary tuning cannot access",
+    "target": "World threshold",
+    "pathLean": "Breaker / Grave-Reader / Channeler",
+    "riskSignature": "Releases dormant instability",
+    "notes": "Signature Act 3 threshold recipe.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-012",
+    "name": "Grave Thread",
+    "bandId": "BND-08",
+    "firstAct": "ACT-03",
+    "firstRegion": "Inverted Shelf / grave-linked zones",
+    "recipeType": "Relic / Memory",
+    "inputs": [
+      "Residue Ash",
+      "Marrow Echo"
+    ],
+    "verbs": [
+      "Condense",
+      "Tune"
+    ],
+    "outputsOrEffects": "Extracts a short-lived memory trace from collapse remains or relic scars",
+    "target": "Relic / memory",
+    "pathLean": "Grave-Reader",
+    "riskSignature": "Awakens residue attention",
+    "notes": "Converts history into playable guidance.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-013",
+    "name": "Collapse Siphon",
+    "bandId": "BND-08",
+    "firstAct": "ACT-03",
+    "firstRegion": "Inorganic Ocean Strings",
+    "recipeType": "Self / Combat",
+    "inputs": [
+      "Collapse Dust",
+      "Pressure Pearl"
+    ],
+    "verbs": [
+      "Leech",
+      "Rupture"
+    ],
+    "outputsOrEffects": "Drains unstable force from collapse zones or enemies and converts it into violent temporary output",
+    "target": "Self + hostile target",
+    "pathLean": "Leech / Breaker",
+    "riskSignature": "Collapse induction",
+    "notes": "Powerful but corruptive.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-014",
+    "name": "False Harmony",
+    "bandId": "BND-09",
+    "firstAct": "ACT-03",
+    "firstRegion": "Mirrored Aperture",
+    "recipeType": "World / Control",
+    "inputs": [
+      "Pressure Salt or Pearl",
+      "Collapse Dust",
+      "Binding Mucus",
+      "Drowned Form"
+    ],
+    "verbs": [
+      "Bind (incorrectly)"
+    ],
+    "outputsOrEffects": "Creates a strong stabilizing field that suppresses differentiation and pacifies local life",
+    "target": "World + entities",
+    "pathLean": "Binder shadow / False Harmonizer",
+    "riskSignature": "Suppression, sterile zones, loss of distinction",
+    "notes": "A shadow recipe by design.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-015",
+    "name": "Veil Walk Draft",
+    "bandId": "BND-09",
+    "firstAct": "ACT-03",
+    "firstRegion": "Octave Spine",
+    "recipeType": "Threshold / Plane",
+    "inputs": [
+      "Veil Spores",
+      "Nerve Sap",
+      "Choir Dust"
+    ],
+    "verbs": [
+      "Tune",
+      "Hybridize"
+    ],
+    "outputsOrEffects": "Allows partial phase access to mirrored or higher-order relation layers",
+    "target": "Self + threshold",
+    "pathLean": "Channeler / Conductor",
+    "riskSignature": "Disorientation, self-loss",
+    "notes": "Key plane-transition chemistry.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-016",
+    "name": "Confluence Reagent",
+    "bandId": "BND-10",
+    "firstAct": "ACT-04",
+    "firstRegion": "Twin Strand Confluence",
+    "recipeType": "Synthesis Base",
+    "inputs": [
+      "Germ Crystal",
+      "Collapse Dust",
+      "Gradient",
+      "Choir Dust",
+      "Form Pearl or Coherence Gel"
+    ],
+    "verbs": [
+      "Hybridize",
+      "Condense"
+    ],
+    "outputsOrEffects": "Stable multi-path synthesis base for late-game growth and advanced recipes",
+    "target": "Self synthesis",
+    "pathLean": "Any integrated path",
+    "riskSignature": "False synthesis if imbalanced",
+    "notes": "One of the central Act 4 compounds.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-017",
+    "name": "Host Thread Weave",
+    "bandId": "BND-11",
+    "firstAct": "ACT-04",
+    "firstRegion": "Great Host Interior",
+    "recipeType": "Host-Scale",
+    "inputs": [
+      "Hardened Surge Fragment",
+      "Memory Pearl",
+      "Marrow Echo",
+      "Nerve Sap"
+    ],
+    "verbs": [
+      "Bind",
+      "Tune",
+      "Seed"
+    ],
+    "outputsOrEffects": "Repairs, activates, or rethreads host-scale routes and living organs",
+    "target": "Host systems",
+    "pathLean": "Binder / Mender / Integration",
+    "riskSignature": "Host backlash",
+    "notes": "Large-scale chemistry, not just personal crafting.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-018",
+    "name": "Manyfold Draft",
+    "bandId": "BND-11",
+    "firstAct": "ACT-04",
+    "firstRegion": "Core Choir Fields / Beyond Shell",
+    "recipeType": "Plane / Synthesis",
+    "inputs": [
+      "Choir Dust",
+      "Marrow Echo",
+      "Veil Spores"
+    ],
+    "verbs": [
+      "Tune",
+      "Hybridize"
+    ],
+    "outputsOrEffects": "Enables crossing into high-dimensional or choir-like collective planes",
+    "target": "Threshold + self",
+    "pathLean": "Channeler / Conductor / Integration",
+    "riskSignature": "State confusion",
+    "notes": "Used for advanced plane logic.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-019",
+    "name": "Core Cloud Attuner",
+    "bandId": "BND-11",
+    "firstAct": "ACT-04",
+    "firstRegion": "Core Choir Fields",
+    "recipeType": "Ecology / Becoming",
+    "inputs": [
+      "Core Mist",
+      "Resonance Dew",
+      "Prime Germ trace"
+    ],
+    "verbs": [
+      "Tune",
+      "Seed"
+    ],
+    "outputsOrEffects": "Shapes interaction with core clouds, latent becoming fields, and distributed germination spaces",
+    "target": "Core clouds + self",
+    "pathLean": "Shepherd / Conductor / Integration",
+    "riskSignature": "Unstable amplification",
+    "notes": "Outer-cosmos growth chemistry.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  },
+  {
+    "recipeId": "REC-020",
+    "name": "Final Integration Weave",
+    "bandId": "BND-12",
+    "firstAct": "ACT-04",
+    "firstRegion": "Final Integration Route",
+    "recipeType": "Ending-State",
+    "inputs": [
+      "Confluence Reagent",
+      "Host Thread",
+      "Lattice Tide",
+      "Prime Germ"
+    ],
+    "verbs": [
+      "Bind",
+      "Hybridize",
+      "Mend",
+      "Tune"
+    ],
+    "outputsOrEffects": "Major final synthesis shaping player identity, world relation, and ending tendency",
+    "target": "Self + world-state",
+    "pathLean": "Integration / Witness / Gardener / Resonant",
+    "riskSignature": "Irreversible path skew",
+    "notes": "Late-game choice chemistry rather than ordinary recipe.",
+    "sourceSheet": "Recipes",
+    "truthStatus": "workbook"
+  }
+]

@@ -1,0 +1,485 @@
+[
+  {
+    "chamberId": "surface_wake_chamber",
+    "regionId": "surface_wake",
+    "name": "Surface Wake Chamber",
+    "type": "nursery_surface",
+    "summary": "The first open wake chamber where the seed core learns movement, feeding, and early chemistry."
+  },
+  {
+    "chamberId": "wake_lattice_chamber",
+    "regionId": "surface_wake",
+    "name": "Wake Lattice Chamber",
+    "type": "suspended_lattice",
+    "summary": "A lighter suspended chamber with more drift behavior, fewer grazers, and stronger tune/seed tendencies."
+  },
+  {
+    "chamberId": "ridge_seam_chamber",
+    "regionId": "surface_wake",
+    "name": "Ridge Seam Chamber",
+    "type": "ridge_seam",
+    "summary": "A tighter seam-heavy chamber with denser mite clustering and more bind/mend behavior."
+  },
+  {
+    "chamberId": "CH-002",
+    "regionId": "RGN-002",
+    "name": "Guide Threshold Chamber",
+    "chamberType": "Transitional Threshold",
+    "layoutType": "branching",
+    "perimeterType": "gate_arc",
+    "resourceProfileId": "res_guide_threshold",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Guide Threshold."
+  },
+  {
+    "chamberId": "CH-003",
+    "regionId": "RGN-003",
+    "name": "Hub Chamber Chamber",
+    "chamberType": "Awakening Chamber",
+    "layoutType": "branching",
+    "perimeterType": "soft_ring",
+    "resourceProfileId": "res_hub_chamber",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Hub Chamber."
+  },
+  {
+    "chamberId": "CH-004",
+    "regionId": "RGN-004",
+    "name": "Silt Burrows Chamber",
+    "chamberType": "Specialized Pocket",
+    "layoutType": "open_field",
+    "perimeterType": "soft_ring",
+    "resourceProfileId": "res_silt_burrows",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Silt Burrows."
+  },
+  {
+    "chamberId": "CH-005",
+    "regionId": "RGN-005",
+    "name": "Vascular Chamber",
+    "chamberType": "Specialized Pocket",
+    "layoutType": "open_field",
+    "perimeterType": "soft_ring",
+    "resourceProfileId": "res_vascular",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Vascular."
+  },
+  {
+    "chamberId": "CH-006",
+    "regionId": "RGN-006",
+    "name": "Graveyard Chamber",
+    "chamberType": "Specialized Pocket",
+    "layoutType": "open_field",
+    "perimeterType": "soft_ring",
+    "resourceProfileId": "res_graveyard",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Graveyard."
+  },
+  {
+    "chamberId": "CH-007",
+    "regionId": "RGN-007",
+    "name": "Comb Threshold Chamber",
+    "chamberType": "Transitional Threshold",
+    "layoutType": "branching",
+    "perimeterType": "gate_arc",
+    "resourceProfileId": "res_comb_threshold",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Comb Threshold."
+  },
+  {
+    "chamberId": "CH-008",
+    "regionId": "RGN-008",
+    "name": "Aperture Fields Chamber",
+    "chamberType": "Ecology Field",
+    "layoutType": "open_field",
+    "perimeterType": "soft_ring",
+    "resourceProfileId": "res_aperture_fields",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Aperture Fields."
+  },
+  {
+    "chamberId": "CH-009",
+    "regionId": "RGN-009",
+    "name": "Arrival Shelf Fields Chamber",
+    "chamberType": "Ecology Field",
+    "layoutType": "open_field",
+    "perimeterType": "broken_arc",
+    "resourceProfileId": "res_arrival_shelf_fields",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Arrival Shelf Fields."
+  },
+  {
+    "chamberId": "CH-010",
+    "regionId": "RGN-010",
+    "name": "Signal Plains Chamber",
+    "chamberType": "Ecology Field",
+    "layoutType": "open_field",
+    "perimeterType": "soft_ring",
+    "resourceProfileId": "res_signal_plains",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Signal Plains."
+  },
+  {
+    "chamberId": "CH-011",
+    "regionId": "RGN-011",
+    "name": "Gathering Grounds Chamber",
+    "chamberType": "Ecology Field",
+    "layoutType": "open_field",
+    "perimeterType": "soft_ring",
+    "resourceProfileId": "res_gathering_grounds",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Gathering Grounds."
+  },
+  {
+    "chamberId": "CH-012",
+    "regionId": "RGN-012",
+    "name": "Helix Vista Chamber",
+    "chamberType": "Cosmic / Beyond Region",
+    "layoutType": "open_field",
+    "perimeterType": "hard_wall",
+    "resourceProfileId": "res_helix_vista",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Helix Vista."
+  },
+  {
+    "chamberId": "CH-013",
+    "regionId": "RGN-013",
+    "name": "Inverted Shelf Chamber",
+    "chamberType": "Mirrored / Inversion Region",
+    "layoutType": "open_field",
+    "perimeterType": "broken_arc",
+    "resourceProfileId": "res_inverted_shelf",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Inverted Shelf."
+  },
+  {
+    "chamberId": "CH-014",
+    "regionId": "RGN-014",
+    "name": "B-Strand Threshold Chamber",
+    "chamberType": "Mirrored / Inversion Region",
+    "layoutType": "branching",
+    "perimeterType": "gate_arc",
+    "resourceProfileId": "res_b_strand_threshold",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for B-Strand Threshold."
+  },
+  {
+    "chamberId": "CH-015",
+    "regionId": "RGN-015",
+    "name": "Inorganic Ocean Strings Chamber",
+    "chamberType": "Mirrored / Inversion Region",
+    "layoutType": "open_field",
+    "perimeterType": "soft_ring",
+    "resourceProfileId": "res_inorganic_ocean_strings",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Inorganic Ocean Strings."
+  },
+  {
+    "chamberId": "CH-016",
+    "regionId": "RGN-016",
+    "name": "Seed Exchange Chamber Chamber",
+    "chamberType": "Mirrored / Inversion Region",
+    "layoutType": "open_field",
+    "perimeterType": "soft_ring",
+    "resourceProfileId": "res_seed_exchange_chamber",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Seed Exchange Chamber."
+  },
+  {
+    "chamberId": "CH-017",
+    "regionId": "RGN-017",
+    "name": "Octave Spine Chamber",
+    "chamberType": "Mirrored / Inversion Region",
+    "layoutType": "open_field",
+    "perimeterType": "hard_wall",
+    "resourceProfileId": "res_octave_spine",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Octave Spine."
+  },
+  {
+    "chamberId": "CH-018",
+    "regionId": "RGN-018",
+    "name": "Twin Strand Confluence Chamber",
+    "chamberType": "Cosmic / Beyond Region",
+    "layoutType": "open_field",
+    "perimeterType": "braided_edge",
+    "resourceProfileId": "res_twin_strand_confluence",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Twin Strand Confluence."
+  },
+  {
+    "chamberId": "CH-019",
+    "regionId": "RGN-019",
+    "name": "Core Choir Fields Chamber",
+    "chamberType": "Cosmic / Beyond Region",
+    "layoutType": "open_field",
+    "perimeterType": "soft_ring",
+    "resourceProfileId": "res_core_choir_fields",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Core Choir Fields."
+  },
+  {
+    "chamberId": "CH-020",
+    "regionId": "RGN-020",
+    "name": "Beyond Shell Chamber",
+    "chamberType": "Cosmic / Beyond Region",
+    "layoutType": "open_field",
+    "perimeterType": "soft_ring",
+    "resourceProfileId": "res_beyond_shell",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Beyond Shell."
+  },
+  {
+    "chamberId": "CH-021",
+    "regionId": "RGN-021",
+    "name": "Great Host Interior Chamber",
+    "chamberType": "Cosmic / Beyond Region",
+    "layoutType": "open_field",
+    "perimeterType": "soft_ring",
+    "resourceProfileId": "res_great_host_interior",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Great Host Interior."
+  },
+  {
+    "chamberId": "CH-022",
+    "regionId": "RGN-022",
+    "name": "Final Integration Route Chamber",
+    "chamberType": "Cosmic / Beyond Region",
+    "layoutType": "open_field",
+    "perimeterType": "soft_ring",
+    "resourceProfileId": "res_final_integration_route",
+    "entryAnchors": [
+      {
+        "x": -12,
+        "z": 0
+      }
+    ],
+    "exitAnchors": [
+      {
+        "x": 12,
+        "z": 0
+      }
+    ],
+    "notes": "Customization layer for Final Integration Route."
+  }
+]

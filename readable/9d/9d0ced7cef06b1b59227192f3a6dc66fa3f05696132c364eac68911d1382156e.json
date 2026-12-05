@@ -1,0 +1,159 @@
+[
+  {
+    "failureStateId": "CFS-001",
+    "failureState": "Overpressure Fracture",
+    "primaryCause": "Too much Flux Matter or repeated Rupture without balance",
+    "worldLayerAffected": "Self + environment",
+    "immediateEffect": "Player shell strain, forced breaches, route damage",
+    "longerConsequence": "Creates unstable cracks and aggression-biased growth",
+    "commonMaterialsInvolved": [
+      "Ridge Salt",
+      "Scar Glass",
+      "Pressure Pearl"
+    ],
+    "typicalActs": "Act 1-4",
+    "sensoryIdentity": "Sharp pops, stress whine, ember-white fault lines spreading through shell or terrain",
+    "playerLesson": "Force is useful, but unmanaged pressure becomes self-harm.",
+    "recoveryMethod": "Bind with Form matter, vent pressure in safe zones, use Mend or stabilizing recipes",
+    "sourceSheet": "Chemistry_Failure_States",
+    "truthStatus": "workbook"
+  },
+  {
+    "failureStateId": "CFS-002",
+    "failureState": "Shell Lock",
+    "primaryCause": "Excess Form Matter or repeated Bound recipes",
+    "worldLayerAffected": "Self + route systems",
+    "immediateEffect": "Reduced agility, over-stiff shell, lower adaptation",
+    "longerConsequence": "Pushes player or region toward false harmony and sterile stability",
+    "commonMaterialsInvolved": [
+      "Shell Bloom",
+      "Coherence Gel",
+      "Drowned Form"
+    ],
+    "typicalActs": "Act 1-4",
+    "sensoryIdentity": "Submerged chime, over-smooth surfaces, heavy cool rigidity",
+    "playerLesson": "Protection can become repression.",
+    "recoveryMethod": "Use tuned Flux bursts, soften with entity byproducts, reintroduce controlled strain",
+    "sourceSheet": "Chemistry_Failure_States",
+    "truthStatus": "workbook"
+  },
+  {
+    "failureStateId": "CFS-003",
+    "failureState": "Signal Burn",
+    "primaryCause": "Overuse of Between Signal or poor tuning",
+    "worldLayerAffected": "Perception + orbiter relation",
+    "immediateEffect": "Blurred route reading, noise, unreliable spectral sight",
+    "longerConsequence": "Can attract wrong orbiters or corrupt later tuning work",
+    "commonMaterialsInvolved": [
+      "Signal Pollen",
+      "Resonance Dew",
+      "Nerve Sap",
+      "Veil Spores"
+    ],
+    "typicalActs": "Act 1-4",
+    "sensoryIdentity": "Needle hum, doubling echoes, visual shimmer, delayed sound",
+    "playerLesson": "Insight without grounding becomes distortion.",
+    "recoveryMethod": "Rest in Form-rich zones, use Mend/Bind chemistry, let signal settle before retuning",
+    "sourceSheet": "Chemistry_Failure_States",
+    "truthStatus": "workbook"
+  },
+  {
+    "failureStateId": "CFS-004",
+    "failureState": "Residue Infection",
+    "primaryCause": "Unsafe relic use or overexposure to old collapse matter",
+    "worldLayerAffected": "Memory + self-state + relic sites",
+    "immediateEffect": "Old patterns bleed into current chemistry",
+    "longerConsequence": "Inherited bias, sleeper activation, grave-heavy shadow growth",
+    "commonMaterialsInvolved": [
+      "Old Bond Flake",
+      "Residue Ash",
+      "Marrow Echo",
+      "Grave Salt",
+      "Silent Marrow"
+    ],
+    "typicalActs": "Act 2-4",
+    "sensoryIdentity": "Ash hiss, murmuring undertone, old colors returning through new materials",
+    "playerLesson": "The past is potent and not neutral.",
+    "recoveryMethod": "Purify with Between tuning plus Form stabilizers; seek orbiter interpretation before reuse",
+    "sourceSheet": "Chemistry_Failure_States",
+    "truthStatus": "workbook"
+  },
+  {
+    "failureStateId": "CFS-005",
+    "failureState": "Misgermination",
+    "primaryCause": "Using Seed Catalysts in unstable states or wrong combinations",
+    "worldLayerAffected": "Growth path + identity",
+    "immediateEffect": "Malformed leaning, wrong archetype emphasis, unstable power gain",
+    "longerConsequence": "Long-term identity strain or false specialization",
+    "commonMaterialsInvolved": [
+      "Dormant Kernel",
+      "Germ Crystal",
+      "Prime Germ"
+    ],
+    "typicalActs": "Act 1-4",
+    "sensoryIdentity": "Heartbeat irregularity, off-tone pulses, beautiful but wrong growth forms",
+    "playerLesson": "Growth should be chosen and prepared, not forced.",
+    "recoveryMethod": "Rebalance with opposite-state chemistry, orbiter-guided synthesis, controlled confluence work",
+    "sourceSheet": "Chemistry_Failure_States",
+    "truthStatus": "workbook"
+  },
+  {
+    "failureStateId": "CFS-006",
+    "failureState": "Ecological Backlash",
+    "primaryCause": "Manipulating entity chemistry without respecting local ecology",
+    "worldLayerAffected": "Entities + region",
+    "immediateEffect": "Swarms redirect, niche species mutate, local hostility rises",
+    "longerConsequence": "Permanent shift in local caste behavior or shrine control",
+    "commonMaterialsInvolved": [
+      "Spore Milk",
+      "Tendon Sap",
+      "Binding Mucus",
+      "Pollination Thread"
+    ],
+    "typicalActs": "Act 2-4",
+    "sensoryIdentity": "Rapid clicking, swarm motion, secretions thickening, route noise",
+    "playerLesson": "World biology answers back.",
+    "recoveryMethod": "Use calming recipes, remove lure sources, restore food/signal balance",
+    "sourceSheet": "Chemistry_Failure_States",
+    "truthStatus": "workbook"
+  },
+  {
+    "failureStateId": "CFS-007",
+    "failureState": "False Confluence",
+    "primaryCause": "Forcing hybridize before player or region can hold both states",
+    "worldLayerAffected": "Self + thresholds + high-order recipes",
+    "immediateEffect": "Temporary power spike with unstable blending",
+    "longerConsequence": "Can push player toward collapse, shadow integration, or deadened distinction",
+    "commonMaterialsInvolved": [
+      "Confluence Reagent (improperly made)",
+      "Veil Spores",
+      "Drowned Form",
+      "Pressure Pearl"
+    ],
+    "typicalActs": "Act 3-4",
+    "sensoryIdentity": "Beautiful resolved harmony that feels too flat, then sudden strain",
+    "playerLesson": "Not every synthesis is true integration.",
+    "recoveryMethod": "Return to simpler states, rebuild balanced reagents, perform orbiter or host synthesis correctly",
+    "sourceSheet": "Chemistry_Failure_States",
+    "truthStatus": "workbook"
+  },
+  {
+    "failureStateId": "CFS-008",
+    "failureState": "Threshold Blowback",
+    "primaryCause": "Opening scar/threshold recipes without proper read or tune",
+    "worldLayerAffected": "Region + relic/door systems",
+    "immediateEffect": "Wrong door opens, hostile state leaks, local instability spikes",
+    "longerConsequence": "Narrative consequences, rival-core awakening, altered routes",
+    "commonMaterialsInvolved": [
+      "Scar Glass",
+      "Wound Key-type compounds",
+      "Collapse Dust"
+    ],
+    "typicalActs": "Act 1-4",
+    "sensoryIdentity": "Implosive hiss, abrupt silence, route geometry shifting",
+    "playerLesson": "Thresholds are meaningful, not just locks.",
+    "recoveryMethod": "Retune, seal with Form chemistry, consult relic/orbiter clues before retry",
+    "sourceSheet": "Chemistry_Failure_States",
+    "truthStatus": "workbook"
+  }
+]

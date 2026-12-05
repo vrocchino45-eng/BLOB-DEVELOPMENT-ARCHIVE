@@ -1,0 +1,23 @@
+[
+  {
+    "coreId": "seed_core",
+    "coreName": "Seed Core",
+    "name": "Seed Core",
+    "movementProfile": "glide",
+    "orbiterSlots": 2,
+    "pulseProfile": "standard_pulse",
+    "defaultGrowthStateId": "CGS-01",
+    "defaultArchetypePathId": "PATH-01",
+    "defaultAbilityIds": [
+      "ABL-01",
+      "ABL-02",
+      "ABL-03"
+    ],
+    "shellType": "seed",
+    "temperament": "adaptive",
+    "worldRole": "player_origin",
+    "notes": "Fallback core generated because no explicit core sheet was found.",
+    "sourceSheet": "generated_fallback",
+    "truthStatus": "derived_fallback"
+  }
+]

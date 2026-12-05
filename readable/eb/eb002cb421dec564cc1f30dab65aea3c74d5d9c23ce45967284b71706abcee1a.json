@@ -1,0 +1,110 @@
+[
+  {
+    "thresholdTypeId": "threshold_physical_threshold",
+    "thresholdType": "Physical Threshold",
+    "primaryFunction": "opens route or chamber boundary",
+    "commonRegions": [
+      "Guide Threshold",
+      "Comb Threshold"
+    ],
+    "requiredRead": "movement + local state",
+    "commonChemistryVerb": "Rupture, Bind",
+    "mainRisk": "misread route or trap activation",
+    "sensorySignature": "pressure hiss, seam glow, shell scrape",
+    "narrativeRole": "basic progression gate",
+    "sourceSheet": "Threshold_Types"
+  },
+  {
+    "thresholdTypeId": "threshold_ecology_threshold",
+    "thresholdType": "Ecology Threshold",
+    "primaryFunction": "moves player from chamber logic to living field logic",
+    "commonRegions": [
+      "Aperture Fields",
+      "Arrival Shelf Fields"
+    ],
+    "requiredRead": "read ecology and safe/unsafe flow",
+    "commonChemistryVerb": "Mend, Seed, Tune",
+    "mainRisk": "ecological backlash",
+    "sensorySignature": "swarm shift, pollination shimmer",
+    "narrativeRole": "world opens outward",
+    "sourceSheet": "Threshold_Types"
+  },
+  {
+    "thresholdTypeId": "threshold_relic_threshold",
+    "thresholdType": "Relic Threshold",
+    "primaryFunction": "requires interpretation of old remains or paired relics",
+    "commonRegions": [
+      "Graveyard",
+      "Grave Expanse",
+      "Great Host Interior"
+    ],
+    "requiredRead": "memory + symbol",
+    "commonChemistryVerb": "Condense, Tune, Bind",
+    "mainRisk": "awakens unwanted residue",
+    "sensorySignature": "ash whisper, relic pulse",
+    "narrativeRole": "history becomes active",
+    "sourceSheet": "Threshold_Types"
+  },
+  {
+    "thresholdTypeId": "threshold_counterpart_threshold",
+    "thresholdType": "Counterpart Threshold",
+    "primaryFunction": "requires mirrored reading or exchange of unlike states",
+    "commonRegions": [
+      "B-Strand Threshold",
+      "Seed Exchange Chamber"
+    ],
+    "requiredRead": "accept partial truth",
+    "commonChemistryVerb": "Hybridize, Tune, Bound",
+    "mainRisk": "false inversion or misgermination",
+    "sensorySignature": "phase tone, paired hum",
+    "narrativeRole": "Act 3 inversion gate",
+    "sourceSheet": "Threshold_Types"
+  },
+  {
+    "thresholdTypeId": "threshold_confluence_threshold",
+    "thresholdType": "Confluence Threshold",
+    "primaryFunction": "requires holding distinct states together without collapse",
+    "commonRegions": [
+      "Twin Strand Confluence",
+      "Final Integration Route"
+    ],
+    "requiredRead": "integration over purity",
+    "commonChemistryVerb": "Hybridize, Bind, Mend",
+    "mainRisk": "false confluence",
+    "sensorySignature": "resolved multi-tone choir",
+    "narrativeRole": "late-game synthesis gate",
+    "sourceSheet": "Threshold_Types"
+  },
+  {
+    "thresholdTypeId": "threshold_plane_threshold",
+    "thresholdType": "Plane Threshold",
+    "primaryFunction": "moves player into altered relation layers",
+    "commonRegions": [
+      "Mirrored Aperture",
+      "choir",
+      "fold planes"
+    ],
+    "requiredRead": "non-ordinary perception",
+    "commonChemistryVerb": "Tune, Manyfold reagents",
+    "mainRisk": "disorientation, state loss",
+    "sensorySignature": "air shimmer, delayed sound",
+    "narrativeRole": "reveal larger ontology",
+    "sourceSheet": "Threshold_Types"
+  },
+  {
+    "thresholdTypeId": "threshold_ritual_threshold",
+    "thresholdType": "Ritual Threshold",
+    "primaryFunction": "must be crossed through rite, not force alone",
+    "commonRegions": [
+      "Comb Threshold",
+      "Seed Exchange",
+      "Choir rites"
+    ],
+    "requiredRead": "correct enactment",
+    "commonChemistryVerb": "Tune, Seed, Bind",
+    "mainRisk": "rite corruption",
+    "sensorySignature": "collective rhythm, repeating pulse",
+    "narrativeRole": "ceremony and legitimacy",
+    "sourceSheet": "Threshold_Types"
+  }
+]

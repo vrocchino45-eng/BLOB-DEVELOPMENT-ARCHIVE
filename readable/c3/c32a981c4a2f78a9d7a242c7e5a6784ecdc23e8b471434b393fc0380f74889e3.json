@@ -1,0 +1,222 @@
+[
+  {
+    "effectId": "seam_paste_effect",
+    "name": "Seam Paste Effect",
+    "sourceRecipeId": "REC-001",
+    "effectMood": "heavy",
+    "firstAct": "ACT-01",
+    "firstRegion": "Surface Wake",
+    "regionName": "Surface Wake",
+    "worldEffect": "Repairs minor cracks, reinforces fragile shell edges, stabilizes short routes",
+    "playerEffect": "Self + local world"
+  },
+  {
+    "effectId": "breach_spur_effect",
+    "name": "Breach Spur Effect",
+    "sourceRecipeId": "REC-002",
+    "effectMood": "energized",
+    "firstAct": "ACT-01",
+    "firstRegion": "Surface Wake",
+    "regionName": "Surface Wake",
+    "worldEffect": "Directional burst that breaks brittle barriers or disrupts rigid enemies",
+    "playerEffect": "Self + local world"
+  },
+  {
+    "effectId": "gradient_lens_effect",
+    "name": "Gradient Lens Effect",
+    "sourceRecipeId": "REC-003",
+    "effectMood": "neutral",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "regionName": "Guide Threshold",
+    "worldEffect": "Reveals hidden seams, orbiter traces, and tuned pathways",
+    "playerEffect": "Self perception"
+  },
+  {
+    "effectId": "mend_broth_effect",
+    "name": "Mend Broth Effect",
+    "sourceRecipeId": "REC-004",
+    "effectMood": "volatile",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "regionName": "Guide Threshold",
+    "worldEffect": "Restores living tissue and calms minor host instability",
+    "playerEffect": "Self + local ecology"
+  },
+  {
+    "effectId": "tether_lure_effect",
+    "name": "Tether Lure Effect",
+    "sourceRecipeId": "REC-005",
+    "effectMood": "neutral",
+    "firstAct": "ACT-01",
+    "firstRegion": "Guide Threshold",
+    "regionName": "Guide Threshold",
+    "worldEffect": "Attracts or redirects simple entity groups toward a point",
+    "playerEffect": "Entities"
+  },
+  {
+    "effectId": "living_brace_effect",
+    "name": "Living Brace Effect",
+    "sourceRecipeId": "REC-006",
+    "effectMood": "heavy",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds",
+    "regionName": "Gathering Grounds",
+    "worldEffect": "Flexible reinforcement that supports movement and route stability without full rigidity",
+    "playerEffect": "Self + local world"
+  },
+  {
+    "effectId": "orbiter_wick_effect",
+    "name": "Orbiter Wick Effect",
+    "sourceRecipeId": "REC-007",
+    "effectMood": "neutral",
+    "firstAct": "ACT-02",
+    "firstRegion": "Signal Plains",
+    "regionName": "Signal Plains",
+    "worldEffect": "Draws orbiter attention, opens guided synthesis options, briefly inherits orbiter insight",
+    "playerEffect": "Self + orbiter relation"
+  },
+  {
+    "effectId": "germ_choir_effect",
+    "name": "Germ Choir Effect",
+    "sourceRecipeId": "REC-008",
+    "effectMood": "volatile",
+    "firstAct": "ACT-02",
+    "firstRegion": "Signal Plains",
+    "regionName": "Signal Plains",
+    "worldEffect": "Temporarily heightens developmental potential and amplifies path leaning",
+    "playerEffect": "Self becoming"
+  },
+  {
+    "effectId": "swarm_disperser_effect",
+    "name": "Swarm Disperser Effect",
+    "sourceRecipeId": "REC-009",
+    "effectMood": "heavy",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds",
+    "regionName": "Gathering Grounds",
+    "worldEffect": "Breaks coordinated swarm movement and opens escape or re-routing windows",
+    "playerEffect": "Entities + local world"
+  },
+  {
+    "effectId": "shrine_harmonic_effect",
+    "name": "Shrine Harmonic Effect",
+    "sourceRecipeId": "REC-010",
+    "effectMood": "neutral",
+    "firstAct": "ACT-02",
+    "firstRegion": "Gathering Grounds / relic pockets",
+    "regionName": "Gathering Grounds / relic pockets",
+    "worldEffect": "Temporarily harmonizes a relic site, unlocking safe interpretation or local buffs",
+    "playerEffect": "Relic site"
+  },
+  {
+    "effectId": "wound_key_effect",
+    "name": "Wound Key Effect",
+    "sourceRecipeId": "REC-011",
+    "effectMood": "neutral",
+    "firstAct": "ACT-03",
+    "firstRegion": "Seed Exchange Chamber",
+    "regionName": "Seed Exchange Chamber",
+    "worldEffect": "Opens sealed thresholds ordinary force or ordinary tuning cannot access",
+    "playerEffect": "World threshold"
+  },
+  {
+    "effectId": "grave_thread_effect",
+    "name": "Grave Thread Effect",
+    "sourceRecipeId": "REC-012",
+    "effectMood": "heavy",
+    "firstAct": "ACT-03",
+    "firstRegion": "Inverted Shelf / grave-linked zones",
+    "regionName": "Inverted Shelf / grave-linked zones",
+    "worldEffect": "Extracts a short-lived memory trace from collapse remains or relic scars",
+    "playerEffect": "Relic / memory"
+  },
+  {
+    "effectId": "collapse_siphon_effect",
+    "name": "Collapse Siphon Effect",
+    "sourceRecipeId": "REC-013",
+    "effectMood": "neutral",
+    "firstAct": "ACT-03",
+    "firstRegion": "Inorganic Ocean Strings",
+    "regionName": "Inorganic Ocean Strings",
+    "worldEffect": "Drains unstable force from collapse zones or enemies and converts it into violent temporary output",
+    "playerEffect": "Self + hostile target"
+  },
+  {
+    "effectId": "false_harmony_effect",
+    "name": "False Harmony Effect",
+    "sourceRecipeId": "REC-014",
+    "effectMood": "heavy",
+    "firstAct": "ACT-03",
+    "firstRegion": "Mirrored Aperture",
+    "regionName": "Mirrored Aperture",
+    "worldEffect": "Creates a strong stabilizing field that suppresses differentiation and pacifies local life",
+    "playerEffect": "World + entities"
+  },
+  {
+    "effectId": "veil_walk_draft_effect",
+    "name": "Veil Walk Draft Effect",
+    "sourceRecipeId": "REC-015",
+    "effectMood": "neutral",
+    "firstAct": "ACT-03",
+    "firstRegion": "Octave Spine",
+    "regionName": "Octave Spine",
+    "worldEffect": "Allows partial phase access to mirrored or higher-order relation layers",
+    "playerEffect": "Self + threshold"
+  },
+  {
+    "effectId": "confluence_reagent_effect",
+    "name": "Confluence Reagent Effect",
+    "sourceRecipeId": "REC-016",
+    "effectMood": "heavy",
+    "firstAct": "ACT-04",
+    "firstRegion": "Twin Strand Confluence",
+    "regionName": "Twin Strand Confluence",
+    "worldEffect": "Stable multi-path synthesis base for late-game growth and advanced recipes",
+    "playerEffect": "Self synthesis"
+  },
+  {
+    "effectId": "host_thread_weave_effect",
+    "name": "Host Thread Weave Effect",
+    "sourceRecipeId": "REC-017",
+    "effectMood": "neutral",
+    "firstAct": "ACT-04",
+    "firstRegion": "Great Host Interior",
+    "regionName": "Great Host Interior",
+    "worldEffect": "Repairs, activates, or rethreads host-scale routes and living organs",
+    "playerEffect": "Host systems"
+  },
+  {
+    "effectId": "manyfold_draft_effect",
+    "name": "Manyfold Draft Effect",
+    "sourceRecipeId": "REC-018",
+    "effectMood": "neutral",
+    "firstAct": "ACT-04",
+    "firstRegion": "Core Choir Fields / Beyond Shell",
+    "regionName": "Core Choir Fields / Beyond Shell",
+    "worldEffect": "Enables crossing into high-dimensional or choir-like collective planes",
+    "playerEffect": "Threshold + self"
+  },
+  {
+    "effectId": "core_cloud_attuner_effect",
+    "name": "Core Cloud Attuner Effect",
+    "sourceRecipeId": "REC-019",
+    "effectMood": "neutral",
+    "firstAct": "ACT-04",
+    "firstRegion": "Core Choir Fields",
+    "regionName": "Core Choir Fields",
+    "worldEffect": "Shapes interaction with core clouds, latent becoming fields, and distributed germination spaces",
+    "playerEffect": "Core clouds + self"
+  },
+  {
+    "effectId": "final_integration_weave_effect",
+    "name": "Final Integration Weave Effect",
+    "sourceRecipeId": "REC-020",
+    "effectMood": "neutral",
+    "firstAct": "ACT-04",
+    "firstRegion": "Final Integration Route",
+    "regionName": "Final Integration Route",
+    "worldEffect": "Major final synthesis shaping player identity, world relation, and ending tendency",
+    "playerEffect": "Self + world-state"
+  }
+]

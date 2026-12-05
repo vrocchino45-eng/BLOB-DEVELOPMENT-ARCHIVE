@@ -1,0 +1,157 @@
+[
+  {
+    "foodWebId": "WEB-001",
+    "regionFamily": "nursery / chamber",
+    "producerEntities": [
+      "nursery tenders",
+      "shell mites",
+      "spore bloomers"
+    ],
+    "grazerScavengerEntities": [
+      "pulse gnats",
+      "seam lickers"
+    ],
+    "predatorEntities": [],
+    "relicDependents": [
+      "none / proto"
+    ],
+    "resourceOutputs": [
+      "Spore Milk",
+      "Shell Bloom traces"
+    ],
+    "stabilityRole": "keeps early host microecology healthy",
+    "instabilityTrigger": "overharvest or excessive rupture",
+    "notes": "baseline chamber food web",
+    "sourceSheet": "Entity_Food_Webs",
+    "truthStatus": "workbook"
+  },
+  {
+    "foodWebId": "WEB-002",
+    "regionFamily": "appetite / burrow",
+    "producerEntities": [
+      "pressure feeders",
+      "rot-chewers"
+    ],
+    "grazerScavengerEntities": [
+      "burrow grazers",
+      "residue nibblers"
+    ],
+    "predatorEntities": [],
+    "relicDependents": [
+      "minimal"
+    ],
+    "resourceOutputs": [
+      "Burrow Fat",
+      "Scar Glass"
+    ],
+    "stabilityRole": "drives dense metabolism and hazard",
+    "instabilityTrigger": "resource scarcity or tyrant influence",
+    "notes": "supports leech and breaker shadows",
+    "sourceSheet": "Entity_Food_Webs",
+    "truthStatus": "workbook"
+  },
+  {
+    "foodWebId": "WEB-003",
+    "regionFamily": "vascular / signal",
+    "producerEntities": [
+      "pulse-tenders",
+      "current grazers"
+    ],
+    "grazerScavengerEntities": [
+      "signal lice",
+      "route skimmers"
+    ],
+    "predatorEntities": [],
+    "relicDependents": [
+      "signal shrine feeders"
+    ],
+    "resourceOutputs": [
+      "Resonance Dew",
+      "conductive sap"
+    ],
+    "stabilityRole": "maintains route signaling",
+    "instabilityTrigger": "desync and overcharge",
+    "notes": "good Channeler ecology",
+    "sourceSheet": "Entity_Food_Webs",
+    "truthStatus": "workbook"
+  },
+  {
+    "foodWebId": "WEB-004",
+    "regionFamily": "field / gathering",
+    "producerEntities": [
+      "pollinators",
+      "tenders",
+      "carrier castes"
+    ],
+    "grazerScavengerEntities": [
+      "grazers",
+      "scaffold climbers"
+    ],
+    "predatorEntities": [],
+    "relicDependents": [
+      "relic garden keepers"
+    ],
+    "resourceOutputs": [
+      "Tendon Sap",
+      "Pollination Thread",
+      "Binding Mucus"
+    ],
+    "stabilityRole": "supports social and ecological organization",
+    "instabilityTrigger": "overbinding, predation monopolies",
+    "notes": "good Shepherd ecology",
+    "sourceSheet": "Entity_Food_Webs",
+    "truthStatus": "workbook"
+  },
+  {
+    "foodWebId": "WEB-005",
+    "regionFamily": "grave / relic",
+    "producerEntities": [
+      "residue filters",
+      "marrow worms"
+    ],
+    "grazerScavengerEntities": [
+      "ash grazers",
+      "relic dust sifters"
+    ],
+    "predatorEntities": [],
+    "relicDependents": [
+      "shrine cult feeders"
+    ],
+    "resourceOutputs": [
+      "Residue Ash",
+      "Grave Salt",
+      "Marrow Echo"
+    ],
+    "stabilityRole": "recycles collapse remains",
+    "instabilityTrigger": "improper awakening or relic manipulation",
+    "notes": "high Grave-Reader risk",
+    "sourceSheet": "Entity_Food_Webs",
+    "truthStatus": "workbook"
+  },
+  {
+    "foodWebId": "WEB-006",
+    "regionFamily": "outer host / cosmos",
+    "producerEntities": [
+      "hull feeders",
+      "cloud bloomers"
+    ],
+    "grazerScavengerEntities": [
+      "belt scavengers",
+      "drift grazers"
+    ],
+    "predatorEntities": [],
+    "relicDependents": [
+      "cloud shepherd cults"
+    ],
+    "resourceOutputs": [
+      "Core Mist",
+      "shell dust",
+      "cloud sugars"
+    ],
+    "stabilityRole": "keeps beyond-host ecologies moving",
+    "instabilityTrigger": "collapse storms and rival core pressure",
+    "notes": "bridges into outer-cosmos biology",
+    "sourceSheet": "Entity_Food_Webs",
+    "truthStatus": "workbook"
+  }
+]

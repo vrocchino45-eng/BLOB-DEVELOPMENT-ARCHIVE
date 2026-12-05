@@ -1,0 +1,50 @@
+[
+  {
+    "behaviorId": "ridge_grazer_behavior",
+    "entityId": "ENT-001",
+    "locomotion": ["crawl", "scuttle"],
+    "aggression": "low",
+    "curiosity": "medium",
+    "sociability": "high",
+    "hostilityTriggers": ["direct_collision", "pulse_burst"],
+    "chemistryResponse": ["bind", "mend"],
+    "notes": "clusters around stable nutrients and pulls back from violent pulse fields",
+    "provisionalSource": "not_workbook_derived"
+  },
+  {
+    "behaviorId": "wake_drifter_behavior",
+    "entityId": "ENT-002",
+    "locomotion": ["float", "drift"],
+    "aggression": "none",
+    "curiosity": "low",
+    "sociability": "medium",
+    "hostilityTriggers": [],
+    "chemistryResponse": ["tune", "seed", "pulse_nectar"],
+    "notes": "drifts toward energized chemistry zones and gathers near nectar-rich pockets",
+    "provisionalSource": "not_workbook_derived"
+  },
+  {
+    "behaviorId": "seam_mite_behavior",
+    "entityId": "ENT-003",
+    "locomotion": ["crawl"],
+    "aggression": "none",
+    "curiosity": "low",
+    "sociability": "high",
+    "hostilityTriggers": ["nearby_movement", "pulse_burst"],
+    "chemistryResponse": ["bind", "shell_bloom"],
+    "notes": "packs into seams and disperses when instability rises",
+    "provisionalSource": "not_workbook_derived"
+  },
+  {
+    "behaviorId": "breach_skitter_behavior",
+    "entityId": "ENT-004",
+    "locomotion": ["run", "skitter"],
+    "aggression": "medium",
+    "curiosity": "medium",
+    "sociability": "low",
+    "hostilityTriggers": ["territory_entry", "resource_competition"],
+    "chemistryResponse": ["rupture", "condense", "pulse_nectar"],
+    "notes": "surges toward disruption and then retreats to brittle edges",
+    "provisionalSource": "not_workbook_derived"
+  }
+]

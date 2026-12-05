@@ -1,0 +1,288 @@
+[
+  {
+    "regionChemistryId": "RCM-001",
+    "regionId": "RGN-001",
+    "actId": "ACT-01",
+    "regionName": "Surface Wake",
+    "bandId": "BND-01",
+    "recipeName": "Seam Paste",
+    "recipeType": "Self / World",
+    "coreInputs": [
+      "Ridge Salt",
+      "Shell Bloom"
+    ],
+    "verbFocus": [
+      "Bind"
+    ],
+    "localEffect": "stabilizes nursery cracks and short ledges",
+    "playerEffect": "reinforces shell edge and basic survival confidence",
+    "pathLean": "Binder / Mender",
+    "riskSignature": "rigidity if overused",
+    "sourceSheet": "Region_Chemistry_Recipes",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "regionChemistryId": "RCM-002",
+    "regionId": "RGN-002",
+    "actId": "ACT-01",
+    "regionName": "Guide Threshold",
+    "bandId": "BND-02",
+    "recipeName": "Gradient Lens",
+    "recipeType": "Perception",
+    "coreInputs": [
+      "Signal Pollen",
+      "Signal Pollen"
+    ],
+    "verbFocus": [
+      "Tune"
+    ],
+    "localEffect": "reveals directed seams and safer passage lanes",
+    "playerEffect": "improves route readability",
+    "pathLean": "Channeler / Conductor",
+    "riskSignature": "signal burn",
+    "sourceSheet": "Region_Chemistry_Recipes",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "regionChemistryId": "RCM-003",
+    "regionId": "RGN-006",
+    "actId": "ACT-01",
+    "regionName": "Graveyard",
+    "bandId": "BND-03",
+    "recipeName": "Grave Thread",
+    "recipeType": "Relic / Memory",
+    "coreInputs": [
+      "Old Bond Flake",
+      "Scar Glass",
+      "Signal Pollen"
+    ],
+    "verbFocus": [
+      "Tune",
+      "Condense"
+    ],
+    "localEffect": "awakens relic hints and prior-becoming traces",
+    "playerEffect": "opens memory-biased interpretation",
+    "pathLean": "Grave-Reader / Channeler",
+    "riskSignature": "residue attention",
+    "sourceSheet": "Region_Chemistry_Recipes",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "regionChemistryId": "RCM-004",
+    "regionId": "RGN-008",
+    "actId": "ACT-01",
+    "regionName": "Aperture Fields",
+    "bandId": "BND-03",
+    "recipeName": "Tether Lure",
+    "recipeType": "Ecology",
+    "coreInputs": [
+      "Spore Milk",
+      "Shell Bloom",
+      "Signal Pollen"
+    ],
+    "verbFocus": [
+      "Seed",
+      "Bind"
+    ],
+    "localEffect": "redirects small field ecologies",
+    "playerEffect": "teaches first ecology shaping",
+    "pathLean": "Shepherd / Mender",
+    "riskSignature": "wrong species attraction",
+    "sourceSheet": "Region_Chemistry_Recipes",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "regionChemistryId": "RCM-005",
+    "regionId": "RGN-010",
+    "actId": "ACT-02",
+    "regionName": "Signal Plains",
+    "bandId": "BND-05",
+    "recipeName": "Orbiter Wick",
+    "recipeType": "Threshold / Signal",
+    "coreInputs": [
+      "Resonance Dew",
+      "Old Bond Flake",
+      "Tendon Sap"
+    ],
+    "verbFocus": [
+      "Tune",
+      "Seed"
+    ],
+    "localEffect": "draws orbiter traces and route harmonics into focus",
+    "playerEffect": "opens orbiter-guided options",
+    "pathLean": "Channeler / Conductor",
+    "riskSignature": "attracts wrong line",
+    "sourceSheet": "Region_Chemistry_Recipes",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "regionChemistryId": "RCM-006",
+    "regionId": "RGN-011",
+    "actId": "ACT-02",
+    "regionName": "Gathering Grounds",
+    "bandId": "BND-05",
+    "recipeName": "Living Brace",
+    "recipeType": "Self / Ecology",
+    "coreInputs": [
+      "Ridge Fiber",
+      "Coherence Gel",
+      "Tendon Sap"
+    ],
+    "verbFocus": [
+      "Bind",
+      "Mend"
+    ],
+    "localEffect": "reinforces soft host structures and social nodes",
+    "playerEffect": "improves sustained support play",
+    "pathLean": "Binder / Mender",
+    "riskSignature": "fails under overpressure",
+    "sourceSheet": "Region_Chemistry_Recipes",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "regionChemistryId": "RCM-007",
+    "regionId": "RGN-012",
+    "actId": "ACT-02",
+    "regionName": "Helix Vista",
+    "bandId": "BND-06",
+    "recipeName": "Germ Choir",
+    "recipeType": "Becoming",
+    "coreInputs": [
+      "Germ Crystal",
+      "Resonance Dew",
+      "Shell Bloom"
+    ],
+    "verbFocus": [
+      "Seed",
+      "Tune",
+      "Bind"
+    ],
+    "localEffect": "briefly synchronizes route, self, and field growth",
+    "playerEffect": "opens higher growth leaning",
+    "pathLean": "Conductor / Channeler",
+    "riskSignature": "misgermination if unstable",
+    "sourceSheet": "Region_Chemistry_Recipes",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "regionChemistryId": "RCM-008",
+    "regionId": "RGN-016",
+    "actId": "ACT-03",
+    "regionName": "Seed Exchange Chamber",
+    "bandId": "BND-08",
+    "recipeName": "Wound Key",
+    "recipeType": "Threshold / Collapse",
+    "coreInputs": [
+      "Scar Matter",
+      "Collapse Dust",
+      "Between signal"
+    ],
+    "verbFocus": [
+      "Rupture",
+      "Tune"
+    ],
+    "localEffect": "opens counterpart-sealed thresholds",
+    "playerEffect": "lets player act across mirrored states",
+    "pathLean": "Breaker / Grave-Reader",
+    "riskSignature": "awakens dormant instability",
+    "sourceSheet": "Region_Chemistry_Recipes",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "regionChemistryId": "RCM-009",
+    "regionId": "RGN-017",
+    "actId": "ACT-03",
+    "regionName": "Octave Spine",
+    "bandId": "BND-09",
+    "recipeName": "Choir Draft",
+    "recipeType": "Plane / Resonance",
+    "coreInputs": [
+      "Choir Dust",
+      "Veil Spores",
+      "Nerve Sap"
+    ],
+    "verbFocus": [
+      "Tune",
+      "Hybridize"
+    ],
+    "localEffect": "aligns player with octave recurrences",
+    "playerEffect": "boosts collective and spectral abilities",
+    "pathLean": "Conductor / Channeler",
+    "riskSignature": "self-loss drift",
+    "sourceSheet": "Region_Chemistry_Recipes",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "regionChemistryId": "RCM-010",
+    "regionId": "RGN-018",
+    "actId": "ACT-04",
+    "regionName": "Twin Strand Confluence",
+    "bandId": "BND-10",
+    "recipeName": "Confluence Reagent",
+    "recipeType": "Synthesis",
+    "coreInputs": [
+      "balanced Flux",
+      "Form",
+      "Between",
+      "Seed inputs"
+    ],
+    "verbFocus": [
+      "Hybridize"
+    ],
+    "localEffect": "enables stable multi-path mixing",
+    "playerEffect": "defines integrated build identity",
+    "pathLean": "Integration / Resonant",
+    "riskSignature": "false confluence if imbalanced",
+    "sourceSheet": "Region_Chemistry_Recipes",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "regionChemistryId": "RCM-011",
+    "regionId": "RGN-021",
+    "actId": "ACT-04",
+    "regionName": "Great Host Interior",
+    "bandId": "BND-11",
+    "recipeName": "Host Thread",
+    "recipeType": "World / Host",
+    "coreInputs": [
+      "Hardened Surge Fragment",
+      "Memory Pearl",
+      "Nerve Sap"
+    ],
+    "verbFocus": [
+      "Bind",
+      "Tune",
+      "Seed"
+    ],
+    "localEffect": "repairs or reroutes host-scale systems",
+    "playerEffect": "lets player work at organismal scale",
+    "pathLean": "Binder / Mender / Conductor",
+    "riskSignature": "host backlash",
+    "sourceSheet": "Region_Chemistry_Recipes",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  },
+  {
+    "regionChemistryId": "RCM-012",
+    "regionId": "RGN-022",
+    "actId": "ACT-04",
+    "regionName": "Final Integration Route",
+    "bandId": "BND-12",
+    "recipeName": "Manyfold Draft",
+    "recipeType": "Finale / Plane",
+    "coreInputs": [
+      "Choir Dust",
+      "Marrow Echo",
+      "Veil Spores"
+    ],
+    "verbFocus": [
+      "Tune",
+      "Hybridize"
+    ],
+    "localEffect": "opens final relation layers and ending-state access",
+    "playerEffect": "supports final becoming choice",
+    "pathLean": "Integration / Threshold",
+    "riskSignature": "identity strain",
+    "sourceSheet": "Region_Chemistry_Recipes",
+    "truthStatus": "workbook_mapped_to_authoritative_region"
+  }
+]

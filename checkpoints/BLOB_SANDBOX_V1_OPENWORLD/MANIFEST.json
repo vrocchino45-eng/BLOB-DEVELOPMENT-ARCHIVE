@@ -1,0 +1,317 @@
+{
+  "identity": "BLOB_SANDBOX_V1_OPENWORLD",
+  "sourcePath": "E:/%E_USER_ROOT%/BLOB_SANDBOX_V1_OPENWORLD",
+  "selectedSourcePaths": [
+    "E:/%E_USER_ROOT%/BLOB_SANDBOX_V1_OPENWORLD"
+  ],
+  "selectionNote": "Confirmed nested project snapshot from the DEV-04A E: inventory. Parent is represented as %E_USER_ROOT%; its exact local mapping is recorded on E:.",
+  "dispositionsOutsideSelection": {},
+  "archives": [
+    {
+      "filename": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "files": 41,
+      "uncompressedBytes": 279060,
+      "compressedBytes": 65646,
+      "sha256": "4850097b1cffbac95be02807101604fbc8a4538e19e02d98842548df36b1281a",
+      "verifiedExtractedMembers": 41,
+      "materializedMemberPaths": [
+        "README.md",
+        "src/src/sandbox/SandboxUI.js"
+      ]
+    }
+  ],
+  "sourceRepositories": [],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 909,
+      "sha256": "f56bdb7355075ba0c9df8fea09dfb17421271af13ad1a88c2820a6d1b26d155f",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/f5/f56bdb7355075ba0c9df8fea09dfb17421271af13ad1a88c2820a6d1b26d155f.md"
+    },
+    {
+      "path": "index.html",
+      "bytes": 376,
+      "sha256": "c9b0885b4592bb9c3b8db81bca192c4b6662109021d8056d0afdb50354a103ca",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/c9/c9b0885b4592bb9c3b8db81bca192c4b6662109021d8056d0afdb50354a103ca.html"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 7831,
+      "sha256": "a8c6a89ecd75af2073bed0e9eb128398e4c81572ec3187a3b402a36eb42608d1",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/a8/a8c6a89ecd75af2073bed0e9eb128398e4c81572ec3187a3b402a36eb42608d1.css"
+    },
+    {
+      "path": "data/abilities/abilities.json",
+      "bytes": 166,
+      "sha256": "04788e97aa354f2425bf5de7567c3fea70d8d94d8c806426f7267e5d497b20d8",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/04/04788e97aa354f2425bf5de7567c3fea70d8d94d8c806426f7267e5d497b20d8.json"
+    },
+    {
+      "path": "data/acts/acts.json",
+      "bytes": 1417,
+      "sha256": "9b2e12d0970dd79e3c24b755effefc7b4cb2f648db4741483461f2ae8acc887e",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/9b/9b2e12d0970dd79e3c24b755effefc7b4cb2f648db4741483461f2ae8acc887e.json"
+    },
+    {
+      "path": "data/chambers/chambers.json",
+      "bytes": 8411,
+      "sha256": "f467704bcd647876aacd9f646ded5e652eab7b9ff7896b97073d695bf7c24ba4",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/f4/f467704bcd647876aacd9f646ded5e652eab7b9ff7896b97073d695bf7c24ba4.json"
+    },
+    {
+      "path": "data/controls/controls.json",
+      "bytes": 481,
+      "sha256": "18e2d51663d14d403f437f1a6cca0353c9948120c2ef33dc2627375dd50f9738",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/18/18e2d51663d14d403f437f1a6cca0353c9948120c2ef33dc2627375dd50f9738.json"
+    },
+    {
+      "path": "data/cores/cores.json",
+      "bytes": 893,
+      "sha256": "d2f0117f9ce43e246f033dbdc59cf787cbefdfe4c11fceca978bae172c90e797",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/d2/d2f0117f9ce43e246f033dbdc59cf787cbefdfe4c11fceca978bae172c90e797.json"
+    },
+    {
+      "path": "data/entities/entities.json",
+      "bytes": 921,
+      "sha256": "4cd327b1b5315984af48073bf2dfc0fb6826bad57416445112b855cbd4f173fb",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/4c/4cd327b1b5315984af48073bf2dfc0fb6826bad57416445112b855cbd4f173fb.json"
+    },
+    {
+      "path": "data/lighting/lighting.json",
+      "bytes": 465,
+      "sha256": "c0b7d3946fb39788a7f645f516d944a6d2ead1861d7a71770a8f177eb326c5d8",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/c0/c0b7d3946fb39788a7f645f516d944a6d2ead1861d7a71770a8f177eb326c5d8.json"
+    },
+    {
+      "path": "data/materials/materials.json",
+      "bytes": 529,
+      "sha256": "094821909ff0597efc77a10f303d7e49c1688c25bdea1071921957d38ec0c35d",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/09/094821909ff0597efc77a10f303d7e49c1688c25bdea1071921957d38ec0c35d.json"
+    },
+    {
+      "path": "data/orbiters/orbiters.json",
+      "bytes": 1021,
+      "sha256": "9a89598232e0d8de0530ab50063d62b25f78c392a1890e0fe0a3cd6c1c874c55",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/9a/9a89598232e0d8de0530ab50063d62b25f78c392a1890e0fe0a3cd6c1c874c55.json"
+    },
+    {
+      "path": "data/presets/presets.json",
+      "bytes": 614,
+      "sha256": "75369ca0c85151dfb03c056f78b20bd228f61dda3db52b7ef58a51154d979258",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/75/75369ca0c85151dfb03c056f78b20bd228f61dda3db52b7ef58a51154d979258.json"
+    },
+    {
+      "path": "data/regions/regions.json",
+      "bytes": 7264,
+      "sha256": "403bd3828d4f478bbc2b5ffebb44efa3a6d38182c2c08eb9bf1d5bf22fb9cbd8",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/40/403bd3828d4f478bbc2b5ffebb44efa3a6d38182c2c08eb9bf1d5bf22fb9cbd8.json"
+    },
+    {
+      "path": "data/world/world.json",
+      "bytes": 1448,
+      "sha256": "940d4acb98e6032451d9a086014629cf2771da4e86c4cb0c86a87d1c5c13bce4",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/94/940d4acb98e6032451d9a086014629cf2771da4e86c4cb0c86a87d1c5c13bce4.json"
+    },
+    {
+      "path": "src/main.js",
+      "bytes": 179,
+      "sha256": "ba1f09d7a7a0968b62426566382eec92adc0513ebc833a82a84bb4113a1cb30f",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/ba/ba1f09d7a7a0968b62426566382eec92adc0513ebc833a82a84bb4113a1cb30f.js"
+    },
+    {
+      "path": "src/data/acts/acts.json",
+      "bytes": 1417,
+      "sha256": "9b2e12d0970dd79e3c24b755effefc7b4cb2f648db4741483461f2ae8acc887e",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/9b/9b2e12d0970dd79e3c24b755effefc7b4cb2f648db4741483461f2ae8acc887e.json"
+    },
+    {
+      "path": "src/data/chambers/chambers.json",
+      "bytes": 8411,
+      "sha256": "f467704bcd647876aacd9f646ded5e652eab7b9ff7896b97073d695bf7c24ba4",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/f4/f467704bcd647876aacd9f646ded5e652eab7b9ff7896b97073d695bf7c24ba4.json"
+    },
+    {
+      "path": "src/data/regions/regions.json",
+      "bytes": 7264,
+      "sha256": "403bd3828d4f478bbc2b5ffebb44efa3a6d38182c2c08eb9bf1d5bf22fb9cbd8",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/40/403bd3828d4f478bbc2b5ffebb44efa3a6d38182c2c08eb9bf1d5bf22fb9cbd8.json"
+    },
+    {
+      "path": "src/data/world/world.json",
+      "bytes": 1448,
+      "sha256": "940d4acb98e6032451d9a086014629cf2771da4e86c4cb0c86a87d1c5c13bce4",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/94/940d4acb98e6032451d9a086014629cf2771da4e86c4cb0c86a87d1c5c13bce4.json"
+    },
+    {
+      "path": "src/sandbox/InputSystem.js",
+      "bytes": 1325,
+      "sha256": "cc203874eea4540990d4dcec39160301a0eafd80dcc99eb72ac98d82122a0f0c",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/cc/cc203874eea4540990d4dcec39160301a0eafd80dcc99eb72ac98d82122a0f0c.js"
+    },
+    {
+      "path": "src/sandbox/SandboxApp.js",
+      "bytes": 1307,
+      "sha256": "12ff1b72a0594d10e9397e3ce47bc60f296e21238c86c1cb531d31aa458bd8c9",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/12/12ff1b72a0594d10e9397e3ce47bc60f296e21238c86c1cb531d31aa458bd8c9.js"
+    },
+    {
+      "path": "src/sandbox/SandboxLoader.js",
+      "bytes": 1933,
+      "sha256": "18088bcf23db24ad76042c7b5938cbb1d7c0966703c9150762e57e45fd6eef88",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/18/18088bcf23db24ad76042c7b5938cbb1d7c0966703c9150762e57e45fd6eef88.js"
+    },
+    {
+      "path": "src/sandbox/SandboxState.js",
+      "bytes": 29843,
+      "sha256": "c656619c4a056e2a56918a986184a4cdb5ae42e6e5bd4e7efb7748379ef8139a",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/c6/c656619c4a056e2a56918a986184a4cdb5ae42e6e5bd4e7efb7748379ef8139a.js"
+    },
+    {
+      "path": "src/sandbox/SandboxUI.js",
+      "bytes": 18203,
+      "sha256": "f37f1f4779fff6d6f96402644a11142f5e6f174d75676529d1a3a414b0b77208",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/f3/f37f1f4779fff6d6f96402644a11142f5e6f174d75676529d1a3a414b0b77208.js"
+    },
+    {
+      "path": "src/sandbox/SandboxWorld.js",
+      "bytes": 6849,
+      "sha256": "a8177cba46a16eff7fc105b1dbd4b0698020213c51cedb0b8765719c166e5ddd",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/a8/a8177cba46a16eff7fc105b1dbd4b0698020213c51cedb0b8765719c166e5ddd.js"
+    },
+    {
+      "path": "src/sandbox/systems/ActSelectionSystem.js",
+      "bytes": 297,
+      "sha256": "0ceba96ef256028650a74f8b94d8a6b6d1ad72d272d7a5585d8f4546c60eb21a",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/0c/0ceba96ef256028650a74f8b94d8a6b6d1ad72d272d7a5585d8f4546c60eb21a.js"
+    },
+    {
+      "path": "src/sandbox/systems/CameraSystem.js",
+      "bytes": 2282,
+      "sha256": "a842a9e17ab169ed6fbfd4387ad563f13fce0a0b3e658da5ea8522eda71cc89c",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/a8/a842a9e17ab169ed6fbfd4387ad563f13fce0a0b3e658da5ea8522eda71cc89c.js"
+    },
+    {
+      "path": "src/sandbox/systems/InfluenceFieldSystem.js",
+      "bytes": 1114,
+      "sha256": "1411ed97e0b0f191ddbdb3cdef8301b47d4661b9d1e6579c38565a0826b2ef9b",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/14/1411ed97e0b0f191ddbdb3cdef8301b47d4661b9d1e6579c38565a0826b2ef9b.js"
+    },
+    {
+      "path": "src/sandbox/systems/LightingBlendSystem.js",
+      "bytes": 1585,
+      "sha256": "68952ef43c66a5d2036327f2d4bf668a22aa4a3c13b91ee8118e8ca7429c4657",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/68/68952ef43c66a5d2036327f2d4bf668a22aa4a3c13b91ee8118e8ca7429c4657.js"
+    },
+    {
+      "path": "src/sandbox/systems/MaterialBlendSystem.js",
+      "bytes": 2056,
+      "sha256": "7b0eec90528e70c9666dfce9912265517a7276479b460359d195fa7550a3a617",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/7b/7b0eec90528e70c9666dfce9912265517a7276479b460359d195fa7550a3a617.js"
+    },
+    {
+      "path": "src/sandbox/systems/OrbiterSystem.js",
+      "bytes": 3704,
+      "sha256": "c36c71eb3231b31096f0703ec64289832294845a84c9275f174b243c19d38ec2",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/c3/c36c71eb3231b31096f0703ec64289832294845a84c9275f174b243c19d38ec2.js"
+    },
+    {
+      "path": "src/sandbox/systems/PlayerCoreSystem.js",
+      "bytes": 4748,
+      "sha256": "52bb77d2f6102e9b72347776ca2989ab2777ded81f91719f10c33ac571147b0e",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/52/52bb77d2f6102e9b72347776ca2989ab2777ded81f91719f10c33ac571147b0e.js"
+    },
+    {
+      "path": "src/sandbox/systems/RegionShellSystem.js",
+      "bytes": 14597,
+      "sha256": "4573ab813ae69f124f10bccda7fbad21cda994dd90f337f25c22ae82457eb521",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/45/4573ab813ae69f124f10bccda7fbad21cda994dd90f337f25c22ae82457eb521.js"
+    },
+    {
+      "path": "src/sandbox/systems/RegionStageSystem.js",
+      "bytes": 4922,
+      "sha256": "0e83b7ef133f744a960586135b64ef4f56fafe5e8326a4b01bb79e31fd9ef05f",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/0e/0e83b7ef133f744a960586135b64ef4f56fafe5e8326a4b01bb79e31fd9ef05f.js"
+    },
+    {
+      "path": "src/sandbox/systems/RenderSystem.js",
+      "bytes": 224,
+      "sha256": "b03d9a62573536ebde7530fc9180db51d173e465daa6f5e3a6dd5883325e0c23",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/b0/b03d9a62573536ebde7530fc9180db51d173e465daa6f5e3a6dd5883325e0c23.js"
+    },
+    {
+      "path": "src/sandbox/systems/SocketAttachmentSystem.js",
+      "bytes": 6957,
+      "sha256": "39de0daaf4b959b992f2cb9d5767db9e402e18b9765e02e497a0715c5f87c35b",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/39/39de0daaf4b959b992f2cb9d5767db9e402e18b9765e02e497a0715c5f87c35b.js"
+    },
+    {
+      "path": "src/sandbox/systems/SpawnSystem.js",
+      "bytes": 8680,
+      "sha256": "87ef6d431025d2362c41a5aa6fda4702d1bbec0da7df74ffe745b96ac056cc78",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/87/87ef6d431025d2362c41a5aa6fda4702d1bbec0da7df74ffe745b96ac056cc78.js"
+    },
+    {
+      "path": "src/src/sandbox/SandboxLoader.js",
+      "bytes": 1933,
+      "sha256": "18088bcf23db24ad76042c7b5938cbb1d7c0966703c9150762e57e45fd6eef88",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/18/18088bcf23db24ad76042c7b5938cbb1d7c0966703c9150762e57e45fd6eef88.js"
+    },
+    {
+      "path": "src/src/sandbox/SandboxState.js",
+      "bytes": 29843,
+      "sha256": "c656619c4a056e2a56918a986184a4cdb5ae42e6e5bd4e7efb7748379ef8139a",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/c6/c656619c4a056e2a56918a986184a4cdb5ae42e6e5bd4e7efb7748379ef8139a.js"
+    },
+    {
+      "path": "src/src/sandbox/SandboxUI.js",
+      "bytes": 85193,
+      "sha256": "d18fb199ba1f6555fa3464b989421da6c2c42f43b112fe47f9ccfb08dbae6d19",
+      "archive": "BLOB_SANDBOX_V1_OPENWORLD--01.zip",
+      "readable": "readable/d1/d18fb199ba1f6555fa3464b989421da6c2c42f43b112fe47f9ccfb08dbae6d19.js"
+    }
+  ],
+  "publishedReadablePathCount": 41,
+  "exclusions": [],
+  "exclusionCounts": {},
+  "availability": "local-prepared"
+}

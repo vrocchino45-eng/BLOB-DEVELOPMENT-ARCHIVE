@@ -1,0 +1,21 @@
+{
+  "name": "blob-sandbox-v3",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:workbook": "node tools/buildWorkbookExport.mjs ./data/generated/workbook/workbook.export.json ./data/generated/workbook/workbook.export.json",
+    "build:manifest": "node tools/buildWorkbookManifest.mjs ./data/generated/workbook/workbook.export.json ./data/generated/workbook",
+    "build:world": "node tools/buildWorldRegistry.mjs ./data/generated/workbook/workbook.export.json ./data/generated/world",
+    "build:chemistry": "node tools/buildChemistryRegistry.mjs ./data/generated/workbook/workbook.export.json ./data/generated/chemistry",
+    "build:orbiters": "node tools/buildOrbiterRegistry.mjs ./data/generated/workbook/workbook.export.json ./data/generated/orbiters",
+    "build:ecology": "node tools/buildEcologyRegistry.mjs ./data/generated/workbook/workbook.export.json ./data/generated/ecology",
+    "build:cores": "node tools/buildCoreRegistry.mjs ./data/generated/workbook/workbook.export.json ./data/generated/cores",
+    "build:controls": "node tools/buildControlsRegistry.mjs ./data/generated/workbook/workbook.export.json ./data/generated/controls",
+    "build:materials": "node tools/buildMaterialsRegistry.mjs ./data/generated/workbook/workbook.export.json ./data/generated/materials",
+    "build:progression": "node tools/buildProgressionRegistry.mjs ./data/generated/workbook/growthMatrix.export.json ./data/generated/progression",
+    "build:region-dossiers": "node tools/buildRegionDossiers.mjs ./data/generated/workbook/workbook.export.json ./data/generated/regions",
+    "build:all": "node tools/buildAllRegistries.mjs ./data/generated/workbook/workbook.export.json ./data/generated ./data/generated/workbook/growthMatrix.export.json",
+    "build:routes": "node tools/buildRouteRegistry.mjs ./data/generated/workbook/workbook.export.json ./data/generated/routes"
+  }
+}

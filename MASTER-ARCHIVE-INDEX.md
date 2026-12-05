@@ -3,7 +3,7 @@
 Private preservation repository. Sign in with GitHub repository access before following release and file links.
 An archive records evidence. Read the pinned implementation, tests and Director decisions for the actual qualification.
 
-Source census: Immediate E drive roots with project name or recognized checkpoint family, all descendants without linked traversal.
+Source census: 59 original top-level matching E: roots plus 12 named DEV-04A user-folder snapshots, excluding traversal of linked paths.
 
 [Machine index](MASTER-ARCHIVE-INDEX.json) · [Retrieval and verification](RESTORE.md) · [GitHub releases](https://github.com/vrocchino45-eng/BLOB-DEVELOPMENT-ARCHIVE/releases) · [Coverage and exclusions](NOT-PUBLISHED.md)
 
@@ -67,4 +67,16 @@ Source census: Immediate E drive roots with project name or recognized checkpoin
 | BLOB_C2_SURFACE_WAKE_CANONICAL_RECONSTRUCTION_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Empty directory |
 | BLOB_C3_GUIDE_THRESHOLD_CANONICAL_RECONSTRUCTION_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Empty directory |
 | BLOB_C3_GUIDE_THRESHOLD_CONTINUOUS_TISSUE_TOPOLOGY_HC031C_frames | Unresolved. Directory name and archive do not qualify a function. | Empty directory |
+| BLOB_CLEAN_REFERENCE_FOLDER_PASS2 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_CLEAN_REFERENCE_FOLDER_PASS2/MANIFEST.json) / [examples](checkpoints/BLOB_CLEAN_REFERENCE_FOLDER_PASS2/README.md) |
 | BLOB_HC-031W1_54b792d5-5bf8-4942-b1ab-c0c675dbcc8d.json | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_HC-031W1_54b792d5-5bf8-4942-b1ab-c0c675dbcc8d.json/MANIFEST.json) / [examples](checkpoints/BLOB_HC-031W1_54b792d5-5bf8-4942-b1ab-c0c675dbcc8d.json/README.md) |
+| BLOB_SANDBOX_V1_OPENWORLD | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_SANDBOX_V1_OPENWORLD/MANIFEST.json) / [examples](checkpoints/BLOB_SANDBOX_V1_OPENWORLD/README.md) |
+| BLOB_SANDBOX_V1_OPENWORLD_STABLE | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_SANDBOX_V1_OPENWORLD_STABLE/MANIFEST.json) / [examples](checkpoints/BLOB_SANDBOX_V1_OPENWORLD_STABLE/README.md) |
+| BLOB_SANDBOX_V2 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_SANDBOX_V2/MANIFEST.json) / [examples](checkpoints/BLOB_SANDBOX_V2/README.md) |
+| BLOB_SANDBOX_V2_CURRENT | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_SANDBOX_V2_CURRENT/MANIFEST.json) / [examples](checkpoints/BLOB_SANDBOX_V2_CURRENT/README.md) |
+| BLOB_SANDBOX_V3 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_SANDBOX_V3/MANIFEST.json) / [examples](checkpoints/BLOB_SANDBOX_V3/README.md) |
+| BLOB_SANDBOX_V3_WORKBOOK_FULL_BUILD | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_SANDBOX_V3_WORKBOOK_FULL_BUILD/MANIFEST.json) / [examples](checkpoints/BLOB_SANDBOX_V3_WORKBOOK_FULL_BUILD/README.md) |
+| BLOB_V1_Current_Project | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_V1_Current_Project/MANIFEST.json) / [examples](checkpoints/BLOB_V1_Current_Project/README.md) |
+| BLOB_V3_STABLE_REFERENCE_HUD | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_V3_STABLE_REFERENCE_HUD/MANIFEST.json) / [examples](checkpoints/BLOB_V3_STABLE_REFERENCE_HUD/README.md) |
+| BLOB_V3_Starter | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_V3_Starter/MANIFEST.json) / [examples](checkpoints/BLOB_V3_Starter/README.md) |
+| BLOB_v4 | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_v4/MANIFEST.json) / [examples](checkpoints/BLOB_v4/README.md) |
+| BLOB_v4_REFERENCE | Unresolved. Directory name and archive do not qualify a function. | [files, ZIP map, exclusions](checkpoints/BLOB_v4_REFERENCE/MANIFEST.json) / [examples](checkpoints/BLOB_v4_REFERENCE/README.md) |

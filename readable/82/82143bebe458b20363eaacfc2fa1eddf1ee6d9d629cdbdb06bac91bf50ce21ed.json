@@ -1,0 +1,267 @@
+[
+  {
+    "orbiterId": "ORB-001",
+    "orbiterLineId": "guide",
+    "name": "Guide",
+    "line": "Guide",
+    "role": "Introduces movement, safety, and first trust",
+    "orbiterSlotCost": 1,
+    "supportModes": [
+      "guide",
+      "scout",
+      "shield"
+    ],
+    "chemistryBias": [],
+    "abilityIds": [
+      "threshold_guidance"
+    ],
+    "abilityCount": 1,
+    "firstRegions": [
+      "Surface Wake",
+      "Guide Threshold"
+    ],
+    "temperament": "Protective, watchful",
+    "biasRisk": "May overprotect and slow risk-taking"
+  },
+  {
+    "orbiterId": "ORB-002",
+    "orbiterLineId": "witness_grave_listener",
+    "name": "Witness / Grave Listener",
+    "line": "Witness / Grave Listener",
+    "role": "Reframes death and remains as knowledge",
+    "orbiterSlotCost": 1,
+    "supportModes": [
+      "guide",
+      "scout"
+    ],
+    "chemistryBias": [],
+    "abilityIds": [
+      "memory_reading"
+    ],
+    "abilityCount": 1,
+    "firstRegions": [
+      "Graveyard",
+      "Grave Expanse"
+    ],
+    "temperament": "Reverent, eerie, patient",
+    "biasRisk": "Can bias player toward the past"
+  },
+  {
+    "orbiterId": "ORB-003",
+    "orbiterLineId": "pulse_tender",
+    "name": "Pulse-Tender",
+    "line": "Pulse-Tender",
+    "role": "Teaches timing, rhythm, and active signal play",
+    "orbiterSlotCost": 1,
+    "supportModes": [
+      "guide",
+      "scout"
+    ],
+    "chemistryBias": [],
+    "abilityIds": [
+      "rhythm_charge_tuning"
+    ],
+    "abilityCount": 1,
+    "firstRegions": [
+      "Vascular",
+      "Signal Plains"
+    ],
+    "temperament": "Precise, elegant",
+    "biasRisk": "May overvalue harmony or control"
+  },
+  {
+    "orbiterId": "ORB-004",
+    "orbiterLineId": "burrower_silt_reader",
+    "name": "Burrower / Silt Reader",
+    "line": "Burrower / Silt Reader",
+    "role": "Teaches that growth under pressure creates risk and insight",
+    "orbiterSlotCost": 1,
+    "supportModes": [
+      "guide"
+    ],
+    "chemistryBias": [],
+    "abilityIds": [
+      "pressure_reading"
+    ],
+    "abilityCount": 1,
+    "firstRegions": [
+      "Silt Burrows"
+    ],
+    "temperament": "Pragmatic, wary",
+    "biasRisk": "Can nudge toward harsher breaker or leech habits"
+  },
+  {
+    "orbiterId": "ORB-005",
+    "orbiterLineId": "bloom_reader",
+    "name": "Bloom Reader",
+    "line": "Bloom Reader",
+    "role": "Deepens healing, tending, and growth chemistry",
+    "orbiterSlotCost": 1,
+    "supportModes": [
+      "guide",
+      "scout"
+    ],
+    "chemistryBias": [],
+    "abilityIds": [
+      "growth_mediation"
+    ],
+    "abilityCount": 1,
+    "firstRegions": [
+      "Aperture Fields",
+      "bloom-rich zones"
+    ],
+    "temperament": "Gentle, alert",
+    "biasRisk": "Can drift into overgrowth bias"
+  },
+  {
+    "orbiterId": "ORB-006",
+    "orbiterLineId": "ledge_watcher",
+    "name": "Ledge Watcher",
+    "line": "Ledge Watcher",
+    "role": "Introduces macro-scale awareness",
+    "orbiterSlotCost": 1,
+    "supportModes": [
+      "guide",
+      "scout"
+    ],
+    "chemistryBias": [],
+    "abilityIds": [
+      "boundary_reading"
+    ],
+    "abilityCount": 1,
+    "firstRegions": [
+      "Arrival Shelf Fields",
+      "Helix Vista"
+    ],
+    "temperament": "Detached, far-seeing",
+    "biasRisk": "Can become too observational and withdrawn"
+  },
+  {
+    "orbiterId": "ORB-007",
+    "orbiterLineId": "ferrier_threshold_keeper",
+    "name": "Ferrier / Threshold Keeper",
+    "line": "Ferrier / Threshold Keeper",
+    "role": "Teaches that crossings are earned and interpreted",
+    "orbiterSlotCost": 1,
+    "supportModes": [
+      "guide",
+      "shield",
+      "scout"
+    ],
+    "chemistryBias": [],
+    "abilityIds": [
+      "crossing_authority"
+    ],
+    "abilityCount": 1,
+    "firstRegions": [
+      "Comb Threshold",
+      "B-Strand Threshold"
+    ],
+    "temperament": "Ceremonial, exacting",
+    "biasRisk": "Can harden into exclusion or rigid law"
+  },
+  {
+    "orbiterId": "ORB-008",
+    "orbiterLineId": "bridge_maker",
+    "name": "Bridge Maker",
+    "line": "Bridge Maker",
+    "role": "Supports advanced chemistry and integration choices",
+    "orbiterSlotCost": 1,
+    "supportModes": [
+      "guide"
+    ],
+    "chemistryBias": [],
+    "abilityIds": [
+      "relation_weaving"
+    ],
+    "abilityCount": 1,
+    "firstRegions": [
+      "Twin Strand Confluence"
+    ],
+    "temperament": "Patient, integrative",
+    "biasRisk": "May underestimate necessary fracture"
+  },
+  {
+    "orbiterId": "ORB-009",
+    "orbiterLineId": "choir_line",
+    "name": "Choir Line",
+    "line": "Choir Line",
+    "role": "Introduces collective perception and endgame coordination",
+    "orbiterSlotCost": 1,
+    "supportModes": [
+      "guide",
+      "scout"
+    ],
+    "chemistryBias": [],
+    "abilityIds": [
+      "collective_synchrony"
+    ],
+    "abilityCount": 1,
+    "firstRegions": [
+      "Core Choir Fields"
+    ],
+    "temperament": "Expansive, uncanny",
+    "biasRisk": "Risk of self-loss or overmerge"
+  },
+  {
+    "orbiterId": "ORB-010",
+    "orbiterLineId": "shore_ferrier",
+    "name": "Shore Ferrier",
+    "line": "Shore Ferrier",
+    "role": "Helps player survive first beyond-host transitions",
+    "orbiterSlotCost": 1,
+    "supportModes": [
+      "guide"
+    ],
+    "chemistryBias": [],
+    "abilityIds": [],
+    "abilityCount": 0,
+    "firstRegions": [
+      "Beyond Shell",
+      "outer host routes"
+    ],
+    "temperament": "Stoic, weathered",
+    "biasRisk": "Can bias toward leaving relation behind too quickly"
+  },
+  {
+    "orbiterId": "ORB-011",
+    "orbiterLineId": "scar_reader",
+    "name": "Scar Reader",
+    "line": "Scar Reader",
+    "role": "Helps with rupture chemistry and hidden wound logic",
+    "orbiterSlotCost": 1,
+    "supportModes": [
+      "guide"
+    ],
+    "chemistryBias": [],
+    "abilityIds": [],
+    "abilityCount": 0,
+    "firstRegions": [
+      "Mirrored Aperture",
+      "collapse belts"
+    ],
+    "temperament": "Intense, suspicious",
+    "biasRisk": "Can overread danger and accelerate fracture"
+  },
+  {
+    "orbiterId": "ORB-012",
+    "orbiterLineId": "nursery_warden",
+    "name": "Nursery Warden",
+    "line": "Nursery Warden",
+    "role": "Supports path shaping and growth tuning",
+    "orbiterSlotCost": 1,
+    "supportModes": [
+      "guide",
+      "scout"
+    ],
+    "chemistryBias": [],
+    "abilityIds": [],
+    "abilityCount": 0,
+    "firstRegions": [
+      "Protected nursery zones",
+      "core clouds"
+    ],
+    "temperament": "Firm, caring, selective",
+    "biasRisk": "Can become paternalistic or eugenic"
+  }
+]

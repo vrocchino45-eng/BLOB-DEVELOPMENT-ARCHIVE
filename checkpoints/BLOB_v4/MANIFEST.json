@@ -1,0 +1,516 @@
+{
+  "identity": "BLOB_v4",
+  "sourcePath": "E:/%E_USER_ROOT%/BLOB_v4",
+  "selectedSourcePaths": [
+    "E:/%E_USER_ROOT%/BLOB_v4"
+  ],
+  "selectionNote": "Confirmed nested project snapshot from the DEV-04A E: inventory. Parent is represented as %E_USER_ROOT%; its exact local mapping is recorded on E:.",
+  "dispositionsOutsideSelection": {},
+  "archives": [
+    {
+      "filename": "BLOB_v4--01.zip",
+      "files": 51,
+      "uncompressedBytes": 378223,
+      "compressedBytes": 84896,
+      "sha256": "30c1b10c4028bb5976a25b5ca638e513b637c34ab2012a74ae8117533a327f64",
+      "verifiedExtractedMembers": 51,
+      "materializedMemberPaths": [
+        "README.md",
+        "src/shared/authored/registries/SharedNutrientRegistry.js"
+      ]
+    }
+  ],
+  "sourceRepositories": [],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 386,
+      "sha256": "66a4f47b0880d66e67a2a0d3ac6c55837f86e96814bc0b67eefbf7b9740da217",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/66/66a4f47b0880d66e67a2a0d3ac6c55837f86e96814bc0b67eefbf7b9740da217.md"
+    },
+    {
+      "path": "index.html",
+      "bytes": 337,
+      "sha256": "5e45eab9eb6b497f5392caae8f95bf2b7ec09deb1909d542157464b36522cff3",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/5e/5e45eab9eb6b497f5392caae8f95bf2b7ec09deb1909d542157464b36522cff3.html"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 177,
+      "sha256": "e2be5e77623050244e635fb6d49a3854c98af56d29e66adb77cea9536cc9dc9a",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/e2/e2be5e77623050244e635fb6d49a3854c98af56d29e66adb77cea9536cc9dc9a.json"
+    },
+    {
+      "path": "docs/FIRST_SLICE_NOTES.md",
+      "bytes": 330,
+      "sha256": "e3002b6cb716a52d5f5a0833faee2eea39420bf755da4df53885daffa370e08e",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/e3/e3002b6cb716a52d5f5a0833faee2eea39420bf755da4df53885daffa370e08e.md"
+    },
+    {
+      "path": "docs/GETTING_STARTED.md",
+      "bytes": 558,
+      "sha256": "393ed373536b6e1ba5dad817a5e0a4b4b8eec080e90cd26a0e2f065a7c5ff8b7",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/39/393ed373536b6e1ba5dad817a5e0a4b4b8eec080e90cd26a0e2f065a7c5ff8b7.md"
+    },
+    {
+      "path": "docs/INDEX.md",
+      "bytes": 403,
+      "sha256": "35b5355fa4dd85d7c0bba11a3a481f2fa39bbdff4554a60e5e14c6a213f06f71",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/35/35b5355fa4dd85d7c0bba11a3a481f2fa39bbdff4554a60e5e14c6a213f06f71.md"
+    },
+    {
+      "path": "docs/OWNERSHIP_RULES.md",
+      "bytes": 502,
+      "sha256": "eb2ea956f489c252d89a1e19eb4fe6048bdad872c73dcfbb3fff6c258ff90cff",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/eb/eb2ea956f489c252d89a1e19eb4fe6048bdad872c73dcfbb3fff6c258ff90cff.md"
+    },
+    {
+      "path": "docs/SANDBOX_NOTES.md",
+      "bytes": 437,
+      "sha256": "f69f6fbc5bb1b894fd09dd7f8e48d587d688cb64ae96da8fc6d3cdcd32ec05da",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/f6/f69f6fbc5bb1b894fd09dd7f8e48d587d688cb64ae96da8fc6d3cdcd32ec05da.md"
+    },
+    {
+      "path": "docs/registry-ownership-map.md",
+      "bytes": 3288,
+      "sha256": "0b3314b120968f808f25c2aa73dbd80bceb64bc766673d3408a2b311f7736b6c",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/0b/0b3314b120968f808f25c2aa73dbd80bceb64bc766673d3408a2b311f7736b6c.md"
+    },
+    {
+      "path": "src/main.js",
+      "bytes": 171543,
+      "sha256": "24809a57323f20314b0c9ff2a3bc8311382aeafb029dc0cfd591f063f3ae4f93",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/24/24809a57323f20314b0c9ff2a3bc8311382aeafb029dc0cfd591f063f3ae4f93.js"
+    },
+    {
+      "path": "src/styles.css",
+      "bytes": 26706,
+      "sha256": "ff3736785a970c3baa9ca5f99297d552a8c41a19cd67cec8a50ec20b674053e0",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/ff/ff3736785a970c3baa9ca5f99297d552a8c41a19cd67cec8a50ec20b674053e0.css"
+    },
+    {
+      "path": "src/game/authored/chambers/ChamberLandmarkRegistry.js",
+      "bytes": 3657,
+      "sha256": "a1f45a334e90c4c4d47e5a1e1227a24e8da21c5665c0394aa93cd89cd3059467",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/a1/a1f45a334e90c4c4d47e5a1e1227a24e8da21c5665c0394aa93cd89cd3059467.js"
+    },
+    {
+      "path": "src/game/authored/chambers/ChamberTraversalRegistry.js",
+      "bytes": 32698,
+      "sha256": "387bd683f5cddcd2db1c79914c2a44a18e49f76de8157eab0f90b48968cb40ee",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/38/387bd683f5cddcd2db1c79914c2a44a18e49f76de8157eab0f90b48968cb40ee.js"
+    },
+    {
+      "path": "src/game/authored/chambers/ExitRegistry.js",
+      "bytes": 439,
+      "sha256": "5cdc29ecb933810468eb64bbca6b1b07ab6db5702df2446c41329d7a4d6e03ce",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/5c/5cdc29ecb933810468eb64bbca6b1b07ab6db5702df2446c41329d7a4d6e03ce.js"
+    },
+    {
+      "path": "src/game/authored/chambers/StageNodeRegistry.js",
+      "bytes": 17992,
+      "sha256": "2ba977120b18f05769ededc7105390c8336f5d45d741b88bf9308bf8f37dc56d",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/2b/2ba977120b18f05769ededc7105390c8336f5d45d741b88bf9308bf8f37dc56d.js"
+    },
+    {
+      "path": "src/game/authored/entities/EntityRegistry.js",
+      "bytes": 7131,
+      "sha256": "6c1691cdccbb034d4b8ca31124385508c6f9e02c689d39669d2b3beb96ce4393",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/6c/6c1691cdccbb034d4b8ca31124385508c6f9e02c689d39669d2b3beb96ce4393.js"
+    },
+    {
+      "path": "src/game/authored/nutrients/NutrientRegistry.js",
+      "bytes": 6355,
+      "sha256": "be5e4bc7812d21eea793818e073ff35294cde174dd9182d7eb2aa2059c7ab65f",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/be/be5e4bc7812d21eea793818e073ff35294cde174dd9182d7eb2aa2059c7ab65f.js"
+    },
+    {
+      "path": "src/game/authored/objectives/ObjectiveRegistry.js",
+      "bytes": 346,
+      "sha256": "3588177d83462230f26f1286acd4bdc1a6454a396ab2e88598a3ee95eb4af5b0",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/35/3588177d83462230f26f1286acd4bdc1a6454a396ab2e88598a3ee95eb4af5b0.js"
+    },
+    {
+      "path": "src/game/runtime/StoryBootstrap.js",
+      "bytes": 5260,
+      "sha256": "a12ca7982bcec7e58f458efb689680d9bafcc2dfd11f7f8a7df2c5294877dcfc",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/a1/a12ca7982bcec7e58f458efb689680d9bafcc2dfd11f7f8a7df2c5294877dcfc.js"
+    },
+    {
+      "path": "src/game/runtime/camera/StoryCameraSystem.js",
+      "bytes": 156,
+      "sha256": "2b0111db308a3fb358e031ad158138a30779bdc3fc1bac0008bb38339036ea30",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/2b/2b0111db308a3fb358e031ad158138a30779bdc3fc1bac0008bb38339036ea30.js"
+    },
+    {
+      "path": "src/game/runtime/exits/StoryExitSystem.js",
+      "bytes": 4562,
+      "sha256": "6e9c5ac2546794ada839b00233836d3b8194c492dfc3a0606411df282421c942",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/6e/6e9c5ac2546794ada839b00233836d3b8194c492dfc3a0606411df282421c942.js"
+    },
+    {
+      "path": "src/game/runtime/objectives/StoryObjectiveSystem.js",
+      "bytes": 4669,
+      "sha256": "e925ee31a799157f9dde77ecedafd65809ea376749152a956f7a8f5b0376e798",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/e9/e925ee31a799157f9dde77ecedafd65809ea376749152a956f7a8f5b0376e798.js"
+    },
+    {
+      "path": "src/game/runtime/stage/StoryStageManager.js",
+      "bytes": 4143,
+      "sha256": "dd84022e8b4b8cec5747446b14d3d11e6866da0aca9da5ba5afe54969d8f9ea1",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/dd/dd84022e8b4b8cec5747446b14d3d11e6866da0aca9da5ba5afe54969d8f9ea1.js"
+    },
+    {
+      "path": "src/game/runtime/stage/StoryTraversalManager.js",
+      "bytes": 42875,
+      "sha256": "3c17b42e264a2b4ad4de19aa4f33d935437abac7508abada0499aa85429e8893",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/3c/3c17b42e264a2b4ad4de19aa4f33d935437abac7508abada0499aa85429e8893.js"
+    },
+    {
+      "path": "src/sandbox/SandboxBootstrap.js",
+      "bytes": 1978,
+      "sha256": "f73137d21a0b85904d13b11f5be77c28ff385ea2abdca3ddfd9537163e42526d",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/f7/f73137d21a0b85904d13b11f5be77c28ff385ea2abdca3ddfd9537163e42526d.js"
+    },
+    {
+      "path": "src/sandbox/authored/presets/SandboxScenarioPresetRegistry.js",
+      "bytes": 733,
+      "sha256": "32de8e11c476a21c823e41a0840c3aa88aa6592a54e8457db6ff386e543adaca",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/32/32de8e11c476a21c823e41a0840c3aa88aa6592a54e8457db6ff386e543adaca.js"
+    },
+    {
+      "path": "src/sandbox/authored/registries/SandboxCameraRegistry.js",
+      "bytes": 658,
+      "sha256": "b088f2a4be5705ccb32534a6ac6cbdb8d70b7b8965f9b183a0aacf2716e6cdc2",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/b0/b088f2a4be5705ccb32534a6ac6cbdb8d70b7b8965f9b183a0aacf2716e6cdc2.js"
+    },
+    {
+      "path": "src/sandbox/authored/registries/SandboxDevToolRegistry.js",
+      "bytes": 470,
+      "sha256": "73141e9f024180562d555ab0be12dcc78a853dd84d1861be1b258a9d0fc85051",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/73/73141e9f024180562d555ab0be12dcc78a853dd84d1861be1b258a9d0fc85051.js"
+    },
+    {
+      "path": "src/sandbox/authored/registries/SandboxEntityRegistry.js",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.js"
+    },
+    {
+      "path": "src/sandbox/authored/registries/SandboxGameplayInputRegistry.js",
+      "bytes": 778,
+      "sha256": "22db2c7f858ce47472f1af71aae9a91611ae5c87d358f90f01e5f686c200fbfc",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/22/22db2c7f858ce47472f1af71aae9a91611ae5c87d358f90f01e5f686c200fbfc.js"
+    },
+    {
+      "path": "src/sandbox/authored/registries/SandboxHUDRegistry.js",
+      "bytes": 893,
+      "sha256": "630082de3a78a5dd3f8e05da72ff7c6a6660622e02bf2e7b98e5744deb11c786",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/63/630082de3a78a5dd3f8e05da72ff7c6a6660622e02bf2e7b98e5744deb11c786.js"
+    },
+    {
+      "path": "src/sandbox/authored/registries/SandboxMaterialRegistry.js",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.js"
+    },
+    {
+      "path": "src/sandbox/authored/registries/SandboxNutrientRegistry.js",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.js"
+    },
+    {
+      "path": "src/sandbox/authored/registries/SandboxStageRegistry.js",
+      "bytes": 1911,
+      "sha256": "a5262df547628494075170e77281b6b14b1f82c397ecfaa65d82752be52a9d18",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/a5/a5262df547628494075170e77281b6b14b1f82c397ecfaa65d82752be52a9d18.js"
+    },
+    {
+      "path": "src/sandbox/authored/validation/SandboxValidationSpec.js",
+      "bytes": 802,
+      "sha256": "b3f97a297a82df4a16364261c03636db9b5dbdff9d9aaa1e7b090dfa95588344",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/b3/b3f97a297a82df4a16364261c03636db9b5dbdff9d9aaa1e7b090dfa95588344.js"
+    },
+    {
+      "path": "src/sandbox/runtime/camera/SandboxCameraSystem.js",
+      "bytes": 556,
+      "sha256": "e47ab62f7ce86ee2ab5c6fd42b9bb7dad072396746f6b8832be07d30b85bc80a",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/e4/e47ab62f7ce86ee2ab5c6fd42b9bb7dad072396746f6b8832be07d30b85bc80a.js"
+    },
+    {
+      "path": "src/sandbox/runtime/devtools/SandboxDebugOverlaySystem.js",
+      "bytes": 301,
+      "sha256": "5199b1e1f2691c039d9c7ff2c7712a5b1416fca44524b9e71d19f6aefde74e87",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/51/5199b1e1f2691c039d9c7ff2c7712a5b1416fca44524b9e71d19f6aefde74e87.js"
+    },
+    {
+      "path": "src/sandbox/runtime/devtools/SandboxDevPanelSystem.js",
+      "bytes": 3113,
+      "sha256": "b7ce4e2759a3bcfa93941b6520c81538b4e1f3e0e4f460d917678793b9ee9d4f",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/b7/b7ce4e2759a3bcfa93941b6520c81538b4e1f3e0e4f460d917678793b9ee9d4f.js"
+    },
+    {
+      "path": "src/sandbox/runtime/devtools/SandboxScenarioController.js",
+      "bytes": 6321,
+      "sha256": "70fb19befb80736ca14e89cb862d62a269974f858c396e18c8ec6eea43107ee9",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/70/70fb19befb80736ca14e89cb862d62a269974f858c396e18c8ec6eea43107ee9.js"
+    },
+    {
+      "path": "src/sandbox/runtime/devtools/SandboxTimeController.js",
+      "bytes": 170,
+      "sha256": "bd6b1070eb4bdf5b523d19f7166374bde257df7d45884ef8aa630a18aa2fc046",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/bd/bd6b1070eb4bdf5b523d19f7166374bde257df7d45884ef8aa630a18aa2fc046.js"
+    },
+    {
+      "path": "src/sandbox/runtime/devtools/SandboxValidators.js",
+      "bytes": 451,
+      "sha256": "300a32363d6f0109586c103591613c00fa842ca0d05d6a10b715602a8c5cd1ae",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/30/300a32363d6f0109586c103591613c00fa842ca0d05d6a10b715602a8c5cd1ae.js"
+    },
+    {
+      "path": "src/sandbox/runtime/hud/SandboxHUDSystem.js",
+      "bytes": 470,
+      "sha256": "df735ad8394e29d8d4d64758ce78d24e754c68fb987fdc2a36fa97cc2e9e568f",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/df/df735ad8394e29d8d4d64758ce78d24e754c68fb987fdc2a36fa97cc2e9e568f.js"
+    },
+    {
+      "path": "src/sandbox/runtime/input/SandboxInputRouter.js",
+      "bytes": 272,
+      "sha256": "9ca106f15a6a29cf54f5ac3069ebe220c1b3fcb549d84951cb65d73459cdb27c",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/9c/9ca106f15a6a29cf54f5ac3069ebe220c1b3fcb549d84951cb65d73459cdb27c.js"
+    },
+    {
+      "path": "src/sandbox/runtime/stage/SandboxStageManager.js",
+      "bytes": 2765,
+      "sha256": "6d03bf20ffdea922447db5caa6c46331f9e7e554000fa21096c2fa1b295af90e",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/6d/6d03bf20ffdea922447db5caa6c46331f9e7e554000fa21096c2fa1b295af90e.js"
+    },
+    {
+      "path": "src/sandbox/runtime/state/SandboxStateManager.js",
+      "bytes": 6120,
+      "sha256": "f7f34efcbb5b54f72ad29aace9d330851be5317b9665984c342995c29bafaa93",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/f7/f7f34efcbb5b54f72ad29aace9d330851be5317b9665984c342995c29bafaa93.js"
+    },
+    {
+      "path": "src/shared/authored/RegistryOwnershipMap.js",
+      "bytes": 4185,
+      "sha256": "b274dad329b2f25cb0e9b2bca0efb4af4df2206a1090cce814d42fd7e7cc2c23",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/b2/b274dad329b2f25cb0e9b2bca0efb4af4df2206a1090cce814d42fd7e7cc2c23.js"
+    },
+    {
+      "path": "src/shared/authored/registries/SharedAbilityRegistry.js",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.js"
+    },
+    {
+      "path": "src/shared/authored/registries/SharedChamberArchetypeRegistry.js",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/e3/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855.js"
+    },
+    {
+      "path": "src/shared/authored/registries/SharedEntityRegistry.js",
+      "bytes": 2909,
+      "sha256": "37950a3e3783038a0723994e603beec70305090c05fb210e24cd9ecca68eb1b3",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/37/37950a3e3783038a0723994e603beec70305090c05fb210e24cd9ecca68eb1b3.js"
+    },
+    {
+      "path": "src/shared/authored/registries/SharedMaterialRegistry.js",
+      "bytes": 4496,
+      "sha256": "967af2c8f976c61a8cf9d9a1e177c7fbcf4e251ff85469ba68c8cb9ff60def77",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/96/967af2c8f976c61a8cf9d9a1e177c7fbcf4e251ff85469ba68c8cb9ff60def77.js"
+    },
+    {
+      "path": "src/shared/authored/registries/SharedNutrientRegistry.js",
+      "bytes": 2921,
+      "sha256": "615be8dff3b2bd29e8e035f3b4b1550ca90a2f92a4706c6eda77cfc2e2f80f09",
+      "archive": "BLOB_v4--01.zip",
+      "readable": "readable/61/615be8dff3b2bd29e8e035f3b4b1550ca90a2f92a4706c6eda77cfc2e2f80f09.js"
+    }
+  ],
+  "publishedReadablePathCount": 51,
+  "exclusions": [
+    {
+      "path": "database_docs/BLOB_Chamber_Implementation_Guide_v1.docx",
+      "bytes": 37995,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Chamber_Implementation_Workbook_v1.xlsx",
+      "bytes": 28533,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Chamber_Runtime_Binding_Guide_v1.docx",
+      "bytes": 38614,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Chamber_Runtime_Binding_Workbook_v1.xlsx",
+      "bytes": 22934,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_First_Slice_Filled_Binding_Pass_Guide_v1.docx",
+      "bytes": 37913,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_First_Slice_Filled_Binding_Pass_v1.xlsx",
+      "bytes": 25084,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Implementation_Workbook_Guide_v1.docx",
+      "bytes": 38811,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Master_Database_File_Scaffold_Guide_v1.docx",
+      "bytes": 37177,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Master_Database_File_Scaffold_v1.zip",
+      "bytes": 77435,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Master_Database_Guide_v1.docx",
+      "bytes": 38738,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Master_Database_v1.xlsm",
+      "bytes": 117881,
+      "reason": "unclassified-format"
+    },
+    {
+      "path": "database_docs/BLOB_Region_Implementation_Workbook_v1.xlsx",
+      "bytes": 34245,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Runtime_Code_Audit_Workbook_v1.xlsx",
+      "bytes": 20376,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Sandbox_Build_Guide_v1.docx",
+      "bytes": 38198,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Sandbox_Build_Guide_v2.docx",
+      "bytes": 38039,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Sandbox_Build_Workbook_v1.xlsx",
+      "bytes": 37629,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Sandbox_Build_Workbook_v2.xlsx",
+      "bytes": 25831,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Sandbox_Only_Scaffold_Guide_v1.docx",
+      "bytes": 37062,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Sandbox_Only_Scaffold_v1.zip",
+      "bytes": 48534,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Sandbox_Runtime_File_Path_Guide_v1.docx",
+      "bytes": 37819,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Sandbox_Runtime_File_Path_Workbook_v1.xlsx",
+      "bytes": 17382,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Sandbox_Starter_Pack_Guide_v1.docx",
+      "bytes": 37490,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Sandbox_Starter_Pack_v1.zip",
+      "bytes": 49861,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Slice_and_Sandbox_Master_Starter_Guide_v1.docx",
+      "bytes": 37235,
+      "reason": "embedded-archive-or-media-needs-review"
+    },
+    {
+      "path": "database_docs/BLOB_Slice_and_Sandbox_Master_Starter_v1.zip",
+      "bytes": 73284,
+      "reason": "embedded-archive-or-media-needs-review"
+    }
+  ],
+  "exclusionCounts": {
+    "embedded-archive-or-media-needs-review": 24,
+    "unclassified-format": 1
+  },
+  "availability": "local-prepared"
+}

@@ -1,0 +1,87 @@
+[
+  {
+    "companionBondId": "BND-CP-001",
+    "bondType": "Core + Orbiter",
+    "primaryParties": "player core + Guide/Witness/Pulse-Tender lines",
+    "formationMethod": "tuning, rites, repeated aid",
+    "bondBenefit": "access to memory, route insight, special synthesis",
+    "bondCost": "inherits orbiter bias and obligations",
+    "chemistryLink": "Between Signal, Orbiter Wick, Nerve Sap",
+    "regionBias": "Guide Threshold, Graveyard, Signal Plains",
+    "breakCondition": "betrayal, misuse of rites, rival coercion",
+    "longTermMark": "marks player with line-specific perception shift",
+    "notes": "main metaphysical companionship model",
+    "orbiterId": "ORB-001",
+    "orbiterLine": "Guide",
+    "orbiterLinks": [
+      {
+        "orbiterId": "ORB-001",
+        "orbiterLine": "Guide"
+      },
+      {
+        "orbiterId": "ORB-002",
+        "orbiterLine": "Witness / Grave Listener"
+      },
+      {
+        "orbiterId": "ORB-003",
+        "orbiterLine": "Pulse-Tender"
+      }
+    ],
+    "sourceSheet": "Companion_Bonds",
+    "truthStatus": "workbook_with_optional_orbiter_mapping"
+  },
+  {
+    "companionBondId": "BND-CP-002",
+    "bondType": "Core + Entity Ecology",
+    "primaryParties": "player core + local tenders / swarmlets",
+    "formationMethod": "feeding, protection, repeated ecology help",
+    "bondBenefit": "resource support, scouting, local route behavior change",
+    "bondCost": "dependency, ecological backlash, altered migration",
+    "chemistryLink": "Spore Milk, Tendon Sap, Pollination Thread",
+    "regionBias": "Surface Wake, Gathering Grounds, Core Choir Fields",
+    "breakCondition": "overharvest, predation, neglect",
+    "longTermMark": "region remembers player's ecological treatment",
+    "notes": "best for Shepherd / Mender play",
+    "orbiterId": "",
+    "orbiterLine": "",
+    "orbiterLinks": [],
+    "sourceSheet": "Companion_Bonds",
+    "truthStatus": "workbook_no_orbiter_mapping_required"
+  },
+  {
+    "companionBondId": "BND-CP-003",
+    "bondType": "Core + Relic",
+    "primaryParties": "player core + specific relic family",
+    "formationMethod": "interpretation, activation, pairing",
+    "bondBenefit": "new functions, memory access, threshold unlocking",
+    "bondCost": "residue bias, dormant threat stirring",
+    "chemistryLink": "Old Bond Flake, Residue Ash, Marrow Echo",
+    "regionBias": "Graveyard, Grave Expanse, Great Host Interior",
+    "breakCondition": "misreading, overuse, forced activation",
+    "longTermMark": "changes relic philosophy and ending drift",
+    "notes": "good for Grave-Reader / Channeler",
+    "orbiterId": "",
+    "orbiterLine": "",
+    "orbiterLinks": [],
+    "sourceSheet": "Companion_Bonds",
+    "truthStatus": "workbook_no_orbiter_mapping_required"
+  },
+  {
+    "companionBondId": "BND-CP-004",
+    "bondType": "Core + Core",
+    "primaryParties": "player core + rival/ally core",
+    "formationMethod": "truce, exchange, coercion, resonance",
+    "bondBenefit": "shared access, temporary field stability, mutual amplification",
+    "bondCost": "betrayal, domination risk, identity dilution",
+    "chemistryLink": "Confluence Reagent, Germ Crystal, Choir Dust",
+    "regionBias": "Helix Vista, Seed Exchange Chamber, Twin Strand Confluence",
+    "breakCondition": "domination attempt or path divergence",
+    "longTermMark": "shifts rival ladder and finale sequence possibilities",
+    "notes": "used sparingly for major relationships",
+    "orbiterId": "",
+    "orbiterLine": "",
+    "orbiterLinks": [],
+    "sourceSheet": "Companion_Bonds",
+    "truthStatus": "workbook_no_orbiter_mapping_required"
+  }
+]

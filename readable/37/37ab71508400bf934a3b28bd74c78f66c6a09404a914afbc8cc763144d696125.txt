@@ -1,0 +1,48 @@
+BLOB Sandbox Rebuild Starter
+
+This starter rebuild intentionally resets the sandbox around:
+- World
+- Region
+- Chamber
+- Chemistry
+- Camera
+
+What was carried forward:
+- Camera system foundation
+- JSON registry concept
+- Builder + HUD concept
+- Runtime movement / pulse baseline
+- 2D builder diagrams
+
+What was reset:
+- quadrant-first orchestration
+- shell/socket-first region meaning
+- bridge compatibility layers
+
+Main data source for breakdowns:
+- BLOB_World_Chemistry_Workbook_v1_45_refreshed.xlsx
+
+Current seeded workbook-backed registries:
+- acts
+- regions
+- materials
+- chemistry nutrients
+- chemistry recipes
+- entities
+- player abilities
+
+How to run:
+- open folder in VS Code
+- run Live Server on index.html
+
+Controls:
+- WASD move
+- Q pulse
+- drag mouse to orbit camera
+- mouse wheel zoom
+
+Next recommended passes:
+1. strengthen chamber customization into live stage changes
+2. expand chemistry tab into editable registries
+3. add entity/resource placement systems
+4. tie chemistry recipes to runtime world effects

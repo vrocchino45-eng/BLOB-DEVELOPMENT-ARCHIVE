@@ -1,0 +1,26 @@
+{
+  "authoritativeRegionCount": 22,
+  "nutrientCount": 12,
+  "verbCount": 9,
+  "recipeCount": 20,
+  "effectCount": 52,
+  "chemistryProgressionCount": 12,
+  "chemistryFailureStateCount": 8,
+  "regionChemistryRowCount": 11,
+  "resourceRegionMapRowCount": 24,
+  "unmatchedRegionReferences": [
+    {
+      "rowIndex": 3,
+      "regionName": "Graveyard Chamber",
+      "act": "ACT-01",
+      "recipeName": "Grave Thread",
+      "sourceSheet": "Region_Chemistry_Recipes"
+    }
+  ],
+  "truthStatus": "workbook_with_authoritative_region_mapping",
+  "notes": {
+    "effects": "derived_from_recipes_risks_and_progression",
+    "chemistryProgression": "direct_from_progression_sheet",
+    "chemistryFailureStates": "direct_from_failure_states_sheet"
+  }
+}

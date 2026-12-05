@@ -1,0 +1,13 @@
+{
+  "name": "blob-sandbox-v2",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:chemistry": "node tools/buildChemistryRegistry.mjs ./data/generated/workbook/workbook.export.json ./data/generated/chemistry",
+    "build:orbiters": "node tools/buildOrbiterRegistry.mjs ./data/generated/workbook/workbook.export.json ./data/generated/orbiters",
+    "build:ecology": "node tools/buildEcologyRegistry.mjs ./data/generated/workbook/workbook.export.json ./data/generated/ecology",
+    "build:world": "node tools/buildWorldRegistry.mjs ./data/generated/workbook/workbook.export.json ./data/generated/world",
+    "build:registries": "npm run build:chemistry && npm run build:orbiters"
+  }
+}

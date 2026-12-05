@@ -1,21 +1,21 @@
 {
-  "inventoryRoots": 59,
-  "inventoryFiles": 1348300,
-  "inventoryLogicalBytes": 111805852869,
-  "directPublishSourceGroups": 52,
-  "sourcePathMappings": 30790,
-  "directlyReadableSourcePathMappings": 30669,
-  "uniqueDirectReadableGitFiles": 3877,
-  "zipParts": 52,
-  "zipBytes": 126518613,
-  "uncompressedArchiveBytes": 848596719,
+  "inventoryRoots": 71,
+  "inventoryFiles": 1349722,
+  "inventoryLogicalBytes": 111826473099,
+  "directPublishSourceGroups": 64,
+  "sourcePathMappings": 32157,
+  "directlyReadableSourcePathMappings": 32034,
+  "uniqueDirectReadableGitFiles": 4709,
+  "zipParts": 64,
+  "zipBytes": 128889004,
+  "uncompressedArchiveBytes": 859168949,
   "status": "reviewed-tranche-complete; broader collection remains partial",
   "localInventory": {
     "uncompressedSHA256": "7633cea0b2fe91a079dff40c55fe96728b6b352ea0e33d29d07e3e3791fb0829",
     "archiveSHA256": "43971a12f2a0da32920288e7efaa40b052c13f414e7db29aed059f013758a991",
     "compressedBytes": 12707498,
     "uncompressedBytes": 158560984,
-    "scope": "Local candidate and exclusion path census. Sensitive path metadata stays local."
+    "scope": "59 matched top-level roots; nested 12-root counts are in traceableScopeRows"
   },
   "knownUnpublishedBundles": [
     {
@@ -1321,6 +1321,17 @@
       "outsideSelection": {}
     },
     {
+      "root": "BLOB_CLEAN_REFERENCE_FOLDER_PASS2",
+      "originalObservedFiles": 9,
+      "originalLogicalBytes": 22075,
+      "readErrors": 0,
+      "selectedFiles": 9,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
       "root": "BLOB_HC-031W1_54b792d5-5bf8-4942-b1ab-c0c675dbcc8d.json",
       "originalObservedFiles": 1,
       "originalLogicalBytes": 2784898,
@@ -1330,6 +1341,135 @@
       "inventoryExcluded": {},
       "selectedExclusions": {},
       "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_SANDBOX_V1_OPENWORLD",
+      "originalObservedFiles": 41,
+      "originalLogicalBytes": 279060,
+      "readErrors": 0,
+      "selectedFiles": 41,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_SANDBOX_V1_OPENWORLD_STABLE",
+      "originalObservedFiles": 31,
+      "originalLogicalBytes": 189902,
+      "readErrors": 0,
+      "selectedFiles": 31,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_SANDBOX_V2",
+      "originalObservedFiles": 66,
+      "originalLogicalBytes": 462893,
+      "readErrors": 0,
+      "selectedFiles": 66,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_SANDBOX_V2_CURRENT",
+      "originalObservedFiles": 66,
+      "originalLogicalBytes": 473656,
+      "readErrors": 0,
+      "selectedFiles": 66,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_SANDBOX_V3",
+      "originalObservedFiles": 141,
+      "originalLogicalBytes": 3663955,
+      "readErrors": 0,
+      "selectedFiles": 141,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_SANDBOX_V3_WORKBOOK_FULL_BUILD",
+      "originalObservedFiles": 114,
+      "originalLogicalBytes": 3051043,
+      "readErrors": 0,
+      "selectedFiles": 114,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_V1_Current_Project",
+      "originalObservedFiles": 126,
+      "originalLogicalBytes": 8205617,
+      "readErrors": 0,
+      "selectedFiles": 122,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {
+        "embedded-archive-or-media-needs-review": 4
+      },
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_V3_STABLE_REFERENCE_HUD",
+      "originalObservedFiles": 339,
+      "originalLogicalBytes": 700258,
+      "readErrors": 0,
+      "selectedFiles": 339,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_V3_Starter",
+      "originalObservedFiles": 336,
+      "originalLogicalBytes": 739223,
+      "readErrors": 0,
+      "selectedFiles": 336,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {},
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_v4",
+      "originalObservedFiles": 76,
+      "originalLogicalBytes": 1412323,
+      "readErrors": 0,
+      "selectedFiles": 51,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {
+        "embedded-archive-or-media-needs-review": 24,
+        "unclassified-format": 1
+      },
+      "outsideSelection": {}
+    },
+    {
+      "root": "BLOB_v4_REFERENCE",
+      "originalObservedFiles": 77,
+      "originalLogicalBytes": 1420225,
+      "readErrors": 0,
+      "selectedFiles": 51,
+      "status": "selected subset",
+      "inventoryExcluded": {},
+      "selectedExclusions": {
+        "embedded-archive-or-media-needs-review": 25,
+        "unclassified-format": 1
+      },
+      "outsideSelection": {}
     }
   ],
   "excludedFromSourceRoots": [
@@ -1337,7 +1477,8 @@
   ],
   "recordedScreeningDispositions": {
     "sensitive-name": 3,
-    "embedded-archive-or-media-needs-review": 7,
-    "image-outside-identified-project-evidence": 1
+    "embedded-archive-or-media-needs-review": 60,
+    "image-outside-identified-project-evidence": 1,
+    "unclassified-format": 2
   }
 }

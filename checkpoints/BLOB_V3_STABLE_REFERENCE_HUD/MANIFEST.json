@@ -1,0 +1,2403 @@
+{
+  "identity": "BLOB_V3_STABLE_REFERENCE_HUD",
+  "sourcePath": "E:/%E_USER_ROOT%/BLOB_V3_STABLE_REFERENCE_HUD",
+  "selectedSourcePaths": [
+    "E:/%E_USER_ROOT%/BLOB_V3_STABLE_REFERENCE_HUD"
+  ],
+  "selectionNote": "Confirmed nested project snapshot from the DEV-04A E: inventory. Parent is represented as %E_USER_ROOT%; its exact local mapping is recorded on E:.",
+  "dispositionsOutsideSelection": {},
+  "archives": [
+    {
+      "filename": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "files": 339,
+      "uncompressedBytes": 700258,
+      "compressedBytes": 258395,
+      "sha256": "47ebd9d716faa19001bb293a76c4277a458a33c421c9a52371849e8477c94770",
+      "verifiedExtractedMembers": 339,
+      "materializedMemberPaths": [
+        "README.md",
+        "src/world/WorldBootstrap.js"
+      ]
+    }
+  ],
+  "sourceRepositories": [],
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1115,
+      "sha256": "de9d944f2a747f3eba6ff72a887614c58fd02ba8945fd116fcd7952e803b6272",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/de/de9d944f2a747f3eba6ff72a887614c58fd02ba8945fd116fcd7952e803b6272.md"
+    },
+    {
+      "path": "README_STARTUP_SLICE.md",
+      "bytes": 335,
+      "sha256": "4de3779a397b2a3d6256a7207ef0da30001b860f0933e1f9c2d165f0236d15ed",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4d/4de3779a397b2a3d6256a7207ef0da30001b860f0933e1f9c2d165f0236d15ed.md"
+    },
+    {
+      "path": "index.html",
+      "bytes": 872,
+      "sha256": "96ef3f039c438c3f7c1ce0357f0d69ace37ceac39437e29a6e1e5f1f8c5163ac",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/96/96ef3f039c438c3f7c1ce0357f0d69ace37ceac39437e29a6e1e5f1f8c5163ac.html"
+    },
+    {
+      "path": "package.json",
+      "bytes": 249,
+      "sha256": "620dd47a319ceaa652e73900d196c89872c90351f7539855ca3fda5dc08faf3b",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/62/620dd47a319ceaa652e73900d196c89872c90351f7539855ca3fda5dc08faf3b.json"
+    },
+    {
+      "path": "styles.css",
+      "bytes": 12790,
+      "sha256": "bbecc17b93b90d0d2733ce4eb485aeb9509ea2061f43dee033454c70f3238e56",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/bb/bbecc17b93b90d0d2733ce4eb485aeb9509ea2061f43dee033454c70f3238e56.css"
+    },
+    {
+      "path": ".vscode/settings.json",
+      "bytes": 42,
+      "sha256": "d7c4c5969a13be89c26b96373e811c72455b9bcc938c3e2ee1de236c55773289",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d7/d7c4c5969a13be89c26b96373e811c72455b9bcc938c3e2ee1de236c55773289.json"
+    },
+    {
+      "path": "docs/BLOB_FLOW_CHART_SPEC.md",
+      "bytes": 6933,
+      "sha256": "790e3bca9ee1ca155660e136a0f109bbd6e4b917ac80a738a2f18efc266439f8",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/79/790e3bca9ee1ca155660e136a0f109bbd6e4b917ac80a738a2f18efc266439f8.md"
+    },
+    {
+      "path": "docs/BLOB_IMPLEMENTATION_RULES.md",
+      "bytes": 10549,
+      "sha256": "c41d486b6354439c4146b9630a54733731ee9754e120c7c58af7ecef3c188d7b",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/c4/c41d486b6354439c4146b9630a54733731ee9754e120c7c58af7ecef3c188d7b.md"
+    },
+    {
+      "path": "docs/BLOB_MASTER_SPEC_TABLE.md",
+      "bytes": 34749,
+      "sha256": "0a79a31d5b52a2c9acf7c65f1876172e73950d162611291d6bd0a72d0a221114",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/0a/0a79a31d5b52a2c9acf7c65f1876172e73950d162611291d6bd0a72d0a221114.md"
+    },
+    {
+      "path": "docs/BLOB_RUNTIME_RECOVERY_NOTES.md",
+      "bytes": 4229,
+      "sha256": "78f3e3f6ad2532623b97b6e16854d410bc7ac6e86e2506b7db660edf19c32094",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/78/78f3e3f6ad2532623b97b6e16854d410bc7ac6e86e2506b7db660edf19c32094.md"
+    },
+    {
+      "path": "docs/BLOB_RUNTIME_REGION_MAP.md",
+      "bytes": 6187,
+      "sha256": "fe0e548ec63a860c841ed6caf33c157b71c6e06b7430646465776a6d9465b6dd",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/fe/fe0e548ec63a860c841ed6caf33c157b71c6e06b7430646465776a6d9465b6dd.md"
+    },
+    {
+      "path": "docs/BLOB_RUNTIME_REPAIR_LOG.md",
+      "bytes": 5160,
+      "sha256": "6d3cd1b3a36a7ae1eea5c8b4345293d6594a0e85c9e56fc537bb9415bd90e421",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/6d/6d3cd1b3a36a7ae1eea5c8b4345293d6594a0e85c9e56fc537bb9415bd90e421.md"
+    },
+    {
+      "path": "docs/BLOB_RUNTIME_STABLE_REFERENCE.md",
+      "bytes": 4450,
+      "sha256": "b3df88857d20c5b402af5686d98d7c349dd4b233d1ff51f94c381c3e8ee10616",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b3/b3df88857d20c5b402af5686d98d7c349dd4b233d1ff51f94c381c3e8ee10616.md"
+    },
+    {
+      "path": "src/main.js",
+      "bytes": 73,
+      "sha256": "5a8decc408fd083617bf58a8da0f86f48fef3bdcc5686d0cf92041002a759343",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/5a/5a8decc408fd083617bf58a8da0f86f48fef3bdcc5686d0cf92041002a759343.js"
+    },
+    {
+      "path": "src/app/App.js",
+      "bytes": 607,
+      "sha256": "f161836b6e8790347c29a6e8406c619f3ce0c787b48c4677956e40a7ae1c8ecb",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f1/f161836b6e8790347c29a6e8406c619f3ce0c787b48c4677956e40a7ae1c8ecb.js"
+    },
+    {
+      "path": "src/authored/camera/ApertureFieldsCameraRegistry.js",
+      "bytes": 104,
+      "sha256": "6820b0488a22337dd436ba5bb16fbbd9ce0cabd79ea76b9a9dab07a61b9213d6",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/68/6820b0488a22337dd436ba5bb16fbbd9ce0cabd79ea76b9a9dab07a61b9213d6.js"
+    },
+    {
+      "path": "src/authored/camera/ArrivalShelfFieldsCameraRegistry.js",
+      "bytes": 108,
+      "sha256": "ad1ac8b6eec0e10c21150e406dc98f01d224970681748265f49b2ac8c1bbd5f4",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ad/ad1ac8b6eec0e10c21150e406dc98f01d224970681748265f49b2ac8c1bbd5f4.js"
+    },
+    {
+      "path": "src/authored/camera/BStrandThresholdCameraRegistry.js",
+      "bytes": 86,
+      "sha256": "6fb979198645c8dae4d86a93b81aaeed746734f073e6405540573dc33d51cf28",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/6f/6fb979198645c8dae4d86a93b81aaeed746734f073e6405540573dc33d51cf28.js"
+    },
+    {
+      "path": "src/authored/camera/BStrandThresholdEntityRegistry.js",
+      "bytes": 150,
+      "sha256": "ca0825b3cc7c030e1c2abaecbeee52b7fa545352b02da2bc0450e37c3a79443d",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ca/ca0825b3cc7c030e1c2abaecbeee52b7fa545352b02da2bc0450e37c3a79443d.js"
+    },
+    {
+      "path": "src/authored/camera/BeyondShellCameraRegistry.js",
+      "bytes": 101,
+      "sha256": "d88680e42fad24056ca85451cb8b0e37aaafee880741571825ad8bae5093887a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d8/d88680e42fad24056ca85451cb8b0e37aaafee880741571825ad8bae5093887a.js"
+    },
+    {
+      "path": "src/authored/camera/BloomPocketCameraRegistry.js",
+      "bytes": 141,
+      "sha256": "f6ef16532020d39d7bdd024b964a558c108c9083f908184820ff095ca8819296",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f6/f6ef16532020d39d7bdd024b964a558c108c9083f908184820ff095ca8819296.js"
+    },
+    {
+      "path": "src/authored/camera/ChargePocketCameraRegistry.js",
+      "bytes": 142,
+      "sha256": "4d53eaab82b3f82cc5a64877529a63e421b386002ab0c8a4d8afe6da8607578e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4d/4d53eaab82b3f82cc5a64877529a63e421b386002ab0c8a4d8afe6da8607578e.js"
+    },
+    {
+      "path": "src/authored/camera/CombThresholdCameraRegistry.js",
+      "bytes": 205,
+      "sha256": "037b1ba6f95378db5e92d9dd6108b293bea0e337206725b2e50e8f864430ef94",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/03/037b1ba6f95378db5e92d9dd6108b293bea0e337206725b2e50e8f864430ef94.js"
+    },
+    {
+      "path": "src/authored/camera/CoreChoirFieldsCameraRegistry.js",
+      "bytes": 105,
+      "sha256": "8aaaf651be294a2bb06fb99e409a4d1c2cd5895cf2a33f643576741177efd8d2",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/8a/8aaaf651be294a2bb06fb99e409a4d1c2cd5895cf2a33f643576741177efd8d2.js"
+    },
+    {
+      "path": "src/authored/camera/FilamentNestCameraRegistry.js",
+      "bytes": 102,
+      "sha256": "7c1111e5bb03a602c99fe06405a1f475140ab6808bb501151989ad733d75cffe",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/7c/7c1111e5bb03a602c99fe06405a1f475140ab6808bb501151989ad733d75cffe.js"
+    },
+    {
+      "path": "src/authored/camera/FinalIntegrationRouteCameraRegistry.js",
+      "bytes": 111,
+      "sha256": "d5a1685da104fbb058a6a7013f1d7c361cfd69420a8eb42b9ab650fd3c72cbb6",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d5/d5a1685da104fbb058a6a7013f1d7c361cfd69420a8eb42b9ab650fd3c72cbb6.js"
+    },
+    {
+      "path": "src/authored/camera/GatheringGroundsCameraRegistry.js",
+      "bytes": 106,
+      "sha256": "cc571b9b92de9007a1012cb459baf91134a65d5f156111802a5267e9c8bf8e5a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/cc/cc571b9b92de9007a1012cb459baf91134a65d5f156111802a5267e9c8bf8e5a.js"
+    },
+    {
+      "path": "src/authored/camera/GraveyardCameraRegistry.js",
+      "bytes": 99,
+      "sha256": "3bccf87ae814c985763c74df8305668f8ebde481c238aac8684e861281a82947",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/3b/3bccf87ae814c985763c74df8305668f8ebde481c238aac8684e861281a82947.js"
+    },
+    {
+      "path": "src/authored/camera/GreatHostInteriorCameraRegistry.js",
+      "bytes": 107,
+      "sha256": "59185268b303bc10df01b539d76a8ea57701c71bc9f6ee3ffcbc9310a153905d",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/59/59185268b303bc10df01b539d76a8ea57701c71bc9f6ee3ffcbc9310a153905d.js"
+    },
+    {
+      "path": "src/authored/camera/HelixVistaCameraRegistry.js",
+      "bytes": 100,
+      "sha256": "22617cdadb4adfc64162ffc2bc918492817e7d9afe69a42edd8db715df073c01",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/22/22617cdadb4adfc64162ffc2bc918492817e7d9afe69a42edd8db715df073c01.js"
+    },
+    {
+      "path": "src/authored/camera/HubCameraRegistry.js",
+      "bytes": 199,
+      "sha256": "99ffdd9e5f208c00f7107cbf1da29291fcb09bf97df79bc799fbefef181ef1f8",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/99/99ffdd9e5f208c00f7107cbf1da29291fcb09bf97df79bc799fbefef181ef1f8.js"
+    },
+    {
+      "path": "src/authored/camera/InorganicOceanStringsCameraRegistry.js",
+      "bytes": 111,
+      "sha256": "f92cfee7157e7b4793ba371c4b96a8ea0396f95277f9bf88a1e6ce747ec8a132",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f9/f92cfee7157e7b4793ba371c4b96a8ea0396f95277f9bf88a1e6ce747ec8a132.js"
+    },
+    {
+      "path": "src/authored/camera/InvertedShelfCameraRegistry.js",
+      "bytes": 103,
+      "sha256": "d5c0c173641b9eebdd48a26b032f45f927034390b4f2d993f870081b7015f25a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d5/d5c0c173641b9eebdd48a26b032f45f927034390b4f2d993f870081b7015f25a.js"
+    },
+    {
+      "path": "src/authored/camera/MembraneRidgesCameraRegistry.js",
+      "bytes": 104,
+      "sha256": "be2dc1ea594256168c7a9e4f26de397e0782a4681eba28d9d9a74556aaa9540b",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/be/be2dc1ea594256168c7a9e4f26de397e0782a4681eba28d9d9a74556aaa9540b.js"
+    },
+    {
+      "path": "src/authored/camera/MirroredApertureCameraRegistry.js",
+      "bytes": 106,
+      "sha256": "9578d511a14789722b36d5fad56821f323a04c1f73671b9ed8d2fafcd576c0d6",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/95/9578d511a14789722b36d5fad56821f323a04c1f73671b9ed8d2fafcd576c0d6.js"
+    },
+    {
+      "path": "src/authored/camera/OctaveLatticeCameraRegistry.js",
+      "bytes": 78,
+      "sha256": "b14d928918ad067852ccc87a1e5ed9fb7265ab1d64fc448abedb600e5ad2f34d",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b1/b14d928918ad067852ccc87a1e5ed9fb7265ab1d64fc448abedb600e5ad2f34d.js"
+    },
+    {
+      "path": "src/authored/camera/OctaveLatticeTextRegistry.js",
+      "bytes": 103,
+      "sha256": "fcbf6c3c66a49b6b78d47b99921ceea9913a57d1639675014236743ad9ffc4e5",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/fc/fcbf6c3c66a49b6b78d47b99921ceea9913a57d1639675014236743ad9ffc4e5.js"
+    },
+    {
+      "path": "src/authored/camera/OctaveSpineCameraRegistry.js",
+      "bytes": 101,
+      "sha256": "96a07ab579111c26fd4bf9c7815df1bc1206014842c5d7f631059e881c05d05a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/96/96a07ab579111c26fd4bf9c7815df1bc1206014842c5d7f631059e881c05d05a.js"
+    },
+    {
+      "path": "src/authored/camera/RebirthTransitionCameraRegistry.js",
+      "bytes": 253,
+      "sha256": "cbb11b6c38a294b995fcbe1f8aa7120a295866c7fce57afd566579d847c0d7fa",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/cb/cbb11b6c38a294b995fcbe1f8aa7120a295866c7fce57afd566579d847c0d7fa.js"
+    },
+    {
+      "path": "src/authored/camera/SeedExchangeChamberCameraRegistry.js",
+      "bytes": 91,
+      "sha256": "a58fcaafaefa46d7eb0d50767d4b967d4dd5286b36972c44f9fc699ec0a67bdf",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/a5/a58fcaafaefa46d7eb0d50767d4b967d4dd5286b36972c44f9fc699ec0a67bdf.js"
+    },
+    {
+      "path": "src/authored/camera/SeedExhangeChamberCameraRegistry.js",
+      "bytes": 151,
+      "sha256": "073c8b9291e0cdef56559f66fcb8e68f030b7468cfd6ab097e1a5c7d33f757c3",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/07/073c8b9291e0cdef56559f66fcb8e68f030b7468cfd6ab097e1a5c7d33f757c3.js"
+    },
+    {
+      "path": "src/authored/camera/ShellPocketCameraRegistry.js",
+      "bytes": 143,
+      "sha256": "d824edc23948c6cdb868ebecad1162b271b0afda2e967d7955b36c150b141c2a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d8/d824edc23948c6cdb868ebecad1162b271b0afda2e967d7955b36c150b141c2a.js"
+    },
+    {
+      "path": "src/authored/camera/SignalPlainsCameraRegistry.js",
+      "bytes": 76,
+      "sha256": "a918b4b83070ac0093fb6046856d496caf839a782ff99ec7a569544350c29e47",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/a9/a918b4b83070ac0093fb6046856d496caf839a782ff99ec7a569544350c29e47.js"
+    },
+    {
+      "path": "src/authored/camera/SignalPlainsTextRegistry.js",
+      "bytes": 102,
+      "sha256": "f78051f96d57b7e01dd3d52ea090579cd059a73742aaa5a67ab31c7620a47621",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f7/f78051f96d57b7e01dd3d52ea090579cd059a73742aaa5a67ab31c7620a47621.js"
+    },
+    {
+      "path": "src/authored/camera/SiltBurrowsCameraRegistry.js",
+      "bytes": 141,
+      "sha256": "7374b83e000576c7ceb00ea5882b7a964e877ab903bb42a46bc6ebbeb25bc2b2",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/73/7374b83e000576c7ceb00ea5882b7a964e877ab903bb42a46bc6ebbeb25bc2b2.js"
+    },
+    {
+      "path": "src/authored/camera/StartupCameraRegistry.js",
+      "bytes": 320,
+      "sha256": "1e669c0c2066200261056c77fdf899d467ecb6a6420304747f56e50aa19b0a11",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/1e/1e669c0c2066200261056c77fdf899d467ecb6a6420304747f56e50aa19b0a11.js"
+    },
+    {
+      "path": "src/authored/camera/StaticMarshCameraRegistry.js",
+      "bytes": 101,
+      "sha256": "999f2c5de901dd93908591ac0e8f0438eee6379ac5212e57ae9066f0390b1c9e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/99/999f2c5de901dd93908591ac0e8f0438eee6379ac5212e57ae9066f0390b1c9e.js"
+    },
+    {
+      "path": "src/authored/camera/ThresholdCameraRegistry.js",
+      "bytes": 328,
+      "sha256": "d9a6647d3d3a55177f226f82121997287cf9ff6c1cebc4906f05d35a3ade60b6",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d9/d9a6647d3d3a55177f226f82121997287cf9ff6c1cebc4906f05d35a3ade60b6.js"
+    },
+    {
+      "path": "src/authored/camera/TwinStrandConfluenceCameraRegistry.js",
+      "bytes": 110,
+      "sha256": "44f55d7c684783aae88230f3b1e4fed0127c4dba79a70041f8724007a788cb8f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/44/44f55d7c684783aae88230f3b1e4fed0127c4dba79a70041f8724007a788cb8f.js"
+    },
+    {
+      "path": "src/authored/camera/VascularCameraRegistry.js",
+      "bytes": 138,
+      "sha256": "e03e040908654502a45187852bb58f3dc74d1ada0bc5fdf2378747c55ab2c8fd",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/e0/e03e040908654502a45187852bb58f3dc74d1ada0bc5fdf2378747c55ab2c8fd.js"
+    },
+    {
+      "path": "src/authored/entities/ArrivalShelfFieldsEntityRegistry.js",
+      "bytes": 279,
+      "sha256": "e8278cf8e45b1f96b47ba5f6ada915e053131a56d99b4b81bdaaea901f741db7",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/e8/e8278cf8e45b1f96b47ba5f6ada915e053131a56d99b4b81bdaaea901f741db7.js"
+    },
+    {
+      "path": "src/authored/entities/BStrandThresholdEntityRegistry.js",
+      "bytes": 170,
+      "sha256": "d742112c982167dc349777f3f022814559c5d97da69120c1d4cff1f7108d241c",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d7/d742112c982167dc349777f3f022814559c5d97da69120c1d4cff1f7108d241c.js"
+    },
+    {
+      "path": "src/authored/entities/BeyondShellEntityRegistry.js",
+      "bytes": 389,
+      "sha256": "3a69448370082aabe126dc35e27dad53a2626642703ab9c871f135328ec5226f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/3a/3a69448370082aabe126dc35e27dad53a2626642703ab9c871f135328ec5226f.js"
+    },
+    {
+      "path": "src/authored/entities/BloomPocketEntityRegistry.js",
+      "bytes": 157,
+      "sha256": "28071b0d07d7dbfcf58f58591460595a5021e93211b1d49b772bd467c311b572",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/28/28071b0d07d7dbfcf58f58591460595a5021e93211b1d49b772bd467c311b572.js"
+    },
+    {
+      "path": "src/authored/entities/ChargePocketEntityRegistry.js",
+      "bytes": 158,
+      "sha256": "540acb21e3f2494aaa1c8dadf4f486fa7ee384a1b9dd6ced9428d8c5d3ffc566",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/54/540acb21e3f2494aaa1c8dadf4f486fa7ee384a1b9dd6ced9428d8c5d3ffc566.js"
+    },
+    {
+      "path": "src/authored/entities/CoreChoirFieldsEntityRegistry.js",
+      "bytes": 402,
+      "sha256": "f37eee1ad8046999ffe90eb3933775b5c906e1b1394cc8d97d83618b15b590d7",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f3/f37eee1ad8046999ffe90eb3933775b5c906e1b1394cc8d97d83618b15b590d7.js"
+    },
+    {
+      "path": "src/authored/entities/FilamentNestEntityRegistry.js",
+      "bytes": 385,
+      "sha256": "b83f6b4cf956a6d90ccacfb301eb4395f925055215bf3a4a85ce1225daddb4cb",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b8/b83f6b4cf956a6d90ccacfb301eb4395f925055215bf3a4a85ce1225daddb4cb.js"
+    },
+    {
+      "path": "src/authored/entities/FinalIntegrationRouteEntityRegistry.js",
+      "bytes": 409,
+      "sha256": "5a0393ea6829c258e2c86c13e137f13aa56184adbad3f8c917aaadeffbf1966b",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/5a/5a0393ea6829c258e2c86c13e137f13aa56184adbad3f8c917aaadeffbf1966b.js"
+    },
+    {
+      "path": "src/authored/entities/GatheringGroundsEntityRegistry.js",
+      "bytes": 358,
+      "sha256": "645f9a479e334e9b7a8289e2bdf578f13b38ada442ec741e89595550edfd56bb",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/64/645f9a479e334e9b7a8289e2bdf578f13b38ada442ec741e89595550edfd56bb.js"
+    },
+    {
+      "path": "src/authored/entities/GraveyardEntityRegistry.js",
+      "bytes": 260,
+      "sha256": "a8717541007db544f6b0f4321e07dfcaa661c7cad7b31bf8cca4fc07f9aae64d",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/a8/a8717541007db544f6b0f4321e07dfcaa661c7cad7b31bf8cca4fc07f9aae64d.js"
+    },
+    {
+      "path": "src/authored/entities/GreatHostInteriorEntityRegistry.js",
+      "bytes": 399,
+      "sha256": "d8eb31cc0b0109e4fb950d20ede09447323a8ba9a1306bab55e44b130717ffae",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d8/d8eb31cc0b0109e4fb950d20ede09447323a8ba9a1306bab55e44b130717ffae.js"
+    },
+    {
+      "path": "src/authored/entities/HelixVistaEntityRegistry.js",
+      "bytes": 274,
+      "sha256": "6b9ca82a73bd8ccbb3500334b3365518d77140a17bb0a743bc9c9cc842deda1c",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/6b/6b9ca82a73bd8ccbb3500334b3365518d77140a17bb0a743bc9c9cc842deda1c.js"
+    },
+    {
+      "path": "src/authored/entities/InorganicOceanStringsEntityRegistry.js",
+      "bytes": 399,
+      "sha256": "3b51370390bc2706298f4a8b5f412ebc57a2d43194d4c6250f92eaed4c72cb5c",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/3b/3b51370390bc2706298f4a8b5f412ebc57a2d43194d4c6250f92eaed4c72cb5c.js"
+    },
+    {
+      "path": "src/authored/entities/InvertedShelfEntityRegistry.js",
+      "bytes": 275,
+      "sha256": "d73293606a4295075a0f0331b1c2213747c7ebc555c2fce04eeaff03d43f0ec8",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d7/d73293606a4295075a0f0331b1c2213747c7ebc555c2fce04eeaff03d43f0ec8.js"
+    },
+    {
+      "path": "src/authored/entities/MembraneRidgesEntityRegistry.js",
+      "bytes": 272,
+      "sha256": "05524231279937c2d2d03250d94dedf9634642453e96fa754fd6f8703044d514",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/05/05524231279937c2d2d03250d94dedf9634642453e96fa754fd6f8703044d514.js"
+    },
+    {
+      "path": "src/authored/entities/MirroredApertureEntityRegistry.js",
+      "bytes": 299,
+      "sha256": "90d7c67154cf2accf6e1e9f2b14530e2ea2bbb962ed861e12feb3ab6c28601cc",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/90/90d7c67154cf2accf6e1e9f2b14530e2ea2bbb962ed861e12feb3ab6c28601cc.js"
+    },
+    {
+      "path": "src/authored/entities/OctaveLatticeEntityRegistry.js",
+      "bytes": 396,
+      "sha256": "9e3eddae0efa48fa599a7d0fe983cbf3ca7a35d869f9d33453cba67fcf18fd59",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/9e/9e3eddae0efa48fa599a7d0fe983cbf3ca7a35d869f9d33453cba67fcf18fd59.js"
+    },
+    {
+      "path": "src/authored/entities/OctaveSpineEntityRegistry.js",
+      "bytes": 399,
+      "sha256": "b8053f6f0a72cebafb835dd101e4e0019b2c88d5f98fab3431272dc1629780e3",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b8/b8053f6f0a72cebafb835dd101e4e0019b2c88d5f98fab3431272dc1629780e3.js"
+    },
+    {
+      "path": "src/authored/entities/SeedExchangeChamberEntityRegistry.js",
+      "bytes": 276,
+      "sha256": "288073da09161f74a5f21184e946c1ad33ea335fe369673139567f4fc959f987",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/28/288073da09161f74a5f21184e946c1ad33ea335fe369673139567f4fc959f987.js"
+    },
+    {
+      "path": "src/authored/entities/ShellPocketEntityRegistry.js",
+      "bytes": 155,
+      "sha256": "b438eb7654d797f2f3f007531c7c8bedbe1707983c46ef04263618d3f592cb56",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b4/b438eb7654d797f2f3f007531c7c8bedbe1707983c46ef04263618d3f592cb56.js"
+    },
+    {
+      "path": "src/authored/entities/SignalPlainsEntityRegistry.js",
+      "bytes": 275,
+      "sha256": "d7daa14b51e99b6c0113069364bae5c14c4c904428e7ea3d53904b57cdd52141",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d7/d7daa14b51e99b6c0113069364bae5c14c4c904428e7ea3d53904b57cdd52141.js"
+    },
+    {
+      "path": "src/authored/entities/SiltBurrowsEntityRegistry.js",
+      "bytes": 153,
+      "sha256": "cf3405c6184b0d6934655e80532e3cf750d17a39c1aeaf658e1f150f0ad43eae",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/cf/cf3405c6184b0d6934655e80532e3cf750d17a39c1aeaf658e1f150f0ad43eae.js"
+    },
+    {
+      "path": "src/authored/entities/StartupEntityRegistry.js",
+      "bytes": 190,
+      "sha256": "a87be7a93045ef40bec6cc62ab00610d2333785fe6d6ff2142d6fc967dcf55fd",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/a8/a87be7a93045ef40bec6cc62ab00610d2333785fe6d6ff2142d6fc967dcf55fd.js"
+    },
+    {
+      "path": "src/authored/entities/StaticMarshEntityRegistry.js",
+      "bytes": 284,
+      "sha256": "03b4cae9bd971c8bbc14331634005a311ca952e87a666791dba1aa81d1d87d86",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/03/03b4cae9bd971c8bbc14331634005a311ca952e87a666791dba1aa81d1d87d86.js"
+    },
+    {
+      "path": "src/authored/entities/TwinStrandConfluenceEntityRegistry.js",
+      "bytes": 417,
+      "sha256": "f40332a8960da8ec7e3c3920bc31f61bbd7ef4cd087679dd63c11bf17cca3d3f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f4/f40332a8960da8ec7e3c3920bc31f61bbd7ef4cd087679dd63c11bf17cca3d3f.js"
+    },
+    {
+      "path": "src/authored/entities/VascularEntityRegistry.js",
+      "bytes": 152,
+      "sha256": "8a6e25b82a88770d265e6b845cc1b0d4b824dfce83c733d532733cbabc2c0ae4",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/8a/8a6e25b82a88770d265e6b845cc1b0d4b824dfce83c733d532733cbabc2c0ae4.js"
+    },
+    {
+      "path": "src/authored/flow/ArrivalShelfFieldsFlowRegistry.js",
+      "bytes": 99,
+      "sha256": "e4750505462133b8da9f0d007135651b26c49734f5de32dcf94f65698ec7eac8",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/e4/e4750505462133b8da9f0d007135651b26c49734f5de32dcf94f65698ec7eac8.js"
+    },
+    {
+      "path": "src/authored/flow/BStrandThresholdFlowRegistry.js",
+      "bytes": 78,
+      "sha256": "72b17563ac917fedc9d2c64fa1a8fae84b3834403a8d01170ff6aa004f929a1f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/72/72b17563ac917fedc9d2c64fa1a8fae84b3834403a8d01170ff6aa004f929a1f.js"
+    },
+    {
+      "path": "src/authored/flow/BeyondShellFlowRegistry.js",
+      "bytes": 91,
+      "sha256": "9d28d4b1e307e8f8ceb02f242379c3c1ac2e3e855a1b47d4f9ab184a36c13cd5",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/9d/9d28d4b1e307e8f8ceb02f242379c3c1ac2e3e855a1b47d4f9ab184a36c13cd5.js"
+    },
+    {
+      "path": "src/authored/flow/BloomPocketFlowRegistry.js",
+      "bytes": 124,
+      "sha256": "e5baaed3098427351fd27ec43a279540d37f9538cf97a47ca8202b945275cfd7",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/e5/e5baaed3098427351fd27ec43a279540d37f9538cf97a47ca8202b945275cfd7.js"
+    },
+    {
+      "path": "src/authored/flow/ChargePocketFlowRegistry.js",
+      "bytes": 126,
+      "sha256": "623db5709551542baf3076be2bc30d0ba137435a7d35d174cc625cd0d291a7a8",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/62/623db5709551542baf3076be2bc30d0ba137435a7d35d174cc625cd0d291a7a8.js"
+    },
+    {
+      "path": "src/authored/flow/CombThresholdFlowRegistry.js",
+      "bytes": 131,
+      "sha256": "252f096c77e3dd21c1b526543f50de29cd08e069bb519ea91be8d43dad2e854f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/25/252f096c77e3dd21c1b526543f50de29cd08e069bb519ea91be8d43dad2e854f.js"
+    },
+    {
+      "path": "src/authored/flow/CoreChoirFieldsFlowRegistry.js",
+      "bytes": 95,
+      "sha256": "f282d4bb71a5aec62917577732d8b95d4ea004efc8b80194fd485506132d5667",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f2/f282d4bb71a5aec62917577732d8b95d4ea004efc8b80194fd485506132d5667.js"
+    },
+    {
+      "path": "src/authored/flow/FilamentNestFlowRegistry.js",
+      "bytes": 95,
+      "sha256": "01f3fd83274070978833b713fdbcbb244f66f99e936435136d2990b7f210580f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/01/01f3fd83274070978833b713fdbcbb244f66f99e936435136d2990b7f210580f.js"
+    },
+    {
+      "path": "src/authored/flow/FinalIntegrationRouteFlowRegistry.js",
+      "bytes": 107,
+      "sha256": "5f97a7ba803080d323fb69d99c7b2dfd7c9f0a3f253de3c2fe23a2169616b9ba",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/5f/5f97a7ba803080d323fb69d99c7b2dfd7c9f0a3f253de3c2fe23a2169616b9ba.js"
+    },
+    {
+      "path": "src/authored/flow/GatheringGroundsFlowRegistry.js",
+      "bytes": 95,
+      "sha256": "8116ff33e06cdebdfa060b0aae06443bfb65609cbf20854ddd900cf4ea0561de",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/81/8116ff33e06cdebdfa060b0aae06443bfb65609cbf20854ddd900cf4ea0561de.js"
+    },
+    {
+      "path": "src/authored/flow/GraveyardFlowRegistry.js",
+      "bytes": 123,
+      "sha256": "dd26a0d8604a7ffe4f7f1976b8d9368d0cc466faad66bd0985207b0cb61ca2fc",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/dd/dd26a0d8604a7ffe4f7f1976b8d9368d0cc466faad66bd0985207b0cb61ca2fc.js"
+    },
+    {
+      "path": "src/authored/flow/GreatHostInteriorFlowRegistry.js",
+      "bytes": 96,
+      "sha256": "ff7621bdf5256d119f9194d11646c2e87dd5c709f0f09274e04c24a6d0ead800",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ff/ff7621bdf5256d119f9194d11646c2e87dd5c709f0f09274e04c24a6d0ead800.js"
+    },
+    {
+      "path": "src/authored/flow/HelixVistaFlowRegistry.js",
+      "bytes": 90,
+      "sha256": "f806371e1ed76d4b8a527bbf9713f3737fcadde621d74b20d7d56d564553c701",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f8/f806371e1ed76d4b8a527bbf9713f3737fcadde621d74b20d7d56d564553c701.js"
+    },
+    {
+      "path": "src/authored/flow/HubGatekeepingFlowRegistry.js",
+      "bytes": 438,
+      "sha256": "d03b8eded50b0521945ea9b3bbf311fb29e10cf32d3f0ca1da058e3e155d9903",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d0/d03b8eded50b0521945ea9b3bbf311fb29e10cf32d3f0ca1da058e3e155d9903.js"
+    },
+    {
+      "path": "src/authored/flow/HubReturnFlowRegistry.js",
+      "bytes": 368,
+      "sha256": "79b5623b64f8d24fee9fe5fae72814fbabb5dd83ecb23a97ae39b239ab572509",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/79/79b5623b64f8d24fee9fe5fae72814fbabb5dd83ecb23a97ae39b239ab572509.js"
+    },
+    {
+      "path": "src/authored/flow/InorganicOceanStringsFlowRegistry.js",
+      "bytes": 102,
+      "sha256": "18363e3ec67a1012e7520ebe417306b38cfe20d02b40ca75e9c112684f89e86f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/18/18363e3ec67a1012e7520ebe417306b38cfe20d02b40ca75e9c112684f89e86f.js"
+    },
+    {
+      "path": "src/authored/flow/InvertedShelfFlowRegistry.js",
+      "bytes": 92,
+      "sha256": "14edacabc6f9eeadfad6a346da8d916ea65bad9adf7f4ae907b461be0552c1fb",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/14/14edacabc6f9eeadfad6a346da8d916ea65bad9adf7f4ae907b461be0552c1fb.js"
+    },
+    {
+      "path": "src/authored/flow/MembraneRidgesFlowRegistry.js",
+      "bytes": 94,
+      "sha256": "84c83da5bbcdbc70250f179c514b91d88f734b4f880a673f47593bf5fdabfa9c",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/84/84c83da5bbcdbc70250f179c514b91d88f734b4f880a673f47593bf5fdabfa9c.js"
+    },
+    {
+      "path": "src/authored/flow/MirroredApertureFlowRegistry.js",
+      "bytes": 97,
+      "sha256": "3125ad112cd577e6ad70521eb032e2b27cab922b045f73d68d32bf659c4933ac",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/31/3125ad112cd577e6ad70521eb032e2b27cab922b045f73d68d32bf659c4933ac.js"
+    },
+    {
+      "path": "src/authored/flow/OctaveLatticeFlowRegistry.js",
+      "bytes": 95,
+      "sha256": "b64a9b70daa558f98acc36951b528a44b75d32a15ff811d6a6f69e36229984df",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b6/b64a9b70daa558f98acc36951b528a44b75d32a15ff811d6a6f69e36229984df.js"
+    },
+    {
+      "path": "src/authored/flow/OctaveSpineFlowRegistry.js",
+      "bytes": 92,
+      "sha256": "fce08dc1cee705882b3900631553a2b11d242ca0ab0c89b149569016393a5c30",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/fc/fce08dc1cee705882b3900631553a2b11d242ca0ab0c89b149569016393a5c30.js"
+    },
+    {
+      "path": "src/authored/flow/PostRebirthRouteRegistry.js",
+      "bytes": 464,
+      "sha256": "5f859906c8829fe88aa2ca90b3a22144afcdb818651db2039a49a07289864336",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/5f/5f859906c8829fe88aa2ca90b3a22144afcdb818651db2039a49a07289864336.js"
+    },
+    {
+      "path": "src/authored/flow/RebirthFlowRegistry.js",
+      "bytes": 511,
+      "sha256": "11919172f38a80ba4a792ecc952c35b1deeaadf61e6b3c83859041f8799477fd",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/11/11919172f38a80ba4a792ecc952c35b1deeaadf61e6b3c83859041f8799477fd.js"
+    },
+    {
+      "path": "src/authored/flow/RebirthTransitionFlowRegistry.js",
+      "bytes": 263,
+      "sha256": "6e8d44540d442b140689a4155e1336b5f708c881f89d9319e31c90354dcdfafe",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/6e/6e8d44540d442b140689a4155e1336b5f708c881f89d9319e31c90354dcdfafe.js"
+    },
+    {
+      "path": "src/authored/flow/RouteConsequenceFlowRegistry.js",
+      "bytes": 372,
+      "sha256": "76f6319126da1a0cb4de344eeecf36d266f84999558477db3d462787a650ea30",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/76/76f6319126da1a0cb4de344eeecf36d266f84999558477db3d462787a650ea30.js"
+    },
+    {
+      "path": "src/authored/flow/SeedExchangeChamberFlowRegistry.js",
+      "bytes": 102,
+      "sha256": "4ecf3ef893b25dbb1122b95ac4e6c294a08f024887ef85f478fd2149dc3c9dda",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4e/4ecf3ef893b25dbb1122b95ac4e6c294a08f024887ef85f478fd2149dc3c9dda.js"
+    },
+    {
+      "path": "src/authored/flow/ShellPocketFlowRegistry.js",
+      "bytes": 124,
+      "sha256": "46d8255cb37af62e921b315b3f4b833fcaaecf67f9f731ac767dfc66560a1211",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/46/46d8255cb37af62e921b315b3f4b833fcaaecf67f9f731ac767dfc66560a1211.js"
+    },
+    {
+      "path": "src/authored/flow/SignalPlainsFlowRegistry.js",
+      "bytes": 93,
+      "sha256": "51936e2c96154d47a66949b36c9c250e342f4cb99e2e40c0356246c252db69b3",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/51/51936e2c96154d47a66949b36c9c250e342f4cb99e2e40c0356246c252db69b3.js"
+    },
+    {
+      "path": "src/authored/flow/SiltBurrowsFlowRegistry.js",
+      "bytes": 129,
+      "sha256": "ea092990e9601d58f84fd1ff5453f21622c7be0f35a29f1833c83f3497aeac5d",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ea/ea092990e9601d58f84fd1ff5453f21622c7be0f35a29f1833c83f3497aeac5d.js"
+    },
+    {
+      "path": "src/authored/flow/StartupFlowRegistry.js",
+      "bytes": 361,
+      "sha256": "3af6e12b0e9200c41cff69051204e289f124f22b60d337709e3e9637c3ee7807",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/3a/3af6e12b0e9200c41cff69051204e289f124f22b60d337709e3e9637c3ee7807.js"
+    },
+    {
+      "path": "src/authored/flow/StaticMarshFlowRegistry.js",
+      "bytes": 92,
+      "sha256": "52dee9c5cd7db5cb03b1842513d17def4efecd458e32ee0213c0c238f16d78df",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/52/52dee9c5cd7db5cb03b1842513d17def4efecd458e32ee0213c0c238f16d78df.js"
+    },
+    {
+      "path": "src/authored/flow/ThresholdFlowRegistry.js",
+      "bytes": 529,
+      "sha256": "00a4214e8bf257daef533196b5cb0b24a1e6e95b5a878b9b5fa18144619786d7",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/00/00a4214e8bf257daef533196b5cb0b24a1e6e95b5a878b9b5fa18144619786d7.js"
+    },
+    {
+      "path": "src/authored/flow/TwinStrandConfluenceFlowRegistry.js",
+      "bytes": 105,
+      "sha256": "fbc43313b712b3ece2d4f4c68fc89cf88474cf17ea9fbd30901a166bbb81e1cf",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/fb/fbc43313b712b3ece2d4f4c68fc89cf88474cf17ea9fbd30901a166bbb81e1cf.js"
+    },
+    {
+      "path": "src/authored/flow/VascularFlowRegistry.js",
+      "bytes": 125,
+      "sha256": "8f59168ed0eae8f11c4b861d18f876434b11b1b7b9bc5ad241bcc4158e452e7d",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/8f/8f59168ed0eae8f11c4b861d18f876434b11b1b7b9bc5ad241bcc4158e452e7d.js"
+    },
+    {
+      "path": "src/authored/text/ApertureFieldsTextRegistry.js",
+      "bytes": 279,
+      "sha256": "da92585fc4052757e6a8e05d3d8798f3efc2a43ce8a88a538e5182e83a0abc8a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/da/da92585fc4052757e6a8e05d3d8798f3efc2a43ce8a88a538e5182e83a0abc8a.js"
+    },
+    {
+      "path": "src/authored/text/ArrivalShelfFieldsTextRegistry.js",
+      "bytes": 426,
+      "sha256": "3db9a3c6da065683f8a3ff091b56c6f775fd599fe1003a794c0465d36b915e0a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/3d/3db9a3c6da065683f8a3ff091b56c6f775fd599fe1003a794c0465d36b915e0a.js"
+    },
+    {
+      "path": "src/authored/text/BStrandThresholdTextRegistry.js",
+      "bytes": 481,
+      "sha256": "e83c4b995f9e2556d77f779a56ccba4acb11bc842710c067fcfffc27b85a03ec",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/e8/e83c4b995f9e2556d77f779a56ccba4acb11bc842710c067fcfffc27b85a03ec.js"
+    },
+    {
+      "path": "src/authored/text/BeyondShellTextRegistry.js",
+      "bytes": 479,
+      "sha256": "8b5c665f5eae07eae286d250c835f8fa1109b14dcc555055de0155b8577f6b3e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/8b/8b5c665f5eae07eae286d250c835f8fa1109b14dcc555055de0155b8577f6b3e.js"
+    },
+    {
+      "path": "src/authored/text/BloomPocketTextRegistry.js",
+      "bytes": 434,
+      "sha256": "0c0e91a8069e6d5b58531a0d4b8566a1ae05e442dd91e5090b127cea3697f9ea",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/0c/0c0e91a8069e6d5b58531a0d4b8566a1ae05e442dd91e5090b127cea3697f9ea.js"
+    },
+    {
+      "path": "src/authored/text/ChargePocketTextRegistry.js",
+      "bytes": 445,
+      "sha256": "d0cd67a47e57778b1f48de54fc581135c83034611f39fea0d0816a3a2b76bdf9",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d0/d0cd67a47e57778b1f48de54fc581135c83034611f39fea0d0816a3a2b76bdf9.js"
+    },
+    {
+      "path": "src/authored/text/CombThresholdTextRegistry.js",
+      "bytes": 260,
+      "sha256": "b01f61ebb12b3e044e12053c05b99292dd1127f8b45ba3c1ff1d820c5c917ddb",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b0/b01f61ebb12b3e044e12053c05b99292dd1127f8b45ba3c1ff1d820c5c917ddb.js"
+    },
+    {
+      "path": "src/authored/text/CoreChoirFieldsTextRegistry.js",
+      "bytes": 503,
+      "sha256": "9c37f24579055ff4e21efb333cd029cc5e0b205220995c52e8b78ba74a3fa66f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/9c/9c37f24579055ff4e21efb333cd029cc5e0b205220995c52e8b78ba74a3fa66f.js"
+    },
+    {
+      "path": "src/authored/text/FilamentNestTextRegistry.js",
+      "bytes": 457,
+      "sha256": "53807e7be0dd79e7f61854a853d67d591e80ec92fab1b136ebc3a60c5199b6ff",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/53/53807e7be0dd79e7f61854a853d67d591e80ec92fab1b136ebc3a60c5199b6ff.js"
+    },
+    {
+      "path": "src/authored/text/FinalIntegrationRouteTextRegistry.js",
+      "bytes": 534,
+      "sha256": "7409cc3a2bd350bf090fe9e1a4df839dff5e4b4e3041237ba00446284fa46b13",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/74/7409cc3a2bd350bf090fe9e1a4df839dff5e4b4e3041237ba00446284fa46b13.js"
+    },
+    {
+      "path": "src/authored/text/GatheringGroundsTextRegistry.js",
+      "bytes": 443,
+      "sha256": "9c3d3cd2aaf202fa0a1e7356bd7fab68c4466e124205e835caf67227ea491980",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/9c/9c3d3cd2aaf202fa0a1e7356bd7fab68c4466e124205e835caf67227ea491980.js"
+    },
+    {
+      "path": "src/authored/text/GraveyardTextRegistry.js",
+      "bytes": 514,
+      "sha256": "e47d458de7734e776bb3d668a5c4ed4ebf2df70606b849e499a00d4a15785c6a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/e4/e47d458de7734e776bb3d668a5c4ed4ebf2df70606b849e499a00d4a15785c6a.js"
+    },
+    {
+      "path": "src/authored/text/GreatHostInteriorTextRegistry.js",
+      "bytes": 535,
+      "sha256": "28cd0c7e409c728d7bafbe9bd22309df099bdc5fd505787c30e56bf40babc688",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/28/28cd0c7e409c728d7bafbe9bd22309df099bdc5fd505787c30e56bf40babc688.js"
+    },
+    {
+      "path": "src/authored/text/HelixVistaTextRegistry.js",
+      "bytes": 441,
+      "sha256": "9694beecf168a4282c4ae7dabae331f93364bea4f2484979a8eab4486dea1e99",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/96/9694beecf168a4282c4ae7dabae331f93364bea4f2484979a8eab4486dea1e99.js"
+    },
+    {
+      "path": "src/authored/text/HubGatekeepingTextRegistry.js",
+      "bytes": 680,
+      "sha256": "a74464d04b29a6bde869fc963890f5ee7c1df78fba3186026614c497fc4737d4",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/a7/a74464d04b29a6bde869fc963890f5ee7c1df78fba3186026614c497fc4737d4.js"
+    },
+    {
+      "path": "src/authored/text/HubReturnTextRegistry.js",
+      "bytes": 679,
+      "sha256": "4a6751cd2dd73b0dadabfa9001a559cfcaf7d129ea4c4cdb77811481d4929672",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4a/4a6751cd2dd73b0dadabfa9001a559cfcaf7d129ea4c4cdb77811481d4929672.js"
+    },
+    {
+      "path": "src/authored/text/HubTextRegistry.js",
+      "bytes": 278,
+      "sha256": "dc9889d4c4dcb7e48dcfa4ba464b1c08b2fd0ee2b1db1c28ccec5ce3f7f466dc",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/dc/dc9889d4c4dcb7e48dcfa4ba464b1c08b2fd0ee2b1db1c28ccec5ce3f7f466dc.js"
+    },
+    {
+      "path": "src/authored/text/InorganicOceanStringsTextRegistry.js",
+      "bytes": 543,
+      "sha256": "3d82c91f6c863029f2a049c4af4d4c71cd05dc953a38e29bb588ed7af7d86fc9",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/3d/3d82c91f6c863029f2a049c4af4d4c71cd05dc953a38e29bb588ed7af7d86fc9.js"
+    },
+    {
+      "path": "src/authored/text/InvertedShelfTextRegistry.js",
+      "bytes": 448,
+      "sha256": "f5b6ee4a8d6e4fc6793b547139cabaa8052e6dd2fe049e143f001b91d5ad9e93",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f5/f5b6ee4a8d6e4fc6793b547139cabaa8052e6dd2fe049e143f001b91d5ad9e93.js"
+    },
+    {
+      "path": "src/authored/text/MembraneRidgesTextRegistry.js",
+      "bytes": 464,
+      "sha256": "7c14caae36824e30b1807f9d2de90b40d93bc54bc280b2a3abd1eba118ffa0f8",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/7c/7c14caae36824e30b1807f9d2de90b40d93bc54bc280b2a3abd1eba118ffa0f8.js"
+    },
+    {
+      "path": "src/authored/text/MirroredApertureTextRegistry.js",
+      "bytes": 479,
+      "sha256": "fc168e7dd7ffa572e878500aca8aa7b47787421fd63ddf919817a4cea175d4d2",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/fc/fc168e7dd7ffa572e878500aca8aa7b47787421fd63ddf919817a4cea175d4d2.js"
+    },
+    {
+      "path": "src/authored/text/OctaveLatticeTextRegistry.js",
+      "bytes": 489,
+      "sha256": "4741b2f19f6a255f3c0d821e965efd1f6b9c4062ec41589a8ef857b2d8d2a5e7",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/47/4741b2f19f6a255f3c0d821e965efd1f6b9c4062ec41589a8ef857b2d8d2a5e7.js"
+    },
+    {
+      "path": "src/authored/text/OctaveSpineTextRegistry.js",
+      "bytes": 471,
+      "sha256": "16d8dee359b8328afa95b0e2242cdb59631c6453491781642bf1858a3ee7b17e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/16/16d8dee359b8328afa95b0e2242cdb59631c6453491781642bf1858a3ee7b17e.js"
+    },
+    {
+      "path": "src/authored/text/PostRebirthRouteTextRegistry.js",
+      "bytes": 1343,
+      "sha256": "2951c039c7f2bffa7241317ec3af89abaa64d3289dd1303777792695b28317fc",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/29/2951c039c7f2bffa7241317ec3af89abaa64d3289dd1303777792695b28317fc.js"
+    },
+    {
+      "path": "src/authored/text/RebirthTextRegistry.js",
+      "bytes": 601,
+      "sha256": "d05a08e7f9c98273fb3e200e286f388f12a28ead826775cae5595cada2b70554",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d0/d05a08e7f9c98273fb3e200e286f388f12a28ead826775cae5595cada2b70554.js"
+    },
+    {
+      "path": "src/authored/text/RouteConsequenceTextRegistry.js",
+      "bytes": 729,
+      "sha256": "aa365b050bbe06345c99aa38c2e41d7b87c5b78246ea75fe6b949292361e7c9d",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/aa/aa365b050bbe06345c99aa38c2e41d7b87c5b78246ea75fe6b949292361e7c9d.js"
+    },
+    {
+      "path": "src/authored/text/SeedExchangeChamberTextRegistry.js",
+      "bytes": 483,
+      "sha256": "3cba6b549a7893a323cdd901b651f513259d15d992a05b39997465c8b06eeccb",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/3c/3cba6b549a7893a323cdd901b651f513259d15d992a05b39997465c8b06eeccb.js"
+    },
+    {
+      "path": "src/authored/text/ShellPocketTextRegistry.js",
+      "bytes": 430,
+      "sha256": "aab210936634da838a36548ec6bb3e10f4f1ccc22e5a847638c9195f0b669eb6",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/aa/aab210936634da838a36548ec6bb3e10f4f1ccc22e5a847638c9195f0b669eb6.js"
+    },
+    {
+      "path": "src/authored/text/SignalPlainsTextRegistry.js",
+      "bytes": 449,
+      "sha256": "0430f3fa361c298559ef648fb726af3b7622528f69f7881c263db49dd26e1fd9",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/04/0430f3fa361c298559ef648fb726af3b7622528f69f7881c263db49dd26e1fd9.js"
+    },
+    {
+      "path": "src/authored/text/SiltBurrowsTextRegistry.js",
+      "bytes": 412,
+      "sha256": "b8bbba5c9a114dafb4acbc1cd803051a4b019e0ee6b823424f2fe7687bdcee65",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b8/b8bbba5c9a114dafb4acbc1cd803051a4b019e0ee6b823424f2fe7687bdcee65.js"
+    },
+    {
+      "path": "src/authored/text/StartupTextRegistry.js",
+      "bytes": 315,
+      "sha256": "7ac3f91e19c1731c0563821a9b9214edf2d0211666b59bd4ea9a4c84d3d9e799",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/7a/7ac3f91e19c1731c0563821a9b9214edf2d0211666b59bd4ea9a4c84d3d9e799.js"
+    },
+    {
+      "path": "src/authored/text/StaticMarshTextRegistry.js",
+      "bytes": 466,
+      "sha256": "df9987a9f6bfe2a7c2dfe2025cf39a6b356a525395538cc49cb67da159a865f8",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/df/df9987a9f6bfe2a7c2dfe2025cf39a6b356a525395538cc49cb67da159a865f8.js"
+    },
+    {
+      "path": "src/authored/text/ThresholdTextRegistry.js",
+      "bytes": 380,
+      "sha256": "324ad7092f427e867e5ad2ed6a1a2dd7bb2b77092c7fc80db5db72f9c198f402",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/32/324ad7092f427e867e5ad2ed6a1a2dd7bb2b77092c7fc80db5db72f9c198f402.js"
+    },
+    {
+      "path": "src/authored/text/TwinStrandConfluenceTextRegistry.js",
+      "bytes": 505,
+      "sha256": "a8212b2282a47ad2178a6595c7a00283e8cf9fffb7827e7d29781b2d251f3498",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/a8/a8212b2282a47ad2178a6595c7a00283e8cf9fffb7827e7d29781b2d251f3498.js"
+    },
+    {
+      "path": "src/authored/text/VascularTextRegistry.js",
+      "bytes": 400,
+      "sha256": "1c7c7131513c8f826c082d787a862bd858b5ad7fcd028f7e07e799247e4a27f2",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/1c/1c7c7131513c8f826c082d787a862bd858b5ad7fcd028f7e07e799247e4a27f2.js"
+    },
+    {
+      "path": "src/authored/world/ApertureFieldsRegistry.js",
+      "bytes": 718,
+      "sha256": "7dcdfb45da34af71926127a4f4d4d8925fc3be6938f87ffe38f46cc7e78439c3",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/7d/7dcdfb45da34af71926127a4f4d4d8925fc3be6938f87ffe38f46cc7e78439c3.js"
+    },
+    {
+      "path": "src/authored/world/ArrivalShelfFieldsRegistry.js",
+      "bytes": 786,
+      "sha256": "e31d8824a51a0c4b151b05b4009cac43e9da9a693821d632f8ecf67a89f6419d",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/e3/e31d8824a51a0c4b151b05b4009cac43e9da9a693821d632f8ecf67a89f6419d.js"
+    },
+    {
+      "path": "src/authored/world/BStrandThresholdRegistry.js",
+      "bytes": 466,
+      "sha256": "41b5adfd1b6492a85e335eb643669acd41933a482386ab88b0be5dac52c4f264",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/41/41b5adfd1b6492a85e335eb643669acd41933a482386ab88b0be5dac52c4f264.js"
+    },
+    {
+      "path": "src/authored/world/BeyondShellRegistry.js",
+      "bytes": 862,
+      "sha256": "4e243515061a20cce503cbf96cf98b339a3960cd85ab0a933940ba6df5d8a447",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4e/4e243515061a20cce503cbf96cf98b339a3960cd85ab0a933940ba6df5d8a447.js"
+    },
+    {
+      "path": "src/authored/world/BloomPocketRegistry.js",
+      "bytes": 880,
+      "sha256": "a9ff2721b7065c6623bc3bcd987bd19746b6d3c92d1dec325dc0b7256cbc002a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/a9/a9ff2721b7065c6623bc3bcd987bd19746b6d3c92d1dec325dc0b7256cbc002a.js"
+    },
+    {
+      "path": "src/authored/world/ChargePocketRegistry.js",
+      "bytes": 897,
+      "sha256": "a21dac80d85622446dbc1c26442afa54960539d54349e1a49c68606f3c225050",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/a2/a21dac80d85622446dbc1c26442afa54960539d54349e1a49c68606f3c225050.js"
+    },
+    {
+      "path": "src/authored/world/CombThresholdRegistry.js",
+      "bytes": 538,
+      "sha256": "b708d49e6394a29cb30088068a999ae9e34721ecc2be4bff9ee01cee435e46a7",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b7/b708d49e6394a29cb30088068a999ae9e34721ecc2be4bff9ee01cee435e46a7.js"
+    },
+    {
+      "path": "src/authored/world/CoreChoirFieldsRegistry.js",
+      "bytes": 842,
+      "sha256": "a24ff77f69288be0cd68c47e0d1af415b555e6896fc9bec449400b4aea07571c",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/a2/a24ff77f69288be0cd68c47e0d1af415b555e6896fc9bec449400b4aea07571c.js"
+    },
+    {
+      "path": "src/authored/world/FilamentNestRegistry.js",
+      "bytes": 844,
+      "sha256": "4f87b70c15a5b63336ec2907257200097e65d73130db32691337325610b120f6",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4f/4f87b70c15a5b63336ec2907257200097e65d73130db32691337325610b120f6.js"
+    },
+    {
+      "path": "src/authored/world/FinalIntegrationRouteRegistry.js",
+      "bytes": 868,
+      "sha256": "1ca773824846b300e76f499a96f63733e718dde0ea948a68342dca9cf3ea8e47",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/1c/1ca773824846b300e76f499a96f63733e718dde0ea948a68342dca9cf3ea8e47.js"
+    },
+    {
+      "path": "src/authored/world/GatheringGroundsRegistry.js",
+      "bytes": 783,
+      "sha256": "7f30b317d1a2f1f69161ac000118a5f993c6f27762a7161542ca361bdb57e849",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/7f/7f30b317d1a2f1f69161ac000118a5f993c6f27762a7161542ca361bdb57e849.js"
+    },
+    {
+      "path": "src/authored/world/GraveyardRegistry.js",
+      "bytes": 602,
+      "sha256": "eae7f25caea5cac8bdd905717b9c11a1ce68b17c0753206c85fc85d26ff74fe7",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ea/eae7f25caea5cac8bdd905717b9c11a1ce68b17c0753206c85fc85d26ff74fe7.js"
+    },
+    {
+      "path": "src/authored/world/GraveyardRouteRegistry.js",
+      "bytes": 980,
+      "sha256": "99cb5df4b2fa2bbc26c240f510411f489db32dd94edd2c11fb5e4a35d9d1371e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/99/99cb5df4b2fa2bbc26c240f510411f489db32dd94edd2c11fb5e4a35d9d1371e.js"
+    },
+    {
+      "path": "src/authored/world/GreatHostInteriorRegistry.js",
+      "bytes": 850,
+      "sha256": "04c4faa68eb19d2bc86dab44da50ab4249081af37caf133b77604da1b99ce6a3",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/04/04c4faa68eb19d2bc86dab44da50ab4249081af37caf133b77604da1b99ce6a3.js"
+    },
+    {
+      "path": "src/authored/world/GuideThresholdRegistry.js",
+      "bytes": 378,
+      "sha256": "641979e1c93d30f09f3ca82247e60df58f47bc5f9e23be63ffefee341c0df8d9",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/64/641979e1c93d30f09f3ca82247e60df58f47bc5f9e23be63ffefee341c0df8d9.js"
+    },
+    {
+      "path": "src/authored/world/HelixVistaRegistry.js",
+      "bytes": 756,
+      "sha256": "35f17424336b80064ed27751e19bc9d9378558c9c4a72ac3e9ab71d5b463835a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/35/35f17424336b80064ed27751e19bc9d9378558c9c4a72ac3e9ab71d5b463835a.js"
+    },
+    {
+      "path": "src/authored/world/HubChamberRegistry.js",
+      "bytes": 585,
+      "sha256": "a8329921b99dc746059bdb4bbe99cb23dc95f22ed5a37ff6f39212db98705870",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/a8/a8329921b99dc746059bdb4bbe99cb23dc95f22ed5a37ff6f39212db98705870.js"
+    },
+    {
+      "path": "src/authored/world/HubConsequenceRegistry.js",
+      "bytes": 327,
+      "sha256": "7f286fb263073cd13ece23d3c078197abfd2a62f11c6e5eed7477b08446984ed",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/7f/7f286fb263073cd13ece23d3c078197abfd2a62f11c6e5eed7477b08446984ed.js"
+    },
+    {
+      "path": "src/authored/world/HubGatekeepingRegistry.js",
+      "bytes": 529,
+      "sha256": "1a6fa06b8d32e3ad66c6b1bbcdc1e51203839ed4017b8baa01432fe13d2fa2d8",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/1a/1a6fa06b8d32e3ad66c6b1bbcdc1e51203839ed4017b8baa01432fe13d2fa2d8.js"
+    },
+    {
+      "path": "src/authored/world/HubReturnRegistry.js",
+      "bytes": 298,
+      "sha256": "a48bf1dcb83495d3417f4b532561cfec814d2902aa29e95622669e15060b321b",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/a4/a48bf1dcb83495d3417f4b532561cfec814d2902aa29e95622669e15060b321b.js"
+    },
+    {
+      "path": "src/authored/world/InorganicOceanStringsRegistry.js",
+      "bytes": 857,
+      "sha256": "54e3477748d78b8a2c70408344a83d21d0c2e549b73292baf8b3d2e641e97cc6",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/54/54e3477748d78b8a2c70408344a83d21d0c2e549b73292baf8b3d2e641e97cc6.js"
+    },
+    {
+      "path": "src/authored/world/InvertedShelfRegistry.js",
+      "bytes": 695,
+      "sha256": "e45c0ba88aeec38eb4a80eff6caa1f759a0377872a8ed8486704a5a0c1299e69",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/e4/e45c0ba88aeec38eb4a80eff6caa1f759a0377872a8ed8486704a5a0c1299e69.js"
+    },
+    {
+      "path": "src/authored/world/MembraneRidgesRegistry.js",
+      "bytes": 764,
+      "sha256": "0d19d3dfd908f1bf730e18d888e9c41989c4abbcbbff29b43d643a1a08a4c053",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/0d/0d19d3dfd908f1bf730e18d888e9c41989c4abbcbbff29b43d643a1a08a4c053.js"
+    },
+    {
+      "path": "src/authored/world/MirroredApertureRegistry.js",
+      "bytes": 795,
+      "sha256": "c108d0481c5684ae5872cef6237d22db5a94e86ecb48c2b255ab74cc8035970f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/c1/c108d0481c5684ae5872cef6237d22db5a94e86ecb48c2b255ab74cc8035970f.js"
+    },
+    {
+      "path": "src/authored/world/OctaveLatticeRegistry.js",
+      "bytes": 773,
+      "sha256": "692fb5da838b083b3c4a28abf9ad92a5b75c85274662900d290c582afd3ff3dc",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/69/692fb5da838b083b3c4a28abf9ad92a5b75c85274662900d290c582afd3ff3dc.js"
+    },
+    {
+      "path": "src/authored/world/OctaveSpineRegistry.js",
+      "bytes": 841,
+      "sha256": "0afbd86bf10d4f028ee6c23b1049cfda0011cc6d1535843ee70cbeb6950e1f2e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/0a/0afbd86bf10d4f028ee6c23b1049cfda0011cc6d1535843ee70cbeb6950e1f2e.js"
+    },
+    {
+      "path": "src/authored/world/RebirthSurfaceRegistry.js",
+      "bytes": 165,
+      "sha256": "336229e50d159e701cba27ef89ee448162e9c7574fb5a5268f168fb09c460fa1",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/33/336229e50d159e701cba27ef89ee448162e9c7574fb5a5268f168fb09c460fa1.js"
+    },
+    {
+      "path": "src/authored/world/RebornGraveyardRegistry.js",
+      "bytes": 343,
+      "sha256": "911803d1fce2718d6941ccaf099d3c627ac10f4d6c975b4e8b3238926669a1ae",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/91/911803d1fce2718d6941ccaf099d3c627ac10f4d6c975b4e8b3238926669a1ae.js"
+    },
+    {
+      "path": "src/authored/world/RebornSiltRegistry.js",
+      "bytes": 341,
+      "sha256": "21601bca8cf19c40dc0fad0cb438dc22df71f74ca5f746579e055c022feaeeae",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/21/21601bca8cf19c40dc0fad0cb438dc22df71f74ca5f746579e055c022feaeeae.js"
+    },
+    {
+      "path": "src/authored/world/RebornVascularRegistry.js",
+      "bytes": 80,
+      "sha256": "c97500f3ca7534268b7dea0b7ec506f0fa286592fe86091eba78bb41b9b16d10",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/c9/c97500f3ca7534268b7dea0b7ec506f0fa286592fe86091eba78bb41b9b16d10.js"
+    },
+    {
+      "path": "src/authored/world/SeedExchangeChamberRegistry.js",
+      "bytes": 725,
+      "sha256": "dc6f0bd3938724f133b5ca2face4cc859f5aedb0a155eb03aea119ca94d4c884",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/dc/dc6f0bd3938724f133b5ca2face4cc859f5aedb0a155eb03aea119ca94d4c884.js"
+    },
+    {
+      "path": "src/authored/world/ShellPocketRegistry.js",
+      "bytes": 885,
+      "sha256": "c401ec51d62e18ff41b30c36f4231c95923b49fa6dbe53e0d116f5eeca506fcd",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/c4/c401ec51d62e18ff41b30c36f4231c95923b49fa6dbe53e0d116f5eeca506fcd.js"
+    },
+    {
+      "path": "src/authored/world/SignalPlainsRegistry.js",
+      "bytes": 781,
+      "sha256": "b29e91bfc071ba2a9ce613aa6dc52198e12267606f90577eb8039de408d8187e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b2/b29e91bfc071ba2a9ce613aa6dc52198e12267606f90577eb8039de408d8187e.js"
+    },
+    {
+      "path": "src/authored/world/SiltBurrowsRegistry.js",
+      "bytes": 976,
+      "sha256": "f127544ff36175f76383ad1cdb335ae716eabfbb2c4ea37a46f01cb02c09f09f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f1/f127544ff36175f76383ad1cdb335ae716eabfbb2c4ea37a46f01cb02c09f09f.js"
+    },
+    {
+      "path": "src/authored/world/StaticMarshRegistry.js",
+      "bytes": 685,
+      "sha256": "3339e31665ca422c460c79add70bef07988fb0a225f68cd9a5b12cded3d20946",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/33/3339e31665ca422c460c79add70bef07988fb0a225f68cd9a5b12cded3d20946.js"
+    },
+    {
+      "path": "src/authored/world/TutorialSurfaceRegistry.js",
+      "bytes": 82,
+      "sha256": "2bac878420aded7b8c8427ba06f5eb4dcd1a9734c894411753a883669fdbb967",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/2b/2bac878420aded7b8c8427ba06f5eb4dcd1a9734c894411753a883669fdbb967.js"
+    },
+    {
+      "path": "src/authored/world/TwinStrandConfluenceRegistry.js",
+      "bytes": 724,
+      "sha256": "7345d0ef0213616554051ac313596953c4f72e519515aa073f107da903a290cc",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/73/7345d0ef0213616554051ac313596953c4f72e519515aa073f107da903a290cc.js"
+    },
+    {
+      "path": "src/authored/world/VascularRouteRegistry.js",
+      "bytes": 1006,
+      "sha256": "1e4ead426143c9eb3e383083b7145b1cc090f268203304b68f1004b7e2d4e650",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/1e/1e4ead426143c9eb3e383083b7145b1cc090f268203304b68f1004b7e2d4e650.js"
+    },
+    {
+      "path": "src/camera/CameraModeRegistry.js",
+      "bytes": 106,
+      "sha256": "1d1f7765834df699d4a6644dd5f1bad77201ad4892a676ae7bc71583b5c9a0e8",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/1d/1d1f7765834df699d4a6644dd5f1bad77201ad4892a676ae7bc71583b5c9a0e8.js"
+    },
+    {
+      "path": "src/camera/CameraRig.js",
+      "bytes": 590,
+      "sha256": "c7cb6b2474434591beb30cf62663842c159e59fd6135ea2f652dc35c3c153e95",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/c7/c7cb6b2474434591beb30cf62663842c159e59fd6135ea2f652dc35c3c153e95.js"
+    },
+    {
+      "path": "src/camera/CameraTransitionSystem.js",
+      "bytes": 172,
+      "sha256": "31e0d0e4c4d1de25c196898040cc3034e73817c3d4966213235dbc0938f683d4",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/31/31e0d0e4c4d1de25c196898040cc3034e73817c3d4966213235dbc0938f683d4.js"
+    },
+    {
+      "path": "src/core/Engine.js",
+      "bytes": 1416,
+      "sha256": "bff2ee0e338782d48c8c43a2d6e068f7a751b36feb3133b05ac81bfd0cac696c",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/bf/bff2ee0e338782d48c8c43a2d6e068f7a751b36feb3133b05ac81bfd0cac696c.js"
+    },
+    {
+      "path": "src/core/InputManager.js",
+      "bytes": 561,
+      "sha256": "8a79582fe3026eaa0012d2c16e9deb9cdc81b66c81b118cff29f71b3e36e2beb",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/8a/8a79582fe3026eaa0012d2c16e9deb9cdc81b66c81b118cff29f71b3e36e2beb.js"
+    },
+    {
+      "path": "src/core/Time.js",
+      "bytes": 297,
+      "sha256": "227e543f216da39a08d417602b08fe2a96f12aba1f5553dc1ad9e6b153115fd5",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/22/227e543f216da39a08d417602b08fe2a96f12aba1f5553dc1ad9e6b153115fd5.js"
+    },
+    {
+      "path": "src/debug/DebugOverlay.js",
+      "bytes": 1160,
+      "sha256": "060de1e11ed5c67c83d3e1c021caa40b1152ff35811993351f12fdd47e7dea44",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/06/060de1e11ed5c67c83d3e1c021caa40b1152ff35811993351f12fdd47e7dea44.js"
+    },
+    {
+      "path": "src/debug/DevPanel.js",
+      "bytes": 9589,
+      "sha256": "4e3f4364a4e9d0a51816652217426c5842a298f5475df7ca3a600206d7af1398",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4e/4e3f4364a4e9d0a51816652217426c5842a298f5475df7ca3a600206d7af1398.js"
+    },
+    {
+      "path": "src/entities/EntityManager.js",
+      "bytes": 985,
+      "sha256": "125bae6313a63d0d7d3ad5a56ff6abf813a7918959064ae58b0914173955cf74",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/12/125bae6313a63d0d7d3ad5a56ff6abf813a7918959064ae58b0914173955cf74.js"
+    },
+    {
+      "path": "src/entities/GathererEntity.js",
+      "bytes": 724,
+      "sha256": "87139194eb15dd70ec8d664426a655e90df9466c8625fe0d6bcdf1a853efc283",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/87/87139194eb15dd70ec8d664426a655e90df9466c8625fe0d6bcdf1a853efc283.js"
+    },
+    {
+      "path": "src/entities/GuideEntity.js",
+      "bytes": 725,
+      "sha256": "b784135d04e5162301266cbaff94dfd7caa12a73b261c62c642640d3117a0a07",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b7/b784135d04e5162301266cbaff94dfd7caa12a73b261c62c642640d3117a0a07.js"
+    },
+    {
+      "path": "src/game/Game.js",
+      "bytes": 3024,
+      "sha256": "363f550c3eab3c36e52e4751d4f39bc8fc58b5c29a40d593aa7dad2636f2f488",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/36/363f550c3eab3c36e52e4751d4f39bc8fc58b5c29a40d593aa7dad2636f2f488.js"
+    },
+    {
+      "path": "src/game/GameStateManager.js",
+      "bytes": 460,
+      "sha256": "7571e889600a07ec413b8856eab4006631aeca0f09bf8ace73d97d4e2615f90f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/75/7571e889600a07ec413b8856eab4006631aeca0f09bf8ace73d97d4e2615f90f.js"
+    },
+    {
+      "path": "src/player/PlayerCore.js",
+      "bytes": 746,
+      "sha256": "12b63981a4d3cabd1a91e54328acfbfe0b2daa4a99b7a7d56e9e3464432f9ca7",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/12/12b63981a4d3cabd1a91e54328acfbfe0b2daa4a99b7a7d56e9e3464432f9ca7.js"
+    },
+    {
+      "path": "src/player/PlayerMovementSystem.js",
+      "bytes": 685,
+      "sha256": "d6657792a2d3085a01497b167850d418a0f0d7b87de197d4c62f81a0ab1bebaa",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d6/d6657792a2d3085a01497b167850d418a0f0d7b87de197d4c62f81a0ab1bebaa.js"
+    },
+    {
+      "path": "src/player/PlayerState.js",
+      "bytes": 100,
+      "sha256": "af690fd12ab0a72ee43b619f4a147e4f71f9c94705b66014392c41ecf0523708",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/af/af690fd12ab0a72ee43b619f4a147e4f71f9c94705b66014392c41ecf0523708.js"
+    },
+    {
+      "path": "src/runtime/PlayerRuntimeSpineSlice.js",
+      "bytes": 4449,
+      "sha256": "edd7898fb0f293ca6d849a83c4bac1cd2689ed62d4f9af2da68053793c623554",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ed/edd7898fb0f293ca6d849a83c4bac1cd2689ed62d4f9af2da68053793c623554.js"
+    },
+    {
+      "path": "src/runtime/debug/ScenarioLabMerge.js",
+      "bytes": 527,
+      "sha256": "039a2f7584b8bf402f2e0aed9727285fe3a7a3c6376a20e7b805dceb4027f768",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/03/039a2f7584b8bf402f2e0aed9727285fe3a7a3c6376a20e7b805dceb4027f768.js"
+    },
+    {
+      "path": "src/runtime/debug/ScenarioLabState.js",
+      "bytes": 1746,
+      "sha256": "5e87af731a62864be5292fd7192642a0426dc5a0a8892a07af5dee40e268e0d1",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/5e/5e87af731a62864be5292fd7192642a0426dc5a0a8892a07af5dee40e268e0d1.js"
+    },
+    {
+      "path": "src/runtime/player/AbsorptionSystem.js",
+      "bytes": 3416,
+      "sha256": "ceb1dc6b881fd8df61e5be794d5f1003ee21e0bbb577559387390f2de3ea373e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ce/ceb1dc6b881fd8df61e5be794d5f1003ee21e0bbb577559387390f2de3ea373e.js"
+    },
+    {
+      "path": "src/runtime/player/CoreExpressionSystem.js",
+      "bytes": 3827,
+      "sha256": "337605439c8d17b7d395188cfad954d64ce70b554954be6eec5a4b5be386db67",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/33/337605439c8d17b7d395188cfad954d64ce70b554954be6eec5a4b5be386db67.js"
+    },
+    {
+      "path": "src/runtime/player/CraftingTraceSystem.js",
+      "bytes": 3084,
+      "sha256": "54ccc2724fee102e00aca39d12e1168602f591247507617af336ac0754199c86",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/54/54ccc2724fee102e00aca39d12e1168602f591247507617af336ac0754199c86.js"
+    },
+    {
+      "path": "src/runtime/player/LoadoutSystem.js",
+      "bytes": 2575,
+      "sha256": "9e06bec1cfc055ef340433f843b7afdaffe14fe8fee0243ba3c7d473abfe6bf6",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/9e/9e06bec1cfc055ef340433f843b7afdaffe14fe8fee0243ba3c7d473abfe6bf6.js"
+    },
+    {
+      "path": "src/runtime/player/ObjectiveLatticeSystem.js",
+      "bytes": 24658,
+      "sha256": "3c9470c05f4b54338cffca2c8bdcbd7c80c93fc130693b75c07769e31f5b643f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/3c/3c9470c05f4b54338cffca2c8bdcbd7c80c93fc130693b75c07769e31f5b643f.js"
+    },
+    {
+      "path": "src/runtime/player/OrbiterAffinitySystem.js",
+      "bytes": 2901,
+      "sha256": "e2d02a161dbd854ed1811ccff8b522e259319f2e93bf8b6a1eb7ddc59808b3a9",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/e2/e2d02a161dbd854ed1811ccff8b522e259319f2e93bf8b6a1eb7ddc59808b3a9.js"
+    },
+    {
+      "path": "src/runtime/player/PlayerCoreSystem.js",
+      "bytes": 6952,
+      "sha256": "b2f8308c52d96734b7ebb1f031a89b2583a234deeacf063c6b66ebd2ba9956b3",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b2/b2f8308c52d96734b7ebb1f031a89b2583a234deeacf063c6b66ebd2ba9956b3.js"
+    },
+    {
+      "path": "src/runtime/player/RelicTraceSystem.js",
+      "bytes": 3583,
+      "sha256": "bcf10e4e2da90eb733a4bfe3e37e57be227513851a861251bb84efe5d498c015",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/bc/bcf10e4e2da90eb733a4bfe3e37e57be227513851a861251bb84efe5d498c015.js"
+    },
+    {
+      "path": "src/runtime/progression/DiscoveryStateSystem.js",
+      "bytes": 10849,
+      "sha256": "2aa944a07b0e10e150ea21dcbdc24ee98e198d9fad9a6b3757225e6e840bbcea",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/2a/2aa944a07b0e10e150ea21dcbdc24ee98e198d9fad9a6b3757225e6e840bbcea.js"
+    },
+    {
+      "path": "src/runtime/regions/CurrentRegionContext.js",
+      "bytes": 30390,
+      "sha256": "d09b642136592dee09786dc12ebcbb9d88db6a241e4b0f5168594727f3e6fec6",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d0/d09b642136592dee09786dc12ebcbb9d88db6a241e4b0f5168594727f3e6fec6.js"
+    },
+    {
+      "path": "src/runtime/systems/field/ApertureFieldReadSystem.js",
+      "bytes": 2147,
+      "sha256": "491a0ddc72ccb83763751ee32adf3e3d161e316ca3bd12e34126de8d03add3df",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/49/491a0ddc72ccb83763751ee32adf3e3d161e316ca3bd12e34126de8d03add3df.js"
+    },
+    {
+      "path": "src/runtime/systems/field/ArrivalShelfFieldSystem.js",
+      "bytes": 2921,
+      "sha256": "8c7b59601d33451b9f83a049bcb7685a4628bd30d020961f758a492039bdfc3b",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/8c/8c7b59601d33451b9f83a049bcb7685a4628bd30d020961f758a492039bdfc3b.js"
+    },
+    {
+      "path": "src/runtime/systems/field/FilamentNestSystem.js",
+      "bytes": 2805,
+      "sha256": "1534ffc09575cdaf911c11660d0585c6394c9379d7a55fc4586ff765994450ab",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/15/1534ffc09575cdaf911c11660d0585c6394c9379d7a55fc4586ff765994450ab.js"
+    },
+    {
+      "path": "src/runtime/systems/field/GatheringGroundsSystem.js",
+      "bytes": 2876,
+      "sha256": "882d6033b928c067ff136ec2ebb9731ea9bc781d669615701fe2d12604da203b",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/88/882d6033b928c067ff136ec2ebb9731ea9bc781d669615701fe2d12604da203b.js"
+    },
+    {
+      "path": "src/runtime/systems/field/GraveyardSystem.js",
+      "bytes": 2738,
+      "sha256": "b0e17e3457618903876ab2271727d16011963fa82cbd9731c09b850c14875e2c",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b0/b0e17e3457618903876ab2271727d16011963fa82cbd9731c09b850c14875e2c.js"
+    },
+    {
+      "path": "src/runtime/systems/field/HelixVistaSystem.js",
+      "bytes": 2752,
+      "sha256": "54352640df2cca8f4e69d5b0b86d699bc201c7b78e2795b8bd9d1ca7658e2c35",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/54/54352640df2cca8f4e69d5b0b86d699bc201c7b78e2795b8bd9d1ca7658e2c35.js"
+    },
+    {
+      "path": "src/runtime/systems/field/MembraneRidgesSystem.js",
+      "bytes": 2828,
+      "sha256": "4be28b59ec9c4450bd0a5b7dbe4729078b1ed913adff4ac987140da00a1f8805",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4b/4be28b59ec9c4450bd0a5b7dbe4729078b1ed913adff4ac987140da00a1f8805.js"
+    },
+    {
+      "path": "src/runtime/systems/field/SignalPlainsSystem.js",
+      "bytes": 2803,
+      "sha256": "3e4fff793667a4833ef3e4fcbcf29b2cb35ae9594d2d3e0eb09d3636bef1444e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/3e/3e4fff793667a4833ef3e4fcbcf29b2cb35ae9594d2d3e0eb09d3636bef1444e.js"
+    },
+    {
+      "path": "src/runtime/systems/field/StaticMarshSystem.js",
+      "bytes": 2776,
+      "sha256": "28bfb9639e28197cb5b47dfb8cf5f8b83eb3522dadaddfea4df47a8865451558",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/28/28bfb9639e28197cb5b47dfb8cf5f8b83eb3522dadaddfea4df47a8865451558.js"
+    },
+    {
+      "path": "src/runtime/systems/hub/Act2ExpansionScaffoldSystem.js",
+      "bytes": 3165,
+      "sha256": "99bc701b8b2df49acda61e1cfd02012e976d8bf6331a86d06ef56f5385b9bd53",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/99/99bc701b8b2df49acda61e1cfd02012e976d8bf6331a86d06ef56f5385b9bd53.js"
+    },
+    {
+      "path": "src/runtime/systems/hub/Act3InversionScaffoldSystem.js",
+      "bytes": 2962,
+      "sha256": "da3bba47619a4b8f3a2633b9254d2a961957752fb2744ae122ded7c0a129b580",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/da/da3bba47619a4b8f3a2633b9254d2a961957752fb2744ae122ded7c0a129b580.js"
+    },
+    {
+      "path": "src/runtime/systems/hub/Act4IntegrationScaffoldSystem.js",
+      "bytes": 2968,
+      "sha256": "bb167f02eeaff892144ffcc164a4d53af309daa78a137c81cd38f1a1ed16222a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/bb/bb167f02eeaff892144ffcc164a4d53af309daa78a137c81cd38f1a1ed16222a.js"
+    },
+    {
+      "path": "src/runtime/systems/hub/Cycle2ScaffoldSystem.js",
+      "bytes": 2427,
+      "sha256": "cc0de7986e113802049601160eb8c1809f2f6d463998044f915f247e61ebd86d",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/cc/cc0de7986e113802049601160eb8c1809f2f6d463998044f915f247e61ebd86d.js"
+    },
+    {
+      "path": "src/runtime/systems/hub/HubGatekeepingSystem.js",
+      "bytes": 4116,
+      "sha256": "1b1297d526739440a7fa8bd254c317026d1775b9cb4465fd45c7ce417d3dce57",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/1b/1b1297d526739440a7fa8bd254c317026d1775b9cb4465fd45c7ce417d3dce57.js"
+    },
+    {
+      "path": "src/runtime/systems/hub/HubReturnStateSystem.js",
+      "bytes": 2753,
+      "sha256": "4563baa1ef648e7a00990acb9eb795d262c89a9e06eb7c656121406425c0a48c",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/45/4563baa1ef648e7a00990acb9eb795d262c89a9e06eb7c656121406425c0a48c.js"
+    },
+    {
+      "path": "src/runtime/systems/hub/HubRouteReadSystem.js",
+      "bytes": 3023,
+      "sha256": "8c2645ccab2726837ef264c7ba16d5c0d1ba3d69de17e155c7b6656b61b504e9",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/8c/8c2645ccab2726837ef264c7ba16d5c0d1ba3d69de17e155c7b6656b61b504e9.js"
+    },
+    {
+      "path": "src/runtime/systems/hub/RouteConsequenceSystem.js",
+      "bytes": 1902,
+      "sha256": "d64e8cf9869ffb9d3cdf63c23202f3791a0eecb4e4f2d120ef7ce8ce0eae93f2",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d6/d64e8cf9869ffb9d3cdf63c23202f3791a0eecb4e4f2d120ef7ce8ce0eae93f2.js"
+    },
+    {
+      "path": "src/runtime/systems/hub/RouteMemorySystem.js",
+      "bytes": 629,
+      "sha256": "0eda0ac965eca78eb88fd93340e59ac75ac3953ac6c69e1affa6e6a544344123",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/0e/0eda0ac965eca78eb88fd93340e59ac75ac3953ac6c69e1affa6e6a544344123.js"
+    },
+    {
+      "path": "src/runtime/systems/integration/BeyondShellSystem.js",
+      "bytes": 2789,
+      "sha256": "ddcb328973c80cb8ec2a70a10250ff1e65e4a720341f56d494b7fcdf272855a2",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/dd/ddcb328973c80cb8ec2a70a10250ff1e65e4a720341f56d494b7fcdf272855a2.js"
+    },
+    {
+      "path": "src/runtime/systems/integration/CoreChoirFieldsSystem.js",
+      "bytes": 2847,
+      "sha256": "ecd1786c9478d3b96891b1ed5066dd7ab5ea150666b3eb203799fb414b027d89",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ec/ecd1786c9478d3b96891b1ed5066dd7ab5ea150666b3eb203799fb414b027d89.js"
+    },
+    {
+      "path": "src/runtime/systems/integration/FinalIntegrationRouteSystem.js",
+      "bytes": 2991,
+      "sha256": "bf9ea4acf6d65d7a30879b8a253ba4be4af29cbd7c2f6e8ca01b8c86d6389de1",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/bf/bf9ea4acf6d65d7a30879b8a253ba4be4af29cbd7c2f6e8ca01b8c86d6389de1.js"
+    },
+    {
+      "path": "src/runtime/systems/integration/GreatHostInteriorSystem.js",
+      "bytes": 2880,
+      "sha256": "292950d0b16cd6370f8a9ad30f231108076be8f8b6541ca7d525e7f37406dde5",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/29/292950d0b16cd6370f8a9ad30f231108076be8f8b6541ca7d525e7f37406dde5.js"
+    },
+    {
+      "path": "src/runtime/systems/integration/OctaveLatticeSystem.js",
+      "bytes": 2819,
+      "sha256": "ba0dc8ca39249dafe97e1b3f4ceed2df7bc419a12cf40b3c5ff0f4d659631820",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ba/ba0dc8ca39249dafe97e1b3f4ceed2df7bc419a12cf40b3c5ff0f4d659631820.js"
+    },
+    {
+      "path": "src/runtime/systems/integration/TwinStrandConfluenceSystem.js",
+      "bytes": 2969,
+      "sha256": "f8d21161708bcefa5c0cda433cb13e305cdb0b1087e6d7aa1f451ce78493bf31",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f8/f8d21161708bcefa5c0cda433cb13e305cdb0b1087e6d7aa1f451ce78493bf31.js"
+    },
+    {
+      "path": "src/runtime/systems/inversion/BStrandThresholdSystem.js",
+      "bytes": 2607,
+      "sha256": "9696c6f694f83fe14614b6a6e8d81c1337f7063dd472a013fada641bbb9d0960",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/96/9696c6f694f83fe14614b6a6e8d81c1337f7063dd472a013fada641bbb9d0960.js"
+    },
+    {
+      "path": "src/runtime/systems/inversion/InorganicOceanStringsSystem.js",
+      "bytes": 2966,
+      "sha256": "41e4eecdc05ab57d155a85a017e519fe6d8a1179e16357c8af935a9ca0c5766f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/41/41e4eecdc05ab57d155a85a017e519fe6d8a1179e16357c8af935a9ca0c5766f.js"
+    },
+    {
+      "path": "src/runtime/systems/inversion/InvertedShelfSystem.js",
+      "bytes": 2816,
+      "sha256": "27ce290ba7c2ab4b3445b1e01072b86fe54f2cd7c9df66caf2ad243cc988b696",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/27/27ce290ba7c2ab4b3445b1e01072b86fe54f2cd7c9df66caf2ad243cc988b696.js"
+    },
+    {
+      "path": "src/runtime/systems/inversion/MirroredApertureSystem.js",
+      "bytes": 2879,
+      "sha256": "56a087dffb64d91cce353aa4712dea32775120c285d5ab2f7ea5ea663249986b",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/56/56a087dffb64d91cce353aa4712dea32775120c285d5ab2f7ea5ea663249986b.js"
+    },
+    {
+      "path": "src/runtime/systems/inversion/OctaveSpineSystem.js",
+      "bytes": 2778,
+      "sha256": "ece927dc26f54394906af02175d8836d3d26d8a08946ee42f11762330bf6d421",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ec/ece927dc26f54394906af02175d8836d3d26d8a08946ee42f11762330bf6d421.js"
+    },
+    {
+      "path": "src/runtime/systems/inversion/SeedExchangeChamberSystem.js",
+      "bytes": 2940,
+      "sha256": "ad0a3b9a612e4eea090b87608d8b215291620158c0004e477ba3bf864b50ab88",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ad/ad0a3b9a612e4eea090b87608d8b215291620158c0004e477ba3bf864b50ab88.js"
+    },
+    {
+      "path": "src/runtime/systems/pocket/BloomPocketSystem.js",
+      "bytes": 3310,
+      "sha256": "de569eca4628369733d43abcc5ae6ce13ef56adef30659d7aedbe1c8c7cc6134",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/de/de569eca4628369733d43abcc5ae6ce13ef56adef30659d7aedbe1c8c7cc6134.js"
+    },
+    {
+      "path": "src/runtime/systems/pocket/ChargePocketSystem.js",
+      "bytes": 3429,
+      "sha256": "fafcd758aba5891d7032b67c398f50373f58dd1cf651f6335b46bc38fe88c868",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/fa/fafcd758aba5891d7032b67c398f50373f58dd1cf651f6335b46bc38fe88c868.js"
+    },
+    {
+      "path": "src/runtime/systems/pocket/ShellPocketSystem.js",
+      "bytes": 3310,
+      "sha256": "5ce99111846ba998cb38807f597ab8765e9ed4980df910238fc3e096de8db85b",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/5c/5ce99111846ba998cb38807f597ab8765e9ed4980df910238fc3e096de8db85b.js"
+    },
+    {
+      "path": "src/runtime/systems/rebirth/RebirthStateSystem.js",
+      "bytes": 832,
+      "sha256": "ce9d8decfb6ec385aae6fbadf9f334bf13805c641f403f39ba1e2ef1d4a37a11",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ce/ce9d8decfb6ec385aae6fbadf9f334bf13805c641f403f39ba1e2ef1d4a37a11.js"
+    },
+    {
+      "path": "src/runtime/systems/rebirth/RebirthSurfaceSystem.js",
+      "bytes": 2497,
+      "sha256": "4e4d9c5ed74fe027af4187bf38d8be951ba7c5cc2ea8cd6b721928d5b55d7374",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4e/4e4d9c5ed74fe027af4187bf38d8be951ba7c5cc2ea8cd6b721928d5b55d7374.js"
+    },
+    {
+      "path": "src/runtime/systems/rebirth/RebirthTriggerSystem.js",
+      "bytes": 2867,
+      "sha256": "8fb27af4b9bf1e28bc3f49c6edf4a8142c535cacadd5bc3b758fcad33f8ea716",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/8f/8fb27af4b9bf1e28bc3f49c6edf4a8142c535cacadd5bc3b758fcad33f8ea716.js"
+    },
+    {
+      "path": "src/runtime/systems/route/GraveyardMemorySystem.js",
+      "bytes": 1543,
+      "sha256": "ae20a64d0937050e2298469979d4c212af844da94e961d0962b46c4158253118",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ae/ae20a64d0937050e2298469979d4c212af844da94e961d0962b46c4158253118.js"
+    },
+    {
+      "path": "src/runtime/systems/route/GraveyardObjectiveSystem.js",
+      "bytes": 5011,
+      "sha256": "afdffce136807b9a4dff32753c2ba4042ce0132adab63c1b1b19770bb5aa1a4a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/af/afdffce136807b9a4dff32753c2ba4042ce0132adab63c1b1b19770bb5aa1a4a.js"
+    },
+    {
+      "path": "src/runtime/systems/route/RebornGraveyardSystem.js",
+      "bytes": 5016,
+      "sha256": "ccb61b6887f151f8980a4ac78ac618d337ce72883a9023a318a2970b42477172",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/cc/ccb61b6887f151f8980a4ac78ac618d337ce72883a9023a318a2970b42477172.js"
+    },
+    {
+      "path": "src/runtime/systems/route/RebornSiltSystem.js",
+      "bytes": 4955,
+      "sha256": "11e46217a574dae36f326a84d50681a9cb355837a5c3ff277f3f0e9da333077d",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/11/11e46217a574dae36f326a84d50681a9cb355837a5c3ff277f3f0e9da333077d.js"
+    },
+    {
+      "path": "src/runtime/systems/route/RebornVascularSystem.js",
+      "bytes": 5006,
+      "sha256": "790eb02063291759523cfbe0cebffc4b2c54458aa279578082bfa518f6c92c3f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/79/790eb02063291759523cfbe0cebffc4b2c54458aa279578082bfa518f6c92c3f.js"
+    },
+    {
+      "path": "src/runtime/systems/route/SiltObjectiveSystem.js",
+      "bytes": 3030,
+      "sha256": "4013b90bfbd452ac4070555fd3173ab0bbb98f7749692c999f2b2763183d042a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/40/4013b90bfbd452ac4070555fd3173ab0bbb98f7749692c999f2b2763183d042a.js"
+    },
+    {
+      "path": "src/runtime/systems/route/SiltPressureSystem.js",
+      "bytes": 1566,
+      "sha256": "2b0ec0b2ebfd59819424285f3d297695af229f39ed2b26caccf63eed006099de",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/2b/2b0ec0b2ebfd59819424285f3d297695af229f39ed2b26caccf63eed006099de.js"
+    },
+    {
+      "path": "src/runtime/systems/route/VascularObjectiveSystem.js",
+      "bytes": 3057,
+      "sha256": "d3d2f427d142aabc541e5a28f1263eaf63c09c7ee50831ca2fb86bb3516ce2eb",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d3/d3d2f427d142aabc541e5a28f1263eaf63c09c7ee50831ca2fb86bb3516ce2eb.js"
+    },
+    {
+      "path": "src/runtime/systems/route/VascularResonanceSystem.js",
+      "bytes": 1566,
+      "sha256": "6d4da7f26c8e38e29616cf0a7ab71f3e945f0391970adbdc5334da7c1dc78344",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/6d/6d4da7f26c8e38e29616cf0a7ab71f3e945f0391970adbdc5334da7c1dc78344.js"
+    },
+    {
+      "path": "src/runtime/systems/startup/StartupSequenceSystem.js",
+      "bytes": 1981,
+      "sha256": "1cbe580f618b9623a084bd79b4755ec508871f4e711cf81275f1d8ef52c4253c",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/1c/1cbe580f618b9623a084bd79b4755ec508871f4e711cf81275f1d8ef52c4253c.js"
+    },
+    {
+      "path": "src/runtime/systems/threshold/CombThresholdSystem.js",
+      "bytes": 2945,
+      "sha256": "ca0828d449703a89d8bf65a8e1789adc80e7431cacd12f228e17250a86ab6e60",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ca/ca0828d449703a89d8bf65a8e1789adc80e7431cacd12f228e17250a86ab6e60.js"
+    },
+    {
+      "path": "src/runtime/systems/threshold/GuideThresholdExitSystem.js",
+      "bytes": 1142,
+      "sha256": "d44c17127fa19890a20c46f51662a5c254882bb6a21843c6de30e3f845b01f03",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d4/d44c17127fa19890a20c46f51662a5c254882bb6a21843c6de30e3f845b01f03.js"
+    },
+    {
+      "path": "src/runtime/systems/tutorial/TutorialNutrientSystem.js",
+      "bytes": 1832,
+      "sha256": "a3e514d1690bb98b841f41fe86a456f3977243360f811bd75ced8ba7591f930e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/a3/a3e514d1690bb98b841f41fe86a456f3977243360f811bd75ced8ba7591f930e.js"
+    },
+    {
+      "path": "src/runtime/systems/tutorial/TutorialObjectiveSystem.js",
+      "bytes": 2151,
+      "sha256": "4c1c25383d7b94d8fb7eb51af24e1946a07faa0067f8d4a31287adbdfe14d2f0",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4c/4c1c25383d7b94d8fb7eb51af24e1946a07faa0067f8d4a31287adbdfe14d2f0.js"
+    },
+    {
+      "path": "src/runtime/systems/tutorial/TutorialPromptSystem.js",
+      "bytes": 1156,
+      "sha256": "9cd90d9d6320ad2078f677deb346a523242e52601cf872199ddb8c226b8caa51",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/9c/9cd90d9d6320ad2078f677deb346a523242e52601cf872199ddb8c226b8caa51.js"
+    },
+    {
+      "path": "src/runtime/systems/tutorial/TutorialThresholdSystem.js",
+      "bytes": 1692,
+      "sha256": "1dda5cf8ed189f709e9d05ace13bf344c3d4b172a86410f11cee68c77041d85a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/1d/1dda5cf8ed189f709e9d05ace13bf344c3d4b172a86410f11cee68c77041d85a.js"
+    },
+    {
+      "path": "src/runtime/ui/HUDController.js",
+      "bytes": 8601,
+      "sha256": "7863393b911424c20ed825f966dc950e007d1ccf80897040d8baa4a8f66fb946",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/78/7863393b911424c20ed825f966dc950e007d1ccf80897040d8baa4a8f66fb946.js"
+    },
+    {
+      "path": "src/runtime/ui/LivingMenuController.js",
+      "bytes": 21257,
+      "sha256": "53d9dd5cbeb0338585d334202ee39554d7c95d28af3eb5b83f73003ec00dd5c0",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/53/53d9dd5cbeb0338585d334202ee39554d7c95d28af3eb5b83f73003ec00dd5c0.js"
+    },
+    {
+      "path": "src/states/ApertureFieldsState.js",
+      "bytes": 4285,
+      "sha256": "d3a36089cbd7bf012cc5bf37aac92050346f037fa08a89a4eaee096f3d9bafc3",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d3/d3a36089cbd7bf012cc5bf37aac92050346f037fa08a89a4eaee096f3d9bafc3.js"
+    },
+    {
+      "path": "src/states/ArrivalShelfFieldsState.js",
+      "bytes": 3668,
+      "sha256": "0f0c8c789c663a40cc4fcb8e1dcd5179f3f4676ab9b041b4480043cc6c4bcd1c",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/0f/0f0c8c789c663a40cc4fcb8e1dcd5179f3f4676ab9b041b4480043cc6c4bcd1c.js"
+    },
+    {
+      "path": "src/states/BStrandThresholdState.js",
+      "bytes": 2636,
+      "sha256": "18afca10dd7112cf82f1f1b4e53e3c2fe553997af3bb2b2eb35f6a820b3dc3e6",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/18/18afca10dd7112cf82f1f1b4e53e3c2fe553997af3bb2b2eb35f6a820b3dc3e6.js"
+    },
+    {
+      "path": "src/states/BeyondShellState.js",
+      "bytes": 3587,
+      "sha256": "c06061907ba2f8f6f1bd2e5847033513f0b2e27b59287a70b2e05325065c9f0f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/c0/c06061907ba2f8f6f1bd2e5847033513f0b2e27b59287a70b2e05325065c9f0f.js"
+    },
+    {
+      "path": "src/states/BloomPocketState.js",
+      "bytes": 3586,
+      "sha256": "4db042ac1595761eb91a5a3e793857435e732ac444d1fbbe6ccb494dca8484ae",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4d/4db042ac1595761eb91a5a3e793857435e732ac444d1fbbe6ccb494dca8484ae.js"
+    },
+    {
+      "path": "src/states/ChargePocketState.js",
+      "bytes": 3612,
+      "sha256": "f2930e421bc0f606d67860a51dfdcc6ce15f3fbd190fec265d945ef44f72aa18",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f2/f2930e421bc0f606d67860a51dfdcc6ce15f3fbd190fec265d945ef44f72aa18.js"
+    },
+    {
+      "path": "src/states/CombThresholdState.js",
+      "bytes": 1797,
+      "sha256": "005a5793d57fd9fe4251716ccffd55a03981d5469009a9aa0c4103b77cbb1dae",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/00/005a5793d57fd9fe4251716ccffd55a03981d5469009a9aa0c4103b77cbb1dae.js"
+    },
+    {
+      "path": "src/states/CoreChoirFieldsState.js",
+      "bytes": 3709,
+      "sha256": "ba6962d070293162278a6ed4690eb128f8105a40f16fa4db56d07a47f21c7c6a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ba/ba6962d070293162278a6ed4690eb128f8105a40f16fa4db56d07a47f21c7c6a.js"
+    },
+    {
+      "path": "src/states/FilamentNestState.js",
+      "bytes": 3607,
+      "sha256": "ae74f704bae10d374900e9131605341d32d47cdcebcca064f2fb7efe8814bd83",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ae/ae74f704bae10d374900e9131605341d32d47cdcebcca064f2fb7efe8814bd83.js"
+    },
+    {
+      "path": "src/states/FinalIntegrationRouteState.js",
+      "bytes": 3879,
+      "sha256": "4e6ae946366b0b19c4b16d969cb9c9a06e0225815f7984acae6a4e5cbfb53b3d",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4e/4e6ae946366b0b19c4b16d969cb9c9a06e0225815f7984acae6a4e5cbfb53b3d.js"
+    },
+    {
+      "path": "src/states/GatheringGroundsState.js",
+      "bytes": 3594,
+      "sha256": "3b55f20544c3fa8b002239ad6cfcb9b528ab35d197023ffd715e05aed52b8f7f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/3b/3b55f20544c3fa8b002239ad6cfcb9b528ab35d197023ffd715e05aed52b8f7f.js"
+    },
+    {
+      "path": "src/states/GraveyardRouteState.js",
+      "bytes": 4924,
+      "sha256": "020bc4be038568c74c56d396e000e41c60434f7d026bd77679cf2ea190766519",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/02/020bc4be038568c74c56d396e000e41c60434f7d026bd77679cf2ea190766519.js"
+    },
+    {
+      "path": "src/states/GreatHostInteriorState.js",
+      "bytes": 3759,
+      "sha256": "6fc9a48510cda862369fcee04eea6398aa65c4020087bf89f6cbb7d2c0342eba",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/6f/6fc9a48510cda862369fcee04eea6398aa65c4020087bf89f6cbb7d2c0342eba.js"
+    },
+    {
+      "path": "src/states/GuideThresholdState.js",
+      "bytes": 2516,
+      "sha256": "bab1f48f3290750c4c0ce72abb65a88ee39785e12cb10521994e2e896dd464e1",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ba/bab1f48f3290750c4c0ce72abb65a88ee39785e12cb10521994e2e896dd464e1.js"
+    },
+    {
+      "path": "src/states/GuideThresholdTransitionState.js",
+      "bytes": 1882,
+      "sha256": "6c2eeae14d99a31303cf90b57bbb41ab6d888667b9f71723bbb0082ba633155b",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/6c/6c2eeae14d99a31303cf90b57bbb41ab6d888667b9f71723bbb0082ba633155b.js"
+    },
+    {
+      "path": "src/states/HelixVistaState.js",
+      "bytes": 3462,
+      "sha256": "e35e314c8b1702d1f1c2e7457ea5d31a0462b74c0f0c42e92a252ab9bcc75339",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/e3/e35e314c8b1702d1f1c2e7457ea5d31a0462b74c0f0c42e92a252ab9bcc75339.js"
+    },
+    {
+      "path": "src/states/HubChamberState.js",
+      "bytes": 3059,
+      "sha256": "cbf4bc5c8cb8bef784e2469885b19ef4e9ced1c2208ad23aa6f769c3ace31bc7",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/cb/cbf4bc5c8cb8bef784e2469885b19ef4e9ced1c2208ad23aa6f769c3ace31bc7.js"
+    },
+    {
+      "path": "src/states/HubTransitionState.js",
+      "bytes": 1751,
+      "sha256": "167abd6bf08fea258ba58e0031ac4f58dbbbed381f2e531a423ca693a8502921",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/16/167abd6bf08fea258ba58e0031ac4f58dbbbed381f2e531a423ca693a8502921.js"
+    },
+    {
+      "path": "src/states/InorganicOceanStringsState.js",
+      "bytes": 3865,
+      "sha256": "cd1b76fe181b507699fa08546e74a8131c846db37ac4d1a514956d94d2ec077e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/cd/cd1b76fe181b507699fa08546e74a8131c846db37ac4d1a514956d94d2ec077e.js"
+    },
+    {
+      "path": "src/states/IntroFallState.js",
+      "bytes": 2243,
+      "sha256": "cee286a7c005901fb5a2148c523ab886d0e6f3b586e04da807e66d4dbab00989",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ce/cee286a7c005901fb5a2148c523ab886d0e6f3b586e04da807e66d4dbab00989.js"
+    },
+    {
+      "path": "src/states/InvertedShelfState.js",
+      "bytes": 3549,
+      "sha256": "8b388b6d17d7ef1a7bda16d92d9815c87a7d34c93dbafa281e171523115a30f2",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/8b/8b388b6d17d7ef1a7bda16d92d9815c87a7d34c93dbafa281e171523115a30f2.js"
+    },
+    {
+      "path": "src/states/MembraneRidgesState.js",
+      "bytes": 3564,
+      "sha256": "d58204dcddca7e90cf18c56ff18b09c6fc51ec628640486009e0e460106a04e9",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/d5/d58204dcddca7e90cf18c56ff18b09c6fc51ec628640486009e0e460106a04e9.js"
+    },
+    {
+      "path": "src/states/MirroredApertureState.js",
+      "bytes": 3644,
+      "sha256": "69f082b18c2ce1c2ddd54e11b64b36a4cde8cd6e0ce2ddbb0853b84fd7a34af9",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/69/69f082b18c2ce1c2ddd54e11b64b36a4cde8cd6e0ce2ddbb0853b84fd7a34af9.js"
+    },
+    {
+      "path": "src/states/OctaveLatticeState.js",
+      "bytes": 3647,
+      "sha256": "6e5bc913544eed2f364d25e0504fe721f7b346b77a0ba65d5e72a6e99b3aa805",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/6e/6e5bc913544eed2f364d25e0504fe721f7b346b77a0ba65d5e72a6e99b3aa805.js"
+    },
+    {
+      "path": "src/states/OctaveSpineState.js",
+      "bytes": 3597,
+      "sha256": "51eb917e38acf8ee557671cea8b9618700ac6ce5d125ba8bbe2506af13ec2ecd",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/51/51eb917e38acf8ee557671cea8b9618700ac6ce5d125ba8bbe2506af13ec2ecd.js"
+    },
+    {
+      "path": "src/states/RebirthTransitionState.js",
+      "bytes": 2201,
+      "sha256": "6537aa793d5aed6c1b0f7999032b50d017dcb10f66f86979cf6ac2f166615d9d",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/65/6537aa793d5aed6c1b0f7999032b50d017dcb10f66f86979cf6ac2f166615d9d.js"
+    },
+    {
+      "path": "src/states/SeedExchangeChamberState.js",
+      "bytes": 3865,
+      "sha256": "b28e9007cd18a0523dd14754d2c77e701597022a5d51d20d55915f2f88c48d6c",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b2/b28e9007cd18a0523dd14754d2c77e701597022a5d51d20d55915f2f88c48d6c.js"
+    },
+    {
+      "path": "src/states/ShellPocketState.js",
+      "bytes": 3584,
+      "sha256": "1e1d95059d668aa4dc207ff545334ac1a7cd67eae8cdbc621b94c2e53b495dc3",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/1e/1e1d95059d668aa4dc207ff545334ac1a7cd67eae8cdbc621b94c2e53b495dc3.js"
+    },
+    {
+      "path": "src/states/SignalPlainsState.js",
+      "bytes": 3516,
+      "sha256": "7513960327a22707e75783512ec8f29846232982d710ca80fb5b4e6f8fbd564f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/75/7513960327a22707e75783512ec8f29846232982d710ca80fb5b4e6f8fbd564f.js"
+    },
+    {
+      "path": "src/states/SiltBurrowsState.js",
+      "bytes": 4168,
+      "sha256": "4f25f2f726746e987a4cd020b650248ffbd84b22ce3c0b3fcf9a09e70c843af1",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4f/4f25f2f726746e987a4cd020b650248ffbd84b22ce3c0b3fcf9a09e70c843af1.js"
+    },
+    {
+      "path": "src/states/StaticMarshState.js",
+      "bytes": 3499,
+      "sha256": "bed7908a20e61f7a362cdf9bfc878b739093f7c40bb3d48b2a84c866db5e3829",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/be/bed7908a20e61f7a362cdf9bfc878b739093f7c40bb3d48b2a84c866db5e3829.js"
+    },
+    {
+      "path": "src/states/TitleState.js",
+      "bytes": 1002,
+      "sha256": "b804e0351d3313bd6f604f2746348b88aee513d41da5c8f57755a11829c7bf9e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b8/b804e0351d3313bd6f604f2746348b88aee513d41da5c8f57755a11829c7bf9e.js"
+    },
+    {
+      "path": "src/states/TutorialSurfaceState.js",
+      "bytes": 2803,
+      "sha256": "4cde34a056668523c4b84646e342b10d1dde473b3f1f80d1cfa02e39d329ecab",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4c/4cde34a056668523c4b84646e342b10d1dde473b3f1f80d1cfa02e39d329ecab.js"
+    },
+    {
+      "path": "src/states/TwinStrandConfluenceState.js",
+      "bytes": 3859,
+      "sha256": "40717cf487d5761e6d78576399da22882f77e1d688cee6cc5f550b1f7445d183",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/40/40717cf487d5761e6d78576399da22882f77e1d688cee6cc5f550b1f7445d183.js"
+    },
+    {
+      "path": "src/states/VascularRouteState.js",
+      "bytes": 4339,
+      "sha256": "6da0a7cdccf6ecd63ceda3a4e1ac38f648fd8c882343f0b33549b3a114a5829a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/6d/6da0a7cdccf6ecd63ceda3a4e1ac38f648fd8c882343f0b33549b3a114a5829a.js"
+    },
+    {
+      "path": "src/ui/FadeOverlay.js",
+      "bytes": 260,
+      "sha256": "ddc403243bac1d57eb241aea5b0e276dee1c4ad09ed1a1730654a6fce04f3fcf",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/dd/ddc403243bac1d57eb241aea5b0e276dee1c4ad09ed1a1730654a6fce04f3fcf.js"
+    },
+    {
+      "path": "src/ui/Hud.js",
+      "bytes": 6035,
+      "sha256": "55e77ad22da5be411485f338f07df347e9c468563d7888f263250143fff63fdf",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/55/55e77ad22da5be411485f338f07df347e9c468563d7888f263250143fff63fdf.js"
+    },
+    {
+      "path": "src/ui/TitleScreen.js",
+      "bytes": 339,
+      "sha256": "a5ff166ac309b6ae9c2fc980ffc6cac36dcf48c3d89c334de4bf6a07682874b8",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/a5/a5ff166ac309b6ae9c2fc980ffc6cac36dcf48c3d89c334de4bf6a07682874b8.js"
+    },
+    {
+      "path": "src/validation/validateV3StartupSlice.js",
+      "bytes": 4660,
+      "sha256": "bdf1b0146a63b3bb316e9de7ff103b8d42dfd9f1fb8ac77ed282e9c4ed3171a8",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/bd/bdf1b0146a63b3bb316e9de7ff103b8d42dfd9f1fb8ac77ed282e9c4ed3171a8.js"
+    },
+    {
+      "path": "src/world/ApertureFieldsWorld.js",
+      "bytes": 3502,
+      "sha256": "df63f6a05836d6a818887f64e7a85243cd01ec5c6502cbbe66a149148f4e8da0",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/df/df63f6a05836d6a818887f64e7a85243cd01ec5c6502cbbe66a149148f4e8da0.js"
+    },
+    {
+      "path": "src/world/ArrivalShelfFieldsWorld.js",
+      "bytes": 3456,
+      "sha256": "42345f4cdde4943a3e2e981b9015a875b6ebf7c7f5cf7460becb3fdf9a7a838e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/42/42345f4cdde4943a3e2e981b9015a875b6ebf7c7f5cf7460becb3fdf9a7a838e.js"
+    },
+    {
+      "path": "src/world/BStrandThresholdWorld.js",
+      "bytes": 3185,
+      "sha256": "fdbf24483a85e501f27e5ec3283019d9e7af57f4bd5d1aa74bdab876618273e0",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/fd/fdbf24483a85e501f27e5ec3283019d9e7af57f4bd5d1aa74bdab876618273e0.js"
+    },
+    {
+      "path": "src/world/BeyondShellWorld.js",
+      "bytes": 4861,
+      "sha256": "2a59c8720710a9fff9989fa398533efb8fa0e1792e45c87ab17484c1345960c2",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/2a/2a59c8720710a9fff9989fa398533efb8fa0e1792e45c87ab17484c1345960c2.js"
+    },
+    {
+      "path": "src/world/BloomPocketWorld.js",
+      "bytes": 5340,
+      "sha256": "5a1a544d14faa9bb68ba161c1055faafe40cfd5321fb9a16170950dc28dc3f47",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/5a/5a1a544d14faa9bb68ba161c1055faafe40cfd5321fb9a16170950dc28dc3f47.js"
+    },
+    {
+      "path": "src/world/ChargePocketWorld.js",
+      "bytes": 5351,
+      "sha256": "38a9961aa789331cc8581145da2843427f8d35aee1faedfe9b3c9329d6547d8a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/38/38a9961aa789331cc8581145da2843427f8d35aee1faedfe9b3c9329d6547d8a.js"
+    },
+    {
+      "path": "src/world/CombThresholdWorld.js",
+      "bytes": 4650,
+      "sha256": "0c1542ea09fbe33a6441712b9ee910950aeb9b4ef0ad8fd1b386a5ca8d9a5f33",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/0c/0c1542ea09fbe33a6441712b9ee910950aeb9b4ef0ad8fd1b386a5ca8d9a5f33.js"
+    },
+    {
+      "path": "src/world/CoreChoirFieldsWorld.js",
+      "bytes": 4914,
+      "sha256": "349d073a5c696911409d15b0a3287cf6f5ec74a50d4770be2a4a038d2f098c8e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/34/349d073a5c696911409d15b0a3287cf6f5ec74a50d4770be2a4a038d2f098c8e.js"
+    },
+    {
+      "path": "src/world/FilamentNestWorld.js",
+      "bytes": 4199,
+      "sha256": "8f90a2b5d62c89b3841710756dfff484517b4ef6e166fc445a95b7b2d8709360",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/8f/8f90a2b5d62c89b3841710756dfff484517b4ef6e166fc445a95b7b2d8709360.js"
+    },
+    {
+      "path": "src/world/FinalIntegrationRouteWorld.js",
+      "bytes": 4923,
+      "sha256": "f4971addf14a7f2a3930b92d4de43f3b55f95de7a82e6e5c3e0578ee5f4f172c",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f4/f4971addf14a7f2a3930b92d4de43f3b55f95de7a82e6e5c3e0578ee5f4f172c.js"
+    },
+    {
+      "path": "src/world/GatheringGroundsWorld.js",
+      "bytes": 3414,
+      "sha256": "fcc1f9f078d7b1c583db35f4a25e52132212c1cd83317c0d866d9850c9faf026",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/fc/fcc1f9f078d7b1c583db35f4a25e52132212c1cd83317c0d866d9850c9faf026.js"
+    },
+    {
+      "path": "src/world/GraveyardWorld.js",
+      "bytes": 7420,
+      "sha256": "c3cbb15acf16be6fd946c71444aa7bad7761dc0a949a3420a1f66f8e0d167ef9",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/c3/c3cbb15acf16be6fd946c71444aa7bad7761dc0a949a3420a1f66f8e0d167ef9.js"
+    },
+    {
+      "path": "src/world/GreatHostInteriorWorld.js",
+      "bytes": 4932,
+      "sha256": "8ba44b9cd18dff2342a99828a1be1d0397d9145e80f35165c345fd1437a4d501",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/8b/8ba44b9cd18dff2342a99828a1be1d0397d9145e80f35165c345fd1437a4d501.js"
+    },
+    {
+      "path": "src/world/GuideThresholdWorld.js",
+      "bytes": 3150,
+      "sha256": "b364d3aec27b184ca604e20f643be70b1ea6e20700545f485c27eb3ec8417c4e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b3/b364d3aec27b184ca604e20f643be70b1ea6e20700545f485c27eb3ec8417c4e.js"
+    },
+    {
+      "path": "src/world/HelixVistaWorld.js",
+      "bytes": 4238,
+      "sha256": "04114ad3c0df5c9f31743d04be0c61b4ea1d6d07b6c258e7065f0beffcfcc067",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/04/04114ad3c0df5c9f31743d04be0c61b4ea1d6d07b6c258e7065f0beffcfcc067.js"
+    },
+    {
+      "path": "src/world/HubChamberWorld.js",
+      "bytes": 2512,
+      "sha256": "e9f9757986060922dcb878cb3e67f3d7e50a0dcb4b33a1331164ff52f59ccadb",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/e9/e9f9757986060922dcb878cb3e67f3d7e50a0dcb4b33a1331164ff52f59ccadb.js"
+    },
+    {
+      "path": "src/world/InorganicOceanStringsWorld.js",
+      "bytes": 4199,
+      "sha256": "4d4e3e3163e9ff44dc5180533c2d27e83850ef33d7fdad2e5527c402188d7d75",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/4d/4d4e3e3163e9ff44dc5180533c2d27e83850ef33d7fdad2e5527c402188d7d75.js"
+    },
+    {
+      "path": "src/world/InvertedShelfWorld.js",
+      "bytes": 3377,
+      "sha256": "b3cf7233fd72e133d02944a30129cc07f429e11d86aa9ad6805a2a2e2ec2081f",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b3/b3cf7233fd72e133d02944a30129cc07f429e11d86aa9ad6805a2a2e2ec2081f.js"
+    },
+    {
+      "path": "src/world/MembraneRidgesWorld.js",
+      "bytes": 3696,
+      "sha256": "affe70efadfe84ed61603db3450ecbe93b8af354fe4fb06997ef29036b0f9caf",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/af/affe70efadfe84ed61603db3450ecbe93b8af354fe4fb06997ef29036b0f9caf.js"
+    },
+    {
+      "path": "src/world/MirroredApertureWorld.js",
+      "bytes": 3404,
+      "sha256": "2c777dea6960c4190e7142f0190a4a5418280d61d2f74b9f18122d992d9f8483",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/2c/2c777dea6960c4190e7142f0190a4a5418280d61d2f74b9f18122d992d9f8483.js"
+    },
+    {
+      "path": "src/world/OctaveLatticeWorld.js",
+      "bytes": 4137,
+      "sha256": "f35cf47ac2a668104ba3620746031e6172b814e8b69bddfae959bcea7b1c8942",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f3/f35cf47ac2a668104ba3620746031e6172b814e8b69bddfae959bcea7b1c8942.js"
+    },
+    {
+      "path": "src/world/OctaveSpineWorld.js",
+      "bytes": 4892,
+      "sha256": "f23408ff8c2ead724ae317a1b84e6e6d68651c497444638528723d393d0e295c",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/f2/f23408ff8c2ead724ae317a1b84e6e6d68651c497444638528723d393d0e295c.js"
+    },
+    {
+      "path": "src/world/RebornVascularRegistry.js",
+      "bytes": 339,
+      "sha256": "b251e4b9ff8b299f50609769fed69412276fa586025274f1aec8dc1350a62e2a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b2/b251e4b9ff8b299f50609769fed69412276fa586025274f1aec8dc1350a62e2a.js"
+    },
+    {
+      "path": "src/world/SeedExchangeChamberWorld.js",
+      "bytes": 4391,
+      "sha256": "5ffaa4204ae165ace376f6768a623326d32a522f5ca17a611bcd276779a60f9a",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/5f/5ffaa4204ae165ace376f6768a623326d32a522f5ca17a611bcd276779a60f9a.js"
+    },
+    {
+      "path": "src/world/ShellPocketWorld.js",
+      "bytes": 5341,
+      "sha256": "bb4b70dfaaa10a4c7a5419292599acb424c71ef8668c097a716430416ae7a23e",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/bb/bb4b70dfaaa10a4c7a5419292599acb424c71ef8668c097a716430416ae7a23e.js"
+    },
+    {
+      "path": "src/world/SignalPlainsWorld.js",
+      "bytes": 3420,
+      "sha256": "bdbdae86cbcacc7723c070ace8fa17c57a579b64f25b25fbeb6e867fd789f823",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/bd/bdbdae86cbcacc7723c070ace8fa17c57a579b64f25b25fbeb6e867fd789f823.js"
+    },
+    {
+      "path": "src/world/SiltBurrowsWorld.js",
+      "bytes": 5338,
+      "sha256": "505f95b9795263f8b901ce1f24839cd4eff6c423a75f60019dbc6bb473278c1b",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/50/505f95b9795263f8b901ce1f24839cd4eff6c423a75f60019dbc6bb473278c1b.js"
+    },
+    {
+      "path": "src/world/SpawnRegistry.js",
+      "bytes": 172,
+      "sha256": "ddb8893b380af52947e9d5970e13c42951da55c9a50bfd0fc5c0423f24a77b76",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/dd/ddb8893b380af52947e9d5970e13c42951da55c9a50bfd0fc5c0423f24a77b76.js"
+    },
+    {
+      "path": "src/world/StaticMarshWorld.js",
+      "bytes": 4134,
+      "sha256": "b273dbf1b17bfcec99712f15cfdb06cd2a942f3be7fa5d5f939a723bd3e6a1c0",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/b2/b273dbf1b17bfcec99712f15cfdb06cd2a942f3be7fa5d5f939a723bd3e6a1c0.js"
+    },
+    {
+      "path": "src/world/SurfaceArena.js",
+      "bytes": 939,
+      "sha256": "15d8e430013fb8dd70c6266d2737aab04d32082d6b62b6151bb74b2fd967be81",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/15/15d8e430013fb8dd70c6266d2737aab04d32082d6b62b6151bb74b2fd967be81.js"
+    },
+    {
+      "path": "src/world/TutorialSurfaceRegistry.js",
+      "bytes": 599,
+      "sha256": "5fbdc993ef6a0cb0b9c65da8b9a089f0714fab2b1bae1e542f67d5cb7b9c4593",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/5f/5fbdc993ef6a0cb0b9c65da8b9a089f0714fab2b1bae1e542f67d5cb7b9c4593.js"
+    },
+    {
+      "path": "src/world/TwinStrandConfluenceWorld.js",
+      "bytes": 4184,
+      "sha256": "44346d83dfedfbd6cfc33d17ef1135c8f6c6a58771be88337218cf7c7a1f5fc4",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/44/44346d83dfedfbd6cfc33d17ef1135c8f6c6a58771be88337218cf7c7a1f5fc4.js"
+    },
+    {
+      "path": "src/world/VascularRouteWorld.js",
+      "bytes": 5387,
+      "sha256": "068c580aafc01af66f0b790fd0bd751939839c3b3450369fdc3d48df6528ecf8",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/06/068c580aafc01af66f0b790fd0bd751939839c3b3450369fdc3d48df6528ecf8.js"
+    },
+    {
+      "path": "src/world/WorldBootstrap.js",
+      "bytes": 2661,
+      "sha256": "ba7f3797ca176430d806238e1e10fb19c7fa0f5c9d5c3bbf02a2841dfb01d13d",
+      "archive": "BLOB_V3_STABLE_REFERENCE_HUD--01.zip",
+      "readable": "readable/ba/ba7f3797ca176430d806238e1e10fb19c7fa0f5c9d5c3bbf02a2841dfb01d13d.js"
+    }
+  ],
+  "publishedReadablePathCount": 339,
+  "exclusions": [],
+  "exclusionCounts": {},
+  "availability": "local-prepared"
+}

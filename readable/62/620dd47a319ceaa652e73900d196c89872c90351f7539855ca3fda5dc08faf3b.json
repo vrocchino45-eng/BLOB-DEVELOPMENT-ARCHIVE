@@ -1,0 +1,13 @@
+{
+  "name": "blob-v3-starter",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000"
+  },
+  "dependencies": {
+    "three": "^0.179.1"
+  }
+}
