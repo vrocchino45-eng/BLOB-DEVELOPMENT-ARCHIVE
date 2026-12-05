@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "rules": [
+    {"tag":"process-docs","paths":["docs/planning/**"],"checks":["links-and-schema","scope-and-receipts","publication-readback"]},
+    {"tag":"qa-automation","paths":[".github/workflows/**","**/tools/*.py","**/tools/*.mjs","**/test-workflow-preflight.py"],"checks":["automation-contracts","scope-and-receipts","publication-readback"]},
+    {"tag":"movement-and-route","paths":["src/player/PlayerMovementController.js","src/routes/SiltPressureRouteSystem.js","src/routes/Act1RouteContractSystem.js","src/core/GameRuntime.js","src/core/SystemRegistry.js","public/data/routes/**","scripts/testMF0*Silt*.mjs"],"checks":["mounted-silt-route","movement-and-camera","material-and-c2-parity"]},
+    {"tag":"energy-and-flow","paths":["src/world/RegionalTerritoryExpansion.js","src/world/SiltShelfFunctionalReceiver.js","src/player/CoreFlowSystem.js","scripts/testW15NativeFunctionalReceiver.mjs","scripts/testE0*.mjs"],"checks":["native-energy-and-flow","reserve-imprint-and-receipts","mounted-silt-route"]},
+    {"tag":"mechanical-support","paths":["src/contact/**","src/routes/SiltPressureRouteSystem.js","scripts/test*NormalSupport.mjs","scripts/testPI08*.mjs"],"checks":["native-support-and-negative-controls","material-and-c2-parity","mounted-silt-route"]},
+    {"tag":"build-and-shared-runtime","paths":["package*.json","vite.config.*","src/core/**","src/main.js","public/data/runtime/**"],"checks":["production-build","native-runtime-smoke","movement-and-camera"]}
+  ],
+  "gates": {
+    "focused":["scope-and-receipts","order-specific-acceptance"],
+    "candidate":["scope-and-receipts","order-specific-acceptance","candidate-required-original-gates"],
+    "integration":["scope-and-receipts","order-specific-acceptance","applicable-full-integration-gate"],
+    "release":["scope-and-receipts","order-specific-acceptance","applicable-full-integration-gate","applicable-full-release-gate"]
+  },
+  "unknownDependency":"require-explicit-review-and-full-applicable-gate",
+  "tierAuthority":"Original work order and Director decide exact suites, wider locked-system parity and platform or human gates. These selectors may add checks and may never waive or narrow an already mandatory check."
+}

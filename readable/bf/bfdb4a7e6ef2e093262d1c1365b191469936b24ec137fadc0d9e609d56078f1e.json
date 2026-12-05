@@ -1,0 +1,75 @@
+{
+  "publicationScope": {
+    "passed": true,
+    "paths": [
+      "docs/planning/dev-01/A04-F04/INTERFACE-LINEAGE.csv",
+      "docs/planning/dev-01/A04-F04/INTERFACE-STATIONS.svg",
+      "docs/planning/dev-01/A04-F04/REPORT.md",
+      "docs/planning/dev-01/A04-F04/VALIDATION.json",
+      "docs/planning/dev-01/AGENTS-PROPOSAL.md",
+      "docs/planning/dev-01/AUDIT.md",
+      "docs/planning/dev-01/B04/REPORT.md",
+      "docs/planning/dev-01/C04/REPORT.md",
+      "docs/planning/dev-01/CHANGED-FILES.json",
+      "docs/planning/dev-01/CURRENT-STATE.v1.json",
+      "docs/planning/dev-01/DEPENDENCY-AND-QUALIFICATION.md",
+      "docs/planning/dev-01/DEV-02-PROPOSED-ORDER.json",
+      "docs/planning/dev-01/DIRECTOR-REPORT.md",
+      "docs/planning/dev-01/E04/REPORT.md",
+      "docs/planning/dev-01/EFFICIENCY-MEASUREMENTS.json",
+      "docs/planning/dev-01/EVIDENCE-AND-PUBLICATION.md",
+      "docs/planning/dev-01/G04/REPORT.md",
+      "docs/planning/dev-01/G04/SOURCE-STATUS.json",
+      "docs/planning/dev-01/MF04/APPETITE-TRACE.json.gz",
+      "docs/planning/dev-01/MF04/CANDIDATE.json",
+      "docs/planning/dev-01/MF04/CANDIDATE.patch",
+      "docs/planning/dev-01/MF04/FOCUSED.tap",
+      "docs/planning/dev-01/MF04/MEASUREMENTS.json",
+      "docs/planning/dev-01/MF04/REPORT.md",
+      "docs/planning/dev-01/PF/REPORT.md",
+      "docs/planning/dev-01/PRESERVATION.json",
+      "docs/planning/dev-01/REGRESSION-RULES.v1.json",
+      "docs/planning/dev-01/TOOLING-RESULTS.txt",
+      "docs/planning/dev-01/WORK-ORDER.schema.v1.json",
+      "docs/planning/dev-01/tools/test-workflow-preflight.py",
+      "docs/planning/dev-01/tools/workflow_preflight.py"
+    ],
+    "outsideScope": []
+  },
+  "planned": {
+    "gate": "focused",
+    "tags": [
+      "process-docs",
+      "qa-automation"
+    ],
+    "checks": [
+      "automation-contracts",
+      "dev01-prototype-contracts",
+      "links-and-schema",
+      "mf04-native-waypoint",
+      "order-specific-acceptance",
+      "publication-readback",
+      "scope-and-receipts"
+    ],
+    "unknownPaths": [],
+    "executionStatus": "planned",
+    "requiresReview": false
+  },
+  "linkChecks": 67,
+  "schemaStructuralFieldsChecked": 22,
+  "fresh": [
+    "MF-04 exact bounded native diagnostic",
+    "DEV-01 workflow prototype",
+    "matched Git blob benchmark"
+  ],
+  "carriedForward": [
+    "exact MF-03 first-rib baseline",
+    "prior E03 disconnected evidence",
+    "unchanged IN05/IN06 qualification and prior build"
+  ],
+  "notRun": [
+    "full integration/release",
+    "full Draft 2020-12 runtime validator",
+    "multi-region GPU and tensile trial"
+  ]
+}

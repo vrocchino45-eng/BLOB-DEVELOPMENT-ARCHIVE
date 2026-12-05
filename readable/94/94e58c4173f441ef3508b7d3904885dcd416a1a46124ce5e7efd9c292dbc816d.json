@@ -1,0 +1,18 @@
+{
+  "candidate": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+  "parent": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+  "tree": "f1690a85e5c637fa3be1df042197be4ffc8a745e",
+  "files": [
+    {
+      "path": "scripts/testPI08WaitingSite.mjs",
+      "bytes": 34367,
+      "sha256": "7efe8a4dfe6bb7bd763e5b53a90f3f45a8f781d699c273662210bf01cc8e2492"
+    }
+  ],
+  "patchSHA256": "c491f20fd778791e57ba377cc0759dc2df0dca0a229027101fa9782c832f850b",
+  "appliesWith": "git apply --unidiff-zero CANDIDATE.patch",
+  "unchangedRuntimeTrees": {
+    "src": "751e82b8ecf8a7aecd222e029bb620d9837e39c4",
+    "public": "9cea7d6fc92b0d1b9a50a4a1058a8dd87a2c4feb"
+  }
+}

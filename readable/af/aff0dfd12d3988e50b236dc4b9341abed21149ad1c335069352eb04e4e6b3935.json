@@ -1,0 +1,25 @@
+{
+  "id": "w15-pf-in05-ordinary-r1",
+  "buildCommit": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "minimumRuns": 5,
+  "coldWatchdogMs": 60000,
+  "warmResidencyMs": 10000,
+  "minimumSampleMs": 30000,
+  "sampleTiers": [[960,540,1],[1920,1080,1]],
+  "hardware": "NVIDIA GeForce GTX 1070 Ti",
+  "requiredSegments": [
+    {"id":"surface","cell":"CELL_MEMBRANE_NURSERY_001","workload":"neutral, normal locomotion and orbit; exit to Scar by ordinary admission"},
+    {"id":"scar","cell":"CELL_SCAR_FLOW_FOLD_001","workload":"ordinary crossing and Scar interaction; continue into Hub through native authorization"},
+    {"id":"hub-first","cell":"CELL_SIGNAL_CHORUS_NERVE_001","workload":"ordinary orbit and approach to Silt entry; preserve the actual A/E offer and commit"},
+    {"id":"silt","cell":"CELL_SILT_PRESSURE_ROUTE_001","workload":"circulation, unassisted Shelf approach and one valid grip; normal return"},
+    {"id":"hub-after-silt","cell":"CELL_SIGNAL_CHORUS_NERVE_001","workload":"normal return witness, then native Vascular commit"},
+    {"id":"vascular","cell":"CELL_VASCULAR_RHYTHM_ROUTE_001","workload":"ride native current, valve and Relay; retain whether recovery is reached; normal return"},
+    {"id":"hub-after-vascular","cell":"CELL_SIGNAL_CHORUS_NERVE_001","workload":"normal return witness, then native Grave commit"},
+    {"id":"grave","cell":"CELL_GRAVE_MEMORY_RESIDUE_BED_001","workload":"ordinary read, authenticated consequence only if established, then normal return"},
+    {"id":"hub-final","cell":"CELL_SIGNAL_CHORUS_NERVE_001","workload":"normal return witness with no mocked progression"},
+    {"id":"core-work","cell":"CELL_SIGNAL_CHORUS_NERVE_001","workload":"normal entry with authored permission, fixed recorded placement, exit with context witness"}
+  ],
+  "extraSegments": ["Comb","Aperture"],
+  "reviewTargets": {"frameP95Ms":16.7,"frameP99Ms":33.3,"simulationToWall":0.98,"gpuWorkP95Ms":13.3},
+  "qualification": "Freeze physical input file and authoritative admission witness file before a timing run. No staged route, synthetic gate or fixture-driven clock."
+}

@@ -1,0 +1,323 @@
+{
+  "browser": "Chromium 151.0.7922.34",
+  "basis": "Conservative axis-aligned SVG bounding-box Euclidean separation with half stroke width added. Zero means bounds overlap, not a zero edge-to-edge or glyph distance. Scale 1.0 is native viewBox size.",
+  "units": "CSS px. Physical clearance unqualified.",
+  "cases": {
+    "C-101": {
+      "r02": {
+        "allInBounds": true,
+        "labels": [
+          {
+            "witness": "side title to header",
+            "text": "SIDE  X / Z",
+            "textBounds": [
+              90,
+              65.85,
+              165.797,
+              82.85
+            ],
+            "witnessBounds": [
+              35,
+              53,
+              415.547,
+              69
+            ],
+            "xGap": 0,
+            "yGap": 0,
+            "lowerBoundGap": 0,
+            "boundsOverlap": true
+          },
+          {
+            "witness": "top title to header",
+            "text": "TOP  X / Y",
+            "textBounds": [
+              590,
+              65.85,
+              661.477,
+              82.85
+            ],
+            "witnessBounds": [
+              35,
+              53,
+              415.547,
+              69
+            ],
+            "xGap": 174.453,
+            "yGap": 0,
+            "lowerBoundGap": 174.453,
+            "boundsOverlap": false
+          },
+          {
+            "witness": "side title to root",
+            "text": "SIDE  X / Z",
+            "textBounds": [
+              90,
+              65.85,
+              165.797,
+              82.85
+            ],
+            "witnessBounds": [
+              111,
+              91.5,
+              225.25,
+              148.42
+            ],
+            "xGap": 0,
+            "yGap": 8.65,
+            "lowerBoundGap": 8.65,
+            "boundsOverlap": false
+          },
+          {
+            "witness": "top title to root",
+            "text": "TOP  X / Y",
+            "textBounds": [
+              590,
+              65.85,
+              661.477,
+              82.85
+            ],
+            "witnessBounds": [
+              611,
+              109.79,
+              725.25,
+              159.62
+            ],
+            "xGap": 0,
+            "yGap": 26.94,
+            "lowerBoundGap": 26.94,
+            "boundsOverlap": false
+          },
+          {
+            "witness": "front title to root",
+            "text": "FRONT  Y / Z",
+            "textBounds": [
+              90,
+              395.85,
+              182.688,
+              412.85
+            ],
+            "witnessBounds": [
+              258,
+              421.5,
+              262,
+              478.42
+            ],
+            "xGap": 75.313,
+            "yGap": 8.65,
+            "lowerBoundGap": 75.808,
+            "boundsOverlap": false
+          }
+        ]
+      },
+      "r03": {
+        "allInBounds": true,
+        "labels": [
+          {
+            "witness": "side title to header",
+            "text": "SIDE  X / Z",
+            "textBounds": [
+              305,
+              89,
+              380.797,
+              106
+            ],
+            "witnessBounds": [
+              35,
+              53,
+              415.547,
+              69
+            ],
+            "xGap": 0,
+            "yGap": 20,
+            "lowerBoundGap": 20,
+            "boundsOverlap": false
+          },
+          {
+            "witness": "top title to header",
+            "text": "TOP  X / Y",
+            "textBounds": [
+              806,
+              89,
+              877.477,
+              106
+            ],
+            "witnessBounds": [
+              35,
+              53,
+              415.547,
+              69
+            ],
+            "xGap": 390.453,
+            "yGap": 20,
+            "lowerBoundGap": 390.965,
+            "boundsOverlap": false
+          },
+          {
+            "witness": "side title to root",
+            "text": "SIDE  X / Z",
+            "textBounds": [
+              305,
+              89,
+              380.797,
+              106
+            ],
+            "witnessBounds": [
+              111,
+              91.5,
+              225.25,
+              148.42
+            ],
+            "xGap": 79.75,
+            "yGap": 0,
+            "lowerBoundGap": 79.75,
+            "boundsOverlap": false
+          },
+          {
+            "witness": "top title to root",
+            "text": "TOP  X / Y",
+            "textBounds": [
+              806,
+              89,
+              877.477,
+              106
+            ],
+            "witnessBounds": [
+              611,
+              109.79,
+              725.25,
+              159.62
+            ],
+            "xGap": 80.75,
+            "yGap": 3.79,
+            "lowerBoundGap": 80.839,
+            "boundsOverlap": false
+          },
+          {
+            "witness": "front title to root",
+            "text": "FRONT  Y / Z  (+X view)",
+            "textBounds": [
+              90,
+              395.85,
+              254.703,
+              412.85
+            ],
+            "witnessBounds": [
+              258,
+              421.5,
+              262,
+              478.42
+            ],
+            "xGap": 3.297,
+            "yGap": 8.65,
+            "lowerBoundGap": 9.257,
+            "boundsOverlap": false
+          }
+        ]
+      }
+    },
+    "C-202": {
+      "r02": {
+        "allInBounds": true,
+        "labels": [
+          {
+            "witness": "locomotor panel title to root",
+            "text": "Locomotor assembly",
+            "textBounds": [
+              55,
+              120,
+              212.343,
+              139
+            ],
+            "witnessBounds": [
+              140.5,
+              115,
+              243.25,
+              165.88
+            ],
+            "xGap": 0,
+            "yGap": 0,
+            "lowerBoundGap": 0,
+            "boundsOverlap": true
+          }
+        ]
+      },
+      "r03": {
+        "allInBounds": true,
+        "labels": [
+          {
+            "witness": "locomotor panel title to root",
+            "text": "Locomotor assembly",
+            "textBounds": [
+              275,
+              120,
+              432.343,
+              139
+            ],
+            "witnessBounds": [
+              140.5,
+              115,
+              243.25,
+              165.88
+            ],
+            "xGap": 31.75,
+            "yGap": 0,
+            "lowerBoundGap": 31.75,
+            "boundsOverlap": false
+          }
+        ]
+      }
+    },
+    "C-401": {
+      "r02": {
+        "allInBounds": true,
+        "labels": [
+          {
+            "witness": "locomotor panel A title to root",
+            "text": "A — Locomotor roots / side projection",
+            "textBounds": [
+              39,
+              89,
+              416.234,
+              113
+            ],
+            "witnessBounds": [
+              156.5,
+              97,
+              269.75,
+              152.92
+            ],
+            "xGap": 0,
+            "yGap": 0,
+            "lowerBoundGap": 0,
+            "boundsOverlap": true
+          }
+        ]
+      },
+      "r03": {
+        "allInBounds": true,
+        "labels": [
+          {
+            "witness": "locomotor panel A title to root",
+            "text": "A — Locomotor roots (X/Z)",
+            "textBounds": [
+              289,
+              89,
+              555.656,
+              113
+            ],
+            "witnessBounds": [
+              156.5,
+              97,
+              269.75,
+              152.92
+            ],
+            "xGap": 19.25,
+            "yGap": 0,
+            "lowerBoundGap": 19.25,
+            "boundsOverlap": false
+          }
+        ]
+      }
+    }
+  }
+}

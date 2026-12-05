@@ -1,0 +1,209 @@
+{
+  "authored": {
+    "scoutAnchor": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      -0.5146967112945879,
+      -0.2848231270740625,
+      -2.847010522472145
+    ],
+    "startDistance": 2.9071473704304758,
+    "schedule": [
+      "input",
+      "targetingSystem",
+      "verbCompositionSystem",
+      "act1RouteContractSystem",
+      "siltPressureRouteSystem",
+      "coreRadialPerformanceSystem",
+      "playerMovement",
+      "v18TestCamera"
+    ],
+    "membership": [
+      "act1RouteContractSystem",
+      "siltPressureRouteSystem",
+      "targetingSystem"
+    ],
+    "initialIdentity": {
+      "id": "silt-grain-01",
+      "originRegion": "silt",
+      "originSignature": "silt_accumulation_connection",
+      "mass": 1,
+      "composition": {
+        "silt": 1
+      },
+      "owner": "environment",
+      "representation": "individual",
+      "historySequence": 0
+    },
+    "authoredRecipeBounds": {
+      "mode": "entry_anchored_ellipsoid",
+      "centerSource": "preserved_gate_entry_position",
+      "radii": [
+        13.8,
+        6.25,
+        26.8
+      ],
+      "collisionOwner": "PlayerMovementController",
+      "tuningOwner": "Act1RouteContractSystem",
+      "purpose": "LS1A Silt active-cell envelope contains original pressure throat and three lateral connected habitat lobes. Vascular and other route contracts unchanged."
+    },
+    "final": {
+      "closest": {
+        "step": 200,
+        "distance": 0.371147782740542,
+        "position": [
+          -0.36247164724380426,
+          -0.16466393639141083,
+          -2.5305615133056674
+        ]
+      },
+      "endDistance": 0.371147782740542,
+      "steps": 200,
+      "terminal": "first-rib-accepted"
+    },
+    "consumed": {
+      "radii": {
+        "x": 13.8,
+        "y": 6.25,
+        "z": 26.8
+      },
+      "tuningOwner": "Act1RouteContractSystem",
+      "owner": "PlayerMovementController",
+      "center": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "regionId": "silt_burrow_route"
+    },
+    "pressureAtFirstStep": 0.8231999999999999,
+    "maximumBoundaryPressure": 0
+  },
+  "fallback": {
+    "scoutAnchor": [
+      0,
+      0,
+      0
+    ],
+    "target": [
+      -0.5146967112945879,
+      -0.2848231270740625,
+      -2.847010522472145
+    ],
+    "startDistance": 2.9071473704304758,
+    "schedule": [
+      "input",
+      "targetingSystem",
+      "verbCompositionSystem",
+      "siltPressureRouteSystem",
+      "coreRadialPerformanceSystem",
+      "playerMovement",
+      "v18TestCamera"
+    ],
+    "membership": [
+      "siltPressureRouteSystem",
+      "targetingSystem"
+    ],
+    "initialIdentity": {
+      "id": "silt-grain-01",
+      "originRegion": "silt",
+      "originSignature": "silt_accumulation_connection",
+      "mass": 1,
+      "composition": {
+        "silt": 1
+      },
+      "owner": "environment",
+      "representation": "individual",
+      "historySequence": 0
+    },
+    "authoredRecipeBounds": {
+      "mode": "entry_anchored_ellipsoid",
+      "centerSource": "preserved_gate_entry_position",
+      "radii": [
+        13.8,
+        6.25,
+        26.8
+      ],
+      "collisionOwner": "PlayerMovementController",
+      "tuningOwner": "Act1RouteContractSystem",
+      "purpose": "LS1A Silt active-cell envelope contains original pressure throat and three lateral connected habitat lobes. Vascular and other route contracts unchanged."
+    },
+    "final": {
+      "closest": {
+        "step": 201,
+        "distance": 0.37599898537336673,
+        "position": [
+          -0.36114662266755443,
+          -0.17063495377961677,
+          -2.523346084567532
+        ]
+      },
+      "endDistance": 0.37599898537336673,
+      "steps": 201,
+      "terminal": "first-rib-accepted"
+    },
+    "consumed": {
+      "radii": {
+        "x": 6.4,
+        "y": 3.45,
+        "z": 4.8
+      },
+      "tuningOwner": "default_first_slice_membrane",
+      "owner": "PlayerMovementController",
+      "center": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "regionId": "shared_first_slice"
+    },
+    "pressureAtFirstStep": 0.8231999999999999,
+    "maximumBoundaryPressure": 0
+  },
+  "rawSHA256": "2b619de81c7e561d2836db8d4ee6e40ee9084a544ff4fa565706738f7b1b79bf",
+  "gzipSHA256": "729620c5b1a9853c9c17deadcce9f9ae437ea49cb912059a39cb2714f849ec5c",
+  "historicalComparison": {
+    "historicalSHA256": "1fa1f3cbb35fbd92101e1b2d9d22bc0d42dffdbbfdd881cc16ad8d0b9be0deeb",
+    "fallbackMatched": {
+      "position": [
+        -0.36114662266755443,
+        -0.17063495377961677,
+        -2.523346084567532
+      ],
+      "elapsedTs": 2.5125
+    },
+    "laterBlockedWaypoint": {
+      "waypointLw": [
+        1.55,
+        -0.62,
+        -10.85
+      ],
+      "requiredReachLw": 0.38,
+      "minimumReachLw": 1.6271453788963501,
+      "finalReachLw": 1.6272426053879447
+    },
+    "laterBlockedElapsedTs": 37.9625,
+    "reviewedWithoutSimulation": true
+  },
+  "comparison": {
+    "firstPhysicalDelta": {
+      "step": 2,
+      "timeTs": 0.025,
+      "authoredDistance": 2.905437107880237,
+      "fallbackDistance": 2.9054389391679836
+    },
+    "firstResolvedCommandDelta": {
+      "step": 2,
+      "timeTs": 0.025,
+      "authoredDistance": 2.905437107880237,
+      "fallbackDistance": 2.9054389391679836
+    },
+    "firstBoundaryCorrection": {
+      "authored": null,
+      "fallback": null
+    }
+  }
+}

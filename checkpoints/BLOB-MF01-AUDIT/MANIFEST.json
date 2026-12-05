@@ -1,0 +1,85 @@
+{
+  "identity": "BLOB-MF01-AUDIT",
+  "sourcePath": "E:/BLOB-MF01-AUDIT",
+  "selectedSourcePaths": [
+    "E:/BLOB-MF01-AUDIT"
+  ],
+  "selectionNote": "MF-01 mathematical foundations and evidence register.",
+  "archives": [
+    {
+      "filename": "BLOB-MF01-AUDIT--01.zip",
+      "files": 8,
+      "uncompressedBytes": 292882,
+      "compressedBytes": 58903,
+      "sha256": "aa881c29fe6c8ea75227e1d50a3c94e7cd99794c15e529b0b95141ba871dc23e",
+      "verifiedExtractedMembers": 8,
+      "materializedMemberPaths": [
+        "ARTIFACT-MANIFEST.json",
+        "observe-in05.mjs"
+      ]
+    }
+  ],
+  "sourceRepositories": [],
+  "files": [
+    {
+      "path": "ARTIFACT-MANIFEST.json",
+      "bytes": 1027,
+      "sha256": "32f6f0904407d3c17b963e7f77d0ddee28d84c1cbd4419203d90d7713ac8224a",
+      "archive": "BLOB-MF01-AUDIT--01.zip",
+      "readable": "readable/32/32f6f0904407d3c17b963e7f77d0ddee28d84c1cbd4419203d90d7713ac8224a.json"
+    },
+    {
+      "path": "BENCHMARKS.md",
+      "bytes": 12032,
+      "sha256": "213d67fc88b3bd37b0212435e8e9a2a114263d205ac5bf602f354a94d958b65a",
+      "archive": "BLOB-MF01-AUDIT--01.zip",
+      "readable": "readable/21/213d67fc88b3bd37b0212435e8e9a2a114263d205ac5bf602f354a94d958b65a.md"
+    },
+    {
+      "path": "EQUATIONS.md",
+      "bytes": 24637,
+      "sha256": "91ca764e2349ad0f6c5d683b7d11616d0a1beb7d72fdfc0446ce6bbea02a90b4",
+      "archive": "BLOB-MF01-AUDIT--01.zip",
+      "readable": "readable/91/91ca764e2349ad0f6c5d683b7d11616d0a1beb7d72fdfc0446ce6bbea02a90b4.md"
+    },
+    {
+      "path": "MF-01.md",
+      "bytes": 32000,
+      "sha256": "26cb7e7e68457375cd1a57f6db45e9fb264cb63ef67cbabf236f14b2f60216a6",
+      "archive": "BLOB-MF01-AUDIT--01.zip",
+      "readable": "readable/26/26cb7e7e68457375cd1a57f6db45e9fb264cb63ef67cbabf236f14b2f60216a6.md"
+    },
+    {
+      "path": "PERFORMANCE-IN05.json",
+      "bytes": 166866,
+      "sha256": "b37b4c927d119e92e02c5f387c8701c7b5efab3514f2bbea142047e5731942f7",
+      "archive": "BLOB-MF01-AUDIT--01.zip",
+      "readable": "readable/b3/b37b4c927d119e92e02c5f387c8701c7b5efab3514f2bbea142047e5731942f7.json"
+    },
+    {
+      "path": "PROVENANCE.json",
+      "bytes": 15803,
+      "sha256": "9733c4d6c8ae9e528ac4eba8b1100a56ca2d33bc62caf88fcf712ef77861097e",
+      "archive": "BLOB-MF01-AUDIT--01.zip",
+      "readable": "readable/97/9733c4d6c8ae9e528ac4eba8b1100a56ca2d33bc62caf88fcf712ef77861097e.json"
+    },
+    {
+      "path": "SOURCE-COVERAGE.json",
+      "bytes": 34951,
+      "sha256": "2d55656315fbc676c2f939b197916351f536671560c4e9ff45f821312ac717c9",
+      "archive": "BLOB-MF01-AUDIT--01.zip",
+      "readable": "readable/2d/2d55656315fbc676c2f939b197916351f536671560c4e9ff45f821312ac717c9.json"
+    },
+    {
+      "path": "observe-in05.mjs",
+      "bytes": 5566,
+      "sha256": "a46a0d004c9c40c9337674610f5d705746fb1731e1484c51661c0739acdf59ff",
+      "archive": "BLOB-MF01-AUDIT--01.zip",
+      "readable": "readable/a4/a46a0d004c9c40c9337674610f5d705746fb1731e1484c51661c0739acdf59ff.mjs"
+    }
+  ],
+  "publishedReadablePathCount": 8,
+  "exclusions": [],
+  "exclusionCounts": {},
+  "availability": "local-prepared"
+}

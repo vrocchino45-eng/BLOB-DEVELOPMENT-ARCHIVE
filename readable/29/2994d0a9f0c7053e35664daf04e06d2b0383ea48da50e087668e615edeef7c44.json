@@ -1,0 +1,51 @@
+{
+  "version": 18,
+  "parent": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+  "runtime": "10d251e4d766f7e84f2fe6e58bbe54045ae8d442",
+  "priorEvidence": "8012611df95baf0a2ba8e65424050d5c0d781749",
+  "allowedTest": "scripts/testPI08WaitingSite.mjs",
+  "initial": "Native GameRuntime constructor with the published fixture route mount at authored entry. Instantiate the existing movement owner using GameRuntime's authored nursery startup recipe, and the unchanged GameRuntime camera owner. The selected Silt route onRuntimeMount establishes its normal entry anchor. No living material or route flags seeded. Core and camera pose setup is confined to this initialization.",
+  "clock": {
+    "stepTs": 0.0125,
+    "maxTotalSteps": 18000,
+    "travelLimitSteps": 2400,
+    "waitForPhaseSteps": 3200,
+    "chargeSteps": 64,
+    "retentionSteps": 128,
+    "braceSteps": 110,
+    "absorbSteps": 120
+  },
+  "identity": {
+    "id": "silt-grain-01",
+    "phase": "settled",
+    "generation": 0,
+    "pocket": "SILT_ENTRY_WAITING_POCKET_V15",
+    "rangeLw": 2.2,
+    "q": 8
+  },
+  "inputs": {
+    "travelStick": 0.66,
+    "lookStickMax": 0.72,
+    "headingGain": 1.9,
+    "lookGain": 1.7,
+    "travelReachLw": 0.38,
+    "gripSetupReachLw": 1.2,
+    "launchLeadLw": 0.15,
+    "acquireWaitSamples": 64,
+    "aimToleranceCosine": 0.94,
+    "repositionOffsetLw": 0.65
+  },
+  "phases": [
+    "authored entry camera and native movement",
+    "travel to first rib via authored spline",
+    "LT and X pressure read then LT brace",
+    "travel authored spline to appetite chamber, navigate to actual porous packet and RT absorb",
+    "wait for existing grain 01 generation 0 to settle",
+    "approach and aim using standard pad axes, LT+A grip",
+    "carry along reversed authored route centerline to pocket; bring held grain within release approach by native pad motion",
+    "aim through native camera then charge X; LT+X+A directed release",
+    "passive 128-step wait, move away by 0.65 Lw and return while still settled",
+    "LT+A reacquisition and native grip removal"
+  ],
+  "stop": "Execute a single deterministic bounded controller trajectory; stop at exact first unavailable harness, control, phase, grip or retention boundary. No timing search, direct Core/camera pose writes, runtime injection or teleport after native initialization. Log stage and registered owner data throughout. Preserve previous v16 late failure and v17 limited retrieval exactly."
+}

@@ -1,0 +1,5439 @@
+{
+  "version": "15",
+  "fixture": "w15-v15-silt-regulator-lab-1",
+  "classification": "ISOLATED_FUNCTIONAL_ONLY",
+  "freezeHash": "882e77618aa96762c34dc480315fb9faf2340a7c0d169122b3750fcff8ffe14c",
+  "files": {
+    "lab/regulator.mjs": "d82634fdf90b1fdb7ebf78d53d26215810474f1f8d1ecd03efd2d2a747a6bd7d",
+    "lab/regulator.test.mjs": "5b7adc57efa5f15331109b9ef48a14417dbb6c2b157aaba4efad9bee95549e4d"
+  },
+  "frozenCases": [
+    "idle",
+    "emptyDemand",
+    "stored",
+    "exactCapacity",
+    "partialHeadroom",
+    "draw",
+    "insufficient",
+    "variableDemand",
+    "matchedOutage",
+    "exhaustion",
+    "interruptedInput",
+    "interruptedDraw",
+    "duplicates",
+    "invalid",
+    "sinkRefusal",
+    "lifetimes"
+  ],
+  "measurements": {
+    "idle": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 0,
+          "residualE": 0
+        }
+      ],
+      "cumulative": {
+        "sourceQ": 0,
+        "deliveredQ": 0,
+        "lossQ": 0,
+        "closingQ": 0,
+        "drawQ": 0
+      },
+      "independentSinkReceipts": []
+    },
+    "emptyDemand": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "rejected",
+              "reason": "insufficient-energy"
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 1000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 0,
+          "residualE": 0
+        }
+      ],
+      "cumulative": {
+        "sourceQ": 0,
+        "deliveredQ": 0,
+        "lossQ": 0,
+        "closingQ": 0,
+        "drawQ": 0
+      },
+      "independentSinkReceipts": []
+    },
+    "stored": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 25000,
+          "residualE": 0
+        }
+      ],
+      "cumulative": {
+        "sourceQ": 25000,
+        "deliveredQ": 0,
+        "lossQ": 0,
+        "closingQ": 25000,
+        "drawQ": 0
+      },
+      "independentSinkReceipts": []
+    },
+    "exactCapacity": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 25000,
+          "residualE": 0
+        },
+        {
+          "step": 2,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 50000,
+              "remainingAllowanceQ": 350000
+            },
+            "receiver": {
+              "storedQ": 50000,
+              "acceptedQ": 50000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 25000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 50000,
+          "residualE": 0
+        },
+        {
+          "step": 3,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 50000,
+              "remainingAllowanceQ": 350000
+            },
+            "receiver": {
+              "storedQ": 50000,
+              "acceptedQ": 50000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 75000,
+              "remainingAllowanceQ": 325000
+            },
+            "receiver": {
+              "storedQ": 75000,
+              "acceptedQ": 75000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 50000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 75000,
+          "residualE": 0
+        },
+        {
+          "step": 4,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 75000,
+              "remainingAllowanceQ": 325000
+            },
+            "receiver": {
+              "storedQ": 75000,
+              "acceptedQ": 75000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 100000,
+              "remainingAllowanceQ": 300000
+            },
+            "receiver": {
+              "storedQ": 100000,
+              "acceptedQ": 100000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 75000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 100000,
+          "residualE": 0
+        },
+        {
+          "step": 5,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 100000,
+              "remainingAllowanceQ": 300000
+            },
+            "receiver": {
+              "storedQ": 100000,
+              "acceptedQ": 100000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 125000,
+              "remainingAllowanceQ": 275000
+            },
+            "receiver": {
+              "storedQ": 125000,
+              "acceptedQ": 125000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 100000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 125000,
+          "residualE": -1.3877787807814457e-17
+        },
+        {
+          "step": 6,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 125000,
+              "remainingAllowanceQ": 275000
+            },
+            "receiver": {
+              "storedQ": 125000,
+              "acceptedQ": 125000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 150000,
+              "remainingAllowanceQ": 250000
+            },
+            "receiver": {
+              "storedQ": 150000,
+              "acceptedQ": 150000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 125000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 150000,
+          "residualE": 0
+        },
+        {
+          "step": 7,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 150000,
+              "remainingAllowanceQ": 250000
+            },
+            "receiver": {
+              "storedQ": 150000,
+              "acceptedQ": 150000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 175000,
+              "remainingAllowanceQ": 225000
+            },
+            "receiver": {
+              "storedQ": 175000,
+              "acceptedQ": 175000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 150000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 175000,
+          "residualE": 0
+        },
+        {
+          "step": 8,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 175000,
+              "remainingAllowanceQ": 225000
+            },
+            "receiver": {
+              "storedQ": 175000,
+              "acceptedQ": 175000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 200000,
+              "remainingAllowanceQ": 200000
+            },
+            "receiver": {
+              "storedQ": 200000,
+              "acceptedQ": 200000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 175000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 200000,
+          "residualE": 0
+        },
+        {
+          "step": 9,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 200000,
+              "remainingAllowanceQ": 200000
+            },
+            "receiver": {
+              "storedQ": 200000,
+              "acceptedQ": 200000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "rejected",
+              "reason": "capacity"
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 12500,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 200000,
+              "remainingAllowanceQ": 200000
+            },
+            "receiver": {
+              "storedQ": 200000,
+              "acceptedQ": 200000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 200000,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 200000,
+          "residualE": 0
+        }
+      ],
+      "cumulative": {
+        "sourceQ": 200000,
+        "deliveredQ": 0,
+        "lossQ": 0,
+        "closingQ": 200000,
+        "drawQ": 0
+      },
+      "independentSinkReceipts": []
+    },
+    "partialHeadroom": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 25000,
+          "residualE": 0
+        },
+        {
+          "step": 2,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 50000,
+              "remainingAllowanceQ": 350000
+            },
+            "receiver": {
+              "storedQ": 50000,
+              "acceptedQ": 50000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 25000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 50000,
+          "residualE": 0
+        },
+        {
+          "step": 3,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 50000,
+              "remainingAllowanceQ": 350000
+            },
+            "receiver": {
+              "storedQ": 50000,
+              "acceptedQ": 50000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 75000,
+              "remainingAllowanceQ": 325000
+            },
+            "receiver": {
+              "storedQ": 75000,
+              "acceptedQ": 75000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 50000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 75000,
+          "residualE": 0
+        },
+        {
+          "step": 4,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 75000,
+              "remainingAllowanceQ": 325000
+            },
+            "receiver": {
+              "storedQ": 75000,
+              "acceptedQ": 75000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 100000,
+              "remainingAllowanceQ": 300000
+            },
+            "receiver": {
+              "storedQ": 100000,
+              "acceptedQ": 100000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 75000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 100000,
+          "residualE": 0
+        },
+        {
+          "step": 5,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 100000,
+              "remainingAllowanceQ": 300000
+            },
+            "receiver": {
+              "storedQ": 100000,
+              "acceptedQ": 100000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 125000,
+              "remainingAllowanceQ": 275000
+            },
+            "receiver": {
+              "storedQ": 125000,
+              "acceptedQ": 125000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 100000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 125000,
+          "residualE": -1.3877787807814457e-17
+        },
+        {
+          "step": 6,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 125000,
+              "remainingAllowanceQ": 275000
+            },
+            "receiver": {
+              "storedQ": 125000,
+              "acceptedQ": 125000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 150000,
+              "remainingAllowanceQ": 250000
+            },
+            "receiver": {
+              "storedQ": 150000,
+              "acceptedQ": 150000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 125000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 150000,
+          "residualE": 0
+        },
+        {
+          "step": 7,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 150000,
+              "remainingAllowanceQ": 250000
+            },
+            "receiver": {
+              "storedQ": 150000,
+              "acceptedQ": 150000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 175000,
+              "remainingAllowanceQ": 225000
+            },
+            "receiver": {
+              "storedQ": 175000,
+              "acceptedQ": 175000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 150000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 175000,
+          "residualE": 0
+        },
+        {
+          "step": 8,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 175000,
+              "remainingAllowanceQ": 225000
+            },
+            "receiver": {
+              "storedQ": 175000,
+              "acceptedQ": 175000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 200000,
+              "remainingAllowanceQ": 200000
+            },
+            "receiver": {
+              "storedQ": 200000,
+              "acceptedQ": 200000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 175000,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 200000,
+          "residualE": 0
+        },
+        {
+          "step": 9,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 200000,
+              "remainingAllowanceQ": 200000
+            },
+            "receiver": {
+              "storedQ": 200000,
+              "acceptedQ": 200000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "settled",
+              "kind": "draw",
+              "amountQ": 6250
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 500000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 200000,
+              "remainingAllowanceQ": 200000
+            },
+            "receiver": {
+              "storedQ": 193750,
+              "acceptedQ": 200000,
+              "authorizedDrawQ": 6250,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 6250,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 9,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 6250,
+                "measuredQ": 6250
+              }
+            }
+          },
+          "openingQ": 200000,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 6250,
+          "independentSinkDeltaQ": 6250,
+          "measuredRateEPerTs": 0.49999999999999994,
+          "modeledLossQ": 0,
+          "closingQ": 193750,
+          "residualE": 0
+        },
+        {
+          "step": 10,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 200000,
+              "remainingAllowanceQ": 200000
+            },
+            "receiver": {
+              "storedQ": 193750,
+              "acceptedQ": 200000,
+              "authorizedDrawQ": 6250,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 6250,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 9,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 6250,
+                "measuredQ": 6250
+              }
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "rejected",
+              "reason": "capacity"
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 12500,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 200000,
+              "remainingAllowanceQ": 200000
+            },
+            "receiver": {
+              "storedQ": 193750,
+              "acceptedQ": 200000,
+              "authorizedDrawQ": 6250,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 6250,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 9,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 6250,
+                "measuredQ": 6250
+              }
+            }
+          },
+          "openingQ": 193750,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 193750,
+          "residualE": 0
+        },
+        {
+          "step": 11,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 200000,
+              "remainingAllowanceQ": 200000
+            },
+            "receiver": {
+              "storedQ": 193750,
+              "acceptedQ": 200000,
+              "authorizedDrawQ": 6250,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 6250,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 9,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 6250,
+                "measuredQ": 6250
+              }
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "rejected",
+              "reason": "capacity"
+            },
+            "draw": {
+              "status": "settled",
+              "kind": "draw",
+              "amountQ": 12500
+            },
+            "offeredQ": 12500,
+            "requestedRateQPerTs": 1000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 200000,
+              "remainingAllowanceQ": 200000
+            },
+            "receiver": {
+              "storedQ": 181250,
+              "acceptedQ": 200000,
+              "authorizedDrawQ": 18750,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 18750,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 11,
+                "kind": "draw",
+                "beforeQ": 6250,
+                "afterQ": 18750,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 193750,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 12500,
+          "independentSinkDeltaQ": 12500,
+          "measuredRateEPerTs": 0.9999999999999999,
+          "modeledLossQ": 0,
+          "closingQ": 181250,
+          "residualE": -2.7755575615628914e-17
+        }
+      ],
+      "cumulative": {
+        "sourceQ": 200000,
+        "deliveredQ": 18750,
+        "lossQ": 0,
+        "closingQ": 181250,
+        "drawQ": 18750
+      },
+      "independentSinkReceipts": [
+        {
+          "step": 9,
+          "kind": "draw",
+          "beforeQ": 0,
+          "afterQ": 6250,
+          "measuredQ": 6250
+        },
+        {
+          "step": 11,
+          "kind": "draw",
+          "beforeQ": 6250,
+          "afterQ": 18750,
+          "measuredQ": 12500
+        }
+      ]
+    },
+    "draw": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 25000,
+          "residualE": 0
+        },
+        {
+          "step": 2,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "settled",
+              "kind": "draw",
+              "amountQ": 12500
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 1000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 12500,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 12500,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 12500,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 2,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 12500,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 25000,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 12500,
+          "independentSinkDeltaQ": 12500,
+          "measuredRateEPerTs": 0.9999999999999999,
+          "modeledLossQ": 0,
+          "closingQ": 12500,
+          "residualE": 0
+        }
+      ],
+      "cumulative": {
+        "sourceQ": 25000,
+        "deliveredQ": 12500,
+        "lossQ": 0,
+        "closingQ": 12500,
+        "drawQ": 12500
+      },
+      "independentSinkReceipts": [
+        {
+          "step": 2,
+          "kind": "draw",
+          "beforeQ": 0,
+          "afterQ": 12500,
+          "measuredQ": 12500
+        }
+      ]
+    },
+    "insufficient": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 12500
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 12500,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 12500,
+              "remainingAllowanceQ": 387500
+            },
+            "receiver": {
+              "storedQ": 12500,
+              "acceptedQ": 12500,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 12500,
+          "sourceDebitQ": 12500,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 12500,
+          "residualE": 0
+        },
+        {
+          "step": 2,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 12500,
+              "remainingAllowanceQ": 387500
+            },
+            "receiver": {
+              "storedQ": 12500,
+              "acceptedQ": 12500,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "settled",
+              "kind": "draw",
+              "amountQ": 6250
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 500000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 12500,
+              "remainingAllowanceQ": 387500
+            },
+            "receiver": {
+              "storedQ": 6250,
+              "acceptedQ": 12500,
+              "authorizedDrawQ": 6250,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 6250,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 2,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 6250,
+                "measuredQ": 6250
+              }
+            }
+          },
+          "openingQ": 12500,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 6250,
+          "independentSinkDeltaQ": 6250,
+          "measuredRateEPerTs": 0.49999999999999994,
+          "modeledLossQ": 0,
+          "closingQ": 6250,
+          "residualE": 0
+        },
+        {
+          "step": 3,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 12500,
+              "remainingAllowanceQ": 387500
+            },
+            "receiver": {
+              "storedQ": 6250,
+              "acceptedQ": 12500,
+              "authorizedDrawQ": 6250,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 6250,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 2,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 6250,
+                "measuredQ": 6250
+              }
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "rejected",
+              "reason": "insufficient-energy"
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 1000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 12500,
+              "remainingAllowanceQ": 387500
+            },
+            "receiver": {
+              "storedQ": 6250,
+              "acceptedQ": 12500,
+              "authorizedDrawQ": 6250,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 6250,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 2,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 6250,
+                "measuredQ": 6250
+              }
+            }
+          },
+          "openingQ": 6250,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 6250,
+          "residualE": 0
+        }
+      ],
+      "cumulative": {
+        "sourceQ": 12500,
+        "deliveredQ": 6250,
+        "lossQ": 0,
+        "closingQ": 6250,
+        "drawQ": 6250
+      },
+      "independentSinkReceipts": [
+        {
+          "step": 2,
+          "kind": "draw",
+          "beforeQ": 0,
+          "afterQ": 6250,
+          "measuredQ": 6250
+        }
+      ]
+    },
+    "variableDemand": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 25000,
+          "residualE": 0
+        },
+        {
+          "step": 2,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 12500
+            },
+            "draw": {
+              "status": "settled",
+              "kind": "draw",
+              "amountQ": 6250
+            },
+            "offeredQ": 12500,
+            "requestedRateQPerTs": 500000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 37500,
+              "remainingAllowanceQ": 362500
+            },
+            "receiver": {
+              "storedQ": 31250,
+              "acceptedQ": 37500,
+              "authorizedDrawQ": 6250,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 6250,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 2,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 6250,
+                "measuredQ": 6250
+              }
+            }
+          },
+          "openingQ": 25000,
+          "acceptedQ": 12500,
+          "sourceDebitQ": 12500,
+          "authorizedDrawQ": 6250,
+          "independentSinkDeltaQ": 6250,
+          "measuredRateEPerTs": 0.49999999999999994,
+          "modeledLossQ": 0,
+          "closingQ": 31250,
+          "residualE": 0
+        },
+        {
+          "step": 3,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 37500,
+              "remainingAllowanceQ": 362500
+            },
+            "receiver": {
+              "storedQ": 31250,
+              "acceptedQ": 37500,
+              "authorizedDrawQ": 6250,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 6250,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 2,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 6250,
+                "measuredQ": 6250
+              }
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 12500
+            },
+            "draw": {
+              "status": "settled",
+              "kind": "draw",
+              "amountQ": 12500
+            },
+            "offeredQ": 12500,
+            "requestedRateQPerTs": 1000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 50000,
+              "remainingAllowanceQ": 350000
+            },
+            "receiver": {
+              "storedQ": 31250,
+              "acceptedQ": 50000,
+              "authorizedDrawQ": 18750,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 18750,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 6250,
+                "afterQ": 18750,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 31250,
+          "acceptedQ": 12500,
+          "sourceDebitQ": 12500,
+          "authorizedDrawQ": 12500,
+          "independentSinkDeltaQ": 12500,
+          "measuredRateEPerTs": 0.9999999999999999,
+          "modeledLossQ": 0,
+          "closingQ": 31250,
+          "residualE": 0
+        },
+        {
+          "step": 4,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 50000,
+              "remainingAllowanceQ": 350000
+            },
+            "receiver": {
+              "storedQ": 31250,
+              "acceptedQ": 50000,
+              "authorizedDrawQ": 18750,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 18750,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 6250,
+                "afterQ": 18750,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 12500
+            },
+            "draw": {
+              "status": "settled",
+              "kind": "draw",
+              "amountQ": 12500
+            },
+            "offeredQ": 12500,
+            "requestedRateQPerTs": 2000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 62500,
+              "remainingAllowanceQ": 337500
+            },
+            "receiver": {
+              "storedQ": 31250,
+              "acceptedQ": 62500,
+              "authorizedDrawQ": 31250,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 31250,
+              "receiptCount": 3,
+              "lastReceipt": {
+                "step": 4,
+                "kind": "draw",
+                "beforeQ": 18750,
+                "afterQ": 31250,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 31250,
+          "acceptedQ": 12500,
+          "sourceDebitQ": 12500,
+          "authorizedDrawQ": 12500,
+          "independentSinkDeltaQ": 12500,
+          "measuredRateEPerTs": 0.9999999999999999,
+          "modeledLossQ": 0,
+          "closingQ": 31250,
+          "residualE": 0
+        }
+      ],
+      "cumulative": {
+        "sourceQ": 62500,
+        "deliveredQ": 31250,
+        "lossQ": 0,
+        "closingQ": 31250,
+        "drawQ": 31250
+      },
+      "independentSinkReceipts": [
+        {
+          "step": 2,
+          "kind": "draw",
+          "beforeQ": 0,
+          "afterQ": 6250,
+          "measuredQ": 6250
+        },
+        {
+          "step": 3,
+          "kind": "draw",
+          "beforeQ": 6250,
+          "afterQ": 18750,
+          "measuredQ": 12500
+        },
+        {
+          "step": 4,
+          "kind": "draw",
+          "beforeQ": 18750,
+          "afterQ": 31250,
+          "measuredQ": 12500
+        }
+      ]
+    },
+    "matchedOutage": {
+      "regulated": {
+        "trace": [
+          {
+            "step": 1,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 0,
+                "remainingAllowanceQ": 400000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 0,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 0,
+                "receiptCount": 0,
+                "lastReceipt": null
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "settled",
+                "kind": "incoming",
+                "amountQ": 25000
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 25000,
+              "requestedRateQPerTs": 0
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 25000,
+                "remainingAllowanceQ": 375000
+              },
+              "receiver": {
+                "storedQ": 25000,
+                "acceptedQ": 25000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 0,
+                "receiptCount": 0,
+                "lastReceipt": null
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 25000,
+            "sourceDebitQ": 25000,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 0,
+            "measuredRateEPerTs": 0,
+            "modeledLossQ": 0,
+            "closingQ": 25000,
+            "residualE": 0
+          },
+          {
+            "step": 2,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 25000,
+                "remainingAllowanceQ": 375000
+              },
+              "receiver": {
+                "storedQ": 25000,
+                "acceptedQ": 25000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 0,
+                "receiptCount": 0,
+                "lastReceipt": null
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "settled",
+                "kind": "incoming",
+                "amountQ": 25000
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 25000,
+              "requestedRateQPerTs": 0
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 50000,
+                "remainingAllowanceQ": 350000
+              },
+              "receiver": {
+                "storedQ": 50000,
+                "acceptedQ": 50000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 0,
+                "receiptCount": 0,
+                "lastReceipt": null
+              }
+            },
+            "openingQ": 25000,
+            "acceptedQ": 25000,
+            "sourceDebitQ": 25000,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 0,
+            "measuredRateEPerTs": 0,
+            "modeledLossQ": 0,
+            "closingQ": 50000,
+            "residualE": 0
+          },
+          {
+            "step": 3,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 50000,
+                "remainingAllowanceQ": 350000
+              },
+              "receiver": {
+                "storedQ": 50000,
+                "acceptedQ": 50000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 0,
+                "receiptCount": 0,
+                "lastReceipt": null
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "settled",
+                "kind": "incoming",
+                "amountQ": 25000
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 25000,
+              "requestedRateQPerTs": 0
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 75000,
+                "remainingAllowanceQ": 325000
+              },
+              "receiver": {
+                "storedQ": 75000,
+                "acceptedQ": 75000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 0,
+                "receiptCount": 0,
+                "lastReceipt": null
+              }
+            },
+            "openingQ": 50000,
+            "acceptedQ": 25000,
+            "sourceDebitQ": 25000,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 0,
+            "measuredRateEPerTs": 0,
+            "modeledLossQ": 0,
+            "closingQ": 75000,
+            "residualE": 0
+          },
+          {
+            "step": 4,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 75000,
+                "remainingAllowanceQ": 325000
+              },
+              "receiver": {
+                "storedQ": 75000,
+                "acceptedQ": 75000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 0,
+                "receiptCount": 0,
+                "lastReceipt": null
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "settled",
+                "kind": "incoming",
+                "amountQ": 25000
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 25000,
+              "requestedRateQPerTs": 0
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 100000,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 0,
+                "receiptCount": 0,
+                "lastReceipt": null
+              }
+            },
+            "openingQ": 75000,
+            "acceptedQ": 25000,
+            "sourceDebitQ": 25000,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 0,
+            "measuredRateEPerTs": 0,
+            "modeledLossQ": 0,
+            "closingQ": 100000,
+            "residualE": 0
+          },
+          {
+            "step": 5,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 100000,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 0,
+                "receiptCount": 0,
+                "lastReceipt": null
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "settled",
+                "kind": "draw",
+                "amountQ": 12500
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 87500,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 12500,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 12500,
+                "receiptCount": 1,
+                "lastReceipt": {
+                  "step": 5,
+                  "kind": "draw",
+                  "beforeQ": 0,
+                  "afterQ": 12500,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "openingQ": 100000,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 12500,
+            "independentSinkDeltaQ": 12500,
+            "measuredRateEPerTs": 0.9999999999999999,
+            "modeledLossQ": 0,
+            "closingQ": 87500,
+            "residualE": 0
+          },
+          {
+            "step": 6,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 87500,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 12500,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 12500,
+                "receiptCount": 1,
+                "lastReceipt": {
+                  "step": 5,
+                  "kind": "draw",
+                  "beforeQ": 0,
+                  "afterQ": 12500,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "settled",
+                "kind": "draw",
+                "amountQ": 12500
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 75000,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 25000,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 25000,
+                "receiptCount": 2,
+                "lastReceipt": {
+                  "step": 6,
+                  "kind": "draw",
+                  "beforeQ": 12500,
+                  "afterQ": 25000,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "openingQ": 87500,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 12500,
+            "independentSinkDeltaQ": 12500,
+            "measuredRateEPerTs": 0.9999999999999999,
+            "modeledLossQ": 0,
+            "closingQ": 75000,
+            "residualE": 0
+          },
+          {
+            "step": 7,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 75000,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 25000,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 25000,
+                "receiptCount": 2,
+                "lastReceipt": {
+                  "step": 6,
+                  "kind": "draw",
+                  "beforeQ": 12500,
+                  "afterQ": 25000,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "settled",
+                "kind": "draw",
+                "amountQ": 12500
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 62500,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 37500,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 37500,
+                "receiptCount": 3,
+                "lastReceipt": {
+                  "step": 7,
+                  "kind": "draw",
+                  "beforeQ": 25000,
+                  "afterQ": 37500,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "openingQ": 75000,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 12500,
+            "independentSinkDeltaQ": 12500,
+            "measuredRateEPerTs": 0.9999999999999999,
+            "modeledLossQ": 0,
+            "closingQ": 62500,
+            "residualE": 0
+          },
+          {
+            "step": 8,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 62500,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 37500,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 37500,
+                "receiptCount": 3,
+                "lastReceipt": {
+                  "step": 7,
+                  "kind": "draw",
+                  "beforeQ": 25000,
+                  "afterQ": 37500,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "settled",
+                "kind": "draw",
+                "amountQ": 12500
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 50000,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 50000,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 50000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 8,
+                  "kind": "draw",
+                  "beforeQ": 37500,
+                  "afterQ": 50000,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "openingQ": 62500,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 12500,
+            "independentSinkDeltaQ": 12500,
+            "measuredRateEPerTs": 0.9999999999999999,
+            "modeledLossQ": 0,
+            "closingQ": 50000,
+            "residualE": 6.938893903907228e-18
+          },
+          {
+            "step": 9,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 50000,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 50000,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 50000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 8,
+                  "kind": "draw",
+                  "beforeQ": 37500,
+                  "afterQ": 50000,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "settled",
+                "kind": "draw",
+                "amountQ": 12500
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 37500,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 62500,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 62500,
+                "receiptCount": 5,
+                "lastReceipt": {
+                  "step": 9,
+                  "kind": "draw",
+                  "beforeQ": 50000,
+                  "afterQ": 62500,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "openingQ": 50000,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 12500,
+            "independentSinkDeltaQ": 12500,
+            "measuredRateEPerTs": 0.9999999999999999,
+            "modeledLossQ": 0,
+            "closingQ": 37500,
+            "residualE": 0
+          },
+          {
+            "step": 10,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 37500,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 62500,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 62500,
+                "receiptCount": 5,
+                "lastReceipt": {
+                  "step": 9,
+                  "kind": "draw",
+                  "beforeQ": 50000,
+                  "afterQ": 62500,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "settled",
+                "kind": "draw",
+                "amountQ": 12500
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 25000,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 75000,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 75000,
+                "receiptCount": 6,
+                "lastReceipt": {
+                  "step": 10,
+                  "kind": "draw",
+                  "beforeQ": 62500,
+                  "afterQ": 75000,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "openingQ": 37500,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 12500,
+            "independentSinkDeltaQ": 12500,
+            "measuredRateEPerTs": 0.9999999999999999,
+            "modeledLossQ": 0,
+            "closingQ": 25000,
+            "residualE": 3.469446951953614e-18
+          },
+          {
+            "step": 11,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 25000,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 75000,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 75000,
+                "receiptCount": 6,
+                "lastReceipt": {
+                  "step": 10,
+                  "kind": "draw",
+                  "beforeQ": 62500,
+                  "afterQ": 75000,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "settled",
+                "kind": "draw",
+                "amountQ": 12500
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 12500,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 87500,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 87500,
+                "receiptCount": 7,
+                "lastReceipt": {
+                  "step": 11,
+                  "kind": "draw",
+                  "beforeQ": 75000,
+                  "afterQ": 87500,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "openingQ": 25000,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 12500,
+            "independentSinkDeltaQ": 12500,
+            "measuredRateEPerTs": 0.9999999999999999,
+            "modeledLossQ": 0,
+            "closingQ": 12500,
+            "residualE": 0
+          },
+          {
+            "step": 12,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 12500,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 87500,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 87500,
+                "receiptCount": 7,
+                "lastReceipt": {
+                  "step": 11,
+                  "kind": "draw",
+                  "beforeQ": 75000,
+                  "afterQ": 87500,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "settled",
+                "kind": "draw",
+                "amountQ": 12500
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 100000,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 8,
+                "lastReceipt": {
+                  "step": 12,
+                  "kind": "draw",
+                  "beforeQ": 87500,
+                  "afterQ": 100000,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "openingQ": 12500,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 12500,
+            "independentSinkDeltaQ": 12500,
+            "measuredRateEPerTs": 0.9999999999999999,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          },
+          {
+            "step": 13,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 100000,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 8,
+                "lastReceipt": {
+                  "step": 12,
+                  "kind": "draw",
+                  "beforeQ": 87500,
+                  "afterQ": 100000,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "settled",
+                "kind": "incoming",
+                "amountQ": 25000
+              },
+              "draw": {
+                "status": "settled",
+                "kind": "draw",
+                "amountQ": 12500
+              },
+              "offeredQ": 25000,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 125000,
+                "remainingAllowanceQ": 275000
+              },
+              "receiver": {
+                "storedQ": 12500,
+                "acceptedQ": 125000,
+                "authorizedDrawQ": 112500,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 112500,
+                "receiptCount": 9,
+                "lastReceipt": {
+                  "step": 13,
+                  "kind": "draw",
+                  "beforeQ": 100000,
+                  "afterQ": 112500,
+                  "measuredQ": 12500
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 25000,
+            "sourceDebitQ": 25000,
+            "authorizedDrawQ": 12500,
+            "independentSinkDeltaQ": 12500,
+            "measuredRateEPerTs": 0.9999999999999999,
+            "modeledLossQ": 0,
+            "closingQ": 12500,
+            "residualE": 0
+          }
+        ],
+        "cumulative": {
+          "sourceQ": 125000,
+          "deliveredQ": 112500,
+          "lossQ": 0,
+          "closingQ": 12500,
+          "drawQ": 112500
+        },
+        "independentSinkReceipts": [
+          {
+            "step": 5,
+            "kind": "draw",
+            "beforeQ": 0,
+            "afterQ": 12500,
+            "measuredQ": 12500
+          },
+          {
+            "step": 6,
+            "kind": "draw",
+            "beforeQ": 12500,
+            "afterQ": 25000,
+            "measuredQ": 12500
+          },
+          {
+            "step": 7,
+            "kind": "draw",
+            "beforeQ": 25000,
+            "afterQ": 37500,
+            "measuredQ": 12500
+          },
+          {
+            "step": 8,
+            "kind": "draw",
+            "beforeQ": 37500,
+            "afterQ": 50000,
+            "measuredQ": 12500
+          },
+          {
+            "step": 9,
+            "kind": "draw",
+            "beforeQ": 50000,
+            "afterQ": 62500,
+            "measuredQ": 12500
+          },
+          {
+            "step": 10,
+            "kind": "draw",
+            "beforeQ": 62500,
+            "afterQ": 75000,
+            "measuredQ": 12500
+          },
+          {
+            "step": 11,
+            "kind": "draw",
+            "beforeQ": 75000,
+            "afterQ": 87500,
+            "measuredQ": 12500
+          },
+          {
+            "step": 12,
+            "kind": "draw",
+            "beforeQ": 87500,
+            "afterQ": 100000,
+            "measuredQ": 12500
+          },
+          {
+            "step": 13,
+            "kind": "draw",
+            "beforeQ": 100000,
+            "afterQ": 112500,
+            "measuredQ": 12500
+          }
+        ]
+      },
+      "direct": {
+        "trace": [
+          {
+            "step": 1,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 0,
+                "remainingAllowanceQ": 400000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 0,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 0,
+                "receiptCount": 0,
+                "lastReceipt": null
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "settled",
+                "kind": "incoming",
+                "amountQ": 25000
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 25000,
+              "requestedRateQPerTs": 0
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 25000,
+                "remainingAllowanceQ": 375000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 25000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 25000,
+                "receiptCount": 1,
+                "lastReceipt": {
+                  "step": 1,
+                  "kind": "incoming",
+                  "beforeQ": 0,
+                  "afterQ": 25000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 25000,
+            "sourceDebitQ": 25000,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 25000,
+            "measuredRateEPerTs": 1.9999999999999998,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          },
+          {
+            "step": 2,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 25000,
+                "remainingAllowanceQ": 375000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 25000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 25000,
+                "receiptCount": 1,
+                "lastReceipt": {
+                  "step": 1,
+                  "kind": "incoming",
+                  "beforeQ": 0,
+                  "afterQ": 25000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "settled",
+                "kind": "incoming",
+                "amountQ": 25000
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 25000,
+              "requestedRateQPerTs": 0
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 50000,
+                "remainingAllowanceQ": 350000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 50000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 50000,
+                "receiptCount": 2,
+                "lastReceipt": {
+                  "step": 2,
+                  "kind": "incoming",
+                  "beforeQ": 25000,
+                  "afterQ": 50000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 25000,
+            "sourceDebitQ": 25000,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 25000,
+            "measuredRateEPerTs": 1.9999999999999998,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          },
+          {
+            "step": 3,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 50000,
+                "remainingAllowanceQ": 350000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 50000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 50000,
+                "receiptCount": 2,
+                "lastReceipt": {
+                  "step": 2,
+                  "kind": "incoming",
+                  "beforeQ": 25000,
+                  "afterQ": 50000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "settled",
+                "kind": "incoming",
+                "amountQ": 25000
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 25000,
+              "requestedRateQPerTs": 0
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 75000,
+                "remainingAllowanceQ": 325000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 75000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 75000,
+                "receiptCount": 3,
+                "lastReceipt": {
+                  "step": 3,
+                  "kind": "incoming",
+                  "beforeQ": 50000,
+                  "afterQ": 75000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 25000,
+            "sourceDebitQ": 25000,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 25000,
+            "measuredRateEPerTs": 1.9999999999999998,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          },
+          {
+            "step": 4,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 75000,
+                "remainingAllowanceQ": 325000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 75000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 75000,
+                "receiptCount": 3,
+                "lastReceipt": {
+                  "step": 3,
+                  "kind": "incoming",
+                  "beforeQ": 50000,
+                  "afterQ": 75000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "settled",
+                "kind": "incoming",
+                "amountQ": 25000
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 25000,
+              "requestedRateQPerTs": 0
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 25000,
+            "sourceDebitQ": 25000,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 25000,
+            "measuredRateEPerTs": 1.9999999999999998,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          },
+          {
+            "step": 5,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 0,
+            "measuredRateEPerTs": 0,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          },
+          {
+            "step": 6,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 0,
+            "measuredRateEPerTs": 0,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          },
+          {
+            "step": 7,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 0,
+            "measuredRateEPerTs": 0,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          },
+          {
+            "step": 8,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 0,
+            "measuredRateEPerTs": 0,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          },
+          {
+            "step": 9,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 0,
+            "measuredRateEPerTs": 0,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          },
+          {
+            "step": 10,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 0,
+            "measuredRateEPerTs": 0,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          },
+          {
+            "step": 11,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 0,
+            "measuredRateEPerTs": 0,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          },
+          {
+            "step": 12,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "idle",
+                "kind": "incoming"
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 0,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 0,
+            "sourceDebitQ": 0,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 0,
+            "measuredRateEPerTs": 0,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          },
+          {
+            "step": 13,
+            "before": {
+              "source": {
+                "acceptedAtPortQ": 100000,
+                "remainingAllowanceQ": 300000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 100000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 100000,
+                "receiptCount": 4,
+                "lastReceipt": {
+                  "step": 4,
+                  "kind": "incoming",
+                  "beforeQ": 75000,
+                  "afterQ": 100000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "operations": {
+              "incoming": {
+                "status": "settled",
+                "kind": "incoming",
+                "amountQ": 25000
+              },
+              "draw": {
+                "status": "idle",
+                "kind": "draw"
+              },
+              "offeredQ": 25000,
+              "requestedRateQPerTs": 1000000
+            },
+            "after": {
+              "source": {
+                "acceptedAtPortQ": 125000,
+                "remainingAllowanceQ": 275000
+              },
+              "receiver": {
+                "storedQ": 0,
+                "acceptedQ": 125000,
+                "authorizedDrawQ": 0,
+                "lossQ": 0
+              },
+              "sink": {
+                "deliveredQ": 125000,
+                "receiptCount": 5,
+                "lastReceipt": {
+                  "step": 13,
+                  "kind": "incoming",
+                  "beforeQ": 100000,
+                  "afterQ": 125000,
+                  "measuredQ": 25000
+                }
+              }
+            },
+            "openingQ": 0,
+            "acceptedQ": 25000,
+            "sourceDebitQ": 25000,
+            "authorizedDrawQ": 0,
+            "independentSinkDeltaQ": 25000,
+            "measuredRateEPerTs": 1.9999999999999998,
+            "modeledLossQ": 0,
+            "closingQ": 0,
+            "residualE": 0
+          }
+        ],
+        "cumulative": {
+          "sourceQ": 125000,
+          "deliveredQ": 125000,
+          "lossQ": 0,
+          "closingQ": 0,
+          "drawQ": 0
+        },
+        "independentSinkReceipts": [
+          {
+            "step": 1,
+            "kind": "incoming",
+            "beforeQ": 0,
+            "afterQ": 25000,
+            "measuredQ": 25000
+          },
+          {
+            "step": 2,
+            "kind": "incoming",
+            "beforeQ": 25000,
+            "afterQ": 50000,
+            "measuredQ": 25000
+          },
+          {
+            "step": 3,
+            "kind": "incoming",
+            "beforeQ": 50000,
+            "afterQ": 75000,
+            "measuredQ": 25000
+          },
+          {
+            "step": 4,
+            "kind": "incoming",
+            "beforeQ": 75000,
+            "afterQ": 100000,
+            "measuredQ": 25000
+          },
+          {
+            "step": 13,
+            "kind": "incoming",
+            "beforeQ": 100000,
+            "afterQ": 125000,
+            "measuredQ": 25000
+          }
+        ]
+      },
+      "outage": {
+        "firstInterval": 5,
+        "finalInterval": 12,
+        "durationTs": 0.1,
+        "startingInventoryQ": 100000,
+        "endingInventoryQ": 0,
+        "regulatedMeasuredOutputQ": 100000,
+        "directMeasuredOutputQ": 0
+      }
+    },
+    "exhaustion": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "idle",
+              "kind": "draw"
+            },
+            "offeredQ": 25000,
+            "requestedRateQPerTs": 0
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 25000,
+          "residualE": 0
+        },
+        {
+          "step": 2,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "settled",
+              "kind": "draw",
+              "amountQ": 12500
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 1000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 12500,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 12500,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 12500,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 2,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 12500,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 25000,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 12500,
+          "independentSinkDeltaQ": 12500,
+          "measuredRateEPerTs": 0.9999999999999999,
+          "modeledLossQ": 0,
+          "closingQ": 12500,
+          "residualE": 0
+        },
+        {
+          "step": 3,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 12500,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 12500,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 12500,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 2,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 12500,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "settled",
+              "kind": "draw",
+              "amountQ": 12500
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 1000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 25000,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 25000,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 12500,
+                "afterQ": 25000,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 12500,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 12500,
+          "independentSinkDeltaQ": 12500,
+          "measuredRateEPerTs": 0.9999999999999999,
+          "modeledLossQ": 0,
+          "closingQ": 0,
+          "residualE": 0
+        },
+        {
+          "step": 4,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 25000,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 25000,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 12500,
+                "afterQ": 25000,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "rejected",
+              "reason": "insufficient-energy"
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 1000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 25000,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 25000,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 12500,
+                "afterQ": 25000,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 0,
+          "residualE": 0
+        },
+        {
+          "step": 5,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 25000,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 25000,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 12500,
+                "afterQ": 25000,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "rejected",
+              "reason": "insufficient-energy"
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 1000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 25000,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 25000,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 12500,
+                "afterQ": 25000,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 0,
+          "residualE": 0
+        },
+        {
+          "step": 6,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 25000,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 25000,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 12500,
+                "afterQ": 25000,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "rejected",
+              "reason": "insufficient-energy"
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 1000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 25000,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 25000,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 12500,
+                "afterQ": 25000,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 0,
+          "residualE": 0
+        },
+        {
+          "step": 7,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 25000,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 25000,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 12500,
+                "afterQ": 25000,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "rejected",
+              "reason": "insufficient-energy"
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 1000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 25000,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 25000,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 12500,
+                "afterQ": 25000,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 0,
+          "residualE": 0
+        },
+        {
+          "step": 8,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 25000,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 25000,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 12500,
+                "afterQ": 25000,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "rejected",
+              "reason": "insufficient-energy"
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 1000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 25000,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 25000,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 12500,
+                "afterQ": 25000,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 0,
+          "residualE": 0
+        },
+        {
+          "step": 9,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 25000,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 25000,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 12500,
+                "afterQ": 25000,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "idle",
+              "kind": "incoming"
+            },
+            "draw": {
+              "status": "rejected",
+              "reason": "insufficient-energy"
+            },
+            "offeredQ": 0,
+            "requestedRateQPerTs": 1000000
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 25000,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 25000,
+              "receiptCount": 2,
+              "lastReceipt": {
+                "step": 3,
+                "kind": "draw",
+                "beforeQ": 12500,
+                "afterQ": 25000,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 0,
+          "residualE": 0
+        }
+      ],
+      "cumulative": {
+        "sourceQ": 25000,
+        "deliveredQ": 25000,
+        "lossQ": 0,
+        "closingQ": 0,
+        "drawQ": 25000
+      },
+      "independentSinkReceipts": [
+        {
+          "step": 2,
+          "kind": "draw",
+          "beforeQ": 0,
+          "afterQ": 12500,
+          "measuredQ": 12500
+        },
+        {
+          "step": 3,
+          "kind": "draw",
+          "beforeQ": 12500,
+          "afterQ": 25000,
+          "measuredQ": 12500
+        }
+      ]
+    },
+    "interruptedInput": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "interrupted": {
+              "status": "rejected",
+              "reason": "interrupted"
+            },
+            "retry": {
+              "status": "rejected",
+              "reason": "interrupted"
+            }
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 0,
+          "residualE": 0
+        },
+        {
+          "step": 2,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            }
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 25000,
+          "residualE": 0
+        }
+      ]
+    },
+    "interruptedDraw": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "interrupted": {
+              "status": "rejected",
+              "reason": "interrupted"
+            }
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 25000,
+          "residualE": 0
+        },
+        {
+          "step": 2,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "draw": {
+              "status": "settled",
+              "kind": "draw",
+              "amountQ": 12500
+            }
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 12500,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 12500,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 12500,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 2,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 12500,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 25000,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 12500,
+          "independentSinkDeltaQ": 12500,
+          "measuredRateEPerTs": 0.9999999999999999,
+          "modeledLossQ": 0,
+          "closingQ": 12500,
+          "residualE": 0
+        }
+      ],
+      "independentSinkReceipts": [
+        {
+          "step": 2,
+          "kind": "draw",
+          "beforeQ": 0,
+          "afterQ": 12500,
+          "measuredQ": 12500
+        }
+      ]
+    },
+    "duplicates": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "settled",
+              "kind": "draw",
+              "amountQ": 12500
+            },
+            "invalidClone": {
+              "status": "rejected",
+              "reason": "spent-or-unprepared"
+            },
+            "duplicates": [
+              {
+                "status": "rejected",
+                "reason": "spent-or-unprepared"
+              },
+              {
+                "status": "rejected",
+                "reason": "spent-or-unprepared"
+              },
+              {
+                "status": "rejected",
+                "reason": "duplicate-step"
+              },
+              {
+                "status": "rejected",
+                "reason": "duplicate-step"
+              }
+            ]
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 12500,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 12500,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 12500,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 1,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 12500,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 12500,
+          "independentSinkDeltaQ": 12500,
+          "measuredRateEPerTs": 0.9999999999999999,
+          "modeledLossQ": 0,
+          "closingQ": 12500,
+          "residualE": 0
+        },
+        {
+          "step": 2,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 12500,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 12500,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 12500,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 1,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 12500,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "operations": {
+            "stale": [
+              {
+                "status": "rejected",
+                "reason": "stale-scope"
+              },
+              {
+                "status": "rejected",
+                "reason": "stale-scope"
+              },
+              {
+                "status": "rejected",
+                "reason": "stale-scope"
+              }
+            ]
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 12500,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 12500,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 12500,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 1,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 12500,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 12500,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 12500,
+          "residualE": 0
+        }
+      ],
+      "independentSinkReceipts": [
+        {
+          "step": 1,
+          "kind": "draw",
+          "beforeQ": 0,
+          "afterQ": 12500,
+          "measuredQ": 12500
+        }
+      ]
+    },
+    "invalid": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "forged": {
+              "status": "rejected",
+              "reason": "unissued"
+            },
+            "identity": {
+              "receiver": {
+                "status": "rejected",
+                "reason": "identity"
+              },
+              "port": {
+                "status": "rejected",
+                "reason": "identity"
+              },
+              "source": {
+                "status": "rejected",
+                "reason": "identity"
+              },
+              "sink": {
+                "status": "rejected",
+                "reason": "identity"
+              },
+              "host": {
+                "status": "rejected",
+                "reason": "identity"
+              },
+              "cell": {
+                "status": "rejected",
+                "reason": "identity"
+              },
+              "mount": {
+                "status": "rejected",
+                "reason": "identity"
+              },
+              "generation": {
+                "status": "rejected",
+                "reason": "identity"
+              },
+              "carrier": {
+                "status": "rejected",
+                "reason": "identity"
+              }
+            },
+            "rejected": [
+              [
+                {
+                  "status": "rejected",
+                  "reason": "stale-scope"
+                },
+                "stale-scope"
+              ],
+              [
+                {
+                  "status": "rejected",
+                  "reason": "stale-scope"
+                },
+                "stale-scope"
+              ],
+              [
+                {
+                  "status": "rejected",
+                  "reason": "input-calibration"
+                },
+                "input-calibration"
+              ],
+              [
+                {
+                  "status": "rejected",
+                  "reason": "demand-calibration"
+                },
+                "demand-calibration"
+              ]
+            ],
+            "positive": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            }
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 25000,
+          "residualE": 0
+        }
+      ]
+    },
+    "sinkRefusal": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "draw": {
+              "status": "rejected",
+              "reason": "sink-refused"
+            }
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 25000,
+          "residualE": 0
+        },
+        {
+          "step": 2,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "draw": {
+              "status": "settled",
+              "kind": "draw",
+              "amountQ": 12500
+            }
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 12500,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 12500,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 12500,
+              "receiptCount": 1,
+              "lastReceipt": {
+                "step": 2,
+                "kind": "draw",
+                "beforeQ": 0,
+                "afterQ": 12500,
+                "measuredQ": 12500
+              }
+            }
+          },
+          "openingQ": 25000,
+          "acceptedQ": 0,
+          "sourceDebitQ": 0,
+          "authorizedDrawQ": 12500,
+          "independentSinkDeltaQ": 12500,
+          "measuredRateEPerTs": 0.9999999999999999,
+          "modeledLossQ": 0,
+          "closingQ": 12500,
+          "residualE": 0
+        }
+      ],
+      "independentSinkReceipts": [
+        {
+          "step": 2,
+          "kind": "draw",
+          "beforeQ": 0,
+          "afterQ": 12500,
+          "measuredQ": 12500
+        }
+      ]
+    },
+    "lifetimes": {
+      "trace": [
+        {
+          "step": 1,
+          "before": {
+            "source": {
+              "acceptedAtPortQ": 0,
+              "remainingAllowanceQ": 400000
+            },
+            "receiver": {
+              "storedQ": 0,
+              "acceptedQ": 0,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "operations": {
+            "incoming": {
+              "status": "settled",
+              "kind": "incoming",
+              "amountQ": 25000
+            },
+            "retired": {
+              "status": "rejected",
+              "reason": "retired"
+            }
+          },
+          "after": {
+            "source": {
+              "acceptedAtPortQ": 25000,
+              "remainingAllowanceQ": 375000
+            },
+            "receiver": {
+              "storedQ": 25000,
+              "acceptedQ": 25000,
+              "authorizedDrawQ": 0,
+              "lossQ": 0
+            },
+            "sink": {
+              "deliveredQ": 0,
+              "receiptCount": 0,
+              "lastReceipt": null
+            }
+          },
+          "openingQ": 0,
+          "acceptedQ": 25000,
+          "sourceDebitQ": 25000,
+          "authorizedDrawQ": 0,
+          "independentSinkDeltaQ": 0,
+          "measuredRateEPerTs": 0,
+          "modeledLossQ": 0,
+          "closingQ": 25000,
+          "residualE": 0
+        }
+      ]
+    }
+  }
+}

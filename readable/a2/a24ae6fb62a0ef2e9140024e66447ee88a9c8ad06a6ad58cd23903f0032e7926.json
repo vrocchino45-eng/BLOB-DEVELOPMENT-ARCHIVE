@@ -1,0 +1,45 @@
+{
+  "source": "708ebd5bedcfd9d6ebeb20c88d08c2a56d3b2f1c",
+  "workload": "12 pinned blob hashes; matched same local object store, one measured sample per dispatch shape",
+  "verifiedEquivalentContent": true,
+  "matchedFiles": 12,
+  "individual": {
+    "gitProcesses": 12,
+    "elapsedMs": 8053.7378
+  },
+  "batch": {
+    "gitProcesses": 1,
+    "elapsedMs": 509.1227
+  },
+  "commandCountReductionPercent": 91.66666666666666,
+  "elapsedReductionPercent": 93.67842966032492,
+  "instructionVolume": {
+    "canonicalBytes": 15132,
+    "canonicalWhitespaceWords": 2508,
+    "proposedEntryBytes": 1605,
+    "proposedEntryWhitespaceWords": 210,
+    "interpretation": "Administrative entry volume only. Always follow relevant original sections and owner code. No total token telemetry."
+  },
+  "executionBudget": {
+    "coordinator": 1,
+    "lanes": 3,
+    "workOrderIdentities": [
+      "DEV-01",
+      "MF-04",
+      "E04",
+      "B04",
+      "A04",
+      "F04",
+      "G04",
+      "C04",
+      "PF"
+    ]
+  },
+  "excluded": [
+    "traversal simulation",
+    "network retrieval or push",
+    "human time",
+    "agent token consumption",
+    "integration/release runtime"
+  ]
+}

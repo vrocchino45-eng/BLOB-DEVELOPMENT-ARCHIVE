@@ -1,0 +1,21 @@
+{
+  "browser": "Microsoft Edge Chromium 158.0.4370.45",
+  "windowCSSPx": [
+    1440,
+    1040
+  ],
+  "deviceScaleFactor": 1,
+  "classification": "Observed static artwork through screenshot. No browser bounding box claims and no physical clearance.",
+  "initial": {
+    "svgX": 111,
+    "issue": "Profile subtitle intersects projected left root near x=233 y=211",
+    "screenshotSHA256": "082ecc31dee52eccd7aab9919b1d2febb442dc6b54e4e3498095c2bdcaec9603"
+  },
+  "corrected": {
+    "svgX": 470,
+    "svgBaselineY": 216,
+    "finding": "Subtitle visually clears projected geometry. Title, labels, field notes and footer visible within sheet.",
+    "screenshotSHA256": "f1740f49406ecc6bbccb25d63bf1b2300c6e7707875fb52a71c303ce536d9fd8"
+  },
+  "exactSvgSHA256": "d75b55c8304f6106f18f1d76c21b472a0da3f60d94b2250c4dbbe083e9a7ed77"
+}

@@ -1,0 +1,260 @@
+{
+  "node": "v24.14.0",
+  "dry": {
+    "counts": {
+      "tests": 8,
+      "pass": 8,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "rawSHA256": "6096b502a5a58a8749a70ee0f1883fc29c4ba0005f7a01ca2ac433dfa9bd5b15",
+    "subtests": [
+      "exact declared recipe and frozen waypoint conditions agree with the mounted dry harness",
+      "native mounted order and base ellipsoid agree at the v18 fixture anchor",
+      "the entry anchor translates route geometry and the consumed bounds together",
+      "missing registered contract owner rejects even with mount membership",
+      "missing active mount membership rejects a registered contract owner",
+      "incorrect update order rejects before any mount or update",
+      "historical v18 harness registration and membership omissions are detected together",
+      "wrong mounted cell rejects otherwise correct membership"
+    ]
+  },
+  "existing": {
+    "PI08": {
+      "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "files": {
+        "scripts/testPI08NativeAttachment.mjs": "22458753d614ae982b54e48625a82d5c9e53633e82cf150c335371d91e14af8b"
+      },
+      "args": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testPI08NativeAttachment.mjs"
+      ],
+      "counts": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "exit": 0,
+      "rawSHA256": "84cf82424a8a1c1ab7001e783cc65a7cec69fefd6158b385b6658f9d603c7d47"
+    },
+    "V8-support": {
+      "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "files": {
+        "scripts/testW15SiltNormalSupport.mjs": "a2f6e611372d4d9adc820bbfd3e140739bb905aa365880399fa370e557fb328d"
+      },
+      "args": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testW15SiltNormalSupport.mjs"
+      ],
+      "counts": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "exit": 0,
+      "rawSHA256": "013e27f1d28dc423b11fa4cecf739c58b305156922e15fa7961a538eb8064cea"
+    },
+    "PI03-PI04": {
+      "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "files": {
+        "scripts/testPI03FreeMaterialContact.mjs": "d8e6cfee7ac68299595398a98be6975d91353e6537d5647c405393577d9ea08d",
+        "scripts/testPI04SiltPairMomentum.mjs": "43bcb430c58e922f81eeee735c67e0af85dc5867640dacace638b60b27b84315"
+      },
+      "args": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testPI03FreeMaterialContact.mjs",
+        "scripts/testPI04SiltPairMomentum.mjs"
+      ],
+      "counts": {
+        "tests": 24,
+        "pass": 24,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "exit": 0,
+      "rawSHA256": "174c8f0a64920d6e75ec93ef9031e2613fda3be3d1fb9794ce10b486e116bf41"
+    },
+    "F1-B5-CH02": {
+      "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "files": {
+        "scripts/testF1SiltFlow.mjs": "0596bfaf5050bbdf478bcade81cfb2c70689cc81e5b226a43767760c8ecad683",
+        "scripts/testB5FlowReserveSettlement.mjs": "fdbf11f586f4dbe89610790290da3de3dafd55d2827a272b029f08a77e80aefb",
+        "scripts/testCH02SiltShelfConsequence.mjs": "13654e281f300c779feaf10702df43f4a8ece82d01e107af10f680d0881b0086"
+      },
+      "args": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testF1SiltFlow.mjs",
+        "scripts/testB5FlowReserveSettlement.mjs",
+        "scripts/testCH02SiltShelfConsequence.mjs"
+      ],
+      "counts": {
+        "tests": 42,
+        "pass": 42,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "exit": 0,
+      "rawSHA256": "12e491b84891e202ce375c2840ef65404166ba31a83a26f676ea2f51902e915d"
+    },
+    "T1-return-Hub": {
+      "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "files": {
+        "scripts/testT1ReturnReadout.mjs": "82da4b3ded62a5dd3067a87031bf5abdd8996f3b6bf17b5002b29e0b5165dd06"
+      },
+      "args": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "scripts/testT1ReturnReadout.mjs"
+      ],
+      "counts": {
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "exit": 0,
+      "rawSHA256": "ad1dac9d1e6756b5385d00c6cf09b1b435c8a03cc0a4b428e7c4b0d2328af641"
+    },
+    "PI07-reference": {
+      "source": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+      "files": {
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/pi07-sliding-reference.test.mjs": "e3b9a46b4d41311627d1c21eb0a4afea5e22a60573ebf3d7b0297351a44dae9a",
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/supported-pair.test.mjs": "2746d76b57502c1ddace56d359396e016ac66dc8474a640e10281ae50068589e"
+      },
+      "args": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/pi07-sliding-reference.test.mjs",
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/supported-pair.test.mjs"
+      ],
+      "counts": {
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "exit": 0,
+      "rawSHA256": "2000f98e30466598b32b472fe7ae4db9758b46ab47d2c4b41f775ff08097d0ca"
+    },
+    "IN06-isolated": {
+      "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+      "files": {
+        "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs": "8940272d4e9876d97db683b0c4778174cc0fd21bf0d9fb0b65bb236ce8599b9a",
+        "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs": "028c378559bf522ab386d15596a71eccf895f291f8bbf9ad2c287a78d6d8b23f"
+      },
+      "args": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs",
+        "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs"
+      ],
+      "counts": {
+        "tests": 17,
+        "pass": 17,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "exit": 0,
+      "rawSHA256": "280e76a28516ef483d7544cf2d488d9bca5e21858abe25492d71dca664de9b66"
+    },
+    "v17-bounded-retrieval": {
+      "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "files": {
+        "scripts/testPI08WaitingSite.mjs": "7efe8a4dfe6bb7bd763e5b53a90f3f45a8f781d699c273662210bf01cc8e2492"
+      },
+      "args": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "--test-name-pattern=^v17 frozen lifecycle-aware removal uses controller-equivalent final approach$",
+        "scripts/testPI08WaitingSite.mjs"
+      ],
+      "counts": {
+        "tests": 1,
+        "pass": 1,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "exit": 0,
+      "rawSHA256": "4b146bb937b1f5507aad760afe3e0dbe67faafc6096f1768c52fdf0980f1ecd0"
+    }
+  },
+  "initialInfrastructureAttempts": [
+    "Root tracked GSL adapter omitted by the initial sparse materialization. Same base checkout expanded and all regression suites rerun.",
+    "Dry capture initially allowed an unrelated chemistry registration with no mounted chemistry owner. Capture restricted to its three declared participants and rerun."
+  ],
+  "productionBuild": {
+    "status": "passed",
+    "revision": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+    "vite": "7.1.0",
+    "modules": 186,
+    "rawSHA256": "e0c0e226f4189fc5746d113fbc4d769f5193c8e7648ffc3eaec3f490a4673c33",
+    "warnings": [
+      "isolated outDir lies outside repository",
+      "one bundle exceeds 500 kB after minification"
+    ],
+    "artifacts": [
+      {
+        "path": "assets/ChemistryDebugPanel-CVI3Ta1H.js",
+        "sha256": "3b67a59a5e17b16271cdd8af2b3bc5ad39b2c6ae86394b7c9a07792b20021e02",
+        "bytes": 26488
+      },
+      {
+        "path": "assets/index-CnGFKiNm.js",
+        "sha256": "868804a924da75d124d3251ab794a2ef1a6c1dbaa569f6b86902e2b2ed330195",
+        "bytes": 2876044
+      },
+      {
+        "path": "assets/RecipeDebugOverlay-O0s7XdxW.js",
+        "sha256": "7c552a2e7a1195a18b42d199fd8c5b49dff4f2cd6fe255879fd43dc69e1c352f",
+        "bytes": 45633
+      },
+      {
+        "path": "assets/RuntimeDiagnosticSummary-DjEX1LPZ.js",
+        "sha256": "86e8a5199270c0dc43ffca8a181389b92009c96457af05feb4a615cda3546736",
+        "bytes": 10272
+      },
+      {
+        "path": "index.html",
+        "sha256": "40a01ddd4d24a121fb5895bc11de021fcb7cb88c95f7b2c2333a917e13f26c24",
+        "bytes": 2170
+      }
+    ]
+  },
+  "unexecuted": [
+    "full from-entry movement or manipulation",
+    "new physical disconnection",
+    "new hardware profiling",
+    "controller experience"
+  ]
+}

@@ -1,0 +1,90 @@
+TAP version 13
+# Subtest: exact declared recipe and frozen waypoint conditions agree with the mounted dry harness
+ok 1 - exact declared recipe and frozen waypoint conditions agree with the mounted dry harness
+  ---
+  duration_ms: 13.1233
+  type: 'test'
+  ...
+# Subtest: native mounted order and base ellipsoid agree at the v18 fixture anchor
+not ok 2 - native mounted order and base ellipsoid agree at the v18 fixture anchor
+  ---
+  duration_ms: 428.7776
+  type: 'test'
+  location: 'C:\\Users\\vrocc_000\\AppData\\Local\\Temp\\BLOB-W15-MF02\\MF02\\scripts\\testMF02SiltDryPreflight.mjs:195:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'applyPulseToObjects')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.update (file:///C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15-MF02/MF02/src/core/GameRuntime.js:2714:58)
+    SystemRegistry.update (file:///C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15-MF02/MF02/src/core/SystemRegistry.js:182:18)
+    Object.inspect (file:///C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15-MF02/MF02/scripts/testMF02SiltDryPreflight.mjs:123:14)
+    TestContext.<anonymous> (file:///C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15-MF02/MF02/scripts/testMF02SiltDryPreflight.mjs:196:37)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+  ...
+# Subtest: the entry anchor translates route geometry and the consumed bounds together
+not ok 3 - the entry anchor translates route geometry and the consumed bounds together
+  ---
+  duration_ms: 200.9971
+  type: 'test'
+  location: 'C:\\Users\\vrocc_000\\AppData\\Local\\Temp\\BLOB-W15-MF02\\MF02\\scripts\\testMF02SiltDryPreflight.mjs:199:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'applyPulseToObjects')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    Object.update (file:///C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15-MF02/MF02/src/core/GameRuntime.js:2714:58)
+    SystemRegistry.update (file:///C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15-MF02/MF02/src/core/SystemRegistry.js:182:18)
+    Object.inspect (file:///C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15-MF02/MF02/scripts/testMF02SiltDryPreflight.mjs:123:14)
+    TestContext.<anonymous> (file:///C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15-MF02/MF02/scripts/testMF02SiltDryPreflight.mjs:200:81)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# Subtest: missing registered contract owner rejects even with mount membership
+ok 4 - missing registered contract owner rejects even with mount membership
+  ---
+  duration_ms: 12.5603
+  type: 'test'
+  ...
+# Subtest: missing active mount membership rejects a registered contract owner
+ok 5 - missing active mount membership rejects a registered contract owner
+  ---
+  duration_ms: 8.5572
+  type: 'test'
+  ...
+# Subtest: incorrect update order rejects before any mount or update
+ok 6 - incorrect update order rejects before any mount or update
+  ---
+  duration_ms: 6.0687
+  type: 'test'
+  ...
+# Subtest: historical v18 harness registration and membership omissions are detected together
+ok 7 - historical v18 harness registration and membership omissions are detected together
+  ---
+  duration_ms: 3.6985
+  type: 'test'
+  ...
+# Subtest: wrong mounted cell rejects otherwise correct membership
+ok 8 - wrong mounted cell rejects otherwise correct membership
+  ---
+  duration_ms: 9.8499
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 6
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4340.7624

@@ -1,0 +1,77 @@
+{
+  "workOrder": "B03",
+  "source": {
+    "acceptedBaseline": "a25efe0a28976b8d3709da36352349a00916f0a0",
+    "tree": "2c28848a04cb998ad1bb65fd578bb072943c26ea",
+    "specSHA256": "bc4f40c0fe93d836e7fc825c5641dd6cfa167e00d0bea380073ad84b753862f1",
+    "authorsAndComparators": {
+      "planning": "a608a626f81135ff82453bd616600d6312b5ff5b",
+      "productionComparison": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+      "v18Evidence": "a9e2727588a53e904f72d99e4b3bf7bd2ef4e5a8",
+      "ar05": "c24775933dc104d3e8fc6eb13945ad9c3c5f09e8"
+    },
+    "isolatedLocalBranch": "work/w15-mf03-b03"
+  },
+  "protectedComparison": {
+    "workingTreeTrackedDiffEmpty": true,
+    "indexDiffEmpty": true,
+    "sourceTreesAtBaseline": {
+      "src": "ca6eaebcd4a0d4a08cd4a38040c8558357229ed9",
+      "public": "fa7c3f7c9bd58d1c899eafdb4b805d4297ee5d6a"
+    },
+    "productionExecution": "out of scope for this isolated accounting runner"
+  },
+  "reproducibility": {
+    "node": "v24.14.0",
+    "command": "node --test --test-reporter=tap docs/planning/w15-mf03/B03/test-offline-accounting.mjs",
+    "evidenceOutputEnvironment": "BLOB_B03_ACCOUNTING_EVIDENCE",
+    "freshSnapshotBundleIdentical": true
+  },
+  "tests": {
+    "tap": {
+      "tests": 23,
+      "pass": 23,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "specifiedPositiveCases": 3,
+    "specifiedNegativeCases": 17,
+    "supplementalCases": 3,
+    "scenarioInstances": 24,
+    "snapshots": 120,
+    "unchangedChecks": 35,
+    "observedCommitSnapshots": 61,
+    "rejectedAttempts": 33,
+    "replayedAttempts": 2,
+    "constituentAndPermitResidualsZeroInAllSnapshots": true
+  },
+  "manifestPolicy": "File hashes cover the five delivered payloads. The manifest is self-excluded.",
+  "artifacts": [
+    {
+      "path": "docs/planning/w15-mf03/B03/ACCOUNTING-EVIDENCE.json",
+      "bytes": 440717,
+      "sha256": "23d483c74ade83b574388d9012bf9fd6fc817dcba70149bed3537adc5ac9640d"
+    },
+    {
+      "path": "docs/planning/w15-mf03/B03/REPORT.md",
+      "bytes": 5754,
+      "sha256": "aa50bdac08a631255e4c7193d851c959020870eae9f5e0c0f21f314150ba7374"
+    },
+    {
+      "path": "docs/planning/w15-mf03/B03/RESULTS.tap",
+      "bytes": 2825,
+      "sha256": "aaa35e9ae118d5035a79b438f8ea484e8bd9a86c198a1793f74e226f35d633ec"
+    },
+    {
+      "path": "docs/planning/w15-mf03/B03/offline-accounting.mjs",
+      "bytes": 12011,
+      "sha256": "04cc7b468707bb51bdfb1476e91bf75891facccaeff9a3c26659677542f8052a"
+    },
+    {
+      "path": "docs/planning/w15-mf03/B03/test-offline-accounting.mjs",
+      "bytes": 14821,
+      "sha256": "2d68bb9700a56411273dcebecc04a73c0d3f9241b6928e068602112b8866b949"
+    }
+  ]
+}

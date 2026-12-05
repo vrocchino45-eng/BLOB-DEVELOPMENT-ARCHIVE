@@ -1,0 +1,74 @@
+{
+  "version": 18,
+  "base": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+  "priorEvidence": "8012611df95baf0a2ba8e65424050d5c0d781749",
+  "approvedFiles": [
+    "src/world/RegionalTerritoryExpansion.js",
+    "src/world/SiltShelfFunctionalReceiver.js",
+    "scripts/testW15NativeFunctionalReceiver.mjs"
+  ],
+  "scope": {
+    "host": "HOST_ALPHA_WOUNDED_NURSERY",
+    "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+    "receiver": "w15-v17-silt-shelf-regulator-1",
+    "sink": "w15-v17-silt-deep-load-1",
+    "input": "w15-v10-shelf-tissue-terminal",
+    "outlet": "w15-v17-silt-shelf-output-terminal",
+    "sinkPort": "w15-v17-silt-deep-load-terminal",
+    "carrier": "w15-v10-silt-reference-carrier-u",
+    "outputDatum": [
+      [
+        -2.45,
+        -0.72,
+        -5.8
+      ],
+      [
+        -2.4,
+        -0.42,
+        -10.575
+      ],
+      [
+        -2.35,
+        -0.6,
+        -15.35
+      ]
+    ],
+    "radius": 0.032,
+    "minFacing": 0.995,
+    "maxContactGapLw": 1e-8
+  },
+  "calibration": {
+    "capacityE": 0.2,
+    "ratedRateEPerTs": 1,
+    "stepTs": 0.0125,
+    "interruptionTs": 0.1,
+    "chargedForGapE": 0.1,
+    "exhaustionChargeE": 0.025,
+    "internalLossE": 0,
+    "quantumE": 0.000001,
+    "toleranceE": 1e-10,
+    "initialInventoryE": 0
+  },
+  "legacy": {
+    "sourceEnergyE": 0.3,
+    "sourceCoordinateU": 0.1,
+    "cumulativeAllowanceE": 0.1,
+    "cumulativeAllowanceU": 0.1,
+    "nominalDebitE": 0.075,
+    "nominalDeliveryE": 0.025,
+    "nominalLossE": 0.05
+  },
+  "full": {
+    "id": "w15-v18-functional-capacity-1",
+    "sourceEnergyE": 0.675,
+    "sourceCoordinateU": 0.225,
+    "cumulativeAllowanceE": 0.225,
+    "cumulativeAllowanceU": 0.225,
+    "measuredFullE": 0.2,
+    "nominalIntervalsToFull": 8,
+    "ninthOfferE": 0.025,
+    "initialStoreE": 0,
+    "rule": "Independent opt-in mount/commission with this distinct settlement identity. No refresh of old meters. Verify the native functional 0.100 E* suite before the separately commissioned capacity case. Reject ninth native incoming prepare at receiver capacity with every balance unchanged. Confirm interruption and fresh recovery on separate valid interval without increasing source or receiver budgets."
+  },
+  "ownership": "RegionalTerritoryExpansion mounts authentic legacy input and new output terminal witnesses. Fixed receiver and load have separate meters, synchronous preflight/commit and independent interval versions. Supplied scope/current route geometry/readFlowStep/interlock must match at prepare and settle. FL-I02 accepted histories remain monotonic. Default normalized Flow, F1 imprint and reserve untouched."
+}

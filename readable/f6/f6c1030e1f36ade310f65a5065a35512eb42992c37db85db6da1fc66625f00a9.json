@@ -1,0 +1,291 @@
+{
+  "origin": {
+    "host": "HOST_ALPHA_WOUNDED_NURSERY",
+    "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+    "mountSequence": 1,
+    "anchor": [
+      0,
+      0,
+      0
+    ],
+    "inheritedBounds": {
+      "active": true,
+      "mode": "entry_anchored_ellipsoid",
+      "center": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "radii": {
+        "x": 13.8,
+        "y": 6.25,
+        "z": 26.8
+      },
+      "owner": "PlayerMovementController",
+      "tuningOwner": "Act1RouteContractSystem",
+      "regionId": "silt_burrow_route",
+      "centerSource": "preserved_gate_entry_position"
+    },
+    "initialMovementBoundary": {
+      "radii": [
+        6.4,
+        3.45,
+        4.8
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ]
+    },
+    "trace": [
+      "act1RouteContractSystem.init",
+      "act1RouteContractSystem.onRuntimeMount",
+      "act1RouteContractSystem.update",
+      "siltPressureRouteSystem.init",
+      "siltPressureRouteSystem.onRuntimeMount",
+      "siltPressureRouteSystem.observeBounds",
+      "playerMovement.syncMovementBoundary"
+    ],
+    "waypoints": [
+      {
+        "role": "first authored rib",
+        "local": [
+          -0.514696711,
+          -0.284823127,
+          -2.847010522
+        ],
+        "world": [
+          -0.514696711,
+          -0.284823127,
+          -2.847010522
+        ],
+        "normalizedRadius": 0.12146200058510755,
+        "reachBallBound": 0.18226200058510755,
+        "fallbackNormalizedRadius": 0.6042211436002402
+      },
+      {
+        "role": "authored route point",
+        "local": [
+          0.95,
+          -0.68,
+          -5.15
+        ],
+        "world": [
+          0.95,
+          -0.68,
+          -5.15
+        ],
+        "normalizedRadius": 0.2313083162052903,
+        "reachBallBound": 0.2921083162052903,
+        "fallbackNormalizedRadius": 1.1009236332842571
+      },
+      {
+        "role": "authored route point",
+        "local": [
+          -1.35,
+          -1.02,
+          -7.95
+        ],
+        "world": [
+          -1.35,
+          -1.02,
+          -7.95
+        ],
+        "normalizedRadius": 0.35242096345631535,
+        "reachBallBound": 0.41322096345631537,
+        "fallbackNormalizedRadius": 1.6956028129682252
+      },
+      {
+        "role": "authored route point",
+        "local": [
+          1.55,
+          -0.62,
+          -10.85
+        ],
+        "world": [
+          1.55,
+          -0.62,
+          -10.85
+        ],
+        "normalizedRadius": 0.43169467069151846,
+        "reachBallBound": 0.4924946706915185,
+        "fallbackNormalizedRadius": 2.280446015210746
+      },
+      {
+        "role": "authored porous packet",
+        "local": [
+          3.581994245,
+          -0.23953869,
+          -11.333018391
+        ],
+        "world": [
+          3.581994245,
+          -0.23953869,
+          -11.333018391
+        ],
+        "normalizedRadius": 0.4976595730000323,
+        "reachBallBound": 0.5584595730000322,
+        "fallbackNormalizedRadius": 2.4274689842712904
+      }
+    ],
+    "simulationSeconds": 0
+  },
+  "translated": {
+    "host": "HOST_ALPHA_WOUNDED_NURSERY",
+    "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+    "mountSequence": 2,
+    "anchor": [
+      8,
+      -3,
+      4
+    ],
+    "inheritedBounds": {
+      "active": true,
+      "mode": "entry_anchored_ellipsoid",
+      "center": {
+        "x": 8,
+        "y": -3,
+        "z": 4
+      },
+      "radii": {
+        "x": 13.8,
+        "y": 6.25,
+        "z": 26.8
+      },
+      "owner": "PlayerMovementController",
+      "tuningOwner": "Act1RouteContractSystem",
+      "regionId": "silt_burrow_route",
+      "centerSource": "preserved_gate_entry_position"
+    },
+    "initialMovementBoundary": {
+      "radii": [
+        6.4,
+        3.45,
+        4.8
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ]
+    },
+    "trace": [
+      "act1RouteContractSystem.init",
+      "act1RouteContractSystem.onRuntimeMount",
+      "act1RouteContractSystem.update",
+      "siltPressureRouteSystem.init",
+      "siltPressureRouteSystem.onRuntimeMount",
+      "siltPressureRouteSystem.observeBounds",
+      "playerMovement.syncMovementBoundary"
+    ],
+    "waypoints": [
+      {
+        "role": "first authored rib",
+        "local": [
+          -0.514696711,
+          -0.284823127,
+          -2.847010522
+        ],
+        "world": [
+          7.485303289,
+          -3.284823127,
+          1.152989478
+        ],
+        "normalizedRadius": 0.12146200058510756,
+        "reachBallBound": 0.18226200058510755,
+        "fallbackNormalizedRadius": 1.527138079825686
+      },
+      {
+        "role": "authored route point",
+        "local": [
+          0.95,
+          -0.68,
+          -5.15
+        ],
+        "world": [
+          8.95,
+          -3.68,
+          -1.15
+        ],
+        "normalizedRadius": 0.2313083162052903,
+        "reachBallBound": 0.2921083162052903,
+        "fallbackNormalizedRadius": 1.7750508141445243
+      },
+      {
+        "role": "authored route point",
+        "local": [
+          -1.35,
+          -1.02,
+          -7.95
+        ],
+        "world": [
+          6.65,
+          -4.02,
+          -3.95
+        ],
+        "normalizedRadius": 0.3524209634563153,
+        "reachBallBound": 0.4132209634563153,
+        "fallbackNormalizedRadius": 1.7648156527473733
+      },
+      {
+        "role": "authored route point",
+        "local": [
+          1.55,
+          -0.62,
+          -10.85
+        ],
+        "world": [
+          9.55,
+          -3.62,
+          -6.85
+        ],
+        "normalizedRadius": 0.43169467069151846,
+        "reachBallBound": 0.4924946706915185,
+        "fallbackNormalizedRadius": 2.3160676072609285
+      },
+      {
+        "role": "authored porous packet",
+        "local": [
+          3.581994245,
+          -0.23953869,
+          -11.333018391
+        ],
+        "world": [
+          11.581994245,
+          -3.23953869,
+          -7.333018391
+        ],
+        "normalizedRadius": 0.4976595730000322,
+        "reachBallBound": 0.5584595730000322,
+        "fallbackNormalizedRadius": 2.547662633772603
+      }
+    ],
+    "simulationSeconds": 0
+  },
+  "missing registered contract owner rejects even with mount membership": {
+    "reason": "missing route contract owner",
+    "lifecycleCalls": 0,
+    "simulationSeconds": 0
+  },
+  "missing active mount membership rejects a registered contract owner": {
+    "reason": "route contract owner is not in active mount",
+    "lifecycleCalls": 0,
+    "simulationSeconds": 0
+  },
+  "incorrect update order rejects before any mount or update": {
+    "reason": "invalid scheduled order",
+    "lifecycleCalls": 0,
+    "simulationSeconds": 0
+  },
+  "historical v18 harness registration and membership omissions are detected together": {
+    "reason": "missing route contract owner",
+    "lifecycleCalls": 0,
+    "simulationSeconds": 0
+  },
+  "wrong mounted cell rejects otherwise correct membership": {
+    "reason": "wrong mounted cell",
+    "lifecycleCalls": 0,
+    "simulationSeconds": 0
+  }
+}

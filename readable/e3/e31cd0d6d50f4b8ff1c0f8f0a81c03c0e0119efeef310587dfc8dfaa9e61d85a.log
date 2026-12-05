@@ -1,0 +1,54 @@
+fatal: detected dubious ownership in repository at 'C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/fl-i02'
+'C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/fl-i02' is owned by:
+	GoodTimesVinnie/CodexSandboxOffline (S-1-5-21-1069233416-907419670-1022422065-1008)
+but the current user is:
+	GOODTIMESVINNIE/vrocc_000 (S-1-5-21-1069233416-907419670-1022422065-1001)
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/fl-i02
+node:internal/errors:985
+  const err = new Error(message);
+              ^
+
+Error: Command failed: git --no-optional-locks -C C:\Users\vrocc_000\AppData\Local\Temp\BLOB-W15V18-qualification/fl-i02 rev-parse HEAD
+fatal: detected dubious ownership in repository at 'C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/fl-i02'
+'C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/fl-i02' is owned by:
+	GoodTimesVinnie/CodexSandboxOffline (S-1-5-21-1069233416-907419670-1022422065-1008)
+but the current user is:
+	GOODTIMESVINNIE/vrocc_000 (S-1-5-21-1069233416-907419670-1022422065-1001)
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/fl-i02
+
+    at genericNodeError (node:internal/errors:985:15)
+    at wrappedFn (node:internal/errors:539:14)
+    at checkExecSyncError (node:child_process:925:11)
+    at execFileSync (node:child_process:961:15)
+    at file:///C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/foundation-journey.mjs:12:14 {
+  status: 128,
+  signal: null,
+  output: [
+    null,
+    '',
+    "fatal: detected dubious ownership in repository at 'C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/fl-i02'\n" +
+      "'C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/fl-i02' is owned by:\n" +
+      '\tGoodTimesVinnie/CodexSandboxOffline (S-1-5-21-1069233416-907419670-1022422065-1008)\n' +
+      'but the current user is:\n' +
+      '\tGOODTIMESVINNIE/vrocc_000 (S-1-5-21-1069233416-907419670-1022422065-1001)\n' +
+      'To add an exception for this directory, call:\n' +
+      '\n' +
+      '\tgit config --global --add safe.directory C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/fl-i02\n'
+  ],
+  pid: 21932,
+  stdout: '',
+  stderr: "fatal: detected dubious ownership in repository at 'C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/fl-i02'\n" +
+    "'C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/fl-i02' is owned by:\n" +
+    '\tGoodTimesVinnie/CodexSandboxOffline (S-1-5-21-1069233416-907419670-1022422065-1008)\n' +
+    'but the current user is:\n' +
+    '\tGOODTIMESVINNIE/vrocc_000 (S-1-5-21-1069233416-907419670-1022422065-1001)\n' +
+    'To add an exception for this directory, call:\n' +
+    '\n' +
+    '\tgit config --global --add safe.directory C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/fl-i02\n'
+}
+
+Node.js v24.14.0

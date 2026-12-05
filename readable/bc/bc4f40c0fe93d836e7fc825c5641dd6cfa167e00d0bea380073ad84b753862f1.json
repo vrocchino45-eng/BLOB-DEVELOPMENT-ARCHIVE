@@ -1,0 +1,77 @@
+{
+  "assignment": "B02",
+  "disposition": "PROPOSED_FOR_REVIEW_NOT_EXECUTED",
+  "authority": {
+    "planning": "a608a626f81135ff82453bd616600d6312b5ff5b",
+    "productionComparison": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+    "v18Evidence": "a9e2727588a53e904f72d99e4b3bf7bd2ef4e5a8",
+    "ar05": "c24775933dc104d3e8fc6eb13945ad9c3c5f09e8"
+  },
+  "model": "offline single material transaction with reset, synthetic, mutually exclusive campaigns",
+  "units": {
+    "material": "exact integer [solid-like count, binder-like count], synthetic fixture only",
+    "permits": "dimensionless independent execution budget, no physical or gameplay conversion"
+  },
+  "scope": {
+    "campaigns": ["R", "I"],
+    "oneHost": "fixture-host",
+    "separateSourceAndRecipientAttestations": true,
+    "requireCurrentScope": ["host", "role", "cell", "mountEpoch", "id", "generation", "owner", "version"],
+    "operationKey": ["campaign", "sequenceLabel", "id", "generation"],
+    "stableIntentComparedOnReplay": ["operation", "sourceRole", "receiverRole", "id", "generation", "declaredVector"],
+    "inventoryUniverse": ["source", "nursery-inlet", "nursery-product", "residue-trap", "hub-staging", "silt-intake", "recovery", "quarantine"]
+  },
+  "initialPerCampaign": {
+    "feed": {"id": "feed", "generation": 4, "version": 0, "owner": "source", "form": "intact-shape-token", "vector": [8,4]},
+    "allOtherInventoryEmpty": true,
+    "permitAvailable": 4,
+    "permitSpent": 0,
+    "capacityByEndpoint": {"source": 12, "nursery-inlet": 12, "nursery-product": 8, "residue-trap": 4, "hub-staging": 12, "silt-intake": 12, "recovery": 2, "quarantine": 2}
+  },
+  "steps": {
+    "admit": {"move": ["feed", "source", "nursery-inlet"], "cost": 0},
+    "refine": {"retire": "feed", "create": [{"id":"product","parent":"feed","generation":0,"owner":"nursery-product","vector":[6,2]},{"id":"residue","parent":"feed","generation":0,"owner":"residue-trap","vector":[2,2]}], "cost":3},
+    "dispatch": {"move": ["product", "nursery-product", "hub-staging"], "cost":0},
+    "bypass": {"move": ["feed", "nursery-inlet", "hub-staging"], "preserve": ["id","generation","vector","form"], "cost":0},
+    "deliver-R": {"move": ["product", "hub-staging", "silt-intake"], "cost":0},
+    "deliver-I": {"move": ["feed", "hub-staging", "silt-intake"], "preserve": ["id","generation","vector","form"], "cost":0},
+    "recover": {"retire":"residue","create":[{"id":"recovered","parent":"residue","generation":0,"owner":"recovery","vector":[1,1]},{"id":"remainder","parent":"residue","generation":0,"owner":"quarantine","vector":[1,1]}], "cost":1},
+    "cancel-admitted": {"move": ["feed", "nursery-inlet", "source"], "preserve": ["id","generation","vector","form"], "cost":0}
+  },
+  "positiveCases": [
+    {"id":"normal-refine","campaign":"R","trace":["admit","refine","dispatch","deliver-R","recover"],"commits":5,"receiptCount":5,"permitAvailable":0,"permitSpent":4,"finalOwners":{"product":"silt-intake","recovered":"recovery","remainder":"quarantine"},"retired":["feed","residue"]},
+    {"id":"intact","campaign":"I","trace":["admit","bypass","deliver-I"],"commits":3,"receiptCount":3,"permitAvailable":4,"permitSpent":0,"finalOwners":{"feed":"silt-intake"},"retired":[],"unchanged":["id","generation","vector","form"]},
+    {"id":"explicit-cancel","campaign":"R","trace":["admit","cancel-admitted"],"commits":2,"receiptCount":2,"permitAvailable":4,"permitSpent":0,"finalOwners":{"feed":"source"},"retired":[]}
+  ],
+  "negativeCases": [
+    {"id":"initial-refusal","after":[],"attempt":"admit","alteration":"nursery capacity 11 or explicit receiver refusal","expected":"zero changes; feed stays at source"},
+    {"id":"scope-mismatch","after":[],"attempt":"admit","alteration":"wrong host, cell or old mount epoch, change one at a time","expected":"zero changes"},
+    {"id":"stale-owner-or-generation","after":["admit"],"attempt":"refine","alteration":"wrong generation or owner version, change one at a time","expected":"zero changes"},
+    {"id":"unsupported-intent","after":["admit"],"attempt":"refine","alteration":"use a split with nonconserved constituents or missing actor acknowledgement","expected":"zero changes"},
+    {"id":"insufficient-budget","after":["admit"],"attempt":"refine","alteration":"reset fixture with only two total permits","expected":"zero changes; available remains two"},
+    {"id":"split-output-capacity","after":["admit"],"attempt":"refine","alteration":"residue capacity three while product still has room","expected":"zero changes; no product, residue or permit spend"},
+    {"id":"exclusive-branch","after":["admit","refine"],"attempt":"bypass","alteration":"reuse retired parent with intact command","expected":"zero changes; retired feed remains uncounted"},
+    {"id":"out-of-order","after":["admit","refine"],"attempt":"deliver-R","alteration":"product is still owned by Nursery","expected":"zero changes; no receiver credit"},
+    {"id":"wrong-destination","after":["admit","refine","dispatch"],"attempt":"deliver-R","alteration":"different recipient or unauthenticated acceptance from receipt history alone","expected":"zero changes; exact product remains in staging"},
+    {"id":"handoff-capacity","after":["admit","refine","dispatch"],"attempt":"deliver-R","alteration":"silt intake capacity seven","expected":"zero changes; staging holds entire product"},
+    {"id":"recovery-output-capacity","after":["admit","refine","dispatch","deliver-R"],"attempt":"recover","alteration":"quarantine capacity one","expected":"zero changes; residue vector [2,2] remains in trap and one permit remains"},
+    {"id":"interrupt-before-commit","after":["admit"],"attempt":"refine","alteration":"interrupt after validation before compare-and-commit","expected":"zero changes; all four permits and exact feed remain in Nursery"},
+    {"id":"interruption-after-split","after":["admit","refine"],"attempt":"cancel-admitted","alteration":"attempt to restore retired feed","expected":"zero changes; both child owners and original permit debit remain"},
+    {"id":"acknowledgement-lost","after":["admit","refine","dispatch","deliver-R"],"attempt":"deliver-R","alteration":"retry exact accepted operation with authorized current scope","expected":"prior receipt returned, no state mutation, new receipt, or duplicate credit"},
+    {"id":"logical-key-collision","after":["admit","refine","dispatch","deliver-R"],"attempt":"deliver-R","alteration":"retry exact accepted key with changed recipient or vector","expected":"zero changes; no prior receipt granted for changed intent"},
+    {"id":"duplicate-across-renewed-mount","after":["admit","refine","dispatch","deliver-R"],"attempt":"deliver-R","alteration":"repeat old stamp after simulated remount, then retry with fresh authorized scope","expected":"stale stamp rejected, fresh retry observes original receipt; neither changes account"},
+    {"id":"competing-same-version","after":["admit","refine","dispatch"],"attempt":"deliver-R","alteration":"submit competing acknowledgement against same owner version; both may validate before either commits","expected":"one owner change and one new receipt; losing attempt fails comparing owner/version or resolves exact replay"}
+  ],
+  "invariantsAfterEveryStep": [
+    "live constituent sum exactly [8,4], total exactly 12; no negative counts or capacity overruns",
+    "each live identity/generation has a single owner and counted vector; retired parents have no live quantity",
+    "new child identities are deterministic within the accepted operation and link to the same exact parent lineage",
+    "available plus spent equals initial permits (four for default cases); no permit or inventory writes on reject",
+    "versions progress only on accepted mutations; every successful operation creates exactly one commit and receipt",
+    "freshness and scope reject expired or foreign evidence without authenticating a new owner",
+    "failed or replayed attempts preserve stocks, identity records, owners, versions, capacity, permits and committed receipt set",
+    "fixture operations call no production receipt or reserve ledger and leave v18 E*, IN05 and actual Silt Q8 accounts untouched"
+  ],
+  "evidenceToRecord": ["work order and source refs", "case and campaign", "baseline and each committed snapshot", "outcome and reason", "prior receipt reference on authorized replay", "component and permit residuals", "custody and identity witness", "receipt counts and unchanged-on-reject comparisons"],
+  "qualificationLimits": ["separate approval before implementing or executing an offline runner", "no design calibration for actual transformation, attachment or energy", "no in-game acceptance or UI claim"]
+}

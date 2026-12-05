@@ -1,0 +1,532 @@
+diff --git a/scripts/testW15NativeFunctionalReceiver.mjs b/scripts/testW15NativeFunctionalReceiver.mjs
+new file mode 100644
+index 0000000000000000000000000000000000000000..b8b49d6b341968dfb14f2780e4bce49e2ed4966e
+--- /dev/null
++++ b/scripts/testW15NativeFunctionalReceiver.mjs
+@@ -0,0 +1,238 @@
++import assert from 'node:assert/strict';
++import { createHash } from 'node:crypto';
++import { readFileSync, writeFileSync } from 'node:fs';
++import { registerHooks } from 'node:module';
++import { after, test } from 'node:test';
++import { readFlowStep } from '../src/interaction/SiltFlowContract.js';
++
++const file = process.env.BLOB_NATIVE_RECEIVER_SPEC;
++const bytes = readFileSync(file);
++const hash = createHash('sha256').update(bytes).digest('hex');
++assert.equal(hash, readFileSync(file + '.sha256', 'utf8').trim());
++const { scope: s, calibration: c, legacy, full } = JSON.parse(bytes);
++const H = c.stepTs;
++const report = { frozenSHA256: hash, cases: {} };
++const near = (a, b) => assert.ok(Math.abs(a - b) <= c.toleranceE, a + ' versus ' + b);
++const fixture = new URL('./testPI02DirectedSiltLaunch.mjs', import.meta.url);
++const [definitions] = readFileSync(fixture, 'utf8').split("\ntest('keyboard and standard gamepad launch and retrieve");
++const hook = registerHooks({ load(url, context, next) {
++  return url === fixture.href ? { format: 'module', shortCircuit: true, source: definitions + '\nexport {makeGame,receipts};' }
++    : next(url, context);
++} });
++let rig;
++try { rig = await import(fixture.href); } finally { hook.deregister(); }
++
++function setup(t, mode, name = mode) {
++  const g = rig.makeGame(t, { flowExperiment: true });
++  const o = g.route.territoryExpansion;
++  const f = { g, o, rows: [], tick: () => g.step(H, 0, 1),
++    read: () => ({ input: o.readNativeEnergyMeters(), ...o.readNativeFunctionalMeters() }) };
++  assert.equal(o.readNativeFunctionalMeters(), null);
++  const receipt = rig.receipts(g);
++  f.tick();
++  const started = o.commissionNativeFunctionalFixture(mode, g.frame);
++  assert.equal(started.status, 'commissioned', JSON.stringify(started));
++  assert.deepEqual(started.geometry.ports.map(port => port.portId), ['w15-v10-catchment-terminal', s.input]);
++  assert.deepEqual(started.output.ports.map(port => port.portId), [s.outlet, s.sinkPort]);
++  assert.ok(started.output.ports.every(port => port.gap <= s.maxContactGapLw && port.facing >= s.minFacing));
++  assert.equal(started.output.receiverId, s.receiver);
++  assert.equal(started.output.sinkId, s.sink);
++  f.tick();
++  f.initial = f.read();
++  f.fixture = started.fixture;
++  report.cases[name] = { commission: started, rows: f.rows };
++  near(f.initial.receiver.storedE, 0);
++  near(f.initial.sink.meteredE, 0);
++  const budget = mode === 'capacity' ? full : legacy;
++  near(f.initial.input.source.energy, budget.sourceEnergyE);
++  near(f.initial.input.source.coordinate, budget.sourceCoordinateU);
++  near(f.initial.input.receiver.energyAllowance, budget.cumulativeAllowanceE);
++  t.after(() => {
++    assert.deepEqual(rig.receipts(g), receipt);
++    near(g.route.materialIdentity.totalMass(), 8);
++  });
++  return f;
++}
++
++const input = (f, overrides = {}) => f.o.prepareNativeEnergyInterval({ ...readFlowStep(f.g.frame),
++  sourcePortId: 'w15-v10-catchment-terminal', receiverPortId: s.input,
++  carrier: s.carrier, direction: 'source-to-receiver', seconds: H, ...overrides }, f.g.frame);
++const output = (f, overrides = {}) => f.o.prepareNativeFunctionalDraw({ ...readFlowStep(f.g.frame),
++  receiverId: s.receiver, sinkId: s.sink, outputPortId: s.outlet, sinkPortId: s.sinkPort,
++  carrier: s.carrier, seconds: H, demandRate: c.ratedRateEPerTs, ...overrides }, f.g.frame);
++const acceptInput = (f, offer) => f.o.settleNativeEnergyInterval(offer, f.g.frame);
++const acceptOutput = (f, offer) => f.o.settleNativeFunctionalDraw(offer, f.g.frame);
++const switchInput = (f, closed) => assert.equal(f.o.setNativeEnergyInterlock(closed, f.g.frame), true);
++const switchOutput = (f, closed) => assert.equal(f.o.setNativeFunctionalOutputInterlock(closed, f.g.frame), true);
++
++function observe(f, name, operation, rejection) {
++  const before = f.read();
++  const result = operation();
++  const after = f.read();
++  if (rejection) {
++    assert.equal(result.status, 'rejected', name + ' ' + JSON.stringify(result));
++    if (Array.isArray(rejection)) assert.ok(rejection.includes(result.reason), result.reason);
++    else assert.equal(result.reason, rejection, name);
++    assert.deepEqual(after, before, name);
++  } else assert.equal(result.status, 'settled', name + ' ' + JSON.stringify(result));
++  const meters = after.input;
++  const inputResidual = f.initial.input.source.energy - meters.source.energy - meters.receiver.energyAccepted - meters.cumulativeLoss;
++  const outputResidual = meters.receiver.energyAccepted - after.receiver.storedE - after.sink.meteredE - after.receiver.modeledLossE;
++  near(inputResidual, 0);
++  near(outputResidual, 0);
++  near(after.receiver.acceptedE - after.receiver.storedE - after.receiver.drawnE, 0);
++  assert.ok(after.receiver.storedE >= 0 && after.receiver.storedE <= c.capacityE);
++  f.rows.push({ name, step: readFlowStep(f.g.frame), result, before, after, inputResidual, outputResidual });
++  return { before, result, after };
++}
++
++function charge(f) {
++  const { before, result, after } = observe(f, 'native charging', () => {
++    const snapshot = f.read();
++    const stage = input(f);
++    assert.equal(stage.status, 'prepared', JSON.stringify(stage));
++    assert.deepEqual(f.read(), snapshot);
++    return acceptInput(f, stage.offer);
++  });
++  near(result.debit, legacy.nominalDebitE);
++  near(result.acceptedDelivery, legacy.nominalDeliveryE);
++  near(result.loss, legacy.nominalLossE);
++  const direct = after.mode === 'direct';
++  near(after.receiver.storedE - before.receiver.storedE, direct ? 0 : legacy.nominalDeliveryE);
++  near(after.sink.meteredE - before.sink.meteredE, direct ? legacy.nominalDeliveryE : 0);
++  f.tick();
++}
++
++function draw(f, rate = c.ratedRateEPerTs) {
++  const { before, result, after } = observe(f, 'independent load draw', () => {
++    const snapshot = f.read();
++    const stage = output(f, { demandRate: rate });
++    assert.equal(stage.status, 'prepared', JSON.stringify(stage));
++    assert.deepEqual(f.read(), snapshot);
++    return acceptOutput(f, stage.offer);
++  });
++  const amount = H * Math.min(rate, c.ratedRateEPerTs);
++  near(before.receiver.storedE - after.receiver.storedE, amount);
++  near(after.sink.meteredE - before.sink.meteredE, amount);
++  assert.equal(after.sink.settlements, before.sink.settlements + 1);
++  near(result.meteredE, amount);
++  near(result.modeledLossE, c.internalLossE);
++  assert.deepEqual(after.input, before.input);
++  f.tick();
++}
++
++let qualified = false;
++test('mounted Shelf sustains independent load for 100 ms with matched direct supply silent', t => {
++  const f = setup(t, 'regulated');
++  const direct = setup(t, 'direct');
++  observe(f, 'empty receiver', () => output(f), 'functional-exhaustion');
++  for (let i = 0; i < 4; i++) {
++    charge(f);
++    charge(direct);
++  }
++  near(f.read().receiver.storedE, c.chargedForGapE);
++  const directBefore = direct.read().sink.meteredE;
++  near(directBefore, c.chargedForGapE);
++  switchInput(f, false);
++  switchInput(direct, false);
++  for (let i = 0; i < c.interruptionTs / H; i++) {
++    observe(f, 'regulated upstream open', () => input(f), 'interrupted');
++    observe(direct, 'direct upstream open', () => input(direct), 'interrupted');
++    draw(f, i === 4 ? 2 : 1);
++    observe(direct, 'no stored direct draw', () => output(direct), 'stale-functional-step');
++    near(direct.read().sink.meteredE, directBefore);
++    direct.tick();
++  }
++  near(f.read().sink.meteredE, c.chargedForGapE);
++  near(f.read().receiver.storedE, 0);
++  for (const a of [f, direct]) {
++    near(a.read().input.receiver.energyAccepted, legacy.cumulativeAllowanceE);
++    switchInput(a, true);
++    observe(a, 'reconnect cannot replenish allowance', () => input(a), ['source-budget', 'receiver-allowance']);
++    const snapshot = a.read();
++    a.g.mount('CELL_SIGNAL_CHORUS_NERVE_001'); a.tick();
++    a.g.mount(s.cell); a.tick();
++    observe(a, 'new mount cannot reuse input scope', () => input(a), 'stale-identity');
++    observe(a, 'cannot recommission', () => a.o.commissionNativeFunctionalFixture('regulated', a.g.frame),
++      'functional-commissioning-ineligible');
++    assert.deepEqual(a.read(), snapshot);
++  }
++  qualified = true;
++});
++
++test('0.025 E* exhausts under measured partial and rated demand', t => {
++  const f = setup(t, 'regulated', 'exhaustion');
++  charge(f);
++  near(f.read().receiver.storedE, c.exhaustionChargeE);
++  draw(f, .5);
++  draw(f, .5);
++  draw(f);
++  observe(f, 'unsupported output', () => output(f), 'functional-exhaustion');
++  near(f.read().sink.meteredE, c.exhaustionChargeE);
++});
++
++test('stale, forged, duplicate, open and interrupted transactions leave all meters unchanged', t => {
++  const f = setup(t, 'regulated', 'negative');
++  observe(f, 'forged source', () => input(f, { sourcePortId: s.outlet }), 'incompatible-ports');
++  observe(f, 'stale frame', () => input(f, { frame: f.g.frame.frame - 1 }), 'stale-identity');
++  const entry = input(f);
++  assert.equal(entry.status, 'prepared');
++  observe(f, 'forged incoming offer', () => acceptInput(f, { ...entry.offer }), 'duplicate-or-unknown-offer');
++  observe(f, 'duplicate incoming prepare', () => input(f), 'duplicate-or-stale-step');
++  switchInput(f, false); switchInput(f, true);
++  observe(f, 'interrupted incoming offer', () => acceptInput(f, entry.offer), 'interrupted');
++  f.tick();
++  charge(f);
++  observe(f, 'wrong sink port', () => output(f, { sinkPortId: s.input }), 'incompatible-functional-demand');
++  observe(f, 'wrong mount', () => output(f, { mountSequence: 99 }), 'stale-functional-step');
++  const drawOffer = output(f);
++  assert.equal(drawOffer.status, 'prepared');
++  observe(f, 'forged draw offer', () => acceptOutput(f, { ...drawOffer.offer }), 'duplicate-or-unknown-functional-offer');
++  observe(f, 'duplicate draw prepare', () => output(f), 'duplicate-functional-step');
++  switchOutput(f, false); switchOutput(f, true);
++  observe(f, 'interrupted draw offer', () => acceptOutput(f, drawOffer.offer), 'functional-output-interrupted');
++  f.tick();
++  const sink = f.o.sites.find(site => site.id === 'silt_deep_reservoir');
++  sink.group.position.z += .01;
++  observe(f, 'native output terminal misaligned', () => output(f), 'functional-output-open');
++  sink.group.position.z -= .01;
++  f.tick();
++  draw(f);
++  observe(f, 'old output offer replay', () => acceptOutput(f, drawOffer.offer), 'duplicate-or-unknown-functional-offer');
++  const stale = output(f);
++  assert.equal(stale.status, 'prepared');
++  f.g.mount('CELL_SIGNAL_CHORUS_NERVE_001'); f.tick();
++  observe(f, 'unmounted pending output', () => acceptOutput(f, stale.offer), 'functional-output-interrupted');
++  f.g.mount(s.cell); f.tick();
++  observe(f, 'new mount cannot reuse output scope', () => output(f), 'stale-functional-step');
++  near(f.read().receiver.storedE, H);
++});
++
++test('separate authenticated capacity campaign charges to 0.200 E*, rejects overfill and recovers on a fresh interval', t => {
++  assert.ok(qualified, 'complete native 0.100 E* qualification before commissioning full capacity');
++  const f = setup(t, 'capacity');
++  assert.equal(f.fixture, full.id);
++  for (let i = 0; i < full.nominalIntervalsToFull; i++) charge(f);
++  near(f.read().receiver.storedE, full.measuredFullE);
++  near(f.read().input.source.energy, legacy.nominalDebitE);
++  near(f.read().input.receiver.energyAllowance - f.read().input.receiver.energyAccepted, full.ninthOfferE);
++  observe(f, 'capacity rejection despite adequate source', () => input(f), 'functional-capacity');
++  f.tick();
++  const stage = output(f);
++  assert.equal(stage.status, 'prepared');
++  switchOutput(f, false);
++  observe(f, 'interruption at full inventory', () => acceptOutput(f, stage.offer), 'functional-output-interrupted');
++  switchOutput(f, true); f.tick();
++  draw(f);
++  draw(f);
++  charge(f);
++  near(f.read().receiver.storedE, full.measuredFullE);
++  near(f.read().sink.meteredE, full.ninthOfferE);
++  near(f.read().input.receiver.energyAccepted, full.cumulativeAllowanceE);
++  observe(f, 'capacity campaign cannot replenish input', () => input(f), ['source-budget', 'receiver-allowance']);
++});
++
++after(() => {
++  const path = process.env.BLOB_NATIVE_RECEIVER_REPORT;
++  if (path) writeFileSync(path, JSON.stringify(report, null, 2) + '\n');
++});
+diff --git a/src/world/RegionalTerritoryExpansion.js b/src/world/RegionalTerritoryExpansion.js
+index 1a319db4a666395a1e38980c8e980ae539673c53..0cac953f3ef86651046f2fc5b697283a760ec405 100644
+--- a/src/world/RegionalTerritoryExpansion.js
++++ b/src/world/RegionalTerritoryExpansion.js
+@@ -1,0 +2 @@ import * as THREE from 'three';
++import { fresher, SILT_FUNCTIONAL, SiltDeepReservoirWitnessLoad, SiltShelfFunctionalReceiver } from './SiltShelfFunctionalReceiver.js';
+@@ -66,0 +68 @@ export class RegionalTerritoryExpansion {
++  #nativeFunctional = null;
+@@ -334,0 +337,126 @@ export class RegionalTerritoryExpansion {
++  commissionNativeFunctionalFixture(mode, frameState) {
++    if (this.#nativeFunctional || this.#nativeEnergy || !['regulated', 'direct', 'capacity'].includes(mode)) {
++      return rejectNativeEnergy('functional-commissioning-ineligible');
++    }
++    const step = readFlowStep(frameState);
++    const output = this.readNativeFunctionalOutput();
++    if (!step || !output || !inSiltFlowWorld(frameState)) return rejectNativeEnergy('functional-output-open');
++    const input = this.#commissionNativeEnergyFixture('nominal', frameState, mode === 'capacity');
++    if (input.status !== 'commissioned') return input;
++    this.#nativeFunctional = { scope: step, outputOrigin: output.worldOrigin, mode,
++      receiver: new SiltShelfFunctionalReceiver(step), load: new SiltDeepReservoirWitnessLoad(step),
++      open: false, outputRevision: 0, pending: null, lastAttempt: step };
++    return { ...input, functional: this.readNativeFunctionalMeters(), output };
++  }
++
++  readNativeFunctionalOutput() {
++    if (this.kind !== 'silt' || !this.root.parent) return null;
++    const geometry = this.readNativeEnergyContact();
++    if (!geometry) return null;
++    const f = SILT_FUNCTIONAL;
++    const fromIndex = this.sites.findIndex(s => s.id === f.receiverSite);
++    const sinkIndex = this.sites.findIndex(s => s.id === f.sinkSite);
++    const source = this.sites[fromIndex];
++    const sink = this.sites[sinkIndex];
++    const link = this.localLinks.find(link => link.from === fromIndex && link.to === sinkIndex);
++    if (!source || !sink || !link?.curve || link.curve.points.length !== 3) return null;
++    const point = values => new THREE.Vector3().fromArray(values);
++    const close = (p, values) => p.distanceTo(point(values)) <= NATIVE_ENERGY.contactTolerance;
++    if (!close(source.point, f.center) || !close(sink.point, f.sinkCenter)
++      || ![f.center, f.bend, f.sinkCenter].every((values, i) => close(link.curve.points[i], values))) return null;
++    const ports = [[source, f.center, f.outlet], [sink, f.sinkCenter, f.sinkPort]].map(([site, center, portId], i) => {
++      if (site.group.parent !== this.root || site.body.parent !== site.group || !close(site.group.position, center)) return null;
++      const gap = link.curve.getPoint(i).distanceTo(site.group.position);
++      const direction = point(f.bend).sub(site.point).normalize();
++      const facing = direction.dot(link.curve.getTangent(i).normalize().multiplyScalar(i ? -1 : 1));
++      return gap <= NATIVE_ENERGY.contactTolerance && facing >= NATIVE_ENERGY.minimumFacing
++        ? { siteId: site.id, portId, center, direction: direction.toArray(), radius: f.radius, gap, facing } : null;
++    });
++    return ports.every(Boolean) ? { worldOrigin: geometry.worldOrigin, receiverId: f.receiver, sinkId: f.sink,
++      materialInterface: f.materialInterface, ports } : null;
++  }
++
++  readNativeFunctionalMeters() {
++    const f = this.#nativeFunctional;
++    return f ? { mode: f.mode, receiver: f.receiver.read(), sink: f.load.read() } : null;
++  }
++
++  #nativeFunctionalStep(frameState) {
++    const f = this.#nativeFunctional;
++    const step = readFlowStep(frameState);
++    if (!f || !step || !inSiltFlowWorld(frameState)
++      || step.hostId !== f.scope.hostId || step.cellId !== f.scope.cellId || step.mountSequence !== f.scope.mountSequence
++      || frameState.runtimeSimulationSubstepSeconds !== SILT_FUNCTIONAL.stepSeconds) return null;
++    return step;
++  }
++
++  #functionalOutputValid() {
++    const f = this.#nativeFunctional;
++    const output = this.readNativeFunctionalOutput();
++    return Boolean(f && !f.open && output && output.worldOrigin.every((value, i) => value === f.outputOrigin[i]));
++  }
++
++  setNativeFunctionalOutputInterlock(closed, frameState) {
++    const f = this.#nativeFunctional;
++    if (typeof closed !== 'boolean' || !this.#nativeFunctionalStep(frameState)) return false;
++    if (f.open === closed) {
++      f.open = !closed;
++      f.outputRevision++;
++    }
++    return true;
++  }
++
++  prepareNativeFunctionalDraw(request, frameState) {
++    const f = this.#nativeFunctional;
++    const step = this.#nativeFunctionalStep(frameState);
++    const spec = SILT_FUNCTIONAL;
++    if (!f || f.mode === 'direct' || !sameEnergyStep(request, step)) return rejectNativeEnergy('stale-functional-step');
++    if (request.receiverId !== spec.receiver || request.sinkId !== spec.sink || request.outputPortId !== spec.outlet
++      || request.sinkPortId !== spec.sinkPort || request.carrier !== NATIVE_ENERGY.carrier
++      || request.seconds !== spec.stepSeconds || !Number.isFinite(request.demandRate) || request.demandRate <= 0) {
++      return rejectNativeEnergy('incompatible-functional-demand');
++    }
++    if (!fresher(step, f.lastAttempt)) return rejectNativeEnergy('duplicate-functional-step');
++    f.lastAttempt = step;
++    f.pending = null;
++    if (!this.#functionalOutputValid()) return rejectNativeEnergy('functional-output-open');
++    const rate = Math.min(spec.rating, request.demandRate);
++    const amount = rate * spec.stepSeconds;
++    const receiver = f.receiver.prepareDraw(amount, step);
++    if (receiver.reason) return rejectNativeEnergy(receiver.reason);
++    const sink = f.load.prepare(amount, step);
++    if (sink.reason) return rejectNativeEnergy(sink.reason);
++    const offer = Object.freeze({ receiverId: spec.receiver, sinkId: spec.sink, ...step,
++      demandRate: request.demandRate, rate, amount, seconds: spec.stepSeconds });
++    f.pending = { offer, step, outputRevision: f.outputRevision, receiver, sink };
++    return { status: 'prepared', offer };
++  }
++
++  settleNativeFunctionalDraw(offer, frameState) {
++    const f = this.#nativeFunctional;
++    const work = f?.pending;
++    if (!work || work.offer !== offer) return rejectNativeEnergy('duplicate-or-unknown-functional-offer');
++    f.pending = null;
++    if (!sameEnergyStep(work.step, this.#nativeFunctionalStep(frameState))
++      || work.outputRevision !== f.outputRevision || !this.#functionalOutputValid()) {
++      return rejectNativeEnergy('functional-output-interrupted');
++    }
++    if (!f.receiver.isCurrent(work.receiver) || !f.load.isCurrent(work.sink)) return rejectNativeEnergy('functional-owner-version');
++    const before = this.readNativeFunctionalMeters();
++    f.receiver.commit(work.receiver);
++    f.load.commit(work.sink);
++    const after = this.readNativeFunctionalMeters();
++    return { status: 'settled', ...offer, before, after,
++      drawnE: before.receiver.storedE - after.receiver.storedE, meteredE: after.sink.meteredE - before.sink.meteredE,
++      modeledLossE: 0 };
++  }
++
++  #prepareFunctionalInput(acceptedDelivery, step) {
++    const f = this.#nativeFunctional;
++    if (!f) return null;
++    if (f.mode === 'direct') return this.#functionalOutputValid()
++      ? { owner: f.load, plan: f.load.prepare(acceptedDelivery, step), revision: f.outputRevision }
++      : { reason: 'functional-output-open' };
++    return { owner: f.receiver, plan: f.receiver.prepareInput(acceptedDelivery, step) };
++  }
++
+@@ -335,0 +464,4 @@ export class RegionalTerritoryExpansion {
++    return this.#commissionNativeEnergyFixture(profile, frameState, false);
++  }
++
++  #commissionNativeEnergyFixture(profile, frameState, capacityCampaign) {
+@@ -343,0 +476 @@ export class RegionalTerritoryExpansion {
++      calibrationId: capacityCampaign ? 'w15-v18-functional-capacity-1' : NATIVE_ENERGY.id,
+@@ -345 +478,2 @@ export class RegionalTerritoryExpansion {
+-        source: Object.freeze({ coordinate: 0.1, energy: profile === 'source-limited' ? 0.06 : 0.3 }),
++        source: Object.freeze({ coordinate: capacityCampaign ? 0.225 : 0.1,
++          energy: capacityCampaign ? 0.675 : profile === 'source-limited' ? 0.06 : 0.3 }),
+@@ -347 +481,2 @@ export class RegionalTerritoryExpansion {
+-          coordinateAllowance: 0.1, energyAllowance: profile === 'receiver-limited' ? 0.02 : 0.1 }),
++          coordinateAllowance: capacityCampaign ? 0.225 : 0.1,
++          energyAllowance: capacityCampaign ? 0.225 : profile === 'receiver-limited' ? 0.02 : 0.1 }),
+@@ -351 +486 @@ export class RegionalTerritoryExpansion {
+-    return { status: 'commissioned', fixture: NATIVE_ENERGY.id, profile, geometry: structuredClone(geometry),
++    return { status: 'commissioned', fixture: this.#nativeEnergy.calibrationId, profile, geometry: structuredClone(geometry),
+@@ -454 +589,5 @@ export class RegionalTerritoryExpansion {
+-    const settlementId = [calibration.id, step.hostId, step.cellId, step.mountSequence, step.frame, step.substep,
++    const functional = this.#prepareFunctionalInput(acceptedDelivery, step);
++    if (functional?.reason || functional?.plan.reason) {
++      return rejectNativeEnergy(functional.reason ?? functional.plan.reason);
++    }
++    const settlementId = [fixture.calibrationId, step.hostId, step.cellId, step.mountSequence, step.frame, step.substep,
+@@ -458 +597 @@ export class RegionalTerritoryExpansion {
+-    fixture.pending = { offer, step, interlockRevision: fixture.interlockRevision };
++    fixture.pending = { offer, step, interlockRevision: fixture.interlockRevision, functional };
+@@ -491,0 +631,5 @@ export class RegionalTerritoryExpansion {
++    const functional = pending.functional;
++    if (functional && (!functional.owner.isCurrent(functional.plan)
++      || (functional.revision !== undefined && (functional.revision !== this.#nativeFunctional.outputRevision
++        || !this.#functionalOutputValid())))) return rejectNativeEnergy('functional-input-interrupted');
++    if (functional) functional.owner.commit(functional.plan);
+diff --git a/src/world/SiltShelfFunctionalReceiver.js b/src/world/SiltShelfFunctionalReceiver.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..a137b0cede09eb3829301ba956679622ad471111
+--- /dev/null
++++ b/src/world/SiltShelfFunctionalReceiver.js
+@@ -0,0 +1,113 @@
++// One isolated native Silt pair. Transmission retains its own input meters.
++const scale = 1e6;
++const tolerance = 1e-10;
++const stepSeconds = 0.0125;
++const scopeKeys = ['hostId', 'cellId', 'mountSequence'];
++const point = values => Object.freeze(values);
++
++export const SILT_FUNCTIONAL = Object.freeze({
++  receiver: 'w15-v17-silt-shelf-regulator-1',
++  sink: 'w15-v17-silt-deep-load-1',
++  input: 'w15-v10-shelf-tissue-terminal',
++  outlet: 'w15-v17-silt-shelf-output-terminal',
++  sinkPort: 'w15-v17-silt-deep-load-terminal',
++  receiverSite: 'silt_porosity_shelf',
++  sinkSite: 'silt_deep_reservoir',
++  materialInterface: 'silt-territory-tissue-v18-reference',
++  center: point([-2.45, -0.72, -5.8]),
++  bend: point([-2.4, -0.42, -10.575]),
++  sinkCenter: point([-2.35, -0.6, -15.35]),
++  capacity: 0.2, rating: 1, radius: 0.032, tolerance, stepSeconds
++});
++
++function toUnits(value) {
++  if (!Number.isFinite(value) || value <= 0) return null;
++  const units = Math.round(value * scale);
++  return Number.isSafeInteger(units) && units > 0 && Math.abs(units / scale - value) <= tolerance ? units : null;
++}
++
++function scoped(mount, step) {
++  return Boolean(step && scopeKeys.every(key => mount[key] === step[key]));
++}
++
++export function fresher(step, previous) {
++  return !previous || step.frame > previous.frame || (step.frame === previous.frame && step.substep > previous.substep);
++}
++
++export class SiltShelfFunctionalReceiver {
++  #mount;
++  #stored = 0;
++  #accepted = 0;
++  #drawn = 0;
++  #version = 0;
++  #lastInput = null;
++  #lastDraw = null;
++
++  constructor(mount) { this.#mount = { ...mount }; }
++
++  read() {
++    return { id: SILT_FUNCTIONAL.receiver, storedE: this.#stored / scale, acceptedE: this.#accepted / scale,
++      drawnE: this.#drawn / scale, modeledLossE: 0, version: this.#version, capacityE: SILT_FUNCTIONAL.capacity };
++  }
++
++  prepareInput(amount, step) {
++    const units = toUnits(amount);
++    if (!scoped(this.#mount, step) || !fresher(step, this.#lastInput) || units === null) return { reason: 'invalid-functional-input' };
++    if (this.#stored + units > SILT_FUNCTIONAL.capacity * scale) return { reason: 'functional-capacity' };
++    return { step, units, version: this.#version, kind: 'input' };
++  }
++
++  prepareDraw(amount, step) {
++    const units = toUnits(amount);
++    if (!scoped(this.#mount, step) || !fresher(step, this.#lastDraw) || units === null) return { reason: 'invalid-functional-draw' };
++    if (this.#stored < units) return { reason: 'functional-exhaustion' };
++    return { step, units, version: this.#version, kind: 'draw' };
++  }
++
++  isCurrent(plan) { return plan.version === this.#version; }
++
++  // Called only by the synchronous mounted owner after all preparations and
++  // version checks have succeeded. No callbacks run inside settlement.
++  commit(plan) {
++    if (plan.kind === 'input') {
++      this.#stored += plan.units;
++      this.#accepted += plan.units;
++      this.#lastInput = { ...plan.step };
++    } else {
++      this.#stored -= plan.units;
++      this.#drawn += plan.units;
++      this.#lastDraw = { ...plan.step };
++    }
++    this.#version++;
++  }
++}
++
++export class SiltDeepReservoirWitnessLoad {
++  #mount;
++  #metered = 0;
++  #version = 0;
++  #lastStep = null;
++
++  constructor(mount) { this.#mount = { ...mount }; }
++
++  read() {
++    return { id: SILT_FUNCTIONAL.sink, portId: SILT_FUNCTIONAL.sinkPort,
++      meteredE: this.#metered / scale, settlements: this.#version,
++      lastStep: this.#lastStep && { ...this.#lastStep } };
++  }
++
++  prepare(amount, step) {
++    const units = toUnits(amount);
++    if (!scoped(this.#mount, step) || !fresher(step, this.#lastStep) || units === null) return { reason: 'invalid-native-load' };
++    if (this.#metered + units > 0.225 * scale) return { reason: 'native-load-limit' };
++    return { step, units, version: this.#version };
++  }
++
++  isCurrent(plan) { return plan.version === this.#version; }
++
++  commit(plan) {
++    this.#metered += plan.units;
++    this.#lastStep = { ...plan.step };
++    this.#version++;
++  }
++}

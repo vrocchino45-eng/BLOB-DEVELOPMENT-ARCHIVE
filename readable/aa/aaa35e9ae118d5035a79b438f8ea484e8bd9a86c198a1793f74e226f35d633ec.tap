@@ -1,0 +1,148 @@
+TAP version 13
+# Subtest: normal-refine
+ok 1 - normal-refine
+  ---
+  duration_ms: 87.5584
+  type: 'test'
+  ...
+# Subtest: intact
+ok 2 - intact
+  ---
+  duration_ms: 17.1304
+  type: 'test'
+  ...
+# Subtest: explicit-cancel
+ok 3 - explicit-cancel
+  ---
+  duration_ms: 9.7329
+  type: 'test'
+  ...
+# Subtest: initial-refusal
+ok 4 - initial-refusal
+  ---
+  duration_ms: 20.7757
+  type: 'test'
+  ...
+# Subtest: scope-mismatch
+ok 5 - scope-mismatch
+  ---
+  duration_ms: 13.7211
+  type: 'test'
+  ...
+# Subtest: stale-owner-or-generation
+ok 6 - stale-owner-or-generation
+  ---
+  duration_ms: 19.1974
+  type: 'test'
+  ...
+# Subtest: unsupported-intent
+ok 7 - unsupported-intent
+  ---
+  duration_ms: 18.326
+  type: 'test'
+  ...
+# Subtest: insufficient-budget
+ok 8 - insufficient-budget
+  ---
+  duration_ms: 11.7694
+  type: 'test'
+  ...
+# Subtest: split-output-capacity
+ok 9 - split-output-capacity
+  ---
+  duration_ms: 6.2614
+  type: 'test'
+  ...
+# Subtest: exclusive-branch
+ok 10 - exclusive-branch
+  ---
+  duration_ms: 10.2722
+  type: 'test'
+  ...
+# Subtest: out-of-order
+ok 11 - out-of-order
+  ---
+  duration_ms: 7.8951
+  type: 'test'
+  ...
+# Subtest: wrong-destination
+ok 12 - wrong-destination
+  ---
+  duration_ms: 16.8567
+  type: 'test'
+  ...
+# Subtest: handoff-capacity
+ok 13 - handoff-capacity
+  ---
+  duration_ms: 13.4464
+  type: 'test'
+  ...
+# Subtest: recovery-output-capacity
+ok 14 - recovery-output-capacity
+  ---
+  duration_ms: 17.091
+  type: 'test'
+  ...
+# Subtest: interrupt-before-commit
+ok 15 - interrupt-before-commit
+  ---
+  duration_ms: 13.0804
+  type: 'test'
+  ...
+# Subtest: interruption-after-split
+ok 16 - interruption-after-split
+  ---
+  duration_ms: 14.9987
+  type: 'test'
+  ...
+# Subtest: acknowledgement-lost
+ok 17 - acknowledgement-lost
+  ---
+  duration_ms: 14.3972
+  type: 'test'
+  ...
+# Subtest: logical-key-collision
+ok 18 - logical-key-collision
+  ---
+  duration_ms: 19.6126
+  type: 'test'
+  ...
+# Subtest: duplicate-across-renewed-mount
+ok 19 - duplicate-across-renewed-mount
+  ---
+  duration_ms: 27.5892
+  type: 'test'
+  ...
+# Subtest: competing-same-version
+ok 20 - competing-same-version
+  ---
+  duration_ms: 21.3344
+  type: 'test'
+  ...
+# Subtest: prepared handoff expires at remount without credit
+ok 21 - prepared handoff expires at remount without credit
+  ---
+  duration_ms: 14.727
+  type: 'test'
+  ...
+# Subtest: split children are deterministic and independent of unrelated fixture resets
+ok 22 - split children are deterministic and independent of unrelated fixture resets
+  ---
+  duration_ms: 32.6695
+  type: 'test'
+  ...
+# Subtest: quarantine does not authorize re-entry to Silt
+ok 23 - quarantine does not authorize re-entry to Silt
+  ---
+  duration_ms: 32.9769
+  type: 'test'
+  ...
+1..23
+# tests 23
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2201.0356

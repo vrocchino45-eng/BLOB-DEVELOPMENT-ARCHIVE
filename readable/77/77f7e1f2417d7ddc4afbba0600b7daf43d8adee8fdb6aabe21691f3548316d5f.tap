@@ -1,0 +1,133 @@
+TAP version 13
+# Subtest: first ingress is delivered to the authored recipient before the intended endpoint
+ok 1 - first ingress is delivered to the authored recipient before the intended endpoint
+  ---
+  duration_ms: 31.2393
+  type: 'test'
+  ...
+# Subtest: swept contact finds low and high speed ingress and rejects a near miss
+ok 2 - swept contact finds low and high speed ingress and rejects a near miss
+  ---
+  duration_ms: 9.8808
+  type: 'test'
+  ...
+# Subtest: split catch-up, repeated overlap and duplicate steps preserve actual pose and emit a single impact
+ok 3 - split catch-up, repeated overlap and duplicate steps preserve actual pose and emit a single impact
+  ---
+  duration_ms: 4.2392
+  type: 'test'
+  ...
+# Subtest: same release recontacts after separation and retains history through a fresh mount
+ok 4 - same release recontacts after separation and retains history through a fresh mount
+  ---
+  duration_ms: 58.6117
+  type: 'test'
+  ...
+# Subtest: wrong host, cell, generation or stale mount receive no accepted sample
+ok 5 - wrong host, cell, generation or stale mount receive no accepted sample
+  ---
+  duration_ms: 4.7966
+  type: 'test'
+  ...
+# Subtest: ordinary release retains its existing trajectory with and without contact capability
+ok 6 - ordinary release retains its existing trajectory with and without contact capability
+  ---
+  duration_ms: 2.2201
+  type: 'test'
+  ...
+# Error: A resource generated asynchronous activity after the test ended. This activity created the error "Error [ERR_MODULE_NOT_FOUND]: Cannot find module 'C:\\Users\\VROCC_~1\\AppData\\Local\\Temp\\BLOB-W15-MF02\\MF02\\GSL4E2B_ReadOnlyAdapter.mjs' imported from C:\\Users\\VROCC_~1\\AppData\\Local\\Temp\\BLOB-W15-MF02\\MF02\\src\\ecology\\OrbiterSystem.js" which triggered an uncaughtException event, caught by the test runner.
+# Subtest: scripts\\testPI03FreeMaterialContact.mjs
+not ok 1 - scripts\\testPI03FreeMaterialContact.mjs
+  ---
+  duration_ms: 9628.5012
+  type: 'test'
+  location: 'C:\\Users\\VROCC_~1\\AppData\\Local\\Temp\\BLOB-W15-MF02\\MF02\\scripts\\testPI03FreeMaterialContact.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: relative sweep rejects approaching near miss, actual overlap, separating motion and exact tangent
+ok 8 - relative sweep rejects approaching near miss, actual overlap, separating motion and exact tangent
+  ---
+  duration_ms: 18.4505
+  type: 'test'
+  ...
+# Subtest: scoped trajectory owner commits both equal participants and records the immediate invariant
+ok 9 - scoped trajectory owner commits both equal participants and records the immediate invariant
+  ---
+  duration_ms: 45.4083
+  type: 'test'
+  ...
+# Subtest: scoped trajectory owner commits both one-to-three participants and records the immediate invariant
+ok 10 - scoped trajectory owner commits both one-to-three participants and records the immediate invariant
+  ---
+  duration_ms: 19.0477
+  type: 'test'
+  ...
+# Subtest: pair participant insert order and equal microstep catch-up produce identical motion and one delivery
+ok 11 - pair participant insert order and equal microstep catch-up produce identical motion and one delivery
+  ---
+  duration_ms: 12.7386
+  type: 'test'
+  ...
+# Subtest: initial overlap, dormant, parked, seated and unrelated identities cannot transfer momentum
+ok 12 - initial overlap, dormant, parked, seated and unrelated identities cannot transfer momentum
+  ---
+  duration_ms: 7.6803
+  type: 'test'
+  ...
+# Subtest: wrong Host, cell, mount, generation, invalid step and unsupported transform fail closed
+ok 13 - wrong Host, cell, mount, generation, invalid step and unsupported transform fail closed
+  ---
+  duration_ms: 4.683
+  type: 'test'
+  ...
+# Subtest: unsupported impulse speed rejects both results before either changes
+ok 14 - unsupported impulse speed rejects both results before either changes
+  ---
+  duration_ms: 47.611
+  type: 'test'
+  ...
+# Subtest: native PI03 wins before or inside the tie window and remains authoritative on residual travel
+ok 15 - native PI03 wins before or inside the tie window and remains authoritative on residual travel
+  ---
+  duration_ms: 53.5517
+  type: 'test'
+  ...
+# Subtest: continuous contact stays latched and native separation later permits a genuine new contact
+ok 16 - continuous contact stays latched and native separation later permits a genuine new contact
+  ---
+  duration_ms: 147.1312
+  type: 'test'
+  ...
+# Subtest: disabled and invalid fixture names supply no pair option or gameplay publication
+ok 17 - disabled and invalid fixture names supply no pair option or gameplay publication
+  ---
+  duration_ms: 25.7312
+  type: 'test'
+  ...
+1..10
+# Error: A resource generated asynchronous activity after the test ended. This activity created the error "Error [ERR_MODULE_NOT_FOUND]: Cannot find module 'C:\\Users\\VROCC_~1\\AppData\\Local\\Temp\\BLOB-W15-MF02\\MF02\\GSL4E2B_ReadOnlyAdapter.mjs' imported from C:\\Users\\VROCC_~1\\AppData\\Local\\Temp\\BLOB-W15-MF02\\MF02\\src\\ecology\\OrbiterSystem.js" which triggered an uncaughtException event, caught by the test runner.
+# Subtest: scripts\\testPI04SiltPairMomentum.mjs
+not ok 2 - scripts\\testPI04SiltPairMomentum.mjs
+  ---
+  duration_ms: 9744.3911
+  type: 'test'
+  location: 'C:\\Users\\VROCC_~1\\AppData\\Local\\Temp\\BLOB-W15-MF02\\MF02\\scripts\\testPI04SiltPairMomentum.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 16
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 10067.2006

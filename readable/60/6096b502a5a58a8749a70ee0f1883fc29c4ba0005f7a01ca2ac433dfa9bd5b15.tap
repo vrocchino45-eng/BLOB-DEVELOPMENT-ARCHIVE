@@ -1,0 +1,58 @@
+TAP version 13
+# Subtest: exact declared recipe and frozen waypoint conditions agree with the mounted dry harness
+ok 1 - exact declared recipe and frozen waypoint conditions agree with the mounted dry harness
+  ---
+  duration_ms: 12.372
+  type: 'test'
+  ...
+# Subtest: native mounted order and base ellipsoid agree at the v18 fixture anchor
+ok 2 - native mounted order and base ellipsoid agree at the v18 fixture anchor
+  ---
+  duration_ms: 400.1465
+  type: 'test'
+  ...
+# Subtest: the entry anchor translates route geometry and the consumed bounds together
+ok 3 - the entry anchor translates route geometry and the consumed bounds together
+  ---
+  duration_ms: 159.039
+  type: 'test'
+  ...
+# Subtest: missing registered contract owner rejects even with mount membership
+ok 4 - missing registered contract owner rejects even with mount membership
+  ---
+  duration_ms: 9.6625
+  type: 'test'
+  ...
+# Subtest: missing active mount membership rejects a registered contract owner
+ok 5 - missing active mount membership rejects a registered contract owner
+  ---
+  duration_ms: 3.8477
+  type: 'test'
+  ...
+# Subtest: incorrect update order rejects before any mount or update
+ok 6 - incorrect update order rejects before any mount or update
+  ---
+  duration_ms: 4.3296
+  type: 'test'
+  ...
+# Subtest: historical v18 harness registration and membership omissions are detected together
+ok 7 - historical v18 harness registration and membership omissions are detected together
+  ---
+  duration_ms: 4.1698
+  type: 'test'
+  ...
+# Subtest: wrong mounted cell rejects otherwise correct membership
+ok 8 - wrong mounted cell rejects otherwise correct membership
+  ---
+  duration_ms: 7.1823
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 4314.0231

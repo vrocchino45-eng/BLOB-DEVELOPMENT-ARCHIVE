@@ -1,0 +1,321 @@
+diff --git a/scripts/E03PhysicallyDisconnected.json b/scripts/E03PhysicallyDisconnected.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..5448ccb657e57f8a32cf0b753cc7bb40ef18730f
+--- /dev/null
++++ b/scripts/E03PhysicallyDisconnected.json
+@@ -0,0 +1,13 @@
++{
++  "candidate": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
++  "frozenReceiverSHA256": "be8fee5b0e1c1c3bf92b7bbb07750dae42e6469f8f1d986fbd68348b39f05334",
++  "fixtureHelperSHA256": "9fb2df21423acba6da4fd2561ac366a00ee6b65f56de8cc474422f08d523c044",
++  "separationLw": 0.05,
++  "separationAxis": "The negative of the commissioned port inward normal. The terminal moves away from the immobile conduit endpoint.",
++  "inputTerminal": "silt_catchment_bowl",
++  "outputTerminal": "silt_deep_reservoir",
++  "receiverSite": "silt_porosity_shelf",
++  "chargeIntervals": 4,
++  "drawRateMultipliers": [1, 1, 1, 1, 2, 1, 1, 1],
++  "arms": ["connected", "interlock-only", "physically-separated-input", "physically-separated-output"]
++}
+diff --git a/scripts/testE03PhysicallyDisconnected.mjs b/scripts/testE03PhysicallyDisconnected.mjs
+new file mode 100644
+index 0000000000000000000000000000000000000000..46ebd085344cc5481fb8743e5eeff7bb48f558ba
+--- /dev/null
++++ b/scripts/testE03PhysicallyDisconnected.mjs
+@@ -0,0 +1,296 @@
++import assert from 'node:assert/strict';
++import { createHash } from 'node:crypto';
++import { readFileSync, writeFileSync } from 'node:fs';
++import { registerHooks } from 'node:module';
++import { after, test } from 'node:test';
++import { readFlowStep } from '../src/interaction/SiltFlowContract.js';
++
++const hash = bytes => createHash('sha256').update(bytes).digest('hex');
++const designBytes = readFileSync(new URL('./E03PhysicallyDisconnected.json', import.meta.url));
++const design = JSON.parse(designBytes);
++const receiverBytes = readFileSync(process.env.BLOB_NATIVE_RECEIVER_SPEC);
++assert.equal(hash(receiverBytes), design.frozenReceiverSHA256);
++const { scope, calibration, legacy } = JSON.parse(receiverBytes);
++assert.ok(design.separationLw > scope.radius && design.separationLw > scope.maxContactGapLw);
++assert.equal(design.chargeIntervals * legacy.nominalDeliveryE, calibration.chargedForGapE);
++assert.equal(design.drawRateMultipliers.length * calibration.stepTs, calibration.interruptionTs);
++
++const helper = new URL('./testW15NativeFunctionalReceiver.mjs', import.meta.url);
++const helperBytes = readFileSync(helper);
++assert.equal(hash(helperBytes), design.fixtureHelperSHA256);
++const [definitions] = helperBytes.toString('utf8').split('\nlet qualified = false;');
++assert.ok(definitions.length < helperBytes.length);
++const hook = registerHooks({
++  load(url, context, next) {
++    const exports = 'export { setup, charge, input, output, acceptInput, acceptOutput, observe, draw, switchInput, near, report };';
++    return url === helper.href
++      ? { format: 'module', shortCircuit: true, source: definitions + '\n' + exports }
++      : next(url, context);
++  }
++});
++let v18;
++try { v18 = await import(helper.href); } finally { hook.deregister(); }
++
++const trace = { candidate: design.candidate, designSHA256: hash(designBytes),
++  frozenReceiverSHA256: hash(receiverBytes), cases: v18.report.cases, conclusions: {} };
++
++function outcome(f) {
++  const { frame, route, radial } = f.g;
++  return {
++    reserve01: radial.reserve01,
++    shelfImprint: f.o.flowPatch.site.imprint,
++    material: route.materialIdentity.snapshot(),
++    composition: structuredClone(frame.playerComposition),
++    chemistry: structuredClone(frame.chemObjectState),
++    routeFlags: [route.completed, route.ribsReleased, route.pressureRead, route.safeMatterAbsorbed]
++  };
++}
++
++function setup(t, mode, name) {
++  const f = v18.setup(t, mode, name);
++  const before = outcome(f);
++  t.after(() => {
++    const after = outcome(f);
++    assert.deepEqual(after, before, name + ' ordinary gameplay parity');
++    trace.cases[name].ordinaryGameplay = { before, after };
++  });
++  return f;
++}
++
++function site(f, id) {
++  const index = f.o.sites.findIndex(candidate => candidate.id === id);
++  assert.notEqual(index, -1, id);
++  return { index, ...f.o.sites[index] };
++}
++
++function link(f, a, b) {
++  const existing = f.o.localLinks.find(entry => entry.from === a.index && entry.to === b.index);
++  assert.ok(existing, a.id + ' to ' + b.id);
++  return existing.curve;
++}
++
++function witness(f, begin, end) {
++  const path = link(f, begin, end);
++  assert.ok(f.o.root.parent);
++  f.o.root.updateWorldMatrix(true, false);
++  const matrix = f.o.root.matrixWorld.elements.slice();
++  const ports = [begin, end].map((terminal, i) => {
++    const local = terminal.group.position.clone();
++    const endpoint = path.getPoint(i);
++    const normal = path.points[1].clone().sub(terminal.point).normalize();
++    const approach = path.getTangent(i).normalize().multiplyScalar(i ? -1 : 1);
++    const delta = endpoint.clone().sub(local);
++    return {
++      siteId: terminal.id, pointLw: terminal.point.toArray(), terminalLw: local.toArray(),
++      worldTerminalLw: local.applyMatrix4(f.o.root.matrixWorld).toArray(),
++      pathEndLw: endpoint.toArray(), normal: normal.toArray(),
++      gapLw: delta.length(), signedGapLw: delta.dot(normal), facing: normal.dot(approach),
++      parentIsMountedRoot: terminal.group.parent === f.o.root,
++      bodyIsOnTerminal: terminal.body.parent === terminal.group
++    };
++  });
++  return { matrix, points: path.points.map(point => point.toArray()), ports };
++}
++
++function geometry(f) {
++  const source = site(f, design.inputTerminal);
++  const receiver = site(f, design.receiverSite);
++  const sink = site(f, design.outputTerminal);
++  return { input: witness(f, source, receiver), output: witness(f, receiver, sink),
++    nativeInputPresent: Boolean(f.o.readNativeEnergyContact()),
++    nativeOutputPresent: Boolean(f.o.readNativeFunctionalOutput()) };
++}
++
++function disconnect(f, side, pre) {
++  const index = side === 'input' ? 0 : 1;
++  const witnessPort = pre[side].ports[index];
++  const terminal = site(f, side === 'input' ? design.inputTerminal : design.outputTerminal);
++  const original = terminal.point.clone();
++  const position = terminal.group.position.clone();
++  assert.deepEqual(witnessPort.pointLw, witnessPort.terminalLw);
++  const separation = terminal.point.clone().fromArray(witnessPort.normal).multiplyScalar(-design.separationLw);
++  // Move the existing authored fixture terminal and its scene group. The conduit,
++  // receiver body, mount, identities and all interlock values are left untouched.
++  terminal.point.add(separation);
++  terminal.group.position.add(separation);
++  return () => {
++    terminal.point.copy(original);
++    terminal.group.position.copy(position);
++  };
++}
++
++function validateControl(before, after, side) {
++  const other = side === 'input' ? 'output' : 'input';
++  const index = side === 'input' ? 0 : 1;
++  const moved = after[side].ports[index];
++  const beforePort = before[side].ports[index];
++  for (const geometry of [after[side], after[other]]) {
++    assert.ok(geometry.ports.every(port => port.parentIsMountedRoot && port.bodyIsOnTerminal));
++  }
++  assert.deepEqual(after[other], before[other]);
++  assert.deepEqual(after[side].matrix, before[side].matrix);
++  assert.deepEqual(after[side].points, before[side].points);
++  assert.deepEqual(after[side].ports[1 - index], before[side].ports[1 - index]);
++  assert.ok(beforePort.gapLw <= scope.maxContactGapLw);
++  assert.ok(beforePort.facing >= scope.minFacing);
++  v18.near(moved.gapLw, design.separationLw);
++  v18.near(moved.signedGapLw, design.separationLw);
++  moved.normal.forEach((coordinate, axis) => v18.near(coordinate, beforePort.normal[axis]));
++  assert.equal(after.nativeInputPresent, side !== 'input');
++  assert.equal(after.nativeOutputPresent, false);
++}
++
++function digest(before, after) {
++  return {
++    sourceDebitE: before.input.source.energy - after.input.source.energy,
++    sourceCoordinateDebitU: before.input.source.coordinate - after.input.source.coordinate,
++    acceptedInputE: after.input.receiver.energyAccepted - before.input.receiver.energyAccepted,
++    acceptedCoordinateU: after.input.receiver.coordinateAccepted - before.input.receiver.coordinateAccepted,
++    lineLossE: after.input.cumulativeLoss - before.input.cumulativeLoss,
++    energyAllowanceE: after.input.receiver.energyAllowance,
++    coordinateAllowanceU: after.input.receiver.coordinateAllowance,
++    inventoryBeforeE: before.receiver.storedE, inventoryAfterE: after.receiver.storedE,
++    deliveredToSinkE: after.sink.meteredE - before.sink.meteredE,
++    sinkSettlements: after.sink.settlements - before.sink.settlements
++  };
++}
++
++test('four matched native lanes distinguish input rejection from downstream independence', t => {
++  for (const name of design.arms) {
++    const f = setup(t, 'regulated', name);
++    const record = trace.cases[name];
++    const beforeCharge = f.read();
++    for (let i = 0; i < design.chargeIntervals; i++) v18.charge(f);
++    const beforeGap = f.read();
++    v18.near(beforeGap.receiver.storedE, calibration.chargedForGapE);
++    const initialGeometry = geometry(f);
++    assert.ok(initialGeometry.nativeInputPresent && initialGeometry.nativeOutputPresent);
++    let restore = null;
++    if (name === 'interlock-only') v18.switchInput(f, false);
++    if (name.startsWith('physically-')) {
++      const side = name.endsWith('input') ? 'input' : 'output';
++      restore = disconnect(f, side, initialGeometry);
++      validateControl(initialGeometry, geometry(f), side);
++    }
++    const gapGeometry = geometry(f);
++    record.geometry = { before: initialGeometry, gap: gapGeometry };
++    const successfulDraw = name === 'connected' || name === 'interlock-only';
++    const inputReasons = name === 'interlock-only' ? 'interrupted'
++      : name === 'physically-separated-input' ? 'open-contact'
++        : ['source-budget', 'receiver-allowance'];
++    const gapSteps = [];
++    for (const multiplier of design.drawRateMultipliers) {
++      const step = readFlowStep(f.g.frame);
++      assert.equal(step.hostId, scope.host);
++      assert.equal(step.cellId, scope.cell);
++      assert.equal(f.g.frame.runtimeSimulationSubstepSeconds, calibration.stepTs);
++      const beforeStep = f.read();
++      assert.deepEqual(geometry(f), gapGeometry, name + ' geometry during gap');
++      v18.observe(f, 'gap input', () => v18.input(f), inputReasons);
++      if (successfulDraw) v18.draw(f, multiplier * calibration.ratedRateEPerTs);
++      else {
++        v18.observe(f, 'gap output', () => v18.output(f, { demandRate: multiplier * calibration.ratedRateEPerTs }),
++          'functional-output-open');
++        f.tick();
++      }
++      gapSteps.push({ step, demandRate: multiplier * calibration.ratedRateEPerTs, ...digest(beforeStep, f.read()) });
++    }
++    record.charge = digest(beforeCharge, beforeGap);
++    record.gap = digest(beforeGap, f.read());
++    record.gapSteps = gapSteps;
++    assert.equal(gapSteps.length, 8);
++    for (let n = 1; n < gapSteps.length; n++) {
++      assert.equal(gapSteps[n].step.frame, gapSteps[n - 1].step.frame + 1);
++      assert.equal(gapSteps[n].step.mountSequence, gapSteps[0].step.mountSequence);
++      assert.equal(gapSteps[n].step.substep, gapSteps[0].step.substep);
++    }
++    for (const counter of ['sourceDebitE', 'sourceCoordinateDebitU', 'acceptedInputE', 'acceptedCoordinateU', 'lineLossE']) {
++      assert.equal(record.gap[counter], 0);
++    }
++    v18.near(record.gap.energyAllowanceE, legacy.cumulativeAllowanceE);
++    v18.near(record.gap.coordinateAllowanceU, legacy.cumulativeAllowanceU);
++    v18.near(record.gap.inventoryAfterE, successfulDraw ? 0 : calibration.chargedForGapE);
++    v18.near(record.gap.deliveredToSinkE, successfulDraw ? calibration.chargedForGapE : 0);
++    assert.equal(record.gap.sinkSettlements, successfulDraw ? 8 : 0);
++    if (restore) {
++      restore();
++      assert.deepEqual(geometry(f), initialGeometry);
++      v18.draw(f);
++      v18.near(f.read().sink.meteredE, calibration.stepTs * calibration.ratedRateEPerTs);
++      v18.near(f.read().receiver.storedE, calibration.chargedForGapE - calibration.stepTs * calibration.ratedRateEPerTs);
++    } else {
++      v18.observe(f, 'empty stock after gap', () => v18.output(f), 'functional-exhaustion');
++    }
++    if (name === 'interlock-only') v18.switchInput(f, true);
++    v18.observe(f, 'reconnect cannot renew exhausted allowance', () => v18.input(f), ['source-budget', 'receiver-allowance']);
++  }
++  trace.conclusions.inputRejection = 'qualified';
++  trace.conclusions.outputWhileInputSeparated = 'rejected-by-shared-validation';
++  trace.conclusions.outputDisconnection = 'qualified-negative-control';
++});
++
++test('geometry changes reject prepared offers at settlement and preserve stock and available budget', t => {
++  const f = setup(t, 'regulated', 'physical-interruption-at-settlement');
++  const baseline = geometry(f);
++  const record = trace.cases['physical-interruption-at-settlement'];
++  const incoming = v18.input(f);
++  assert.equal(incoming.status, 'prepared');
++  let restore = disconnect(f, 'input', baseline);
++  record.inputInterrupted = geometry(f);
++  validateControl(baseline, record.inputInterrupted, 'input');
++  v18.observe(f, 'disconnect input after prepare', () => v18.acceptInput(f, incoming.offer), 'open-contact');
++  v18.observe(f, 'replay rejected input offer', () => v18.acceptInput(f, incoming.offer), 'duplicate-or-unknown-offer');
++  restore();
++  assert.deepEqual(geometry(f), baseline);
++  v18.observe(f, 'fresh input requires a new ordered step', () => v18.input(f), 'duplicate-or-stale-step');
++  f.tick();
++  v18.charge(f);
++  const outgoing = v18.output(f);
++  assert.equal(outgoing.status, 'prepared');
++  restore = disconnect(f, 'input', baseline);
++  v18.observe(f, 'disconnect upstream after draw prepare', () => v18.acceptOutput(f, outgoing.offer), 'functional-output-interrupted');
++  v18.observe(f, 'replay rejected output offer', () => v18.acceptOutput(f, outgoing.offer), 'duplicate-or-unknown-functional-offer');
++  restore();
++  assert.deepEqual(geometry(f), baseline);
++  v18.observe(f, 'fresh output requires a new ordered step', () => v18.output(f), 'duplicate-functional-step');
++  f.tick();
++  const outgoing2 = v18.output(f);
++  assert.equal(outgoing2.status, 'prepared');
++  restore = disconnect(f, 'output', baseline);
++  record.outputInterrupted = geometry(f);
++  validateControl(baseline, record.outputInterrupted, 'output');
++  v18.observe(f, 'disconnect output after draw prepare', () => v18.acceptOutput(f, outgoing2.offer), 'functional-output-interrupted');
++  f.tick();
++  v18.charge(f);
++  v18.observe(f, 'isolated output with live, unexhausted upstream budget', () => v18.output(f), 'functional-output-open');
++  restore();
++  assert.deepEqual(geometry(f), baseline);
++  f.tick();
++  v18.draw(f);
++});
++
++test('direct supply meters no new output when upstream geometry is separated', t => {
++  const f = setup(t, 'direct', 'physical-input-direct');
++  for (let i = 0; i < design.chargeIntervals; i++) v18.charge(f);
++  const pre = geometry(f);
++  const restore = disconnect(f, 'input', pre);
++  const record = trace.cases['physical-input-direct'];
++  record.geometry = { before: pre, gap: geometry(f) };
++  validateControl(pre, record.geometry.gap, 'input');
++  const before = f.read();
++  for (let i = 0; i < design.drawRateMultipliers.length; i++) {
++    v18.observe(f, 'direct lane input disconnected', () => v18.input(f), 'open-contact');
++    v18.observe(f, 'direct lane cannot draw stored value', () => v18.output(f), 'stale-functional-step');
++    f.tick();
++  }
++  record.gap = digest(before, f.read());
++  assert.equal(record.gap.deliveredToSinkE, 0);
++  assert.equal(record.gap.inventoryAfterE, 0);
++  restore();
++  assert.deepEqual(geometry(f), pre);
++});
++
++after(() => {
++  const path = process.env.BLOB_E03_REPORT;
++  if (path) writeFileSync(path, JSON.stringify(trace, null, 2) + '\n');
++});

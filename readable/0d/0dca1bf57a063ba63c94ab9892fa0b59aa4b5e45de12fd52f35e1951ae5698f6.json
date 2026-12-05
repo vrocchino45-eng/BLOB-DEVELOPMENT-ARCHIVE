@@ -1,0 +1,37 @@
+{
+  "parent": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+  "commit": "9588ab9dbd96d593c6e9ca46ba193617e4554887",
+  "tree": "29a7181cdb5fe1b1a241b2ab60c41ac52587e070",
+  "patchSHA256": "ebdba903ab0e2ee88d314871b535e8b6f02ebf1022f212c966325f0c02aa9ce5",
+  "status": "isolated test infrastructure",
+  "candidateFiles": [
+    {
+      "path": "scripts/MF02SiltDryProtocol.json",
+      "sha256": "43cbd8cd91b259c77840187257cfe85004e69dde8dcd79699c220f6edd343733",
+      "bytes": 1928
+    },
+    {
+      "path": "scripts/testMF02SiltDryPreflight.mjs",
+      "sha256": "ed6eaf8626959c5269341e8e97eb44655a8e0936fd61f641ebfc7b34a03b0323",
+      "bytes": 12348
+    }
+  ],
+  "frozenInput": "EVIDENCE/director/wave-15/v18/pi08/FROZEN-MANIPULATION.json",
+  "frozenSHA256": "2994d0a9f0c7053e35664daf04e06d2b0383ea48da50e087668e615edeef7c44",
+  "pinnedSource": {
+    "src/core/GameRuntime.js": "72b5864492cd14ed9f220dc6a261d4c17297aa3ac35d2be52f8a5b3cf070b4c3",
+    "src/core/SystemRegistry.js": "0c983cdc9374e996d7cd59a17b3e8f8872522740e1756f4cd2ebc17fc72e1207",
+    "src/data/RecipeDataSystem.js": "f970f8c9a1271f1845d5001397270a9bca2e82766c7d583748300085e99dc81a",
+    "src/routes/Act1RouteContractSystem.js": "0fef45171bbd3be20f76ca76efde0953b05f429a3dbc83743e4bdd0f52cb141c",
+    "src/routes/SiltPressureRouteSystem.js": "1170533c08ed0c2c1b01a4e5a37c6d9f1dbfda7df760ee01df4eea65789c52ae",
+    "src/player/PlayerMovementController.js": "0ecfd902afacd878055ab3aa8b55146e5ef7622cc6b5cb10f38a0bc44f5a9c97",
+    "src/world/RegionalTerritoryVolume.js": "fd2069c723558b580286103f8d45f1d80077b7d809622608402dd00cd433cc66",
+    "src/core/HostConnectionReceiptLedger.js": "13c95fd61ccec296ef1942bd7f7c912cfb43f89056b12e58925654162ed0dda6",
+    "scripts/testPI02DirectedSiltLaunch.mjs": "8595821fe54361afead3c17541c725088b69048ac605260b3ed574ab57ebbe86",
+    "scripts/testPI08WaitingSite.mjs": "7efe8a4dfe6bb7bd763e5b53a90f3f45a8f781d699c273662210bf01cc8e2492",
+    "public/data/world/localCellRecipes.json": "ae2f8694859c9e3b1ee199584ccdcb63b19921889c450e78b56817e14f2cb3fe",
+    "public/data/runtime/act1RuntimeProfile_HC016M.json": "0056e8c5aca904283eb924bd85a83b460d45137e9916f3a02f7c5fbf81082979",
+    "public/data/routes/act1RouteContracts_HC012A.json": "5945979df4811c764e502565511088a9c723002f52048a82b6a9aa09ba9888fe",
+    "public/data/routes/siltPressureRouteCircuit_HC012A.json": "c9b90efe38e78151afdc63be3b64c6fb385d5c05367a9f008fc114cb3fa8673c"
+  }
+}

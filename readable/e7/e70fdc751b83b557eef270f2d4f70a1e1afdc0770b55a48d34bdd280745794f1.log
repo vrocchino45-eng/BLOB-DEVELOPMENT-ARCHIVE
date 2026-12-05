@@ -1,0 +1,14 @@
+node:internal/fs/promises:856
+  return await PromisePrototypeThen(
+         ^
+
+Error: EEXIST: file already exists, mkdir 'C:\Users\vrocc_000\AppData\Local\Temp\BLOB-W15V18-qualification\evidence\runs-fl-i02\foundation-approved-retry'
+    at async Object.mkdir (node:internal/fs/promises:856:10)
+    at async file:///C:/Users/vrocc_000/AppData/Local/Temp/BLOB-W15V18-qualification/foundation-journey.mjs:11:1 {
+  errno: -4075,
+  code: 'EEXIST',
+  syscall: 'mkdir',
+  path: 'C:\\Users\\vrocc_000\\AppData\\Local\\Temp\\BLOB-W15V18-qualification\\evidence\\runs-fl-i02\\foundation-approved-retry'
+}
+
+Node.js v24.14.0

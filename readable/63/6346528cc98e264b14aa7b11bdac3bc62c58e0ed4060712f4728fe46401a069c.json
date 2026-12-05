@@ -1,0 +1,237 @@
+{
+  "fresh": {
+    "FOCUSED": {
+      "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "files": [
+        "scripts/testPI08NativeAttachment.mjs"
+      ],
+      "expected": 13,
+      "counts": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "2fcb9889f702c7c9de2de30d4489a0900aa1895f945c345be4a4c9806b756490"
+    },
+    "V8-SUPPORT": {
+      "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "files": [
+        "scripts/testW15SiltNormalSupport.mjs"
+      ],
+      "expected": 13,
+      "counts": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "39d1376a2010104db94ffe515dbc7b6e4fca6d7ba39ff953273ea988e1aeeca1"
+    },
+    "PI04-MOUNTED": {
+      "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "files": [
+        "scripts/testPI04SiltPairMomentum.mjs"
+      ],
+      "expected": 15,
+      "counts": {
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "33644aec003940816b9fbe26212a71d8d005bbc86f55abb3a3813469514bb5c7"
+    },
+    "PI03-PI04": {
+      "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "files": [
+        "scripts/testPI03FreeMaterialContact.mjs",
+        "scripts/testPI04SiltPairMomentum.mjs"
+      ],
+      "expected": 24,
+      "counts": {
+        "tests": 24,
+        "pass": 24,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "aae97151ee0bfc6c6675be03b25aac6c335b99f07aea6ea5b86e75b74c7c7f46"
+    },
+    "F1-B5-CH02": {
+      "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "files": [
+        "scripts/testF1SiltFlow.mjs",
+        "scripts/testB5FlowReserveSettlement.mjs",
+        "scripts/testCH02SiltShelfConsequence.mjs"
+      ],
+      "expected": 42,
+      "counts": {
+        "tests": 42,
+        "pass": 42,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "5d41b39de5b1e9a9c77ff7fab974ce29f166352404c9c3efedf4a3362364a24b"
+    },
+    "T1-return-Hub": {
+      "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "files": [
+        "scripts/testT1ReturnReadout.mjs"
+      ],
+      "expected": 10,
+      "counts": {
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "1576426a5a2e50400cf98b3a856d4938872e1bdb2a267ece24597be1ea2c50ca"
+    },
+    "PI07-reference": {
+      "source": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+      "files": [
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/pi07-sliding-reference.test.mjs",
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/supported-pair.test.mjs"
+      ],
+      "expected": 14,
+      "counts": {
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "06ef4b408232d3244468c03a61127740763f9654c529acba910ee97d2a04444c"
+    },
+    "IN06-isolated": {
+      "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+      "files": [
+        "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs",
+        "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs"
+      ],
+      "expected": 17,
+      "counts": {
+        "tests": 17,
+        "pass": 17,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "62f4cdc484ee6731ed7db78688facb53eaf845024811609885a5b10e8a04802b"
+    }
+  },
+  "legacy25msRejection": [
+    {
+      "reason": "normal-sweep-out-of-range",
+      "measuredCosine": 0.9927299101697695,
+      "minimumCosine": 0.995,
+      "startGap": 1.7040654475650442e-05,
+      "trialNormalTravel": 0.0028049913013379144,
+      "normal": [
+        -0.3733506108095129,
+        0.262167315771548,
+        0.889875058617391
+      ],
+      "endNormal": [
+        -0.36825118747704577,
+        0.3759632228935949,
+        0.8503191859256186
+      ]
+    }
+  ],
+  "pi04Custody": [
+    {
+      "mode": "equal",
+      "Q": 8,
+      "receiptsUnchanged": true
+    },
+    {
+      "mode": "one-to-three",
+      "Q": 8,
+      "receiptsUnchanged": true
+    },
+    {
+      "mode": "equal",
+      "Q": 8,
+      "receiptsUnchanged": true
+    },
+    {
+      "mode": "one-to-three",
+      "Q": 8,
+      "receiptsUnchanged": true
+    }
+  ],
+  "waitingPocketSuite": {
+    "tests": 5,
+    "pass": 3,
+    "fail": 2,
+    "cancelled": 0,
+    "skipped": 0
+  },
+  "carriedForwardRuntimeBuildAndBrowser": {
+    "browser": {
+      "source": "10d251e4d766f7e84f2fe6e58bbe54045ae8d442",
+      "verdict": "PASS",
+      "movement": {
+        "simulatedSeconds": 89.99999999999703,
+        "movementInputs": 1800,
+        "segments": 90,
+        "pathLength": 138.84524227798448,
+        "longestStop": 0,
+        "minimumOneSecondTravel": 0.3696855086218035,
+        "netShift": 5.365810952219946,
+        "cells": [
+          "CELL_MEMBRANE_NURSERY_001"
+        ],
+        "maximumPermittedStationarySeconds": 1,
+        "pass": true
+      },
+      "preparedCrossings": [
+        [
+          "CELL_MEMBRANE_NURSERY_001",
+          "CELL_SCAR_FLOW_FOLD_001"
+        ],
+        [
+          "CELL_SCAR_FLOW_FOLD_001",
+          "CELL_SIGNAL_CHORUS_NERVE_001"
+        ]
+      ],
+      "steps": [
+        97,
+        97
+      ],
+      "errors": [],
+      "harnessSHA256": "fbf32eb656e0ec1233063dd6464eff38e624665d654375a57b9ad0d119c81533",
+      "rawSummarySHA256": "929ce555b50080f4eaec774e7228e87c6500d584a0de9804f62df7ab659592f3",
+      "experimentalPocketEnabled": false
+    },
+    "build": {
+      "seconds": 146.5579834,
+      "files": 541,
+      "source": "10d251e4d766f7e84f2fe6e58bbe54045ae8d442",
+      "exit": 0,
+      "rawLogSHA256": "e2e1a2ec5b16ff12ef8c2216132428adec7dd6c9812289ef4a2614b0156fe18b"
+    },
+    "reason": "Exact v16 source and authored content trees. Sole diff is one test script. No fresh browser/build execution.",
+    "history": [
+      "CI10",
+      "PF11",
+      "LS1E1",
+      "LS1E2"
+    ]
+  }
+}

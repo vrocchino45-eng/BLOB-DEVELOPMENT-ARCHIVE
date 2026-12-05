@@ -1,0 +1,27 @@
+{
+  "runtime": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+  "mechanicalRuntime": "10d251e4d766f7e84f2fe6e58bbe54045ae8d442",
+  "containmentSamples": 105,
+  "controllerTravelLw": 0.169677,
+  "controllerSeconds": 0.2,
+  "reacquisitionReachLw": 1.096268,
+  "marginSeconds": 1.0625,
+  "generation": 0,
+  "materialQuantity": 8,
+  "hostReceiptsPreserved": true,
+  "noMountedDualSupport": true,
+  "lateRemovalLw": 2.384952,
+  "unchangedGripLimitLw": 2.2,
+  "originalHarnessAbortPreserved": true,
+  "evidence": "EVIDENCE/director/wave-15/v17/pi08/REMOVAL-TRACES.json.gz",
+  "originalHarnessLog": "EVIDENCE/director/wave-15/v17/pi08/REMOVAL-INITIAL.tap",
+  "traceKeys": [
+    "candidate",
+    "timing",
+    "initialHarnessAbort",
+    "committedSuite",
+    "originalV16TraceSHA256",
+    "originalV16InheritedWitnessExactlyReproduced"
+  ],
+  "scope": "v17 scripted approach setup; only final movement and reacquisition accepted"
+}

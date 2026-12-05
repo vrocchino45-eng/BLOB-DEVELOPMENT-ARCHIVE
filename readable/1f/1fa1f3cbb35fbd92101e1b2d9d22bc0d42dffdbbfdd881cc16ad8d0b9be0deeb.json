@@ -1,0 +1,284 @@
+{
+  "protocolSHA256": "2994d0a9f0c7053e35664daf04e06d2b0383ea48da50e087668e615edeef7c44",
+  "status": "blocked",
+  "stages": [
+    {
+      "stage": "approach first rib from authored route entry",
+      "elapsed": 0,
+      "core": [
+        0,
+        0,
+        0
+      ],
+      "camera": [
+        0,
+        2.4,
+        8.4
+      ],
+      "cameraForward": [
+        0,
+        -0.274721127897378,
+        -0.9615239476408232
+      ],
+      "frame": 1,
+      "host": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mount": 1,
+      "phase": null,
+      "age": null,
+      "generation": null,
+      "grip": null,
+      "materialAim": null,
+      "silt": {
+        "pressureReady": false,
+        "pressureRead": false,
+        "ribsReleased": false,
+        "safeAbsorbed": false,
+        "compression": 0.62,
+        "safePacketDistance": 11.88803463226031,
+        "interaction": "entered_compressed_silt_without_forced_relocation",
+        "warning": "none"
+      },
+      "quantity": 8,
+      "custody": null,
+      "input": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "stage": "LT pressure relationship and X read",
+      "elapsed": 2.5125,
+      "core": [
+        -0.36114662266755443,
+        -0.17063495377961677,
+        -2.523346084567532
+      ],
+      "camera": [
+        1.7450581678132384,
+        3.2050234747487494,
+        5.71689905581358
+      ],
+      "cameraForward": [
+        -0.2315691312606378,
+        -0.3481137568261953,
+        -0.9084010951972405
+      ],
+      "frame": 202,
+      "host": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mount": 1,
+      "phase": null,
+      "age": null,
+      "generation": null,
+      "grip": null,
+      "materialAim": null,
+      "silt": {
+        "pressureReady": false,
+        "pressureRead": false,
+        "ribsReleased": false,
+        "safeAbsorbed": false,
+        "compression": 0.62,
+        "safePacketDistance": 9.667477829439882,
+        "interaction": "entered_compressed_silt_without_forced_relocation",
+        "warning": "none"
+      },
+      "quantity": 8,
+      "custody": null,
+      "input": [
+        0,
+        0,
+        -1,
+        0.17716834695399486,
+        0,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "stage": "approach porous appetite and deliver native RT",
+      "elapsed": 3.7750000000000004,
+      "core": [
+        -0.35226632344396025,
+        -0.3451498143811252,
+        -2.891038040647939
+      ],
+      "camera": [
+        1.9950669316249556,
+        2.9406895977980305,
+        5.1199941464049905
+      ],
+      "cameraForward": [
+        -0.2629604056463589,
+        -0.3485037435450354,
+        -0.8996649186210378
+      ],
+      "frame": 303,
+      "host": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mount": 1,
+      "phase": null,
+      "age": null,
+      "generation": null,
+      "grip": null,
+      "materialAim": null,
+      "silt": {
+        "pressureReady": true,
+        "pressureRead": true,
+        "ribsReleased": true,
+        "safeAbsorbed": false,
+        "compression": 0.3225000000000016,
+        "safePacketDistance": 9.315750602087771,
+        "interaction": "living_ribs_held_open_by_stabilized_pressure",
+        "warning": "none"
+      },
+      "quantity": 8,
+      "custody": null,
+      "input": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        true,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "blocker": {
+    "stage": "approach porous appetite and deliver native RT",
+    "reason": "native movement did not reach authored waypoint within the frozen budget",
+    "elapsed": 37.9625,
+    "details": {
+      "waypointLw": [
+        1.55,
+        -0.62,
+        -10.85
+      ],
+      "requiredReachLw": 0.38,
+      "minimumReachLw": 1.6271453788963501,
+      "finalReachLw": 1.6272426053879447
+    },
+    "core": [
+      0.2102213253756613,
+      -0.4300141583921082,
+      -9.946220723959584
+    ],
+    "camera": [
+      -6.832853444964086,
+      0.23798709490747824,
+      -5.6168594840022035
+    ],
+    "cameraForward": [
+      0.8503177133012548,
+      -0.057009836637809355,
+      -0.5231726913483307
+    ],
+    "frame": 3038,
+    "host": "HOST_ALPHA_WOUNDED_NURSERY",
+    "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+    "mount": 1,
+    "phase": null,
+    "age": null,
+    "generation": null,
+    "grip": null,
+    "materialAim": null,
+    "silt": {
+      "pressureReady": false,
+      "pressureRead": true,
+      "ribsReleased": true,
+      "safeAbsorbed": false,
+      "compression": 0.2800000000000013,
+      "safePacketDistance": 3.6509396822844904,
+      "interaction": "living_ribs_held_open_by_stabilized_pressure",
+      "warning": "none"
+    },
+    "quantity": 8,
+    "custody": null,
+    "input": [
+      0,
+      0,
+      -1,
+      0,
+      0,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "end": {
+    "core": [
+      0.2102213253756613,
+      -0.4300141583921082,
+      -9.946220723959584
+    ],
+    "camera": [
+      -6.832853444964086,
+      0.23798709490747824,
+      -5.6168594840022035
+    ],
+    "cameraForward": [
+      0.8503177133012548,
+      -0.057009836637809355,
+      -0.5231726913483307
+    ],
+    "frame": 3038,
+    "host": "HOST_ALPHA_WOUNDED_NURSERY",
+    "cell": "CELL_SILT_PRESSURE_ROUTE_001",
+    "mount": 1,
+    "phase": null,
+    "age": null,
+    "generation": null,
+    "grip": null,
+    "materialAim": null,
+    "silt": {
+      "pressureReady": false,
+      "pressureRead": true,
+      "ribsReleased": true,
+      "safeAbsorbed": false,
+      "compression": 0.2800000000000013,
+      "safePacketDistance": 3.6509396822844904,
+      "interaction": "living_ribs_held_open_by_stabilized_pressure",
+      "warning": "none"
+    },
+    "quantity": 8,
+    "custody": null,
+    "input": [
+      0,
+      0,
+      -1,
+      0,
+      0,
+      false,
+      false,
+      false,
+      false
+    ],
+    "elapsed": 37.9625,
+    "sameHostReceipts": true
+  },
+  "traceSamples": 3037,
+  "unexecuted": [
+    "specimen acquisition",
+    "carry",
+    "directed release",
+    "retention",
+    "settled reapproach",
+    "reacquisition",
+    "removal"
+  ],
+  "sourceRouteState": "authored Silt native mount; no runtime or post-init pose writes",
+  "scope": "controller-equivalent Node test; physical controller not exercised"
+}

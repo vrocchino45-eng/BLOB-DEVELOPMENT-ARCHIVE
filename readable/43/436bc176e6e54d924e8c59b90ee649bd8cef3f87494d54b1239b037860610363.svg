@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 880" width="1120" height="880" role="img" aria-labelledby="title desc">
+  <title id="title">A04 D0 Act I interface stations</title>
+  <desc id="desc">Three independent schematic interfaces for material custody, receiver energy and a signed mechanical attachment test. Coordinates are artwork only. Act I morphology is unchanged.</desc>
+  <defs>
+    <style>
+      text {font-family:system-ui,sans-serif;fill:#163036}
+      .head {font-size:31px;font-weight:700}
+      .card-title {font-size:21px;font-weight:700}
+      .tag {font-size:13px;font-weight:700;letter-spacing:1px}
+      .cell {font-size:14px;font-weight:650}
+      .detail {font-size:13px}
+      .caption {font-size:15px}
+      .gate {stroke:#a44c1d;stroke-width:2;stroke-dasharray:7 5}
+      .chain {stroke:#32776c;stroke-width:2}
+      .box {fill:#edf3ef;stroke:#a6c0b8}
+      .panel {fill:#fffdfa;stroke:#b9ccc5}
+    </style>
+  </defs>
+  <rect width="1120" height="880" fill="#f2f3ed"/>
+  <rect width="1120" height="8" fill="#06746c"/>
+  <text x="40" y="43" class="tag">BLOB / A04 / ACT I COORDINATION</text>
+  <text x="40" y="84" class="head">Act I anatomy interfaces</text>
+  <text x="40" y="115" class="caption">Schematic stations from A03. Proposed interfaces await their own qualification.</text>
+  <rect x="821" y="31" width="256" height="58" rx="10" fill="#163036"/>
+  <text x="838" y="56" class="tag" style="fill:white">D0 · DRAWING UNITS ONLY</text>
+  <text x="838" y="77" class="detail" style="fill:white">Physical clearance unassigned</text>
+  <g id="material">
+    <rect class="panel" x="40" y="155" width="1037" height="188" rx="14"/>
+    <text x="62" y="191" class="card-title">01  Metabolism</text>
+    <text x="62" y="218" class="detail">Stations H / I / X · Intake, internal exchange and a named recipient</text>
+    <rect class="box" x="64" y="245" width="223" height="55" rx="7"/>
+    <rect class="box" x="430" y="245" width="223" height="55" rx="7"/>
+    <rect class="box" x="825" y="245" width="228" height="55" rx="7"/>
+    <text x="78" y="269" class="cell">Source custody</text><text x="78" y="289" class="detail">Identity, version, constituents</text>
+    <text x="445" y="269" class="cell">Refinement or intact bypass</text><text x="445" y="289" class="detail">Output, recovery, quarantine</text>
+    <text x="839" y="269" class="cell">Recipient acceptance</text><text x="839" y="289" class="detail">Capacity and refusal witness</text>
+    <path d="M287 274 H430 M653 274 H825" class="gate"/>
+    <text x="62" y="324" class="detail">B03 offline only. Before a native transfer, verify custody and acceptance independently.</text>
+  </g>
+  <g id="energy">
+    <rect class="panel" x="40" y="368" width="1037" height="188" rx="14"/>
+    <text x="62" y="404" class="card-title">02  Receiver energy</text>
+    <text x="62" y="431" class="detail">Stations H / R · Separate the input port, the mounted receiver and the load</text>
+    <rect class="box" x="64" y="458" width="223" height="55" rx="7"/>
+    <rect class="box" x="430" y="458" width="223" height="55" rx="7"/>
+    <rect class="box" x="825" y="458" width="228" height="55" rx="7"/>
+    <text x="78" y="482" class="cell">Input authentication</text><text x="78" y="502" class="detail">Gap / interlock / allowance</text>
+    <text x="445" y="482" class="cell">Receiver at mount datum</text><text x="445" y="502" class="detail">Inventory and capacity</text>
+    <text x="839" y="482" class="cell">Output authentication</text><text x="839" y="502" class="detail">Independent geometry and load</text>
+    <path d="M287 487 H430" class="chain"/><path d="M653 487 H825" class="gate"/>
+    <text x="62" y="537" class="detail">E03 qualifies input gap rejection. Output independence awaits a separate mounted witness.</text>
+  </g>
+  <g id="attachment">
+    <rect class="panel" x="40" y="581" width="1037" height="188" rx="14"/>
+    <text x="62" y="617" class="card-title">03  External mechanical constraint</text>
+    <text x="62" y="644" class="detail">Stations L / X · Locate an interface separately from custody, grip and traction</text>
+    <rect class="box" x="64" y="671" width="223" height="55" rx="7"/>
+    <rect class="box" x="430" y="671" width="223" height="55" rx="7"/>
+    <rect class="box" x="825" y="671" width="228" height="55" rx="7"/>
+    <text x="78" y="695" class="cell">Route and site datum</text><text x="78" y="715" class="detail">Mounted body and patch identity</text>
+    <text x="445" y="695" class="cell">Proposed grip-off probe</text><text x="445" y="715" class="detail">Signed outward normal and load</text>
+    <text x="839" y="695" class="cell">Trajectory reaction</text><text x="839" y="715" class="detail">Accepted displacement / release</text>
+    <path d="M287 700 H430 M653 700 H825" class="gate"/>
+    <text x="62" y="750" class="detail">V8 compression remains qualified within its scope. Tensile ownership and fit remain open.</text>
+  </g>
+  <path d="M42 808 H93" class="chain"/><text x="105" y="813" class="detail">Existing scoped witness</text>
+  <path d="M313 808 H364" class="gate"/><text x="376" y="813" class="detail">Proposed admission boundary</text>
+  <text x="40" y="849" class="detail">Unchanged A03 geometry and F03 lineage · Interface identity never grants a transfer, load or inheritance.</text>
+</svg>

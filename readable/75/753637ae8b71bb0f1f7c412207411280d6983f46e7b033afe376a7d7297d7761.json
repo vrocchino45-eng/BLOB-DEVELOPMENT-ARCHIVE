@@ -1,0 +1,189 @@
+{
+  "PI08": {
+    "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+    "files": {
+      "scripts/testPI08NativeAttachment.mjs": "22458753d614ae982b54e48625a82d5c9e53633e82cf150c335371d91e14af8b"
+    },
+    "args": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "scripts/testPI08NativeAttachment.mjs"
+    ],
+    "counts": {
+      "tests": 1,
+      "pass": 0,
+      "fail": 1,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": false,
+    "exit": 1,
+    "rawSHA256": "c9278d900568aa421762eb5a6db8319da4c853421881d89df02cdc673fdf03cd"
+  },
+  "V8-support": {
+    "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+    "files": {
+      "scripts/testW15SiltNormalSupport.mjs": "a2f6e611372d4d9adc820bbfd3e140739bb905aa365880399fa370e557fb328d"
+    },
+    "args": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "scripts/testW15SiltNormalSupport.mjs"
+    ],
+    "counts": {
+      "tests": 1,
+      "pass": 0,
+      "fail": 1,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": false,
+    "exit": 1,
+    "rawSHA256": "5fc42044c2c410748bc0b498fc7ff1d0356167672a63db2caf7a13c7d4f3a82d"
+  },
+  "PI03-PI04": {
+    "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+    "files": {
+      "scripts/testPI03FreeMaterialContact.mjs": "d8e6cfee7ac68299595398a98be6975d91353e6537d5647c405393577d9ea08d",
+      "scripts/testPI04SiltPairMomentum.mjs": "43bcb430c58e922f81eeee735c67e0af85dc5867640dacace638b60b27b84315"
+    },
+    "args": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "scripts/testPI03FreeMaterialContact.mjs",
+      "scripts/testPI04SiltPairMomentum.mjs"
+    ],
+    "counts": {
+      "tests": 18,
+      "pass": 16,
+      "fail": 2,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": false,
+    "exit": 1,
+    "rawSHA256": "77f7e1f2417d7ddc4afbba0600b7daf43d8adee8fdb6aabe21691f3548316d5f"
+  },
+  "F1-B5-CH02": {
+    "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+    "files": {
+      "scripts/testF1SiltFlow.mjs": "0596bfaf5050bbdf478bcade81cfb2c70689cc81e5b226a43767760c8ecad683",
+      "scripts/testB5FlowReserveSettlement.mjs": "fdbf11f586f4dbe89610790290da3de3dafd55d2827a272b029f08a77e80aefb",
+      "scripts/testCH02SiltShelfConsequence.mjs": "13654e281f300c779feaf10702df43f4a8ece82d01e107af10f680d0881b0086"
+    },
+    "args": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "scripts/testF1SiltFlow.mjs",
+      "scripts/testB5FlowReserveSettlement.mjs",
+      "scripts/testCH02SiltShelfConsequence.mjs"
+    ],
+    "counts": {
+      "tests": 34,
+      "pass": 33,
+      "fail": 1,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": false,
+    "exit": 1,
+    "rawSHA256": "ef36f6d125c606b6e1b87ae83e1bace4fc96ca9960797e91bb61f7d2e8a4ecf9"
+  },
+  "T1-return-Hub": {
+    "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+    "files": {
+      "scripts/testT1ReturnReadout.mjs": "82da4b3ded62a5dd3067a87031bf5abdd8996f3b6bf17b5002b29e0b5165dd06"
+    },
+    "args": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "scripts/testT1ReturnReadout.mjs"
+    ],
+    "counts": {
+      "tests": 10,
+      "pass": 10,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": true,
+    "exit": 0,
+    "rawSHA256": "05275fb8c4eba132be0346a00aef181d441edd09cdb67e53d7d092c5b0021168"
+  },
+  "PI07-reference": {
+    "source": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+    "files": {
+      "EVIDENCE/director/wave-15/v2/lab/pi07-supported/pi07-sliding-reference.test.mjs": "e3b9a46b4d41311627d1c21eb0a4afea5e22a60573ebf3d7b0297351a44dae9a",
+      "EVIDENCE/director/wave-15/v2/lab/pi07-supported/supported-pair.test.mjs": "2746d76b57502c1ddace56d359396e016ac66dc8474a640e10281ae50068589e"
+    },
+    "args": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "EVIDENCE/director/wave-15/v2/lab/pi07-supported/pi07-sliding-reference.test.mjs",
+      "EVIDENCE/director/wave-15/v2/lab/pi07-supported/supported-pair.test.mjs"
+    ],
+    "counts": {
+      "tests": 14,
+      "pass": 14,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": true,
+    "exit": 0,
+    "rawSHA256": "36fd6d16e26a9f7381d1e3d0b64300f79b7eaca5782a8b9e0f8512ecc0b9af0b"
+  },
+  "IN06-isolated": {
+    "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+    "files": {
+      "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs": "8940272d4e9876d97db683b0c4778174cc0fd21bf0d9fb0b65bb236ce8599b9a",
+      "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs": "028c378559bf522ab386d15596a71eccf895f291f8bbf9ad2c287a78d6d8b23f"
+    },
+    "args": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs",
+      "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs"
+    ],
+    "counts": {
+      "tests": 17,
+      "pass": 17,
+      "fail": 0,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": true,
+    "exit": 0,
+    "rawSHA256": "a4ce8bd587cde980b965c892e51ea414f53f19f763fc4efc411d98b1b66587a9"
+  },
+  "v17-bounded-retrieval": {
+    "source": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+    "files": {
+      "scripts/testPI08WaitingSite.mjs": "7efe8a4dfe6bb7bd763e5b53a90f3f45a8f781d699c273662210bf01cc8e2492"
+    },
+    "args": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "--test-name-pattern=^v17 frozen lifecycle-aware removal uses controller-equivalent final approach$",
+      "scripts/testPI08WaitingSite.mjs"
+    ],
+    "counts": {
+      "tests": 1,
+      "pass": 0,
+      "fail": 1,
+      "cancelled": 0,
+      "skipped": 0
+    },
+    "passed": false,
+    "exit": 1,
+    "rawSHA256": "23be2b333f00bdf34a335977d32ccffbf5da363a177c5cceba61736ebaa873f2"
+  }
+}

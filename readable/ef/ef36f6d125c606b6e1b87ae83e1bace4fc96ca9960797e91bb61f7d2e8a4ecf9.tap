@@ -1,0 +1,238 @@
+TAP version 13
+# node:internal/modules/esm/resolve:275
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module 'C:\\Users\\VROCC_~1\\AppData\\Local\\Temp\\BLOB-W15-MF02\\MF02\\GSL4E2B_ReadOnlyAdapter.mjs' imported from C:\\Users\\VROCC_~1\\AppData\\Local\\Temp\\BLOB-W15-MF02\\MF02\\src\\ecology\\OrbiterSystem.js
+#     at finalizeResolution (node:internal/modules/esm/resolve:275:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:865:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:991:11)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:719:20)
+#     at \#resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:736:38)
+#     at ModuleLoader.resolveSync (node:internal/modules/esm/loader:765:52)
+#     at \#resolve (node:internal/modules/esm/loader:701:17)
+#     at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:621:35)
+#     at ModuleJob.syncLink (node:internal/modules/esm/module_job:160:33)
+#     at ModuleJob.link (node:internal/modules/esm/module_job:245:17) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///C:/Users/VROCC_%7E1/AppData/Local/Temp/BLOB-W15-MF02/MF02/GSL4E2B_ReadOnlyAdapter.mjs'
+# }
+# Node.js v24.14.0
+# Subtest: scripts\\testB5FlowReserveSettlement.mjs
+not ok 1 - scripts\\testB5FlowReserveSettlement.mjs
+  ---
+  duration_ms: 11163.3578
+  type: 'test'
+  location: 'C:\\Users\\VROCC_~1\\AppData\\Local\\Temp\\BLOB-W15-MF02\\MF02\\scripts\\testB5FlowReserveSettlement.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: Pristine and saturated Shelf retain the exact first-contact and full-imprint bounds
+ok 2 - Pristine and saturated Shelf retain the exact first-contact and full-imprint bounds
+  ---
+  duration_ms: 4772.5224
+  type: 'test'
+  ...
+# Subtest: Matched 0.50 imprint halves retention while pressure, current, resistance and immediate debit match CH01-P1
+ok 3 - Matched 0.50 imprint halves retention while pressure, current, resistance and immediate debit match CH01-P1
+  ---
+  duration_ms: 521.6482
+  type: 'test'
+  ...
+# Subtest: Release and same-session remount retain ownership without changing materials or permissions
+ok 4 - Release and same-session remount retain ownership without changing materials or permissions
+  ---
+  duration_ms: 802.8955
+  type: 'test'
+  ...
+# Subtest: Shelf preserves imprint and reserve when the crown is out_of_reach
+ok 5 - Shelf preserves imprint and reserve when the crown is out_of_reach
+  ---
+  duration_ms: 539.6332
+  type: 'test'
+  ...
+# Subtest: Shelf preserves imprint and reserve when the crown is obstructed
+ok 6 - Shelf preserves imprint and reserve when the crown is obstructed
+  ---
+  duration_ms: 357.661
+  type: 'test'
+  ...
+# Subtest: Receiver rejects stale hostId before retaining imprint
+ok 7 - Receiver rejects stale hostId before retaining imprint
+  ---
+  duration_ms: 347.8054
+  type: 'test'
+  ...
+# Subtest: Receiver rejects stale cellId before retaining imprint
+ok 8 - Receiver rejects stale cellId before retaining imprint
+  ---
+  duration_ms: 316.4963
+  type: 'test'
+  ...
+# Subtest: Receiver rejects stale mountSequence before retaining imprint
+ok 9 - Receiver rejects stale mountSequence before retaining imprint
+  ---
+  duration_ms: 327.2338
+  type: 'test'
+  ...
+# Subtest: Receiver rejects stale substep before retaining imprint
+ok 10 - Receiver rejects stale substep before retaining imprint
+  ---
+  duration_ms: 414.1419
+  type: 'test'
+  ...
+# Subtest: Forming topology retains the existing neutral performance at an imprinted Shelf
+ok 11 - Forming topology retains the existing neutral performance at an imprinted Shelf
+  ---
+  duration_ms: 279.0435
+  type: 'test'
+  ...
+# Subtest: Fixed and catch-up simulation agree on imprint, physical delivery and reserve
+ok 12 - Fixed and catch-up simulation agree on imprint, physical delivery and reserve
+  ---
+  duration_ms: 893.5251
+  type: 'test'
+  ...
+# Subtest: The opt-in InputSystem latches calibrated RT, preserves B Cancel and requires release on reconnect
+ok 13 - The opt-in InputSystem latches calibrated RT, preserves B Cancel and requires release on reconnect
+  ---
+  duration_ms: 123.2934
+  type: 'test'
+  ...
+# Subtest: Near World input is opt-in, edge-triggered and leaves modal controls and held Flow intact
+ok 14 - Near World input is opt-in, edge-triggered and leaves modal controls and held Flow intact
+  ---
+  duration_ms: 104.3572
+  type: 'test'
+  ...
+# Subtest: Near World preserves the gameplay sightline, clears authored walls and suspends during inspection
+ok 15 - Near World preserves the gameplay sightline, clears authored walls and suspends during inspection
+  ---
+  duration_ms: 96.827
+  type: 'test'
+  ...
+# Subtest: Far and Near views produce identical receiver samples and retained site state for the same held action
+ok 16 - Far and Near views produce identical receiver samples and retained site state for the same held action
+  ---
+  duration_ms: 1536.1336
+  type: 'test'
+  ...
+# Subtest: The crown only reaches the authored disc from its exposed face and rejects obstruction
+ok 17 - The crown only reaches the authored disc from its exposed face and rejects obstruction
+  ---
+  duration_ms: 187.1092
+  type: 'test'
+  ...
+# Subtest: S01 blocked Shelf geometry stops before the nearest hit while the physical tip stays extended
+ok 18 - S01 blocked Shelf geometry stops before the nearest hit while the physical tip stays extended
+  ---
+  duration_ms: 1021.8566
+  type: 'test'
+  ...
+# Subtest: S01 angled obstructions clear every visible crown vertex in Far and Near World
+ok 19 - S01 angled obstructions clear every visible crown vertex in Far and Near World
+  ---
+  duration_ms: 1439.3961
+  type: 'test'
+  ...
+# Subtest: S01 rendering preserves blocked and accepted state, reserve, receiver and telemetry across context exits
+ok 20 - S01 rendering preserves blocked and accepted state, reserve, receiver and telemetry across context exits
+  ---
+  duration_ms: 3860.3537
+  type: 'test'
+  ...
+# Subtest: The territory owner rejects forged, stale, duplicate and post-handoff samples
+ok 21 - The territory owner rejects forged, stale, duplicate and post-handoff samples
+  ---
+  duration_ms: 102.0363
+  type: 'test'
+  ...
+# Subtest: Accepted current bounds strain and pressure, preserves mass and progression, then recovers
+ok 22 - Accepted current bounds strain and pressure, preserves mass and progression, then recovers
+  ---
+  duration_ms: 416.4836
+  type: 'test'
+  ...
+# Subtest: Catch-up substeps match fixed steps and Core arrangements matter across 3, 6 and 12
+ok 23 - Catch-up substeps match fixed steps and Core arrangements matter across 3, 6 and 12
+  ---
+  duration_ms: 725.7991
+  type: 'test'
+  ...
+# Subtest: A continuous approach from the Silt entry fits the authored movement envelope
+ok 24 - A continuous approach from the Silt entry fits the authored movement envelope
+  ---
+  duration_ms: 49.9933
+  type: 'test'
+  ...
+# Subtest: A normal mounted Silt approach acquires the same visible patch and delivers current
+ok 25 - A normal mounted Silt approach acquires the same visible patch and delivers current
+  ---
+  duration_ms: 1149.6854
+  type: 'test'
+  ...
+# Subtest: Off-axis world movement reaches the same Shelf approach with Far and Near framing
+ok 26 - Off-axis world movement reaches the same Shelf approach with Far and Near framing
+  ---
+  duration_ms: 1224.0673
+  type: 'test'
+  ...
+# Subtest: Shelf touch is distinct from delivery and each accepted sample drives the visual circuit
+ok 27 - Shelf touch is distinct from delivery and each accepted sample drives the visual circuit
+  ---
+  duration_ms: 42.4311
+  type: 'test'
+  ...
+# Subtest: Release, obstruction, retarget, and Core Work clear live Flow cues on the first sample
+ok 28 - Release, obstruction, retarget, and Core Work clear live Flow cues on the first sample
+  ---
+  duration_ms: 257.6285
+  type: 'test'
+  ...
+# Subtest: The Shelf retains its owner-derived collar mark after an actual route unmount and remount
+ok 29 - The Shelf retains its owner-derived collar mark after an actual route unmount and remount
+  ---
+  duration_ms: 289.3644
+  type: 'test'
+  ...
+# Subtest: The mounted Silt route still reads pressure, opens the ribs, accepts the packet and readies return
+ok 30 - The mounted Silt route still reads pressure, opens the ribs, accepts the packet and readies return
+  ---
+  duration_ms: 495.4311
+  type: 'test'
+  ...
+# Subtest: The existing Silt seat accepts and extracts one gripped identity without changing mass
+ok 31 - The existing Silt seat accepts and extracts one gripped identity without changing mass
+  ---
+  duration_ms: 116.603
+  type: 'test'
+  ...
+# Subtest: Optional labels and exports use the owner result and distinguish live delivery from history
+ok 32 - Optional labels and exports use the owner result and distinguish live delivery from history
+  ---
+  duration_ms: 150.2678
+  type: 'test'
+  ...
+# Subtest: Flow labels explain selection, range, alignment, obstruction and receiver-confirmed delivery
+ok 33 - Flow labels explain selection, range, alignment, obstruction and receiver-confirmed delivery
+  ---
+  duration_ms: 116.4272
+  type: 'test'
+  ...
+# Subtest: Session exports deduplicate Flow transitions while retaining frame, substep and receiver identity
+ok 34 - Session exports deduplicate Flow transitions while retaining frame, substep and receiver identity
+  ---
+  duration_ms: 162.2293
+  type: 'test'
+  ...
+1..34
+# tests 34
+# suites 0
+# pass 33
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 20062.7057

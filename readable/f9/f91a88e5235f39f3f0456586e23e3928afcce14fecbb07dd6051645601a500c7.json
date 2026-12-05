@@ -1,0 +1,93 @@
+{
+  "original": {
+    "projectRefs": 109,
+    "headIndexMatch": true,
+    "clean": true
+  },
+  "recovery": {
+    "files": 91,
+    "bundleSHA256": "b96c06a4333ba2b6a616c5a6509a9f706480d7d139851de5a8f4c4704a98cd92",
+    "verification": "fresh archival byte comparison"
+  },
+  "priorReuse": {
+    "sourceReceiptSHA256": "2d6ab7c1b0253053ef591ef33134da488379a8e240d7c2e7cf9afec5e1f9156b",
+    "originalFreshRemoteVerifiedFiles": 45,
+    "confirmedExactBaseTree": "98e21123b591084014bf88be1644db474e8bf431",
+    "revalidatedSelected": [
+      {
+        "path": "docs/planning/w15-mf03/B03/MANIFEST.json",
+        "bytes": 2678,
+        "sha256": "c8ec21772c01684cbbb76d286ddb14fba76e39a13c9822b0648d9638f6a992a9"
+      },
+      {
+        "path": "docs/planning/w15-mf03/E03/CANDIDATE.json",
+        "bytes": 2864,
+        "sha256": "c4b28f631adbc8cbc6a1ffb6fbcd6c45d1866cbbec03280d99e5e18567a46717"
+      },
+      {
+        "path": "docs/planning/w15-mf03/G03/SOURCE-REGISTER.json",
+        "bytes": 1204,
+        "sha256": "fb9bfc9478a6d4cdd9fb92916980aed225bba2cea4f23dc4915c4071d3bdb943"
+      },
+      {
+        "path": "docs/planning/w15-mf03/MF03/CANDIDATE.json",
+        "bytes": 778,
+        "sha256": "bc391cea00c7047cb914a20929a2cc363a339c69e71527e83df1b4ca8c74b1d9"
+      },
+      {
+        "path": "docs/planning/w15-mf03/MF03/FIRST-RIB-TRACE.json.gz",
+        "bytes": 266630,
+        "sha256": "729620c5b1a9853c9c17deadcce9f9ae437ea49cb912059a39cb2714f849ec5c"
+      },
+      {
+        "path": "docs/planning/w15-mf03/MF03/MEASUREMENTS.json",
+        "bytes": 5338,
+        "sha256": "9997cc9fa7390252de27653d2e0c846181a6b680cfa8de1617f197d2e0c4893a"
+      },
+      {
+        "path": "docs/planning/w15-mf03/MF03/REPORT.md",
+        "bytes": 4971,
+        "sha256": "7912b6d5325802c8b0afc01e7f7013df3f4cb8492bca1ca9a2b3a82006bb002e"
+      },
+      {
+        "path": "docs/planning/w15-mf03/PF/WORKLOAD.json",
+        "bytes": 2102,
+        "sha256": "aff0dfd12d3988e50b236dc4b9341abed21149ad1c335069352eb04e4e6b3935"
+      }
+    ],
+    "classification": "carried-forward",
+    "freshQualificationCredit": false,
+    "fullHistoricReruns": "not-run"
+  },
+  "priorRemoteRefsReadFresh": 78,
+  "lanes": {
+    "Engineering": {
+      "commit": "708ebd5bedcfd9d6ebeb20c88d08c2a56d3b2f1c",
+      "branch": "work/dev01-engineering",
+      "files": [
+        "B04/REPORT.md",
+        "E04/REPORT.md"
+      ]
+    },
+    "Architecture": {
+      "commit": "708ebd5bedcfd9d6ebeb20c88d08c2a56d3b2f1c",
+      "branch": "work/dev01-architecture",
+      "files": [
+        "A04-F04/INTERFACE-LINEAGE.csv",
+        "A04-F04/INTERFACE-STATIONS.svg",
+        "A04-F04/REPORT.md",
+        "A04-F04/VALIDATION.json",
+        "G04/REPORT.md",
+        "G04/SOURCE-STATUS.json"
+      ]
+    },
+    "Qualification": {
+      "commit": "708ebd5bedcfd9d6ebeb20c88d08c2a56d3b2f1c",
+      "branch": "work/w15-dev01-qualification",
+      "files": [
+        "C04/REPORT.md",
+        "PF/REPORT.md"
+      ]
+    }
+  }
+}

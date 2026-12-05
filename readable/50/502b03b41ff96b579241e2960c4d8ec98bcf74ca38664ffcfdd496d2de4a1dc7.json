@@ -1,0 +1,342 @@
+{
+  "protocolSHA256": "2994d0a9f0c7053e35664daf04e06d2b0383ea48da50e087668e615edeef7c44",
+  "rawSHA256": "b112426bbf48d67bcb754c1256591ff0d932a19edd0de07772fbad736228b63c",
+  "gzipSHA256": "12a74a2a0f7c277fb0c36db71e7d5337d3d5ad1c424e41393d473233b857cafb",
+  "runtimeFrameCount": 756,
+  "authoredTerminal": {
+    "terminal": "nominated-waypoint-accepted",
+    "stage": "nominated-appetite-waypoint",
+    "steps": 756,
+    "timeTs": 9.450000000000001,
+    "core": [
+      1.217120968294786,
+      -0.5828475280598373,
+      -10.782067401351378
+    ]
+  },
+  "authoredWaypoints": [
+    {
+      "name": "rib",
+      "step": 0,
+      "timeTs": 0,
+      "core": [
+        0,
+        0,
+        0
+      ],
+      "target": [
+        -0.5146967112945879,
+        -0.2848231270740625,
+        -2.847010522472145
+      ],
+      "travelSteps": 200,
+      "finalDistanceLw": 0.371147782740542,
+      "closest": {
+        "step": 200,
+        "distance": 0.371147782740542,
+        "core": [
+          -0.36247164724380426,
+          -0.16466393639141083,
+          -2.5305615133056674
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "name": "pressure-read-and-brace",
+      "step": 200,
+      "timeTs": 2.5,
+      "core": [
+        -0.36247164724380426,
+        -0.16466393639141083,
+        -2.5305615133056674
+      ]
+    },
+    {
+      "name": "authored-approach-1",
+      "step": 301,
+      "timeTs": 3.7625,
+      "core": [
+        -0.35514475243169424,
+        -0.3268346556908473,
+        -2.90399053242276
+      ],
+      "target": [
+        0.95,
+        -0.68,
+        -5.15
+      ],
+      "travelSteps": 144,
+      "finalDistanceLw": 0.3613622235820448,
+      "closest": {
+        "step": 445,
+        "distance": 0.3613622235820448,
+        "core": [
+          0.6963285693051307,
+          -0.5729438532506075,
+          -4.915964867328535
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "name": "authored-approach-2",
+      "step": 445,
+      "timeTs": 5.5625,
+      "core": [
+        0.6963285693051307,
+        -0.5729438532506075,
+        -4.915964867328535
+      ],
+      "target": [
+        -1.35,
+        -1.02,
+        -7.95
+      ],
+      "travelSteps": 188,
+      "finalDistanceLw": 0.37665074734278353,
+      "closest": {
+        "step": 633,
+        "distance": 0.37665074734278353,
+        "core": [
+          -1.0191490353619352,
+          -0.9611243673031574,
+          -7.779890962772445
+        ]
+      },
+      "accepted": true
+    },
+    {
+      "name": "nominated-appetite-waypoint",
+      "step": 633,
+      "timeTs": 7.9125000000000005,
+      "core": [
+        -1.0191490353619352,
+        -0.9611243673031574,
+        -7.779890962772445
+      ],
+      "target": [
+        1.55,
+        -0.62,
+        -10.85
+      ],
+      "travelSteps": 123,
+      "finalDistanceLw": 0.34176540766938374,
+      "closest": {
+        "step": 756,
+        "distance": 0.34176540766938374,
+        "core": [
+          1.217120968294786,
+          -0.5828475280598373,
+          -10.782067401351378
+        ]
+      },
+      "accepted": true
+    }
+  ],
+  "authoredConsumedBounds": {
+    "mode": "entry_anchored_ellipsoid",
+    "owner": "PlayerMovementController",
+    "tuningOwner": "Act1RouteContractSystem",
+    "regionId": "silt_burrow_route",
+    "center": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "radii": {
+      "x": 13.8,
+      "y": 6.25,
+      "z": 26.8
+    },
+    "normalizedDistance": 0.0001194187258806381,
+    "c0e2": {
+      "pass": "C0E2",
+      "active": true,
+      "pocketCount": 3,
+      "activePocketId": null,
+      "envelope": "connected_union_of_legacy_and_three_site_pockets",
+      "routeCreditChanged": false,
+      "inputOwnerChanged": false
+    },
+    "pressure": 0,
+    "proximity": 0,
+    "radialSpeed": 0.05841674390217345,
+    "tangentialSpeed": 0.05293828247857869,
+    "surfaceNormal": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "telemetryOnly": true,
+    "contactSurfaceCoverage": {
+      "pass": "HC-025C",
+      "classId": "region_local_envelope",
+      "shortLabel": "route-local",
+      "locality": "region_local",
+      "boundaryMode": "entry_anchored_ellipsoid",
+      "owner": "PlayerMovementController",
+      "tuningOwner": "Act1RouteContractSystem",
+      "regionId": "silt_burrow_route",
+      "contactable": true,
+      "mechanicalAttachmentEligible": true,
+      "source": "existing_authored_movement_boundary",
+      "interiorDecorativeGeometryContactable": false,
+      "addsCollider": false,
+      "addsRaycast": false,
+      "geometryExpansionThisPass": false
+    },
+    "attachmentPhysics": {
+      "pass": "HC-025B",
+      "active": false,
+      "state": "free",
+      "adhesionStrength": 0,
+      "siltSurfaceAlignment": 0,
+      "releaseTension": 0.577,
+      "surfaceTangentSpeed": 0,
+      "trustedBoundaryOnly": true
+    },
+    "regionLocal": true
+  },
+  "eventsFinal": {
+    "materialIdentity": {
+      "id": "silt-grain-01",
+      "originRegion": "silt",
+      "originSignature": "silt_accumulation_connection",
+      "mass": 1,
+      "composition": {
+        "silt": 1
+      },
+      "owner": "environment",
+      "representation": "individual",
+      "historySequence": 0
+    },
+    "receipts": {
+      "pass": "LS1E1",
+      "schemaVersion": 1,
+      "sequence": 0,
+      "lastSourceDecisionSequence": 0,
+      "acceptedTotal": 0,
+      "rejectedTotal": 0,
+      "duplicateTotal": 0,
+      "prunedTotal": 0,
+      "retainedCount": 0,
+      "lastReceiptId": null,
+      "lastSubjectId": null,
+      "records": [],
+      "materialTransfer": false,
+      "routeCredit": false,
+      "persistentAcrossCellsInRuntime": true,
+      "persistsAcrossReload": false
+    },
+    "pressureRead": true,
+    "ribsReleased": true,
+    "appetiteAbsorbed": false
+  },
+  "historicalPinnedTraceSHA256": "1d45b3493fef7916d04af8599b58828db3b9a62d18f84d3f3926d8e0049176b7",
+  "historicalBlocker": {
+    "elapsedTs": 37.9625,
+    "detail": {
+      "waypointLw": [
+        1.55,
+        -0.62,
+        -10.85
+      ],
+      "requiredReachLw": 0.38,
+      "minimumReachLw": 1.6271453788963501,
+      "finalReachLw": 1.6272426053879447
+    }
+  },
+  "historicalClosestSample": [
+    {
+      "target": [
+        0.95,
+        -0.68,
+        -5.15
+      ],
+      "reached": true,
+      "firstAcceptedElapsedTs": 5.5875,
+      "closestLw": 0.36985498942338557
+    },
+    {
+      "target": [
+        -1.35,
+        -1.02,
+        -7.95
+      ],
+      "reached": true,
+      "firstAcceptedElapsedTs": 7.9625,
+      "closestLw": 0.35465181092306586
+    },
+    {
+      "target": [
+        1.55,
+        -0.62,
+        -10.85
+      ],
+      "reached": false,
+      "firstAcceptedElapsedTs": null,
+      "closestLw": 1.6271453788963501
+    }
+  ],
+  "historicalEndpoint": [
+    0.2102213253756613,
+    -0.4300141583921082,
+    -9.946220723959584
+  ],
+  "historicalEndpointFallbackBaseRadius": 2.0761344883673116,
+  "historicalEndpointAuthoredBaseRadius": 0.3777585650679236,
+  "nominalWaypointFallbackBaseRadius": 2.280446015210746,
+  "nominalWaypointAuthoredBaseRadius": 0.43169467069151846,
+  "firstDivergence": {
+    "firstMovement": {
+      "step": 2,
+      "simulationTs": 0.025,
+      "authored": [
+        -5.0180132894391825e-05,
+        0.0021573053891565087,
+        -0.0019541140341794625
+      ],
+      "fallback": [
+        -5.018082551517705e-05,
+        0.0021534640476628406,
+        -0.0019518562830139552
+      ]
+    },
+    "firstCamera": {
+      "step": 1,
+      "simulationTs": 0.0125,
+      "authored": [
+        0.0028970060023520454,
+        2.5490488036331427,
+        8.35321657693476
+      ],
+      "fallback": [
+        0.0029200022255282893,
+        2.619655192687335,
+        8.358099963594755
+      ]
+    },
+    "firstCommand": {
+      "step": 2,
+      "simulationTs": 0.025,
+      "authored": [
+        -0.116636932158288,
+        -0.6395589118894827,
+        0.3392042465132596,
+        -0.3021513335531667,
+        1
+      ],
+      "fallback": [
+        -0.11663529037383782,
+        -0.6386700869880104,
+        0.3391994204849603,
+        -0.31514924321606863,
+        1
+      ]
+    }
+  },
+  "historicalFrameCount": 3037,
+  "newBoundaryCorrectionCount": 0,
+  "newAttachmentAndSupportCount": 0
+}

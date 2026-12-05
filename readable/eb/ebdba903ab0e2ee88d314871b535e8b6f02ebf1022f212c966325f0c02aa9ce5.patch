@@ -1,0 +1,275 @@
+diff --git a/scripts/MF02SiltDryProtocol.json b/scripts/MF02SiltDryProtocol.json
+new file mode 100644
+index 0000000000000000000000000000000000000000..f2d75c3b63755bf917ddf7b8004fb171bbfce59a
+--- /dev/null
++++ b/scripts/MF02SiltDryProtocol.json
+@@ -0,0 +1,23 @@
++{
++  "runtimeBase": "e99186e82885309c5816dfc3ae2c9bf91974430a",
++  "v18FrozenSHA256": "2994d0a9f0c7053e35664daf04e06d2b0383ea48da50e087668e615edeef7c44",
++  "sourceSHA256": {
++    "src/core/GameRuntime.js": "72b5864492cd14ed9f220dc6a261d4c17297aa3ac35d2be52f8a5b3cf070b4c3",
++    "src/core/SystemRegistry.js": "0c983cdc9374e996d7cd59a17b3e8f8872522740e1756f4cd2ebc17fc72e1207",
++    "src/data/RecipeDataSystem.js": "f970f8c9a1271f1845d5001397270a9bca2e82766c7d583748300085e99dc81a",
++    "src/routes/Act1RouteContractSystem.js": "0fef45171bbd3be20f76ca76efde0953b05f429a3dbc83743e4bdd0f52cb141c",
++    "src/routes/SiltPressureRouteSystem.js": "1170533c08ed0c2c1b01a4e5a37c6d9f1dbfda7df760ee01df4eea65789c52ae",
++    "src/player/PlayerMovementController.js": "0ecfd902afacd878055ab3aa8b55146e5ef7622cc6b5cb10f38a0bc44f5a9c97",
++    "src/world/RegionalTerritoryVolume.js": "fd2069c723558b580286103f8d45f1d80077b7d809622608402dd00cd433cc66",
++    "src/core/HostConnectionReceiptLedger.js": "13c95fd61ccec296ef1942bd7f7c912cfb43f89056b12e58925654162ed0dda6",
++    "scripts/testPI02DirectedSiltLaunch.mjs": "8595821fe54361afead3c17541c725088b69048ac605260b3ed574ab57ebbe86",
++    "scripts/testPI08WaitingSite.mjs": "7efe8a4dfe6bb7bd763e5b53a90f3f45a8f781d699c273662210bf01cc8e2492",
++    "public/data/world/localCellRecipes.json": "ae2f8694859c9e3b1ee199584ccdcb63b19921889c450e78b56817e14f2cb3fe",
++    "public/data/runtime/act1RuntimeProfile_HC016M.json": "0056e8c5aca904283eb924bd85a83b460d45137e9916f3a02f7c5fbf81082979",
++    "public/data/routes/act1RouteContracts_HC012A.json": "5945979df4811c764e502565511088a9c723002f52048a82b6a9aa09ba9888fe",
++    "public/data/routes/siltPressureRouteCircuit_HC012A.json": "c9b90efe38e78151afdc63be3b64c6fb385d5c05367a9f008fc114cb3fa8673c"
++  },
++  "profileId": "ACT1_RUNTIME_PROFILE_HC014G",
++  "contractId": "ACT1_THREE_ROUTE_RUNTIME_CONTRACT_HC012A",
++  "recipeId": "SILT_PRESSURE_PLAYABLE_CIRCUIT_HC012A"
++}
+diff --git a/scripts/testMF02SiltDryPreflight.mjs b/scripts/testMF02SiltDryPreflight.mjs
+new file mode 100644
+index 0000000000000000000000000000000000000000..b16ff24c9d4a9ed6b58b392370916fc699975b4a
+--- /dev/null
++++ b/scripts/testMF02SiltDryPreflight.mjs
+@@ -0,0 +1,240 @@
++import assert from 'node:assert/strict';
++import { createHash } from 'node:crypto';
++import { readFileSync, writeFileSync } from 'node:fs';
++import { test } from 'node:test';
++import * as THREE from 'three';
++import { GameRuntime } from '../src/core/GameRuntime.js';
++import { SystemRegistry } from '../src/core/SystemRegistry.js';
++import { HostConnectionReceiptLedger } from '../src/core/HostConnectionReceiptLedger.js';
++import { PlayerMovementController } from '../src/player/PlayerMovementController.js';
++import { Act1RouteContractSystem } from '../src/routes/Act1RouteContractSystem.js';
++import { SiltPressureRouteSystem } from '../src/routes/SiltPressureRouteSystem.js';
++
++const SILT = 'CELL_SILT_PRESSURE_ROUTE_001';
++const HOST = 'HOST_ALPHA_WOUNDED_NURSERY';
++const REGION = 'silt_burrow_route';
++const OWNER = 'act1RouteContractSystem';
++const ROUTE = 'siltPressureRouteSystem';
++const MOVEMENT = 'playerMovement';
++const sha256 = bytes => createHash('sha256').update(bytes).digest('hex');
++const read = path => readFileSync(new URL(path, import.meta.url));
++const source = path => read('../' + path);
++const manifest = JSON.parse(read('./MF02SiltDryProtocol.json'));
++
++const sourceBytes = Object.fromEntries(Object.entries(manifest.sourceSHA256).map(([path, hash]) => {
++  const bytes = source(path);
++  assert.equal(sha256(bytes), hash, path);
++  return [path, bytes];
++}));
++assert.ok(process.env.BLOB_MF02_PROTOCOL, 'provide the exact v18 frozen manipulation JSON');
++const frozenBytes = readFileSync(process.env.BLOB_MF02_PROTOCOL);
++assert.equal(sha256(frozenBytes), manifest.v18FrozenSHA256);
++const frozen = JSON.parse(frozenBytes);
++const recipes = JSON.parse(sourceBytes['public/data/world/localCellRecipes.json']);
++const profile = JSON.parse(sourceBytes['public/data/runtime/act1RuntimeProfile_HC016M.json']);
++const contract = JSON.parse(sourceBytes['public/data/routes/act1RouteContracts_HC012A.json']);
++const circuit = JSON.parse(sourceBytes['public/data/routes/siltPressureRouteCircuit_HC012A.json']);
++const localCellRecipe = recipes.find(recipe => recipe.id === 'CELL_MEMBRANE_NURSERY_001');
++const contractRoute = contract.routes.find(route => route.id === REGION);
++const v3 = vector => new THREE.Vector3().fromArray(vector);
++const xyz = ({ x, y, z }) => [x, y, z];
++const round = values => values.map(value => +value.toFixed(9));
++
++function verifyDependencies(registrations, mount) {
++  const ids = registrations.map(([id]) => id);
++  assert.ok(ids.includes(OWNER), 'missing route contract owner');
++  assert.ok(mount.activeSystemIds.includes(OWNER), 'route contract owner is not in active mount');
++  assert.ok(mount.activeSystemIds.includes(ROUTE), 'Silt route is not in active mount');
++  assert.equal(mount.activeRuntimeCellId, SILT, 'wrong mounted cell');
++  assert.ok(Number.isSafeInteger(mount.mountSequence) && mount.mountSequence > 0, 'invalid mount sequence');
++  assert.ok(ids.includes(ROUTE) && ids.includes(MOVEMENT), 'missing route or movement consumer');
++  assert.ok(ids.indexOf(OWNER) < ids.indexOf(ROUTE) && ids.indexOf(ROUTE) < ids.indexOf(MOVEMENT),
++    'invalid scheduled order: contract, Silt, movement');
++  const options = Object.fromEntries(registrations.map(([id, , registrationOptions]) => [id, registrationOptions]));
++  assert.equal(options[OWNER].runtimeScope, 'active_region');
++  assert.equal(options[ROUTE].runtimeScope, 'active_region');
++  assert.notEqual(options[MOVEMENT]?.runtimeScope, 'active_region');
++}
++
++function createFixture({ anchor = [0, 0, 0], mountSequence = 1 } = {}) {
++  const scene = new THREE.Scene();
++  const camera = new THREE.PerspectiveCamera();
++  const playerRoot = new THREE.Group();
++  playerRoot.position.copy(v3(anchor));
++  scene.add(playerRoot, camera);
++  const mount = {
++    profileId: profile.id,
++    activeRuntimeCellId: SILT,
++    activeRegionId: REGION,
++    activeModeId: profile.regions[REGION].modeId,
++    mountSequence,
++    activeSystemIds: [...profile.regions[REGION].systemIds],
++  };
++  const frame = {
++    frame: 0, runtimeSeconds: 0, activeCellId: SILT, activeHostId: HOST, input: {},
++    firstSliceRuntimeMount: mount,
++    physicalFeel: { viscosity: 0.5 },
++  };
++  const trace = [];
++  const ledger = new HostConnectionReceiptLedger();
++  const data = { act1RouteContracts: contract, siltPressureRouteCircuit: circuit };
++  const owner = new Act1RouteContractSystem({ recipeDataSystem: { data }, playerRoot, frameState: frame });
++  const route = new SiltPressureRouteSystem({
++    scene, camera, playerRoot, frameState: frame, recipeDataSystem: { data }, hostConnectionReceiptLedger: ledger,
++  });
++  const movement = new PlayerMovementController({ playerRoot, camera, frameState: frame, localCellRecipe });
++  const initialMovementBoundary = { radii: xyz(movement.boundary), center: xyz(movement.boundaryCenter) };
++  const instrument = (system, id, methods) => {
++    for (const method of methods) {
++      const original = system[method].bind(system);
++      system[method] = (...args) => {
++        trace.push(id + '.' + method);
++        return original(...args);
++      };
++    }
++    return system;
++  };
++  instrument(owner, OWNER, ['init', 'onRuntimeMount', 'update']);
++  instrument(route, ROUTE, ['init', 'onRuntimeMount']);
++  let inheritedBounds;
++  // Mount the real owner and scene objects, then observe at the native update slots.
++  // The Silt and movement simulation updates are deliberately not called.
++  route.update = (dt, state) => {
++    assert.equal(dt, 0);
++    trace.push(ROUTE + '.observeBounds');
++    inheritedBounds = structuredClone(state.physicalFeel?.movementBounds);
++  };
++  const registrations = [];
++  GameRuntime.prototype.registerRuntimeSystems.call({
++    registry: { register(id, system, options) { if ([OWNER, ROUTE, MOVEMENT].includes(id)) registrations.push([id, system, options]); } },
++    act1RouteContractSystem: owner,
++    siltPressureRouteSystem: route,
++    playerMovementController: { update(dt, state) {
++      assert.equal(dt, 0);
++      trace.push(MOVEMENT + '.syncMovementBoundary');
++      movement.syncMovementBoundary(state);
++    } },
++  });
++
++  function inspect() {
++    verifyDependencies(registrations, mount);
++    const registry = new SystemRegistry();
++    for (const registration of registrations) registry.register(...registration);
++    registry.update(0, frame);
++    scene.updateMatrixWorld(true);
++    assert.equal(frame.runtimeSeconds, 0);
++    assert.equal(frame.frame, 0);
++    assert.equal(route.pressureRead, false);
++    assert.equal(route.ribsReleased, false);
++    assert.equal(route.safeMatterAbsorbed, false);
++    assert.deepEqual(xyz(playerRoot.position), anchor);
++    assert.deepEqual(xyz(route.root.position), anchor);
++    assert.deepEqual(xyz(inheritedBounds.center), anchor);
++    assert.deepEqual(xyz(inheritedBounds.radii), contractRoute.movementBounds.radii);
++    assert.equal(inheritedBounds.tuningOwner, 'Act1RouteContractSystem');
++    assert.equal(movement.boundaryOwner, 'PlayerMovementController');
++    assert.equal(movement.boundaryTuningOwner, 'Act1RouteContractSystem');
++    assert.deepEqual(xyz(movement.boundaryCenter), anchor);
++    assert.deepEqual(xyz(movement.boundary), contractRoute.movementBounds.radii);
++    assert.deepEqual(frame.runtimeExecution.executedSystemIds, [OWNER, ROUTE, MOVEMENT]);
++    assert.deepEqual(trace, [
++      OWNER + '.init', OWNER + '.onRuntimeMount', OWNER + '.update',
++      ROUTE + '.init', ROUTE + '.onRuntimeMount', ROUTE + '.observeBounds', MOVEMENT + '.syncMovementBoundary',
++    ]);
++    const rib = route.root.worldToLocal(route.ribGroups[0].getWorldPosition(new THREE.Vector3()));
++    const packet = route.root.worldToLocal(route.safePacket.getWorldPosition(new THREE.Vector3()));
++    const path = route.pathPoints.slice(1).filter(point => point.z < rib.z && point.z > packet.z);
++    assert.deepEqual(route.pathPoints.map(xyz), circuit.anatomy.pathPoints);
++    assert.ok(rib.z < circuit.anatomy.pathPoints[0][2] && packet.z < rib.z && path.length > 0);
++    const waypoints = [rib, ...path, packet].map((point, index, points) => {
++      const world = route.root.localToWorld(point.clone());
++      const local = world.clone().sub(movement.boundaryCenter);
++      assert.ok(local.distanceTo(point) < 1e-9);
++      // Bound the whole 0.38 Lw acceptance neighborhood in the base ellipsoid.
++      const radii = new THREE.Vector3(...xyz(movement.boundary));
++      const normalizedRadius = local.clone().divide(radii).length();
++      const reachBallBound = normalizedRadius + frozen.inputs.travelReachLw / Math.min(...xyz(radii));
++      assert.ok(reachBallBound < 1, 'waypoint acceptance neighborhood exceeds authored base envelope');
++      const isRib = index === 0;
++      const oldLocal = world.clone().sub(v3(initialMovementBoundary.center));
++      return {
++        role: isRib ? 'first authored rib' : index === points.length - 1 ? 'authored porous packet' : 'authored route point',
++        local: round(xyz(local)), world: round(xyz(world)), normalizedRadius, reachBallBound,
++        fallbackNormalizedRadius: oldLocal.divide(v3(initialMovementBoundary.radii)).length(),
++      };
++    });
++    return {
++      host: frame.activeHostId, cell: frame.activeCellId, mountSequence, anchor, inheritedBounds,
++      initialMovementBoundary, trace, waypoints, simulationSeconds: frame.runtimeSeconds,
++    };
++  }
++
++  return { inspect, registrations, mount, trace };
++}
++
++const evidence = {};
++test('exact declared recipe and frozen waypoint conditions agree with the mounted dry harness', () => {
++  assert.ok(localCellRecipe);
++  assert.equal(profile.id, manifest.profileId);
++  assert.equal(contract.id, manifest.contractId);
++  assert.equal(circuit.id, manifest.recipeId);
++  assert.equal(circuit.runtimeCellId, SILT);
++  assert.equal(circuit.movementBoundaryOwner, 'PlayerMovementController');
++  assert.deepEqual(profile.regions[REGION].systemIds, [OWNER, ROUTE]);
++  assert.ok(profile.globalSystemIds.includes(MOVEMENT));
++  assert.equal(frozen.allowedTest, 'scripts/testPI08WaitingSite.mjs');
++  assert.equal(frozen.clock.stepTs, 0.0125);
++  assert.equal(frozen.clock.travelLimitSteps, 2400);
++  assert.equal(frozen.inputs.travelReachLw, 0.38);
++  assert.equal(frozen.inputs.gripSetupReachLw, 1.2);
++  assert.equal(frozen.inputs.aimToleranceCosine, 0.94);
++  assert.deepEqual(frozen.identity, { id: 'silt-grain-01', phase: 'settled', generation: 0,
++    pocket: 'SILT_ENTRY_WAITING_POCKET_V15', rangeLw: 2.2, q: 8 });
++});
++
++test('native mounted order and base ellipsoid agree at the v18 fixture anchor', () => {
++  evidence.origin = createFixture().inspect();
++});
++
++test('the entry anchor translates route geometry and the consumed bounds together', () => {
++  evidence.translated = createFixture({ anchor: [8, -3, 4], mountSequence: 2 }).inspect();
++  assert.deepEqual(evidence.translated.waypoints.map(row => row.local), evidence.origin.waypoints.map(row => row.local));
++});
++
++function reject(name, change, pattern) {
++  test(name, () => {
++    const fixture = createFixture();
++    change(fixture);
++    assert.throws(fixture.inspect, pattern);
++    assert.deepEqual(fixture.trace, []);
++    evidence[name] = { reason: pattern.source, lifecycleCalls: fixture.trace.length, simulationSeconds: 0 };
++  });
++}
++
++reject('missing registered contract owner rejects even with mount membership', ({ registrations }) => {
++  registrations.splice(registrations.findIndex(([id]) => id === OWNER), 1);
++}, /missing route contract owner/);
++
++reject('missing active mount membership rejects a registered contract owner', ({ mount }) => {
++  mount.activeSystemIds = [ROUTE];
++}, /route contract owner is not in active mount/);
++
++reject('incorrect update order rejects before any mount or update', ({ registrations }) => {
++  const [owner] = registrations.splice(0, 1);
++  registrations.splice(1, 0, owner);
++}, /invalid scheduled order/);
++
++reject('historical v18 harness registration and membership omissions are detected together', ({ registrations, mount }) => {
++  registrations.splice(registrations.findIndex(([id]) => id === OWNER), 1);
++  mount.activeSystemIds = [ROUTE, 'targetingSystem'];
++}, /missing route contract owner/);
++
++reject('wrong mounted cell rejects otherwise correct membership', ({ mount }) => {
++  mount.activeRuntimeCellId = 'CELL_SIGNAL_CHORUS_NERVE_001';
++}, /wrong mounted cell/);
++
++test.after(() => {
++  if (process.env.BLOB_MF02_DRY_REPORT) {
++    writeFileSync(process.env.BLOB_MF02_DRY_REPORT, JSON.stringify(evidence, null, 2) + '\n');
++  }
++});

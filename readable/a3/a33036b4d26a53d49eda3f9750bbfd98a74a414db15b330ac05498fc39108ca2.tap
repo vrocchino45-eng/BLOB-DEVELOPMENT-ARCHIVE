@@ -1,0 +1,73 @@
+TAP version 13
+# Subtest: registered waiting pocket provides continuous passive support against the matched unsupported native launch
+not ok 1 - registered waiting pocket provides continuous passive support against the matched unsupported native launch
+  ---
+  duration_ms: 16963.3588
+  type: 'test'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+
+      assert.ok(removal.distance <= trial.gripRangeLw)
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (scripts/testPI08WaitingSite.mjs:210:12)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.start (node:internal/test_runner/test:1015:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+  ...
+# Subtest: waiting-pocket authorization rejects identity, incompatible material and duplicate occupancy
+ok 2 - waiting-pocket authorization rejects identity, incompatible material and duplicate occupancy
+  ---
+  duration_ms: 15584.1161
+  type: 'test'
+  ...
+# Subtest: interruption retires existing witness and a fresh legal release can be admitted
+ok 3 - interruption retires existing witness and a fresh legal release can be admitted
+  ---
+  duration_ms: 7952.261
+  type: 'test'
+  ...
+# Subtest: v17 frozen lifecycle-aware removal uses controller-equivalent final approach
+ok 4 - v17 frozen lifecycle-aware removal uses controller-equivalent final approach
+  ---
+  duration_ms: 12362.0845
+  type: 'test'
+  ...
+# Subtest: v18 frozen controller-equivalent manipulation from native Silt entry
+not ok 5 - v18 frozen controller-equivalent manipulation from native Silt entry
+  ---
+  duration_ms: 25167.8539
+  type: 'test'
+  failureType: 'testCodeFailure'
+  error: '{"stage":"approach porous appetite and deliver native RT","reason":"native movement did not reach authored waypoint within the frozen budget","elapsed":37.9625,"details":{"waypointLw":[1.55,-0.62,-10.85],"requiredReachLw":0.38,"minimumReachLw":1.6271453788963501,"finalReachLw":1.6272426053879447},"core":[0.2102213253756613,-0.4300141583921082,-9.946220723959584],"camera":[-6.832853444964086,0.23798709490747824,-5.6168594840022035],"cameraForward":[0.8503177133012548,-0.057009836637809355,-0.5231726913483307],"frame":3038,"host":"HOST_ALPHA_WOUNDED_NURSERY","cell":"CELL_SILT_PRESSURE_ROUTE_001","mount":1,"phase":null,"age":null,"generation":null,"grip":null,"materialAim":null,"silt":{"pressureReady":false,"pressureRead":true,"ribsReleased":true,"safeAbsorbed":false,"compression":0.2800000000000013,"safePacketDistance":3.6509396822844904,"interaction":"living_ribs_held_open_by_stabilized_pressure","warning":"none"},"quantity":8,"custody":null,"input":[0,0,-1,0,0,false,false,false,false]}'
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  operator: 'fail'
+  stack: |-
+    require (scripts/testPI08WaitingSite.mjs:443:12)
+    move (scripts/testPI08WaitingSite.mjs:482:5)
+    TestContext.<anonymous> (scripts/testPI08WaitingSite.mjs:531:31)
+    Test.runInAsyncScope (node:async_hooks:228:14)
+    Test.run (node:internal/test_runner/test:1118:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:787:18)
+    Test.postRun (node:internal/test_runner/test:1247:19)
+    Test.run (node:internal/test_runner/test:1175:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:787:7)
+  ...
+# V18 MANIPULATION {"status":"blocked","blocker":{"stage":"approach porous appetite and deliver native RT","reason":"native movement did not reach authored waypoint within the frozen budget","elapsed":37.9625,"details":{"waypointLw":[1.55,-0.62,-10.85],"requiredReachLw":0.38,"minimumReachLw":1.6271453788963501,"finalReachLw":1.6272426053879447},"core":[0.2102213253756613,-0.4300141583921082,-9.946220723959584],"camera":[-6.832853444964086,0.23798709490747824,-5.6168594840022035],"cameraForward":[0.8503177133012548,-0.057009836637809355,-0.5231726913483307],"frame":3038,"host":"HOST_ALPHA_WOUNDED_NURSERY","cell":"CELL_SILT_PRESSURE_ROUTE_001","mount":1,"phase":null,"age":null,"generation":null,"grip":null,"materialAim":null,"silt":{"pressureReady":false,"pressureRead":true,"ribsReleased":true,"safeAbsorbed":false,"compression":0.2800000000000013,"safePacketDistance":3.6509396822844904,"interaction":"living_ribs_held_open_by_stabilized_pressure","warning":"none"},"quantity":8,"custody":null,"input":[0,0,-1,0,0,false,false,false,false]},"end":{"core":[0.2102213253756613,-0.4300141583921082,-9.946220723959584],"camera":[-6.832853444964086,0.23798709490747824,-5.6168594840022035],"cameraForward":[0.8503177133012548,-0.057009836637809355,-0.5231726913483307],"frame":3038,"host":"HOST_ALPHA_WOUNDED_NURSERY","cell":"CELL_SILT_PRESSURE_ROUTE_001","mount":1,"phase":null,"age":null,"generation":null,"grip":null,"materialAim":null,"silt":{"pressureReady":false,"pressureRead":true,"ribsReleased":true,"safeAbsorbed":false,"compression":0.2800000000000013,"safePacketDistance":3.6509396822844904,"interaction":"living_ribs_held_open_by_stabilized_pressure","warning":"none"},"quantity":8,"custody":null,"input":[0,0,-1,0,0,false,false,false,false],"elapsed":37.9625,"sameHostReceipts":true}}
+1..5
+# tests 5
+# suites 0
+# pass 3
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 87813.3312

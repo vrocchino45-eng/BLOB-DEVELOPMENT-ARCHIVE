@@ -1,0 +1,68 @@
+{
+  "admittedPlanning": "a25efe0a28976b8d3709da36352349a00916f0a0",
+  "receiverParent": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
+  "receiverManifest": {
+    "candidate": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
+    "parent": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+    "tree": "b798553310b5d2fb30d1b53c9b76bf6ae8d24030",
+    "files": [
+      {
+        "path": "scripts/testW15NativeFunctionalReceiver.mjs",
+        "bytes": 12086,
+        "sha256": "9fb2df21423acba6da4fd2561ac366a00ee6b65f56de8cc474422f08d523c044"
+      },
+      {
+        "path": "src/world/RegionalTerritoryExpansion.js",
+        "bytes": 53905,
+        "sha256": "eb66c8e99b8f2bc7e3158f042ef33a2ba9183c646a397faaae23d5f809ddaf85"
+      },
+      {
+        "path": "src/world/SiltShelfFunctionalReceiver.js",
+        "bytes": 3960,
+        "sha256": "6f15f48547216fa3cd24cadd8f39877547d8320c94f7147070fbeb567e70ced5"
+      }
+    ],
+    "patchSHA256": "8a61cdbb2c69dd5a0470034c1371b4068e055119a5cd4e5b67729868b51e7b10",
+    "appliesWith": "git apply --unidiff-zero CANDIDATE.patch"
+  },
+  "receiverTreeReconstructed": "b798553310b5d2fb30d1b53c9b76bf6ae8d24030",
+  "receiverPatchWhitespace": "133 historical CRLF additions reported by default whitespace checker; reconstructed tree exactly matched",
+  "branch": "test/w15-e03-physical-disconnection",
+  "commit": "e8d25e8d31fb2246b3e9d6934d8a1cd79b555eb0",
+  "tree": "d00ac8b59d864c7641ffb8d1ab15eb6244dfa019",
+  "candidateFiles": [
+    {
+      "path": "scripts/E03PhysicallyDisconnected.json",
+      "bytes": 714,
+      "sha256": "5ab6ed2cfd8590305afc559be98ad0af2490ca7209909e260772dbd049a0eed8"
+    },
+    {
+      "path": "scripts/testE03PhysicallyDisconnected.mjs",
+      "bytes": 14405,
+      "sha256": "bc348283962bcf48470504d18a1cc660697d11eb883aaa99392abde89149389b"
+    }
+  ],
+  "candidatePatchSHA256": "ba16b33b97b26723eed51674bb89e497559818742aad7089d1a9ab5f02f79716",
+  "receiverSpecSHA256": "be8fee5b0e1c1c3bf92b7bbb07750dae42e6469f8f1d986fbd68348b39f05334",
+  "geometrySpecSHA256": "5ab6ed2cfd8590305afc559be98ad0af2490ca7209909e260772dbd049a0eed8",
+  "rawTraceSHA256": "600f4001de43795d24eec4240e6afa74c7438490d01141cfd1837571b535b477",
+  "gzipTraceSHA256": "3038ded69974fd7276147ecd8249584ed7dd9dcdfc426feb46f7e8944fcba0df",
+  "regressions": {
+    "E03-REGRESSION.tap": {
+      "pass": 3,
+      "failure": 0,
+      "sha256": "d623a77a62d00f622361181c00977addec5b64280447dd25c3d145a754b33fb9"
+    },
+    "V18-REGRESSION.tap": {
+      "pass": 4,
+      "failure": 0,
+      "sha256": "a1ec8b723c2987b62c3ac305950620c8fb1b1e79882560e26ea75951ca9fdc83"
+    },
+    "F1-B5-CH02-REGRESSION.tap": {
+      "pass": 42,
+      "failure": 0,
+      "sha256": "996520929875b0ae6776b9d49e489d318252a2f48185a5fdf509e3095bd3d225"
+    }
+  },
+  "productionFilesChanged": 0
+}

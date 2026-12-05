@@ -1,0 +1,40 @@
+TAP version 13
+# Subtest: valid schema and keyboard timing can be admitted offline
+ok 1 - valid schema and keyboard timing can be admitted offline
+  ---
+  duration_ms: 14.3653
+  type: 'test'
+  ...
+# Subtest: wrong build and changed input fingerprint fail before browser startup
+ok 2 - wrong build and changed input fingerprint fail before browser startup
+  ---
+  duration_ms: 7.7646
+  type: 'test'
+  ...
+# Subtest: Surface-only, staged and missing mount evidence fail
+ok 3 - Surface-only, staged and missing mount evidence fail
+  ---
+  duration_ms: 29.0719
+  type: 'test'
+  ...
+# Subtest: short, unordered and open keyboard traces fail
+ok 4 - short, unordered and open keyboard traces fail
+  ---
+  duration_ms: 6.6096
+  type: 'test'
+  ...
+# Subtest: percentiles do not include a callback interval crossing the selected window
+ok 5 - percentiles do not include a callback interval crossing the selected window
+  ---
+  duration_ms: 1.7832
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 764.6015

@@ -1,0 +1,214 @@
+diff --git a/scripts/testPI08WaitingSite.mjs b/scripts/testPI08WaitingSite.mjs
+index c757120edd620d891eaf6e3a7545858cfa15018f..f938bf6b53758affa783af76cfd86eb31dd2cc6d 100644
+--- a/scripts/testPI08WaitingSite.mjs
++++ b/scripts/testPI08WaitingSite.mjs
+@@ -6,0 +7 @@ import { Vector3 } from 'three';
++import { GameRuntime } from '../src/core/GameRuntime.js';
+@@ -27 +28 @@ const withPocket = definitions
+-    'return { frame, route, targeting, radial, ledger, playerRoot, camera, step, registry, setApproachStick(x, y) { pad.axes[0] = x; pad.axes[1] = y; },');
++    'return { frame, route, targeting, radial, ledger, playerRoot, camera, step, registry, setApproachStick(x, y) { pad.axes[0] = x; pad.axes[1] = y; }, setNativeStick(leftX, leftY, rightX, rightY) { pad.axes = [leftX, leftY, rightX, rightY]; }, setVerticalPad(direction) { setButton(12, "ArrowUp", direction > 0); setButton(13, "ArrowDown", direction < 0); },');
+@@ -30 +31 @@ const hook = registerHooks({ load(url, context, next) {
+-  return url === fixture.href ? { format: 'module', shortCircuit: true, source: withPocket + '\nexport {prepare,grainMesh,receipts,tap};' }
++  return url === fixture.href ? { format: 'module', shortCircuit: true, source: withPocket + '\nexport {makeGame,prepare,grainMesh,receipts,tap};' }
+@@ -400,0 +402,201 @@ after(() => {
++
++const manipulationSpecPath = process.env.BLOB_PI08_MANIPULATION_SPEC;
++test('v18 frozen controller-equivalent manipulation from native Silt entry', { skip: !manipulationSpecPath }, t => {
++  const data = readFileSync(manipulationSpecPath);
++  const protocolSHA256 = createHash('sha256').update(data).digest('hex');
++  assert.equal(protocolSHA256, readFileSync(manipulationSpecPath + '.sha256', 'utf8').trim());
++  const protocol = JSON.parse(data);
++  const { clock, inputs, identity } = protocol;
++  assert.equal(clock.stepTs, H);
++  const trace = { protocolSHA256, status: 'pending', stages: [], samples: [], blocker: null };
++  t.after(() => {
++    if (process.env.BLOB_PI08_MANIPULATION_REPORT) writeFileSync(process.env.BLOB_PI08_MANIPULATION_REPORT,
++      JSON.stringify(trace, null, 2) + '\n');
++  });
++  const game = rig.makeGame(t, { padMode: true, waitingPocketTrial: 'supported' });
++  const { frame, route, playerRoot, camera, registry } = game;
++  let stage = 'native entry';
++  let commands = [0, 0, 0, 0, 0];
++  let steps = 0;
++  let unit;
++  const initialReceipts = rig.receipts(game);
++  const core = () => coreLocal(game);
++  const world = p => regionPoint(game, p.clone());
++  const clamp = (value, limit) => Math.max(-limit, Math.min(limit, value));
++  const forward = () => camera.getWorldDirection(new Vector3());
++  const book = () => ({ core: core().toArray(), camera: camera.position.toArray(), cameraForward: forward().toArray(),
++    frame: frame.frame, host: frame.activeHostId, cell: frame.activeCellId,
++    mount: frame.firstSliceRuntimeMount.mountSequence, phase: unit?.phase ?? null, age: unit?.age ?? null,
++    generation: unit?.generation ?? null, grip: route.siltGrip.heldId, materialAim: frame.siltMaterialAim?.candidateId ?? null,
++    silt: { pressureReady: route.pressureRelationshipReady, pressureRead: route.pressureRead,
++      ribsReleased: route.ribsReleased, safeAbsorbed: route.safeMatterAbsorbed,
++      compression: route.compression, safePacketDistance: route.safePacketDistance, interaction: route.lastInteraction,
++      warning: route.warning }, quantity: route.materialIdentity.totalMass(),
++    custody: unit ? structuredClone(route.materialIdentity.get(unit.id)) : null,
++    input: [frame.input.moveX, frame.input.moveY, frame.input.moveZ, frame.input.cameraLookX, frame.input.cameraLookY,
++      frame.input.stabilizeHeld, frame.input.absorbHeld, frame.input.pulsePressed, frame.input.interactPressed] });
++  const begin = label => { stage = label; trace.stages.push({ stage, elapsed: steps * H, ...book() }); };
++  const require = (test, reason, details) => {
++    if (test) return;
++    trace.status = 'blocked';
++    trace.blocker = { stage, reason, elapsed: steps * H, details, ...book() };
++    assert.fail(JSON.stringify(trace.blocker));
++  };
++  function tick(leftX = 0, leftY = 0, rightX = 0, rightY = 0, vertical = 0) {
++    require(steps < clock.maxTotalSteps, 'global protocol budget');
++    commands = [leftX, leftY, rightX, rightY, vertical];
++    game.setNativeStick(leftX, leftY, rightX, rightY);
++    game.setVerticalPad(vertical);
++    boundedStep(game);
++    steps++;
++    trace.samples.push({ stage, elapsed: steps * H, commands, ...book() });
++    require(route.materialIdentity.totalMass() === identity.q, 'mounted material conservation');
++  }
++  function wait(limit, condition) {
++    for (let i = 0; i < limit && !condition(); i++) tick();
++    return condition();
++  }
++  function aimCommand(target) {
++    const direction = world(target).sub(playerRoot.position).normalize();
++    const look = forward();
++    const currentYaw = Math.atan2(-look.x, -look.z);
++    const targetYaw = Math.atan2(-direction.x, -direction.z);
++    const yawError = Math.atan2(Math.sin(targetYaw - currentYaw), Math.cos(targetYaw - currentYaw));
++    const pitchError = Math.asin(look.y) - Math.asin(direction.y);
++    return [clamp(yawError * inputs.headingGain, inputs.lookStickMax),
++      clamp(pitchError * inputs.lookGain, inputs.lookStickMax)];
++  }
++  function move(target, within = inputs.travelReachLw) {
++    let minimumReach = Infinity;
++    for (let i = 0; i < clock.travelLimitSteps; i++) {
++      const delta = target.clone().sub(core());
++      minimumReach = Math.min(minimumReach, delta.length());
++      if (delta.length() <= within) return;
++      const heading = forward();
++      const right = heading.clone().cross(new Vector3(0, 1, 0)).normalize();
++      const direction = delta.clone().normalize();
++      const [rx, ry] = aimCommand(target);
++      const vertical = Math.abs(delta.y) > within / 2 ? Math.sign(delta.y - direction.dot(heading) * heading.y * delta.length()) : 0;
++      tick(inputs.travelStick * direction.dot(right), -inputs.travelStick * direction.dot(heading), rx, ry, vertical);
++    }
++    require(false, 'native movement did not reach authored waypoint within the frozen budget',
++      { waypointLw: target.toArray(), requiredReachLw: within, minimumReachLw: minimumReach, finalReachLw: core().distanceTo(target) });
++  }
++  function aim(target, condition = () => forward().dot(world(target()).sub(playerRoot.position).normalize()) >= inputs.aimToleranceCosine) {
++    for (let i = 0; i < inputs.acquireWaitSamples; i++) {
++      if (condition()) return;
++      tick(0, 0, ...aimCommand(target()));
++    }
++    require(condition(), 'right-stick aim did not establish the required native targeting relation',
++      { target: target().toArray(), cosine: forward().dot(world(target()).sub(playerRoot.position).normalize()) });
++  }
++  function edge(action) {
++    game[action](true); tick();
++    game[action](false); tick();
++  }
++  try {
++    require(route.active && frame.activeCellId === cell && route.waitingPocket.geometry.id === identity.pocket,
++      'authored native Silt mount is unavailable');
++    require(route.siltGrip.range === identity.rangeLw && !route.pressureRead && !route.safeMatterAbsorbed,
++      'unexpected carried progression or grip calibration at initialization');
++    const recipes = JSON.parse(readFileSync(new URL('../public/data/world/localCellRecipes.json', import.meta.url), 'utf8'));
++    const localCellRecipe = recipes.find(entry => entry.id === 'CELL_MEMBRANE_NURSERY_001');
++    assert.ok(localCellRecipe);
++    const runtime = new GameRuntime({ appRoot: null, buildId: 'w15-v18-native-fixture' });
++    runtime.frameState = frame;
++    runtime.playerCore = playerRoot;
++    runtime.camera = camera;
++    camera.position.set(0, 2.4, 8.4);
++    camera.lookAt(0, 0, 0);
++    camera.updateMatrixWorld(true);
++    registry.register('playerMovement', new PlayerMovementController({ playerRoot, camera, frameState: frame, localCellRecipe }));
++    // Production runs camera follow once after the simulation. Here each rendered
++    // step has exactly one native substep and the camera reads those pad actions.
++    registry.register('v18TestCamera', { update(dt) { runtime.updateCamera(dt); } });
++
++    begin('approach first rib from authored route entry');
++    const rib = route.root.worldToLocal(route.ribGroups[0].getWorldPosition(new Vector3()));
++    move(rib);
++    begin('LT pressure relationship and X read');
++    game.stabilize(true);
++    require(wait(inputs.acquireWaitSamples, () => route.pressureRelationshipReady), 'authored pressure relationship never became ready');
++    edge('pulse');
++    require(route.pressureRead, 'native X did not read the held pressure relationship');
++    require(wait(clock.braceSteps, () => route.ribsReleased), 'native LT did not brace the ribs in the frozen hold');
++    game.stabilize(false);
++
++    begin('approach porous appetite and deliver native RT');
++    const packet = route.root.worldToLocal(route.safePacket.getWorldPosition(new Vector3()));
++    const path = route.pathPoints.slice(1).filter(point => point.z < rib.z && point.z > packet.z);
++    for (const point of path) move(point);
++    move(packet);
++    game.absorb(1);
++    require(wait(clock.absorbSteps, () => route.safeMatterAbsorbed), 'native RT did not awaken the living material cycle');
++    game.absorb(0);
++
++    begin('locate and acquire settled grain 01');
++    const locate = () => (unit = route.livingCycle.units.find(candidate => candidate.id === identity.id))?.phase === identity.phase;
++    require(wait(clock.waitForPhaseSteps, locate), 'authentic specimen did not reach frozen lifecycle phase');
++    require(unit.generation === identity.generation, 'authored specimen generation changed');
++    const grain = () => rig.grainMesh(game, unit).position.clone();
++    move(grain(), inputs.gripSetupReachLw);
++    game.stabilize(true);
++    aim(grain, () => frame.siltMaterialAim?.candidateId === identity.id);
++    edge('interact');
++    require(route.siltGrip.heldId === identity.id, 'LT+A did not transfer this grain to native grip');
++
++    begin('transport specimen to waiting pocket');
++    for (const point of path.toReversed()) move(point);
++    const launchPosition = center.clone().addScaledVector(axis, inputs.launchLeadLw);
++    move(launchPosition.clone().sub(vector(route.siltGrip.position).sub(core())));
++    require(vector(route.siltGrip.position).distanceTo(launchPosition) <= inputs.travelReachLw,
++      'native carry endpoint did not reach the authored launch approach');
++
++    begin('directed release and passive containment');
++    aim(() => core().addScaledVector(axis, -1));
++    game.pulse(true);
++    for (let i = 0; i < clock.chargeSteps; i++) tick(0, 0, ...aimCommand(core().addScaledVector(axis, -1)));
++    require(readStatus(game).ready, 'native directed release did not become ready', readStatus(game).rejectionReason);
++    edge('interact');
++    game.pulse(false);
++    game.stabilize(false);
++    require(readStatus(game).lastCommitment?.unitId === identity.id && !route.siltGrip.heldId, 'release did not transfer this specimen');
++    const retainedAt = steps;
++    let contained = 0;
++    for (let i = 0; i < clock.retentionSteps; i++) {
++      tick();
++      const pocket = route.waitingPocket.lastMotion;
++      if (route.waitingPocket.active?.unitId === identity.id && pocket?.inside) contained++;
++    }
++    require(contained > 0 && unit.phase === identity.phase && free(game), 'native passive retention or lifecycle was unavailable',
++      { containedSamples: contained, observedSeconds: (steps - retainedAt) * H });
++
++    begin('reposition, reapproach, reacquire and remove');
++    const original = structuredClone(route.materialIdentity.get(unit.id));
++    const priorAcquisitions = route.siltTrajectory.reacquisitions;
++    move(core().addScaledVector(axis, inputs.repositionOffsetLw));
++    move(grain(), inputs.gripSetupReachLw);
++    game.stabilize(true);
++    aim(grain, () => frame.siltMaterialAim?.candidateId === identity.id);
++    require(unit.phase === identity.phase && unit.generation === identity.generation, 'settled eligibility expired before reacquisition');
++    edge('interact');
++    require(route.siltGrip.heldId === identity.id && route.siltTrajectory.reacquisitions === priorAcquisitions + 1,
++      'reacquisition was unavailable or not exactly once');
++    move(core().addScaledVector(axis, inputs.repositionOffsetLw));
++    const removed = route.materialIdentity.get(identity.id);
++    require(removed.owner === 'grip' && removed.historySequence === original.historySequence + 1
++      && removed.mass === original.mass && removed.originSignature === original.originSignature
++      && !route.waitingPocket.active && !free(game), 'removal did not preserve authenticated grip custody');
++    trace.status = 'qualified-controller-equivalent';
++  } catch (error) {
++    if (!trace.blocker) {
++      trace.status = 'blocked';
++      trace.blocker = { stage, reason: 'native harness exception', message: error.message, ...book() };
++    }
++    throw error;
++  } finally {
++    trace.end = { ...book(), elapsed: steps * H, sameHostReceipts: JSON.stringify(rig.receipts(game)) === JSON.stringify(initialReceipts) };
++    assert.equal(trace.end.sameHostReceipts, true);
++    t.diagnostic('V18 MANIPULATION ' + JSON.stringify({ status: trace.status, blocker: trace.blocker, end: trace.end }));
++  }
++});

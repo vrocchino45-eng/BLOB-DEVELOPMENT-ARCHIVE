@@ -1,0 +1,261 @@
+diff --git a/scripts/testMF04SiltAppetiteWaypoint.mjs b/scripts/testMF04SiltAppetiteWaypoint.mjs
+new file mode 100644
+index 0000000000000000000000000000000000000000..4d41c354f0576f31152abd23a6b8d7165bdc6d37
+--- /dev/null
++++ b/scripts/testMF04SiltAppetiteWaypoint.mjs
+@@ -0,0 +1,255 @@
++import assert from 'node:assert/strict';
++import { createHash } from 'node:crypto';
++import { readFileSync, writeFileSync } from 'node:fs';
++import { registerHooks } from 'node:module';
++import { test } from 'node:test';
++import { Vector3 } from 'three';
++import { GameRuntime } from '../src/core/GameRuntime.js';
++import { PlayerMovementController } from '../src/player/PlayerMovementController.js';
++
++const own = path => new URL(path, import.meta.url);
++const sha = bytes => createHash('sha256').update(bytes).digest('hex');
++const manifest = JSON.parse(readFileSync(own('./MF02SiltDryProtocol.json')));
++for (const [path, fingerprint] of Object.entries(manifest.sourceSHA256)) {
++  assert.equal(sha(readFileSync(own('../' + path))), fingerprint, path);
++}
++assert.ok(process.env.BLOB_MF04_PROTOCOL && process.env.BLOB_MF04_TRACE);
++const bytes = readFileSync(process.env.BLOB_MF04_PROTOCOL);
++assert.equal(sha(bytes), manifest.v18FrozenSHA256);
++const { clock, inputs, identity } = JSON.parse(bytes);
++assert.equal(clock.stepTs, 0.0125);
++assert.equal(clock.travelLimitSteps, 2400);
++assert.equal(inputs.travelReachLw, 0.38);
++assert.deepEqual(identity, { id: 'silt-grain-01', phase: 'settled', generation: 0,
++  pocket: 'SILT_ENTRY_WAITING_POCKET_V15', rangeLw: 2.2, q: 8 });
++const H = clock.stepTs;
++const profiles = JSON.parse(readFileSync(own('../public/data/runtime/act1RuntimeProfile_HC016M.json')));
++const localCellRecipe = JSON.parse(readFileSync(own('../public/data/world/localCellRecipes.json')))
++  .find(entry => entry.id === 'CELL_MEMBRANE_NURSERY_001');
++const contract = JSON.parse(readFileSync(own('../public/data/routes/act1RouteContracts_HC012A.json')));
++const authoredMount = profiles.regions.silt_burrow_route.systemIds;
++const historicalFixture = own('./testPI02DirectedSiltLaunch.mjs');
++const text = readFileSync(historicalFixture, 'utf8');
++const stop = "\ntest('keyboard and standard gamepad launch and retrieve";
++assert.equal(text.split(stop).length, 2);
++
++function insertOnce(source, original, replacement) {
++  assert.equal(source.split(original).length, 2, original);
++  return source.replace(original, replacement);
++}
++
++// Reuse the same bounded rig as v18. The only authored-arm delta is activating
++// the actual recipe-backed owner in native registration and active mount.
++let definitions = text.split(stop)[0];
++definitions = insertOnce(definitions, "import { GameRuntime } from '../src/core/GameRuntime.js';",
++  "import { GameRuntime } from '../src/core/GameRuntime.js';\n" +
++  "import { Act1RouteContractSystem } from '../src/routes/Act1RouteContractSystem.js';");
++definitions = insertOnce(definitions, 'padMode = false, flowExperiment = false',
++  'padMode = false, flowExperiment = false, waitingPocketTrial = null, routeBinding = null');
++definitions = insertOnce(definitions, "['siltPressureRouteSystem', 'targetingSystem']",
++  "(routeBinding ? [...routeBinding.mount, 'targetingSystem'] : ['siltPressureRouteSystem', 'targetingSystem'])");
++definitions = insertOnce(definitions, 'flowExperiment, recipeDataSystem:', 'flowExperiment, waitingPocketTrial, recipeDataSystem:');
++definitions = insertOnce(definitions, 'siltPressureRouteSystem: route,',
++  'act1RouteContractSystem: routeBinding ? new Act1RouteContractSystem({ contract: routeBinding.contract, playerRoot, frameState: frame }) : null, siltPressureRouteSystem: route,');
++definitions = insertOnce(definitions, 'return { frame, route, targeting, radial, ledger, playerRoot, camera, step,',
++  'return { frame, route, targeting, radial, ledger, playerRoot, camera, step, registry, ' +
++  'setNativeStick(leftX, leftY, rightX, rightY) { pad.axes = [leftX, leftY, rightX, rightY]; }, ' +
++  'setVerticalPad(d) { setButton(12, "ArrowUp", d > 0); setButton(13, "ArrowDown", d < 0); },');
++const hook = registerHooks({ load(url, ctx, next) {
++  return url === historicalFixture.href
++    ? { format: 'module', shortCircuit: true, source: definitions + '\nexport {makeGame,receipts};' }
++    : next(url, ctx);
++} });
++let rig;
++try { rig = await import(historicalFixture.href); } finally { hook.deregister(); }
++
++const copy = value => structuredClone(value ?? null);
++const clamp = (value, limit) => Math.max(-limit, Math.min(value, limit));
++const arr = v => v.toArray();
++const armReceipts = game => copy(rig.receipts(game));
++
++function runAppetiteRoute(t, evidence) {
++  const routeBinding = { contract, mount: authoredMount };
++  const game = rig.makeGame(t, { padMode: true, waitingPocketTrial: 'supported', routeBinding });
++  const { frame, route, playerRoot, camera, registry } = game;
++  assert.ok(route.active);
++  assert.equal(frame.activeCellId, 'CELL_SILT_PRESSURE_ROUTE_001');
++  assert.equal(route.waitingPocket.geometry.id, identity.pocket);
++  assert.equal(route.siltGrip.range, identity.rangeLw);
++  const identityAtEntry = copy(route.materialIdentity.get(identity.id));
++  const initialReceipts = armReceipts(game);
++  const runtime = new GameRuntime({ appRoot: null, buildId: 'w15-v18-native-fixture' });
++  runtime.frameState = frame;
++  runtime.playerCore = playerRoot;
++  runtime.camera = camera;
++  camera.position.set(0, 2.4, 8.4);
++  camera.lookAt(0, 0, 0);
++  camera.updateMatrixWorld(true);
++  const movement = new PlayerMovementController({ playerRoot, camera, frameState: frame, localCellRecipe });
++  registry.register('playerMovement', movement);
++  registry.register('v18TestCamera', { update(dt) { runtime.updateCamera(dt); } });
++  const present = registry.updateOrder;
++  assert.ok(present.includes('act1RouteContractSystem'));
++  assert.ok(present.indexOf('act1RouteContractSystem') < present.indexOf('siltPressureRouteSystem'));
++  assert.ok(present.indexOf('siltPressureRouteSystem') < present.indexOf('playerMovement'));
++
++  let correction;
++  const boundary = movement.applyMembraneBoundary.bind(movement);
++  movement.applyMembraneBoundary = dt => {
++    const before = playerRoot.position.clone();
++    const incomingVelocity = movement.velocity.clone();
++    const pressure = boundary(dt);
++    correction = {
++      pressure, before: arr(before), after: arr(playerRoot.position),
++      displacement: arr(playerRoot.position.clone().sub(before)),
++      incomingVelocity: arr(incomingVelocity), outgoingVelocity: arr(movement.velocity),
++    };
++    return pressure;
++  };
++  const core = () => route.root.worldToLocal(playerRoot.position.clone());
++
++  const viewDirection = () => camera.getWorldDirection(new Vector3());
++  const waypoint = new Vector3().fromArray(historical.blocker.details.waypointLw);
++  const rib = route.root.worldToLocal(route.ribGroups[0].getWorldPosition(new Vector3()));
++  const packet = route.root.worldToLocal(route.safePacket.getWorldPosition(new Vector3()));
++  const path = route.pathPoints.slice(1).filter(point => point.z < rib.z && point.z > packet.z);
++  const stopAt = path.findIndex(point => point.equals(waypoint));
++  assert.ok(stopAt >= 0, 'nominated archived waypoint must be authored in the original path order');
++  evidence.authored = {
++    routeOwner: 'Act1RouteContractSystem', routeOrder: [...present], anchor: arr(core()), rib: arr(rib),
++    packetReferenceOnly: arr(packet), traversedAuthoredPath: path.slice(0, stopAt + 1).map(arr),
++    allowedStepsPerWaypoint: clock.travelLimitSteps, stepTs: H, requiredReachLw: inputs.travelReachLw,
++    identityAtEntry, stages: [], samples: [],
++  };
++  const initial = evidence.authored;
++  let stage;
++  let steps = 0;
++  const headingUp = new Vector3(0, 1, 0);
++  function tick(commands = [0, 0, 0, 0, 0], target = null) {
++    assert.ok(steps < clock.maxTotalSteps);
++    const start = playerRoot.position.clone();
++    const heading = viewDirection();
++    game.setNativeStick(...commands.slice(0, 4));
++    game.setVerticalPad(commands[4]);
++    correction = null;
++    game.step(H);
++    steps++;
++    const k = frame.playerKinematics;
++    assert.ok(k && correction);
++    assert.equal(k.movementBoundary.tuningOwner, 'Act1RouteContractSystem');
++    const end = playerRoot.position.clone();
++    const row = {
++      step: steps, timeTs: steps * H, frame: frame.frame, substep: frame.runtimeSimulationSubstepIndex,
++      host: frame.activeHostId, cell: frame.activeCellId, mount: frame.firstSliceRuntimeMount.mountSequence,
++      stage, commands, cameraHeadingBefore: arr(heading),
++      input: [frame.input.moveX, frame.input.moveY, frame.input.moveZ, frame.input.cameraLookX, frame.input.cameraLookY,
++        frame.input.stabilizeHeld, frame.input.absorbHeld, frame.input.pulsePressed, frame.input.interactPressed],
++      pose: { start: arr(start), end: arr(end), core: arr(core()), orientation: playerRoot.quaternion.toArray(),
++        velocity: arr(movement.velocity), camera: arr(camera.position), cameraQuaternion: camera.quaternion.toArray() },
++      vectors: { requestedIntent: arr(movement.intent), desiredAcceleration: arr(movement.desiredMoveAcceleration),
++        environmentalAcceleration: arr(movement.environmentFlowAcceleration),
++        beforeBoundary: arr(new Vector3().fromArray(correction.before).sub(start)), accepted: arr(end.sub(start)) },
++      bounds: { published: copy(frame.physicalFeel?.movementBounds), consumed: copy(k.movementBoundary), correction },
++      conditions: { fluid: copy(frame.physicalFeel), surface: copy(frame.contactSurfaceCoverage),
++        attachment: copy(frame.playerAttachment), tendrilSupport: copy(k.tendrilSupportPlane),
++        locomotion: copy(k.tendrilSurfaceLocomotion), movementReference: k.movementReference,
++        pressureReady: route.pressureRelationshipReady, pressureRead: route.pressureRead, ribsReleased: route.ribsReleased,
++        routeCompression: route.compression, appetiteAbsorbed: route.safeMatterAbsorbed, warning: route.warning,
++        grip: route.siltGrip.heldId, materialMassQ: route.materialIdentity.totalMass() },
++      target: target ? arr(target) : null, targetDistance: target ? core().distanceTo(target) : null,
++      waypointAccepted: target ? core().distanceTo(target) <= inputs.travelReachLw : null,
++    };
++    initial.samples.push(row);
++    assert.equal(row.conditions.materialMassQ, identity.q);
++    assert.equal(row.conditions.grip, null);
++    assert.equal(row.conditions.appetiteAbsorbed, false);
++  }
++  function startStage(name) {
++    stage = name;
++    initial.stages.push({ name, step: steps, timeTs: steps * H, core: arr(core()) });
++  }
++  function travel(target) {
++    const start = steps;
++    let closest = { step: steps, distance: core().distanceTo(target), core: arr(core()) };
++    for (let i = 0; i < clock.travelLimitSteps; i++) {
++      const delta = target.clone().sub(core());
++      if (delta.length() <= inputs.travelReachLw) break;
++      const heading = viewDirection();
++      const right = heading.clone().cross(headingUp).normalize();
++      const direction = delta.clone().normalize();
++      const aim = route.root.localToWorld(target.clone()).sub(playerRoot.position).normalize();
++      const currentYaw = Math.atan2(-heading.x, -heading.z);
++      const targetYaw = Math.atan2(-aim.x, -aim.z);
++      const yawError = Math.atan2(Math.sin(targetYaw - currentYaw), Math.cos(targetYaw - currentYaw));
++      const pitchError = Math.asin(heading.y) - Math.asin(aim.y);
++      const rx = clamp(yawError * inputs.headingGain, inputs.lookStickMax);
++      const ry = clamp(pitchError * inputs.lookGain, inputs.lookStickMax);
++      const vertical = Math.abs(delta.y) > inputs.travelReachLw / 2
++        ? Math.sign(delta.y - direction.dot(heading) * heading.y * delta.length()) : 0;
++      tick([inputs.travelStick * direction.dot(right), -inputs.travelStick * direction.dot(heading), rx, ry, vertical], target);
++      const distance = core().distanceTo(target);
++      if (distance < closest.distance) closest = { step: steps, distance, core: arr(core()) };
++    }
++    const row = initial.stages.at(-1);
++    row.target = arr(target);
++    row.travelSteps = steps - start;
++    row.finalDistanceLw = core().distanceTo(target);
++    row.closest = closest;
++    row.accepted = row.finalDistanceLw <= inputs.travelReachLw;
++    return row.accepted;
++  }
++  const stop = (terminal) => {
++    initial.terminal = { terminal, stage, steps, timeTs: steps * H, core: arr(core()) };
++    initial.after = { materialIdentity: copy(route.materialIdentity.get(identity.id)), receipts: armReceipts(game),
++      pressureRead: route.pressureRead, ribsReleased: route.ribsReleased, appetiteAbsorbed: route.safeMatterAbsorbed };
++    assert.deepEqual(initial.after.materialIdentity, identityAtEntry);
++    assert.deepEqual(initial.after.receipts, initialReceipts);
++    return initial;
++  };
++  startStage('rib');
++  if (!travel(rib)) return stop('blocked-before-nominated-waypoint');
++  assert.deepEqual(initial.stages[0].closest.core, previousFirstRib.authored.final.closest.position);
++  assert.equal(steps, previousFirstRib.authored.final.steps);
++  startStage('pressure-read-and-brace');
++  const wait = (limit, predicate) => {
++    for (let i = 0; i < limit && !predicate(); i++) tick();
++    return predicate();
++  };
++  game.stabilize(true);
++  if (!wait(inputs.acquireWaitSamples, () => route.pressureRelationshipReady)) return stop('pressure-relationship-ineligible');
++  game.pulse(true);
++  tick();
++  game.pulse(false);
++  tick();
++  if (!route.pressureRead) return stop('pressure-read-ineligible');
++  if (!wait(clock.braceSteps, () => route.ribsReleased)) return stop('brace-ineligible');
++  game.stabilize(false);
++  for (let i = 0; i <= stopAt; i++) {
++    startStage(i === stopAt ? 'nominated-appetite-waypoint' : 'authored-approach-' + (i + 1));
++    if (!travel(path[i])) return stop(i === stopAt ? 'nominated-waypoint-budget-exhausted' : 'blocked-before-nominated-waypoint');
++  }
++  return stop('nominated-waypoint-accepted');
++}
++
++const historicBytes = readFileSync(process.env.BLOB_MF04_HISTORICAL);
++assert.equal(sha(historicBytes), '1fa1f3cbb35fbd92101e1b2d9d22bc0d42dffdbbfdd881cc16ad8d0b9be0deeb');
++const historical = JSON.parse(historicBytes);
++assert.equal(historical.protocolSHA256, sha(bytes));
++assert.equal(historical.blocker.stage, 'approach porous appetite and deliver native RT');
++assert.deepEqual(historical.blocker.details.waypointLw, [1.55, -0.62, -10.85]);
++const previousFirstRib = JSON.parse(readFileSync(process.env.BLOB_MF04_FIRST_RIB));
++assert.equal(previousFirstRib.fixtureSHA256, sha(bytes));
++assert.equal(previousFirstRib.authored.final.terminal, 'first-rib-accepted');
++
++test('native authored arm stops at the frozen nominated appetite-waypoint boundary', t => {
++  const evidence = { protocolSHA256: sha(bytes), historicalResultSHA256: sha(historicBytes),
++    historical: { elapsedTs: historical.blocker.elapsed, detail: historical.blocker.details } };
++  try {
++    const actual = runAppetiteRoute(t, evidence);
++    assert.ok(actual.terminal.terminal);
++    assert.ok(actual.stages.every(x => (x.travelSteps ?? 0) <= clock.travelLimitSteps));
++    assert.equal(actual.after.appetiteAbsorbed, false);
++  } finally {
++    writeFileSync(process.env.BLOB_MF04_TRACE, JSON.stringify(evidence) + '\n', {flag:'wx'});
++  }
++});

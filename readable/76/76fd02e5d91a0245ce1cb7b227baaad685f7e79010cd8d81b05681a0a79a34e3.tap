@@ -1,0 +1,47 @@
+TAP version 13
+# Subtest: first-rib diagnostic uses a mounted authored arm and reproduces the historical fallback control
+    # Subtest: authored Act1 route contract, unchanged first-rib policy
+    ok 1 - authored Act1 route contract, unchanged first-rib policy
+      ---
+      duration_ms: 2212.1721
+      type: 'test'
+      ...
+    # Subtest: historical route-owner fallback, same first-rib policy
+    ok 2 - historical route-owner fallback, same first-rib policy
+      ---
+      duration_ms: 1308.6727
+      type: 'test'
+      ...
+    1..2
+not ok 1 - first-rib diagnostic uses a mounted authored arm and reproduces the historical fallback control
+  ---
+  duration_ms: 3717.524
+  type: 'test'
+  location: 'isolated/\MF03\\scripts\\testMF03SiltFirstRib.mjs:206:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    + actual - expected
+
+    + 'first-rib-accepted'
+    - 'budget-exhausted'
+
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 'budget-exhausted'
+  actual: 'first-rib-accepted'
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (isolated/scripts/testMF03SiltFirstRib.mjs:218:12)
+    async Test.run (node:internal/test_runner/test:1125:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:358:3)
+  ...
+1..1
+# tests 3
+# suites 0
+# pass 2
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 9180.851

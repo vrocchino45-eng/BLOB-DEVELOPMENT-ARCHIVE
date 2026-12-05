@@ -1,0 +1,72 @@
+{
+  "source": "10d251e4d766f7e84f2fe6e58bbe54045ae8d442",
+  "test": {
+    "tests": 1,
+    "pass": 0,
+    "fail": 1,
+    "cancelled": 0,
+    "skipped": 0
+  },
+  "frozenProtocolSHA256": "bc622e3d6c1773ede5b81d6ce919814f2d01650dbc1783775d54413805a230e2",
+  "attempt": {
+    "distance": 2.384952025356762,
+    "attempt": {
+      "generation": 0,
+      "phase": "growing",
+      "phaseAge": 1.4999999999999967,
+      "aimCandidateId": null
+    },
+    "afterCustody": "environment",
+    "step": {
+      "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+      "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+      "mountSequence": 1,
+      "mountCount": 1,
+      "frame": 2280,
+      "substep": 0
+    },
+    "lastExit": {
+      "unitId": "silt-grain-01",
+      "generation": 0,
+      "releaseSequence": 4,
+      "inside": true,
+      "ingress": {
+        "siteId": "SILT_ENTRY_WAITING_POCKET_V15",
+        "position": [
+          -1.0289819080140556,
+          -0.6421530314959605,
+          -1.294352297976396
+        ],
+        "step": {
+          "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+          "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+          "mountSequence": 1,
+          "mountCount": 1,
+          "frame": 1934,
+          "substep": 0,
+          "generation": 0
+        }
+      },
+      "launchStep": {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+        "mountSequence": 1,
+        "mountCount": 1,
+        "frame": 1927,
+        "substep": 0,
+        "generation": 0
+      },
+      "reason": "incompatible-material",
+      "step": {
+        "hostId": "HOST_ALPHA_WOUNDED_NURSERY",
+        "cellId": "CELL_SILT_PRESSURE_ROUTE_001",
+        "mountSequence": 1,
+        "mountCount": 1,
+        "frame": 2158,
+        "substep": 0,
+        "generation": 0
+      }
+    }
+  },
+  "gripRangeLw": 2.2
+}

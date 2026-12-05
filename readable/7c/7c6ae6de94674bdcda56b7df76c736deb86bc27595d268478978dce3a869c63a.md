@@ -1,0 +1,16 @@
+# Active dependencies and qualification
+
+This checkpoint uses exact accepted MF-03 evidence at `708ebd5bedcfd9d6ebeb20c88d08c2a56d3b2f1c`. See the [versioned current-state index](CURRENT-STATE.v1.json), [prior authority and qualification](../w15-mf03/DEPENDENCY-AND-QUALIFICATION.md), and [canonical Build Strategy](../parallel-v0.1/references/BUILD_STRATEGY_REFERENCE.md). Historical and then-current authority keep their original scopes.
+
+| Dependency | Evidence and admitted owner | Gate or release decision |
+| --- | --- | --- |
+| Silt route and waypoint | HC012A contract, HC016M membership, `Act1RouteContractSystem`, `SiltPressureRouteSystem` and `PlayerMovementController`. Camera behavior stays with `GameRuntime`. MF-04 accepted 0.341765 Lw and stopped. | Review only the bounded next native investigation or candidate tests. Exact historical restricting branch remains unqualified. |
+| Silt energy output | `RegionalTerritoryExpansion` validates current geometry. Receiver and sink meter retain stock and load settlement. Physical input rejection separately qualified in E03. | Approve an independently validated mounted output datum with unchanged input and exactly-once accounting before implementation. E04 was design only. |
+| Native material and acceptance | B03 proves isolated synthetic accounting. Local material identity, route ecology, chemistry and receipt mechanisms don`t supply atomic two-party acceptance. | B04 proposes an intact receiver observation only. Owner, generation, capacity, interruption and equivalent custody proof before native settlement. |
+| Temporary attachment | `SiltTrajectoryMemory` resolves native accepted velocity and compression reaction. Silt route owns admissibility. C04 finds outward loads rejected. | Approve signed free control with independently measured displacement uncertainty before any tensile design execution. Preserve existing one-way support qualification. |
+| D0 stations and lineage | A04/F04 compare metabolic, energy and attachment dependencies at original stations and through Acts I–IV. AR-05 and Act V amendment govern continuity. | Geometry remains unqualified. Physical envelope, capabilities and exact Mirror mechanics require separate approval. |
+| Historical source | G04 verified current G03 registration of the exact rebuild v0.1. Existing AR-05/Universal/Director decisions retain separate authority. | RA, CC, UA and standalone FA05 unlocated. Resume only from a legitimate source lead. |
+| Hardware and ordinary route | PF run sheet uses exact IN05 and 25-minute cap. Existing Surface-only and cold records remain unchanged. | Capture ordinary route with native event witnesses. Keep debug and synthetic runs out of hardware qualification. |
+| DEV-01 workflow | Proposed entry and index preserve canonical authority, protected refs and technical tests. Prototype selected dependency proof and measured batch reads. | DEV-02 pilot, structural and full schema validation, negative controls and parity before activation. No CI or root adoption yet. |
+
+Current production and experiment locks remain in force. IN05 is protected. IN06 is isolated-only. M01, tensile, physical downstream independence, native metabolism and multi-region hardware headroom remain unqualified. Wave 15 v19 stays gated. Wave 16 stays unopened.

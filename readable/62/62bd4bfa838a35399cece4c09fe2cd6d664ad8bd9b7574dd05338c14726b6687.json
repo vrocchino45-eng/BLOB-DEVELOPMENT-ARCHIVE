@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/vrocchino45-eng/BLOB-HOST-CORE/docs/planning/dev-01/work-order.schema.v1.json",
+  "title": "BLOB Build Strategy and Director work order, v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion","id","passName","project","passMode","milestoneServed","purpose","allowedScope","forbiddenScope","systemsLocked","filesAndSystemsToInspect","deleteDisableTargets","implementationTasks","visualTarget","feelTarget","acceptanceTests","regressionTests","notesForNextPass","authority","execution","evidence","stopConditions"],
+  "properties": {
+    "schemaVersion": {"const":1},
+    "id":{"type":"string","pattern":"^[A-Z][A-Z0-9-]+$"},
+    "passName":{"$ref":"#/$defs/text"},
+    "project":{"const":"BLOB: HOST CORE"},
+    "passMode":{"enum":["Audit","Convergence","Feel","Visual Lock","Feature"]},
+    "milestoneServed":{"$ref":"#/$defs/text"},
+    "purpose":{"$ref":"#/$defs/text"},
+    "allowedScope":{
+      "type":"object","additionalProperties":false,"required":["paths","actions"],
+      "properties":{"paths":{"$ref":"#/$defs/list"},"actions":{"$ref":"#/$defs/nonEmptyList"}}
+    },
+    "forbiddenScope":{"$ref":"#/$defs/nonEmptyList"},
+    "systemsLocked":{"$ref":"#/$defs/nonEmptyList"},
+    "filesAndSystemsToInspect":{"$ref":"#/$defs/nonEmptyList"},
+    "deleteDisableTargets":{
+      "type":"array","items":{"type":"object","additionalProperties":false,"required":["target","disposition","reason"],
+      "properties":{"target":{"$ref":"#/$defs/text"},"disposition":{"enum":["keep","delete","disable","quarantine","consolidate"]},"reason":{"$ref":"#/$defs/text"}}}
+    },
+    "implementationTasks":{"$ref":"#/$defs/nonEmptyList"},
+    "visualTarget":{"$ref":"#/$defs/text"},
+    "feelTarget":{"$ref":"#/$defs/text"},
+    "acceptanceTests":{"$ref":"#/$defs/checks"},
+    "regressionTests":{"$ref":"#/$defs/checks"},
+    "notesForNextPass":{"$ref":"#/$defs/text"},
+    "authority":{
+      "type":"object","additionalProperties":false,"required":["directorOrder","buildStrategy","baseline","sourceRefs","decisions"],
+      "properties":{
+        "directorOrder":{"$ref":"#/$defs/text"},"buildStrategy":{"$ref":"#/$defs/text"},
+        "baseline":{"$ref":"#/$defs/commit"},"sourceRefs":{"$ref":"#/$defs/nonEmptyList"},"decisions":{"$ref":"#/$defs/list"}
+      }
+    },
+    "execution":{
+      "type":"object","additionalProperties":false,
+      "required":["lane","owner","dependencies","dependencyTags","qualificationGate","publication","protectedRefs"],
+      "properties":{
+        "lane":{"enum":["Coordinator","Engineering","Architecture","Qualification"]},
+        "owner":{"$ref":"#/$defs/text"},
+        "dependencies":{"$ref":"#/$defs/list"},
+        "dependencyTags":{"$ref":"#/$defs/nonEmptyList"},
+        "qualificationGate":{"enum":["focused","candidate","integration","release"]},
+        "publication":{"enum":["none","local-checkpoint","director-approved-evidence-branch"]},
+        "protectedRefs":{"type":"object","minProperties":1,"additionalProperties":{"$ref":"#/$defs/commit"}}
+      }
+    },
+    "evidence":{
+      "type":"object","additionalProperties":false,"required":["requiredArtifacts","receiptRefs","captureLimitMinutes"],
+      "properties":{
+        "requiredArtifacts":{"$ref":"#/$defs/nonEmptyList"},"receiptRefs":{"$ref":"#/$defs/list"},
+        "captureLimitMinutes":{"type":["integer","null"],"minimum":1,"maximum":25}
+      }
+    },
+    "stopConditions":{"$ref":"#/$defs/nonEmptyList"}
+  },
+  "$defs":{
+    "text":{"type":"string","minLength":1},
+    "list":{"type":"array","items":{"$ref":"#/$defs/text"},"uniqueItems":true},
+    "nonEmptyList":{"allOf":[{"$ref":"#/$defs/list"},{"minItems":1}]},
+    "commit":{"type":"string","pattern":"^[0-9a-f]{40}$"},
+    "checks":{"type":"array","minItems":1,"items":{
+      "type":"object","additionalProperties":false,"required":["id","method","expected","evidence"],
+      "properties":{"id":{"$ref":"#/$defs/text"},"method":{"$ref":"#/$defs/text"},"expected":{"$ref":"#/$defs/text"},"evidence":{"$ref":"#/$defs/text"}}
+    }}
+  }
+}

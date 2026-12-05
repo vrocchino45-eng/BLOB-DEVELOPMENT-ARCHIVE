@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "asOfAcceptedDirectorCheckpoint": "708ebd5bedcfd9d6ebeb20c88d08c2a56d3b2f1c",
+  "scope": "Discovery index. Linked original records retain their authority. Proposed DEV-01 results require Director review.",
+  "entrypoints": {
+    "buildStrategy": "../parallel-v0.1/references/BUILD_STRATEGY_REFERENCE.md",
+    "wc01Authority": "../../construction/WC01/operations/AUTHORIZATION_MATRIX.md",
+    "latestPriorDirectorReport": "../w15-mf03/DIRECTOR-REPORT.md",
+    "technicalDependencyRegister": "DEPENDENCY-AND-QUALIFICATION.md",
+    "workOrderSchema": "WORK-ORDER.schema.v1.json"
+  },
+  "baselines": [
+    {
+      "id": "MF03",
+      "kind": "accepted evidence",
+      "ref": "refs/heads/docs/w15-mf03-director-review",
+      "commit": "708ebd5bedcfd9d6ebeb20c88d08c2a56d3b2f1c"
+    },
+    {
+      "id": "MF02",
+      "kind": "accepted evidence",
+      "ref": "refs/heads/docs/w15-mf02-qualification",
+      "commit": "a25efe0a28976b8d3709da36352349a00916f0a0"
+    },
+    {
+      "id": "IN05",
+      "kind": "protected production comparator",
+      "ref": "refs/heads/integration/in05-p1",
+      "commit": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a"
+    },
+    {
+      "id": "IN06",
+      "kind": "isolated laboratory only",
+      "commit": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7"
+    },
+    {
+      "id": "MAIN",
+      "kind": "protected",
+      "ref": "refs/heads/main",
+      "commit": "0bf8ec000d5a8ce0b322713a0dca08f52de25050"
+    },
+    {
+      "id": "CONNECTION-61",
+      "kind": "protected",
+      "ref": "refs/heads/CONNECTION-61",
+      "commit": "26e8cda5e8237252a822cba271849076252da1da"
+    },
+    {
+      "id": "W15-V18",
+      "kind": "historical evidence",
+      "ref": "refs/heads/evidence/director-reviews",
+      "commit": "a9e2727588a53e904f72d99e4b3bf7bd2ef4e5a8"
+    },
+    {
+      "id": "PI08-v18",
+      "kind": "isolated mechanical runtime",
+      "commit": "e99186e82885309c5816dfc3ae2c9bf91974430a"
+    },
+    {
+      "id": "FL-v18",
+      "kind": "isolated receiver runtime",
+      "commit": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58"
+    },
+    {
+      "id": "MF02-test",
+      "kind": "isolated",
+      "commit": "9588ab9dbd96d593c6e9ca46ba193617e4554887"
+    },
+    {
+      "id": "MF03-test",
+      "kind": "isolated",
+      "commit": "34eec32773293d1b555c3a6e5f67e0e026f0ab21"
+    },
+    {
+      "id": "E03-test",
+      "kind": "isolated",
+      "commit": "e8d25e8d31fb2246b3e9d6934d8a1cd79b555eb0"
+    }
+  ],
+  "sourceAuthority": [
+    {
+      "id": "DIRECTOR",
+      "scope": "Order and approvals govern admission/release and explicitly locked scope"
+    },
+    {
+      "id": "BUILD-STRATEGY",
+      "scope": "Pass format, baseline acceptance and convergence policy",
+      "path": "../parallel-v0.1/references/BUILD_STRATEGY_REFERENCE.md"
+    },
+    {
+      "id": "AR05",
+      "scope": "Registered architecture",
+      "commit": "c24775933dc104d3e8fc6eb13945ad9c3c5f09e8",
+      "path": "docs/architecture/AR-05"
+    },
+    {
+      "id": "ACT-V-AMENDMENT",
+      "scope": "Registered choices and amendment scope",
+      "commit": "5d570f57d679790fd245ebfec5d351f7b372f724",
+      "path": "docs/architecture/AR-05/amendments/v0.1"
+    },
+    {
+      "id": "UNIVERSAL",
+      "scope": "Approved universal principles and emergent engine performance clarification",
+      "commit": "dd77f2d813b252e2cbb5f88749d2faaa8e230075"
+    },
+    {
+      "id": "REBUILD-V0.1",
+      "scope": "Historical macro-first rebuild reference, not a supersession decision",
+      "path": "../w15-mf03/G03/sources/BLOB_HOST_CORE_REBUILD_BLUEPRINT_v0_1.md",
+      "sha256": "ad4a8a9782705a41c4f570b72acd8bdae67070d3052fc83dd63f7181173518d2"
+    },
+    {
+      "id": "NATIVE-SOURCE",
+      "scope": "Gameplay owner definitions and implementation. Prefer pin and exact symbols over summaries."
+    }
+  ],
+  "approvedDecisions": [
+    "Use accepted shared receipts where exact dependencies are invariant.",
+    "MF-04 is one bounded appetite-waypoint diagnostic using frozen v18 inputs.",
+    "E04 independent output authentication is design only.",
+    "B03 is offline evidence. B04 is an ownership audit.",
+    "Act I anatomy stays D0 and exact Mirror behavior is unresolved."
+  ],
+  "unresolved": [
+    "Independent mounted output authentication implementation requires a scoped order.",
+    "Native metabolic admission, custody and receiver acceptance require authority decisions.",
+    "Tensile solver admission and calibrated displacement resolution are open.",
+    "Exact-build ordinary route recording and hardware timings are open.",
+    "Complete original RA, CC, UA and standalone FA05 remain unlocated.",
+    "A04/F04 physical integration, final forms and Mirror mechanisms are open."
+  ],
+  "qualification": {
+    "MF02": "accepted dry harness and preflight",
+    "MF03": "accepted two-arm first-rib result; later historical failure separate",
+    "E03": "physical input rejection qualified; downstream independence failed",
+    "B03": "offline accounting only",
+    "C03": "compression qualified at existing scope; 25 ms rejection preserved; tensile unqualified",
+    "PF": "hardware protocol/tooling prepared; multi-region runtime headroom unqualified",
+    "IN06": "isolated laboratory only",
+    "M01": "unqualified",
+    "Wave15v19": "gated",
+    "Wave16": "unopened"
+  },
+  "reportedInDEV01PendingDirectorReview": {
+    "MF04": {
+      "testCommit": "b250f2247f1865e70735e94e71718d6f943b6105",
+      "result": "nominated appetite waypoint accepted; no continuation",
+      "path": "MF04/REPORT.md"
+    },
+    "E04": "design ready; native verifier release gated",
+    "B04": "native transfer and acceptance ownership unresolved",
+    "A04/F04": "D0 design only, no physical fit verdict",
+    "G04": "same registered rebuild evidence, four originals unlocated",
+    "C04": "native outward-load calibration and independent displacement missing",
+    "PF": "Director ordinary-route run sheet ready; hardware qualification pending"
+  }
+}

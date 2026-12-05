@@ -1,0 +1,193 @@
+{
+  "fresh": {
+    "FOCUSED": {
+      "source": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
+      "files": [
+        "scripts/testFLI02NativeEnergySettlement.mjs"
+      ],
+      "expected": 13,
+      "counts": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "4f7e31e4fc479b2767cd27a520b05ab089a848017c343e1413be8a417920c05e"
+    },
+    "V8-SUPPORT": {
+      "source": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
+      "files": [
+        "scripts/testW15SiltNormalSupport.mjs"
+      ],
+      "expected": 13,
+      "counts": {
+        "tests": 13,
+        "pass": 13,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "27232c66a7e3c1aa41290fa1c715bf0471b093a553d42b4e0236955bc875fa1f"
+    },
+    "PI04-MOUNTED": {
+      "source": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
+      "files": [
+        "scripts/testPI04SiltPairMomentum.mjs"
+      ],
+      "expected": 15,
+      "counts": {
+        "tests": 15,
+        "pass": 15,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "77ce8b5c4b6c5cca5621cc70c46e91e92a7a5e6531d6c08cab3eaed946e8fedf"
+    },
+    "PI03-PI04": {
+      "source": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
+      "files": [
+        "scripts/testPI03FreeMaterialContact.mjs",
+        "scripts/testPI04SiltPairMomentum.mjs"
+      ],
+      "expected": 24,
+      "counts": {
+        "tests": 24,
+        "pass": 24,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "40272b1149964ac9ff750804de4bf5b813b8c37bcc9d170fb08f83091036754d"
+    },
+    "F1-B5-CH02": {
+      "source": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
+      "files": [
+        "scripts/testF1SiltFlow.mjs",
+        "scripts/testB5FlowReserveSettlement.mjs",
+        "scripts/testCH02SiltShelfConsequence.mjs"
+      ],
+      "expected": 42,
+      "counts": {
+        "tests": 42,
+        "pass": 42,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "df53316e55b910038ab926c0b3fa4952ed1532d00ddbf390b6b8d3e2b9adf241"
+    },
+    "T1-return-Hub": {
+      "source": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
+      "files": [
+        "scripts/testT1ReturnReadout.mjs"
+      ],
+      "expected": 10,
+      "counts": {
+        "tests": 10,
+        "pass": 10,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "3140721d27bf022837c7f52dcbbba446176c70089c2d66080275e404c2d6b2a8"
+    },
+    "PI07-reference": {
+      "source": "1be9097d00510d4f9e099e1fa88cf12ada9cb7f4",
+      "files": [
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/pi07-sliding-reference.test.mjs",
+        "EVIDENCE/director/wave-15/v2/lab/pi07-supported/supported-pair.test.mjs"
+      ],
+      "expected": 14,
+      "counts": {
+        "tests": 14,
+        "pass": 14,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "4139be6daeb6733c7d1df193734b943e02629c3194ddfb1026c008da51a73630"
+    },
+    "IN06-isolated": {
+      "source": "7ff94bbaedab7ae4a5a8e7674cfa00f7a93041e7",
+      "files": [
+        "BLOB_BOT_SERIES1/director/experiments/pi08-i01/pi08-attachment.test.mjs",
+        "BLOB_BOT_SERIES1/director/experiments/fl-i02/fl-i02-topology.test.mjs"
+      ],
+      "expected": 17,
+      "counts": {
+        "tests": 17,
+        "pass": 17,
+        "fail": 0,
+        "cancelled": 0,
+        "skipped": 0
+      },
+      "passed": true,
+      "rawSHA256": "49bf8fbe4aa3e99af2113ad62ef1c8259696b7e13d294e72941470c4686a89a2"
+    }
+  },
+  "legacy25msRejection": [
+    {
+      "reason": "normal-sweep-out-of-range",
+      "measuredCosine": 0.9927299101697695,
+      "minimumCosine": 0.995,
+      "startGap": 1.7040654475650442e-05,
+      "trialNormalTravel": 0.0028049913013379144,
+      "normal": [
+        -0.3733506108095129,
+        0.262167315771548,
+        0.889875058617391
+      ],
+      "endNormal": [
+        -0.36825118747704577,
+        0.3759632228935949,
+        0.8503191859256186
+      ]
+    }
+  ],
+  "pi04Custody": [
+    {
+      "mode": "equal",
+      "Q": 8,
+      "receiptsUnchanged": true
+    },
+    {
+      "mode": "one-to-three",
+      "Q": 8,
+      "receiptsUnchanged": true
+    },
+    {
+      "mode": "equal",
+      "Q": 8,
+      "receiptsUnchanged": true
+    },
+    {
+      "mode": "one-to-three",
+      "Q": 8,
+      "receiptsUnchanged": true
+    }
+  ],
+  "native": {
+    "tests": 4,
+    "pass": 4,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0
+  },
+  "isolated": {
+    "tests": 16,
+    "pass": 16,
+    "fail": 0,
+    "cancelled": 0,
+    "skipped": 0
+  },
+  "isolatedTraceSHA256": "7015305fa65c4376643842307ced767497ee0904dd9c02c0e13bab20909a37d6"
+}

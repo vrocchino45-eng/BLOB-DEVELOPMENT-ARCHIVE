@@ -1,0 +1,1042 @@
+{
+  "armResults": {
+    "connected": {
+      "charge": {
+        "sourceDebitE": 0.3,
+        "sourceCoordinateDebitU": 0.1,
+        "acceptedInputE": 0.1,
+        "acceptedCoordinateU": 0.1,
+        "lineLossE": 0.2,
+        "energyAllowanceE": 0.1,
+        "coordinateAllowanceU": 0.1,
+        "inventoryBeforeE": 0,
+        "inventoryAfterE": 0.1,
+        "deliveredToSinkE": 0,
+        "sinkSettlements": 0
+      },
+      "gap": {
+        "sourceDebitE": 0,
+        "sourceCoordinateDebitU": 0,
+        "acceptedInputE": 0,
+        "acceptedCoordinateU": 0,
+        "lineLossE": 0,
+        "energyAllowanceE": 0.1,
+        "coordinateAllowanceU": 0.1,
+        "inventoryBeforeE": 0.1,
+        "inventoryAfterE": 0,
+        "deliveredToSinkE": 0.1,
+        "sinkSettlements": 8
+      },
+      "geometryDuringGap": {
+        "input": {
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "points": [
+            [
+              2.65,
+              -0.9,
+              -10.45
+            ],
+            [
+              0.10000000000000009,
+              -1.05,
+              -8.125
+            ],
+            [
+              -2.45,
+              -0.72,
+              -5.8
+            ]
+          ],
+          "ports": [
+            {
+              "siteId": "silt_catchment_bowl",
+              "pointLw": [
+                2.65,
+                -0.9,
+                -10.45
+              ],
+              "terminalLw": [
+                2.65,
+                -0.9,
+                -10.45
+              ],
+              "worldTerminalLw": [
+                2.65,
+                -0.9,
+                -10.45
+              ],
+              "pathEndLw": [
+                2.65,
+                -0.9,
+                -10.45
+              ],
+              "normal": [
+                -0.7382587156035106,
+                -0.04342698327079476,
+                0.6731182406973184
+              ],
+              "gapLw": 0,
+              "signedGapLw": 0,
+              "facing": 0.9999999999041826,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            },
+            {
+              "siteId": "silt_porosity_shelf",
+              "pointLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "terminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "worldTerminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "pathEndLw": [
+                -2.4499999999999997,
+                -0.7200000000000001,
+                -5.799999999999999
+              ],
+              "normal": [
+                0.7355999619442841,
+                -0.09519528919278973,
+                -0.6706940829492003
+              ],
+              "gapLw": 9.992007221626409e-16,
+              "signedGapLw": -2.5845520464070363e-16,
+              "facing": 0.9999999999045277,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            }
+          ]
+        },
+        "output": {
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "points": [
+            [
+              -2.45,
+              -0.72,
+              -5.8
+            ],
+            [
+              -2.4000000000000004,
+              -0.41999999999999993,
+              -10.575
+            ],
+            [
+              -2.35,
+              -0.6,
+              -15.35
+            ]
+          ],
+          "ports": [
+            {
+              "siteId": "silt_porosity_shelf",
+              "pointLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "terminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "worldTerminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "pathEndLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "normal": [
+                0.010450028251036402,
+                0.06270016950621864,
+                -0.9979776979739798
+              ],
+              "gapLw": 0,
+              "signedGapLw": 0,
+              "facing": 0.9999999999498024,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            },
+            {
+              "siteId": "silt_deep_reservoir",
+              "pointLw": [
+                -2.35,
+                -0.6,
+                -15.35
+              ],
+              "terminalLw": [
+                -2.35,
+                -0.6,
+                -15.35
+              ],
+              "worldTerminalLw": [
+                -2.35,
+                -0.6,
+                -15.35
+              ],
+              "pathEndLw": [
+                -2.3500000000000005,
+                -0.5999999999999999,
+                -15.349999999999998
+              ],
+              "normal": [
+                -0.01046319945107682,
+                0.037667518023876356,
+                0.999235547577831
+              ],
+              "gapLw": 1.8343894894033213e-15,
+              "signedGapLw": 1.7838274276675258e-15,
+              "facing": 0.9999999999497391,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            }
+          ]
+        },
+        "nativeInputPresent": true,
+        "nativeOutputPresent": true
+      },
+      "inputReasons": [
+        "source-budget"
+      ],
+      "outputReasons": [],
+      "maxAbsInputResidualE": 2.7755575615628914e-17,
+      "maxAbsOutputResidualE": 1.3877787807814457e-17
+    },
+    "interlock-only": {
+      "charge": {
+        "sourceDebitE": 0.3,
+        "sourceCoordinateDebitU": 0.1,
+        "acceptedInputE": 0.1,
+        "acceptedCoordinateU": 0.1,
+        "lineLossE": 0.2,
+        "energyAllowanceE": 0.1,
+        "coordinateAllowanceU": 0.1,
+        "inventoryBeforeE": 0,
+        "inventoryAfterE": 0.1,
+        "deliveredToSinkE": 0,
+        "sinkSettlements": 0
+      },
+      "gap": {
+        "sourceDebitE": 0,
+        "sourceCoordinateDebitU": 0,
+        "acceptedInputE": 0,
+        "acceptedCoordinateU": 0,
+        "lineLossE": 0,
+        "energyAllowanceE": 0.1,
+        "coordinateAllowanceU": 0.1,
+        "inventoryBeforeE": 0.1,
+        "inventoryAfterE": 0,
+        "deliveredToSinkE": 0.1,
+        "sinkSettlements": 8
+      },
+      "geometryDuringGap": {
+        "input": {
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "points": [
+            [
+              2.65,
+              -0.9,
+              -10.45
+            ],
+            [
+              0.10000000000000009,
+              -1.05,
+              -8.125
+            ],
+            [
+              -2.45,
+              -0.72,
+              -5.8
+            ]
+          ],
+          "ports": [
+            {
+              "siteId": "silt_catchment_bowl",
+              "pointLw": [
+                2.65,
+                -0.9,
+                -10.45
+              ],
+              "terminalLw": [
+                2.65,
+                -0.9,
+                -10.45
+              ],
+              "worldTerminalLw": [
+                2.65,
+                -0.9,
+                -10.45
+              ],
+              "pathEndLw": [
+                2.65,
+                -0.9,
+                -10.45
+              ],
+              "normal": [
+                -0.7382587156035106,
+                -0.04342698327079476,
+                0.6731182406973184
+              ],
+              "gapLw": 0,
+              "signedGapLw": 0,
+              "facing": 0.9999999999041826,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            },
+            {
+              "siteId": "silt_porosity_shelf",
+              "pointLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "terminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "worldTerminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "pathEndLw": [
+                -2.4499999999999997,
+                -0.7200000000000001,
+                -5.799999999999999
+              ],
+              "normal": [
+                0.7355999619442841,
+                -0.09519528919278973,
+                -0.6706940829492003
+              ],
+              "gapLw": 9.992007221626409e-16,
+              "signedGapLw": -2.5845520464070363e-16,
+              "facing": 0.9999999999045277,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            }
+          ]
+        },
+        "output": {
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "points": [
+            [
+              -2.45,
+              -0.72,
+              -5.8
+            ],
+            [
+              -2.4000000000000004,
+              -0.41999999999999993,
+              -10.575
+            ],
+            [
+              -2.35,
+              -0.6,
+              -15.35
+            ]
+          ],
+          "ports": [
+            {
+              "siteId": "silt_porosity_shelf",
+              "pointLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "terminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "worldTerminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "pathEndLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "normal": [
+                0.010450028251036402,
+                0.06270016950621864,
+                -0.9979776979739798
+              ],
+              "gapLw": 0,
+              "signedGapLw": 0,
+              "facing": 0.9999999999498024,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            },
+            {
+              "siteId": "silt_deep_reservoir",
+              "pointLw": [
+                -2.35,
+                -0.6,
+                -15.35
+              ],
+              "terminalLw": [
+                -2.35,
+                -0.6,
+                -15.35
+              ],
+              "worldTerminalLw": [
+                -2.35,
+                -0.6,
+                -15.35
+              ],
+              "pathEndLw": [
+                -2.3500000000000005,
+                -0.5999999999999999,
+                -15.349999999999998
+              ],
+              "normal": [
+                -0.01046319945107682,
+                0.037667518023876356,
+                0.999235547577831
+              ],
+              "gapLw": 1.8343894894033213e-15,
+              "signedGapLw": 1.7838274276675258e-15,
+              "facing": 0.9999999999497391,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            }
+          ]
+        },
+        "nativeInputPresent": true,
+        "nativeOutputPresent": true
+      },
+      "inputReasons": [
+        "interrupted"
+      ],
+      "outputReasons": [],
+      "maxAbsInputResidualE": 2.7755575615628914e-17,
+      "maxAbsOutputResidualE": 1.3877787807814457e-17
+    },
+    "physically-separated-input": {
+      "charge": {
+        "sourceDebitE": 0.3,
+        "sourceCoordinateDebitU": 0.1,
+        "acceptedInputE": 0.1,
+        "acceptedCoordinateU": 0.1,
+        "lineLossE": 0.2,
+        "energyAllowanceE": 0.1,
+        "coordinateAllowanceU": 0.1,
+        "inventoryBeforeE": 0,
+        "inventoryAfterE": 0.1,
+        "deliveredToSinkE": 0,
+        "sinkSettlements": 0
+      },
+      "gap": {
+        "sourceDebitE": 0,
+        "sourceCoordinateDebitU": 0,
+        "acceptedInputE": 0,
+        "acceptedCoordinateU": 0,
+        "lineLossE": 0,
+        "energyAllowanceE": 0.1,
+        "coordinateAllowanceU": 0.1,
+        "inventoryBeforeE": 0.1,
+        "inventoryAfterE": 0.1,
+        "deliveredToSinkE": 0,
+        "sinkSettlements": 0
+      },
+      "geometryDuringGap": {
+        "input": {
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "points": [
+            [
+              2.65,
+              -0.9,
+              -10.45
+            ],
+            [
+              0.10000000000000009,
+              -1.05,
+              -8.125
+            ],
+            [
+              -2.45,
+              -0.72,
+              -5.8
+            ]
+          ],
+          "ports": [
+            {
+              "siteId": "silt_catchment_bowl",
+              "pointLw": [
+                2.6869129357801755,
+                -0.8978286508364602,
+                -10.483655912034866
+              ],
+              "terminalLw": [
+                2.6869129357801755,
+                -0.8978286508364602,
+                -10.483655912034866
+              ],
+              "worldTerminalLw": [
+                2.6869129357801755,
+                -0.8978286508364602,
+                -10.483655912034866
+              ],
+              "pathEndLw": [
+                2.65,
+                -0.9,
+                -10.45
+              ],
+              "normal": [
+                -0.7382587156035104,
+                -0.04342698327079476,
+                0.6731182406973184
+              ],
+              "gapLw": 0.05000000000000062,
+              "signedGapLw": 0.05000000000000062,
+              "facing": 0.9999999999041826,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            },
+            {
+              "siteId": "silt_porosity_shelf",
+              "pointLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "terminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "worldTerminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "pathEndLw": [
+                -2.4499999999999997,
+                -0.7200000000000001,
+                -5.799999999999999
+              ],
+              "normal": [
+                0.7355999619442841,
+                -0.09519528919278973,
+                -0.6706940829492003
+              ],
+              "gapLw": 9.992007221626409e-16,
+              "signedGapLw": -2.5845520464070363e-16,
+              "facing": 0.9999999999045277,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            }
+          ]
+        },
+        "output": {
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "points": [
+            [
+              -2.45,
+              -0.72,
+              -5.8
+            ],
+            [
+              -2.4000000000000004,
+              -0.41999999999999993,
+              -10.575
+            ],
+            [
+              -2.35,
+              -0.6,
+              -15.35
+            ]
+          ],
+          "ports": [
+            {
+              "siteId": "silt_porosity_shelf",
+              "pointLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "terminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "worldTerminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "pathEndLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "normal": [
+                0.010450028251036402,
+                0.06270016950621864,
+                -0.9979776979739798
+              ],
+              "gapLw": 0,
+              "signedGapLw": 0,
+              "facing": 0.9999999999498024,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            },
+            {
+              "siteId": "silt_deep_reservoir",
+              "pointLw": [
+                -2.35,
+                -0.6,
+                -15.35
+              ],
+              "terminalLw": [
+                -2.35,
+                -0.6,
+                -15.35
+              ],
+              "worldTerminalLw": [
+                -2.35,
+                -0.6,
+                -15.35
+              ],
+              "pathEndLw": [
+                -2.3500000000000005,
+                -0.5999999999999999,
+                -15.349999999999998
+              ],
+              "normal": [
+                -0.01046319945107682,
+                0.037667518023876356,
+                0.999235547577831
+              ],
+              "gapLw": 1.8343894894033213e-15,
+              "signedGapLw": 1.7838274276675258e-15,
+              "facing": 0.9999999999497391,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            }
+          ]
+        },
+        "nativeInputPresent": false,
+        "nativeOutputPresent": false
+      },
+      "inputReasons": [
+        "open-contact"
+      ],
+      "outputReasons": [
+        "functional-output-open"
+      ],
+      "maxAbsInputResidualE": 2.7755575615628914e-17,
+      "maxAbsOutputResidualE": 1.3877787807814457e-17
+    },
+    "physically-separated-output": {
+      "charge": {
+        "sourceDebitE": 0.3,
+        "sourceCoordinateDebitU": 0.1,
+        "acceptedInputE": 0.1,
+        "acceptedCoordinateU": 0.1,
+        "lineLossE": 0.2,
+        "energyAllowanceE": 0.1,
+        "coordinateAllowanceU": 0.1,
+        "inventoryBeforeE": 0,
+        "inventoryAfterE": 0.1,
+        "deliveredToSinkE": 0,
+        "sinkSettlements": 0
+      },
+      "gap": {
+        "sourceDebitE": 0,
+        "sourceCoordinateDebitU": 0,
+        "acceptedInputE": 0,
+        "acceptedCoordinateU": 0,
+        "lineLossE": 0,
+        "energyAllowanceE": 0.1,
+        "coordinateAllowanceU": 0.1,
+        "inventoryBeforeE": 0.1,
+        "inventoryAfterE": 0.1,
+        "deliveredToSinkE": 0,
+        "sinkSettlements": 0
+      },
+      "geometryDuringGap": {
+        "input": {
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "points": [
+            [
+              2.65,
+              -0.9,
+              -10.45
+            ],
+            [
+              0.10000000000000009,
+              -1.05,
+              -8.125
+            ],
+            [
+              -2.45,
+              -0.72,
+              -5.8
+            ]
+          ],
+          "ports": [
+            {
+              "siteId": "silt_catchment_bowl",
+              "pointLw": [
+                2.65,
+                -0.9,
+                -10.45
+              ],
+              "terminalLw": [
+                2.65,
+                -0.9,
+                -10.45
+              ],
+              "worldTerminalLw": [
+                2.65,
+                -0.9,
+                -10.45
+              ],
+              "pathEndLw": [
+                2.65,
+                -0.9,
+                -10.45
+              ],
+              "normal": [
+                -0.7382587156035106,
+                -0.04342698327079476,
+                0.6731182406973184
+              ],
+              "gapLw": 0,
+              "signedGapLw": 0,
+              "facing": 0.9999999999041826,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            },
+            {
+              "siteId": "silt_porosity_shelf",
+              "pointLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "terminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "worldTerminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "pathEndLw": [
+                -2.4499999999999997,
+                -0.7200000000000001,
+                -5.799999999999999
+              ],
+              "normal": [
+                0.7355999619442841,
+                -0.09519528919278973,
+                -0.6706940829492003
+              ],
+              "gapLw": 9.992007221626409e-16,
+              "signedGapLw": -2.5845520464070363e-16,
+              "facing": 0.9999999999045277,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            }
+          ]
+        },
+        "output": {
+          "matrix": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "points": [
+            [
+              -2.45,
+              -0.72,
+              -5.8
+            ],
+            [
+              -2.4000000000000004,
+              -0.41999999999999993,
+              -10.575
+            ],
+            [
+              -2.35,
+              -0.6,
+              -15.35
+            ]
+          ],
+          "ports": [
+            {
+              "siteId": "silt_porosity_shelf",
+              "pointLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "terminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "worldTerminalLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "pathEndLw": [
+                -2.45,
+                -0.72,
+                -5.8
+              ],
+              "normal": [
+                0.010450028251036402,
+                0.06270016950621864,
+                -0.9979776979739798
+              ],
+              "gapLw": 0,
+              "signedGapLw": 0,
+              "facing": 0.9999999999498024,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            },
+            {
+              "siteId": "silt_deep_reservoir",
+              "pointLw": [
+                -2.3494768400274464,
+                -0.6018833759011938,
+                -15.399961777378891
+              ],
+              "terminalLw": [
+                -2.3494768400274464,
+                -0.6018833759011938,
+                -15.399961777378891
+              ],
+              "worldTerminalLw": [
+                -2.3494768400274464,
+                -0.6018833759011938,
+                -15.399961777378891
+              ],
+              "pathEndLw": [
+                -2.3500000000000005,
+                -0.5999999999999999,
+                -15.349999999999998
+              ],
+              "normal": [
+                -0.01046319945107679,
+                0.037667518023876356,
+                0.9992355475778311
+              ],
+              "gapLw": 0.050000000000001855,
+              "signedGapLw": 0.050000000000001855,
+              "facing": 0.9999999999497392,
+              "parentIsMountedRoot": true,
+              "bodyIsOnTerminal": true
+            }
+          ]
+        },
+        "nativeInputPresent": true,
+        "nativeOutputPresent": false
+      },
+      "inputReasons": [
+        "source-budget"
+      ],
+      "outputReasons": [
+        "functional-output-open"
+      ],
+      "maxAbsInputResidualE": 2.7755575615628914e-17,
+      "maxAbsOutputResidualE": 1.3877787807814457e-17
+    }
+  },
+  "conclusions": {
+    "inputRejection": "qualified",
+    "outputWhileInputSeparated": "rejected-by-shared-validation",
+    "outputDisconnection": "qualified-negative-control"
+  },
+  "suites": {
+    "E03-REGRESSION.tap": {
+      "pass": 3,
+      "failure": 0,
+      "sha256": "d623a77a62d00f622361181c00977addec5b64280447dd25c3d145a754b33fb9"
+    },
+    "V18-REGRESSION.tap": {
+      "pass": 4,
+      "failure": 0,
+      "sha256": "a1ec8b723c2987b62c3ac305950620c8fb1b1e79882560e26ea75951ca9fdc83"
+    },
+    "F1-B5-CH02-REGRESSION.tap": {
+      "pass": 42,
+      "failure": 0,
+      "sha256": "996520929875b0ae6776b9d49e489d318252a2f48185a5fdf509e3095bd3d225"
+    }
+  },
+  "ordinaryGameplayParity": [
+    "connected",
+    "interlock-only",
+    "physically-separated-input",
+    "physically-separated-output",
+    "physical-interruption-at-settlement",
+    "physical-input-direct"
+  ],
+  "geometryInterruptionReasons": {
+    "disconnect input after prepare": "open-contact",
+    "replay rejected input offer": "duplicate-or-unknown-offer",
+    "fresh input requires a new ordered step": "duplicate-or-stale-step",
+    "native charging": "settled",
+    "disconnect upstream after draw prepare": "functional-output-interrupted",
+    "replay rejected output offer": "duplicate-or-unknown-functional-offer",
+    "fresh output requires a new ordered step": "duplicate-functional-step",
+    "disconnect output after draw prepare": "functional-output-interrupted",
+    "isolated output with live, unexhausted upstream budget": "functional-output-open",
+    "independent load draw": "settled"
+  }
+}

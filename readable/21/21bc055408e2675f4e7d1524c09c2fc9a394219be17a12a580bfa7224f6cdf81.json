@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "id": "DEV-02",
+  "passName": "Execution infrastructure pilot",
+  "project": "BLOB: HOST CORE",
+  "passMode": "Convergence",
+  "milestoneServed": "Review one bounded qualification package with the required evidence and less repeated setup.",
+  "purpose": "Demonstrate reusable checks against a real work order with identical engineering evidence requirements.",
+  "allowedScope": {
+    "paths": ["docs/planning/dev-01/**", "docs/planning/dev-02/**"],
+    "actions": ["Add pilot evidence and a reviewed tooling location proposal", "Run existing and isolated tooling checks"]
+  },
+  "forbiddenScope": ["Gameplay edits", "Gate changes", "Historical source replacement", "Automatic integration or publication"],
+  "systemsLocked": ["Exact production and experimental pins", "Original checkout", "Recovery archives", "Director authorization and full gate suite"],
+  "filesAndSystemsToInspect": ["Current-state v1 index", "DEV-01 prototypes and tests", "WC01 authorization workflows", "CI10 or applicable pinned runner"],
+  "deleteDisableTargets": [],
+  "implementationTasks": ["Select one independently comparable bounded task", "Compare the prior and shared-preflight workflows", "Enable only explicit paths after Director review", "Record any missing parity"],
+  "visualTarget": "Unchanged playable presentation.",
+  "feelTarget": "Unchanged input, movement and perceived responsiveness.",
+  "acceptanceTests": [{"id":"DEV02-A1","method":"Run matched legacy and pilot preflights and inject negative cases.","expected":"The same scope, refs and required evidence decisions with measured administrative savings.","evidence":"Two run receipts and a parity matrix."}],
+  "regressionTests": [{"id":"DEV02-R1","method":"Review the exact file list and applicable proof obligations.","expected":"No production diff, all protected scopes preserved and full gates remain mandatory.","evidence":"Changed-files and protected-ref receipt."}],
+  "notesForNextPass": "Evaluate root AGENTS.md installation only after the pilot and approval. Re-pin this sample order to the approved next checkpoint.",
+  "authority":{
+    "directorOrder":"Proposed DEV-02. Pending Director approval.",
+    "buildStrategy":"docs/planning/parallel-v0.1/references/BUILD_STRATEGY_REFERENCE.md",
+    "baseline":"708ebd5bedcfd9d6ebeb20c88d08c2a56d3b2f1c",
+    "sourceRefs":["DEV-01 audit and approved Source Authority links"],
+    "decisions":["No approval for a runtime owner or production implementation."]
+  },
+  "execution":{
+    "lane":"Coordinator","owner":"One assigned coordinator after approval","dependencies":["DEV-01","Director authorization"],
+    "dependencyTags":["process-docs","qa-automation"],"qualificationGate":"candidate","publication":"none",
+    "protectedRefs":{"refs/heads/main":"0bf8ec000d5a8ce0b322713a0dca08f52de25050","refs/heads/CONNECTION-61":"26e8cda5e8237252a822cba271849076252da1da"}
+  },
+  "evidence":{"requiredArtifacts":["Scope diff","Protected refs","Raw execution logs","Legacy/pilot comparison summary"],"receiptRefs":["DEV-01 accepted shared receipt"],"captureLimitMinutes":25},
+  "stopConditions":["Material parity difference","Unexpected ref delta","Unresolved owner","Missing required acceptance witness"]
+}

@@ -1,0 +1,50 @@
+{
+  "commit": "a9e2727588a53e904f72d99e4b3bf7bd2ef4e5a8",
+  "parent": "8012611df95baf0a2ba8e65424050d5c0d781749",
+  "files": 25,
+  "manifestSHA256": "3aeb413833b60aa158fe267e5b8f86b2c50c77422ac20caf09dcc468528f76cc",
+  "candidates": {
+    "pi08": {
+      "candidate": "e99186e82885309c5816dfc3ae2c9bf91974430a",
+      "parent": "d0cd9a02b439529c68bbcc0c870038d079c33342",
+      "tree": "f1690a85e5c637fa3be1df042197be4ffc8a745e",
+      "files": [
+        {
+          "path": "scripts/testPI08WaitingSite.mjs",
+          "bytes": 34367,
+          "sha256": "7efe8a4dfe6bb7bd763e5b53a90f3f45a8f781d699c273662210bf01cc8e2492"
+        }
+      ],
+      "patchSHA256": "c491f20fd778791e57ba377cc0759dc2df0dca0a229027101fa9782c832f850b",
+      "appliesWith": "git apply --unidiff-zero CANDIDATE.patch",
+      "unchangedRuntimeTrees": {
+        "src": "751e82b8ecf8a7aecd222e029bb620d9837e39c4",
+        "public": "9cea7d6fc92b0d1b9a50a4a1058a8dd87a2c4feb"
+      }
+    },
+    "fl-i02": {
+      "candidate": "98e5f416ec057128fd9ce7cd81277c2bd7f36a58",
+      "parent": "dfaa970efa3900b58e2c142c206b76586dd34eee",
+      "tree": "b798553310b5d2fb30d1b53c9b76bf6ae8d24030",
+      "files": [
+        {
+          "path": "scripts/testW15NativeFunctionalReceiver.mjs",
+          "bytes": 12086,
+          "sha256": "9fb2df21423acba6da4fd2561ac366a00ee6b65f56de8cc474422f08d523c044"
+        },
+        {
+          "path": "src/world/RegionalTerritoryExpansion.js",
+          "bytes": 53905,
+          "sha256": "eb66c8e99b8f2bc7e3158f042ef33a2ba9183c646a397faaae23d5f809ddaf85"
+        },
+        {
+          "path": "src/world/SiltShelfFunctionalReceiver.js",
+          "bytes": 3960,
+          "sha256": "6f15f48547216fa3cd24cadd8f39877547d8320c94f7147070fbeb567e70ced5"
+        }
+      ],
+      "patchSHA256": "8a61cdbb2c69dd5a0470034c1371b4068e055119a5cd4e5b67729868b51e7b10",
+      "appliesWith": "git apply --unidiff-zero CANDIDATE.patch"
+    }
+  }
+}

@@ -1,0 +1,912 @@
+{
+  "IN05Revision": "1d4e4c649723a10288dc18accd99a60cbaeb9d5a",
+  "scanIsStatic": true,
+  "scannedModules": 181,
+  "modules": [
+    {
+      "path": "src/audio/EventAnchoredHostAudioSystem.js",
+      "sha256": "7b9d7379bc5755992779669da495885847d4f8a6c0d7e2cacea4726cb6c22ec7",
+      "numericalIndicatorCount": 49
+    },
+    {
+      "path": "src/camera/CameraReadabilitySystem.js",
+      "sha256": "2e768c1347231118cbcfc7891607cb78f2a42e0ebfe3dac82c82e17b102df2b6",
+      "numericalIndicatorCount": 29
+    },
+    {
+      "path": "src/camera/InspectionCameraSystem.js",
+      "sha256": "86907a52b1a8b42425e1cca99defe4f0e61e926c42a1c52850c864761978974e",
+      "numericalIndicatorCount": 17
+    },
+    {
+      "path": "src/camera/InspectionOcclusionSystem.js",
+      "sha256": "4e3aa90124e5a6929fad8cfa9cb0b3b7fd798c7833d9ad5a51d3bbec0d715548",
+      "numericalIndicatorCount": 31
+    },
+    {
+      "path": "src/camera/NearWorldFraming.js",
+      "sha256": "5d50a2f2baa4e3ef09b99437c10461acad29ae07a912f7248d7d9143fe4438a3",
+      "numericalIndicatorCount": 7
+    },
+    {
+      "path": "src/chemistry/BondSystem.js",
+      "sha256": "08ae70f9c27cc05062cf57792836de92df099f2afc8c18e5ce9845545b0e7879",
+      "numericalIndicatorCount": 58
+    },
+    {
+      "path": "src/chemistry/ChemObjectSystem.js",
+      "sha256": "ba1b53811f59ad51a0da10b3482006e3bdb938ad8386923c7eb3e98224e65dc2",
+      "numericalIndicatorCount": 108
+    },
+    {
+      "path": "src/chemistry/LocalChemistryContextSystem.js",
+      "sha256": "4b9ff481382f0070099fdfc603106eda8548f996d39ea29896e0d3c90d06737c",
+      "numericalIndicatorCount": 4
+    },
+    {
+      "path": "src/cinematic/CinematicAwakeningSystem.js",
+      "sha256": "216a20b3624ae26b41ded7b97496581f182acc181a52f4ae28860268ba5ec8d6",
+      "numericalIndicatorCount": 17
+    },
+    {
+      "path": "src/combat/FragmentHarvestFieldGrammar.js",
+      "sha256": "adba61658dd37963537e56bb1dc107144a7e0187730f091de70358178323d57c",
+      "numericalIndicatorCount": 3
+    },
+    {
+      "path": "src/combat/GraveRuptureConsequenceSystem.js",
+      "sha256": "5b2facaf994e0ec0156930ddfa7ef9f9e94f69e31eea57a3c166bf0e675a25fc",
+      "numericalIndicatorCount": 25
+    },
+    {
+      "path": "src/combat/GraveRuptureHarvestSystem.js",
+      "sha256": "56de14792585fb607622e5515d435a515b3f05092782fa25b75750beb45a4094",
+      "numericalIndicatorCount": 54
+    },
+    {
+      "path": "src/combat/RuptureConsequenceGrammar.js",
+      "sha256": "c0e61348a10c5b25bff5e6ecc184a09b62b5218e0a88e4e6c9a0486520abc03f",
+      "numericalIndicatorCount": 7
+    },
+    {
+      "path": "src/combat/RuptureHarvestGrammar.js",
+      "sha256": "08d1fcb8c478d131f8a6880eeba4b9bc04554455595f4540650e0c9e7f8dd620",
+      "numericalIndicatorCount": 12
+    },
+    {
+      "path": "src/contact/SiltCompressionContact.js",
+      "sha256": "e581689f733c87575fd45724371a0dd6f94a0589a1a479925a01ccbe9b4870c4",
+      "numericalIndicatorCount": 25
+    },
+    {
+      "path": "src/contact/SiltGripAuthority.js",
+      "sha256": "9d5ba89f0b69a6d543e504fe9e3fd94b005b764d5f68566a366fea4d587563af",
+      "numericalIndicatorCount": 2
+    },
+    {
+      "path": "src/contact/SiltPairMomentum.js",
+      "sha256": "121eca3f2274b2dd833e316cea47b5613be908d6219edb7a3766dd1ddc9a94e5",
+      "numericalIndicatorCount": 16
+    },
+    {
+      "path": "src/contact/SiltPlateSeat.js",
+      "sha256": "b8715f6d2ce71e2ce9549aec2b347c4eb27ce52401ce80259893eebb97b1f937",
+      "numericalIndicatorCount": 2
+    },
+    {
+      "path": "src/contact/SiltTrajectoryFieldProbe.js",
+      "sha256": "83dbdb0b6e53e3ed6f5defc6fd10d0f411799054425c5df9e1b213b3dbf53fca",
+      "numericalIndicatorCount": 9
+    },
+    {
+      "path": "src/contact/SiltTrajectoryMemory.js",
+      "sha256": "02b41b93f4bea88a12400ebc7575e94423c77da7a13690c470f42fbc16ce2d59",
+      "numericalIndicatorCount": 30
+    },
+    {
+      "path": "src/core/BoundedSimulationCatchUp.js",
+      "sha256": "b21d97f550b92e3529c15268bd8ab86604adb03dbc2ca7adbe222f6db2583742",
+      "numericalIndicatorCount": 13
+    },
+    {
+      "path": "src/core/FirstSliceCohesionSystem.js",
+      "sha256": "18ae4d8206292d971e1203707b2b8b557016d0865281b254f1dfc15b25052fb6",
+      "numericalIndicatorCount": 20
+    },
+    {
+      "path": "src/core/FirstSliceTransitionCoordinator.js",
+      "sha256": "3f71632fc7df21ee6edee7a95bc832d33de0a850f3c1af775534b1e6546dd870",
+      "numericalIndicatorCount": 15
+    },
+    {
+      "path": "src/core/FrameTruthObserver.js",
+      "sha256": "803e81e9577d1587016b0e0546fe999cb150b7dae4c9e598376247b632956b76",
+      "numericalIndicatorCount": 30
+    },
+    {
+      "path": "src/core/GameRuntime.js",
+      "sha256": "72b5864492cd14ed9f220dc6a261d4c17297aa3ac35d2be52f8a5b3cf070b4c3",
+      "numericalIndicatorCount": 78
+    },
+    {
+      "path": "src/core/HostConnectionReceiptLedger.js",
+      "sha256": "9d86a7ca66818a297ac322da207d94e177b522966931f6247a81f21bdb767263",
+      "numericalIndicatorCount": 7
+    },
+    {
+      "path": "src/core/HostCoreSourceAuthority.js",
+      "sha256": "6029ae82175964ea33f121d1bde6145df3fbc6ed6b458472e3ebf36e373f7a2c",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/core/RuntimeStateLedgerSystem.js",
+      "sha256": "e7fcb49c45944a28d04d2d2790631da7e5ef897251940d4c28f13e1ad8fe5d80",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/core/SessionTelemetrySystem.js",
+      "sha256": "5937791f5a19f532b8a8a6057061df5f21cf7d58dc2eb8049bf6a254ac3557af",
+      "numericalIndicatorCount": 43
+    },
+    {
+      "path": "src/core/SystemRegistry.js",
+      "sha256": "425b64d45f5902adfe7de2180006581e3f28f3e64d2d5d221efb14b421a73c7d",
+      "numericalIndicatorCount": 6
+    },
+    {
+      "path": "src/data/RecipeDataSystem.js",
+      "sha256": "3886c99a234e363d2e6a3b5c261201a90c070b32cfb5bef52be5b9529a866747",
+      "numericalIndicatorCount": 7
+    },
+    {
+      "path": "src/debug/BOT1D11CDiagnosticProbe.js",
+      "sha256": "ac58427339b1814b8706b1491917a959c9901aeffc39baff1b8762759a4a97ee",
+      "numericalIndicatorCount": 25
+    },
+    {
+      "path": "src/debug/BOT1D11FAnchorGeometryInspector.js",
+      "sha256": "3f5465d777c717451870314559b35d3ec35e627801779f79c3271bc06720574e",
+      "numericalIndicatorCount": 12
+    },
+    {
+      "path": "src/debug/BOT1D11HFirstFootholdTimeline.js",
+      "sha256": "d40b025e62f1cbbd38ba828a9176098d98ccb72cdff4a045e9f0603358ee2402",
+      "numericalIndicatorCount": 1
+    },
+    {
+      "path": "src/debug/BOT1D11IEventReasonRecorder.js",
+      "sha256": "c9f608e8cb60cb6d3b646b85a5043b7d4759ce14e23fe2e00a9686cbecfe250b",
+      "numericalIndicatorCount": 3
+    },
+    {
+      "path": "src/debug/BOT1D11LReleaseGateRecorder.js",
+      "sha256": "35e778e32ae8021117de50f100d7388e9d306947123023ded2ba7dc50c211cc5",
+      "numericalIndicatorCount": 5
+    },
+    {
+      "path": "src/debug/ChemistryDebugPanel.js",
+      "sha256": "ad9c8972670ef3fe89db06da668d1b7f36ef230c72cb1d125f2d1a85b6a6dae5",
+      "numericalIndicatorCount": 31
+    },
+    {
+      "path": "src/debug/DebugAreaJumpSystem.js",
+      "sha256": "695c61e907241b56d51a43b250de78ff1b037781fd7dfb2f750a9f119a49342b",
+      "numericalIndicatorCount": 3
+    },
+    {
+      "path": "src/debug/DebugDisplaySystem.js",
+      "sha256": "88c4303769987b4a2e47f8d77f1ef22bdf1d3170eaab7d162fa48160c66ccae3",
+      "numericalIndicatorCount": 2
+    },
+    {
+      "path": "src/debug/RecipeDebugOverlay.js",
+      "sha256": "78bc1040a5db2d8f405d5c95a9e741a7e55dbc815a17125c78f6aba152868089",
+      "numericalIndicatorCount": 34
+    },
+    {
+      "path": "src/debug/RuntimeDiagnosticSummary.js",
+      "sha256": "8dbc6ddcf6f22fe147b324f77b26b623d08fd63ae7633dff75030ac5343f991e",
+      "numericalIndicatorCount": 1
+    },
+    {
+      "path": "src/debug/WorldObjectCensusSystem.js",
+      "sha256": "e7dd4709997e86a6af1360a6297f565affb16490377244a73320768f101db477",
+      "numericalIndicatorCount": 11
+    },
+    {
+      "path": "src/ecology/EntityEcologicalCrossInfluenceSystem.js",
+      "sha256": "bdfccf882d72b041fff996f393087fb17a8177945bbe6fd72f1bf187b8aef781",
+      "numericalIndicatorCount": 14
+    },
+    {
+      "path": "src/ecology/EntityEcologicalResidueSystem.js",
+      "sha256": "9815c98a01ff338e5aa99e66718a7fb6f344878c22334e7fdc00e8fd647612f5",
+      "numericalIndicatorCount": 20
+    },
+    {
+      "path": "src/ecology/EntityEcologyResonanceSystem.js",
+      "sha256": "fe6f65c3004895a1c5d5e12ec59f40400ec68994c0d5611f427f45b39f0acc08",
+      "numericalIndicatorCount": 25
+    },
+    {
+      "path": "src/ecology/EntityLocalMatterCouplingSystem.js",
+      "sha256": "4aa335d9c1429a66940e563ade0b13b438c4a4e31d9bfdcda185a54400261f6d",
+      "numericalIndicatorCount": 10
+    },
+    {
+      "path": "src/ecology/EntityReciprocalBehaviorSystem.js",
+      "sha256": "ded9f0679c90817487700d99777449304e99f8d35263d98ebe05d8aed379b87d",
+      "numericalIndicatorCount": 2
+    },
+    {
+      "path": "src/ecology/EntityReciprocalMemorySystem.js",
+      "sha256": "f713fc664284202bb2b9e74eb9d820ce655255cf345db218b69dc6a44eb02022",
+      "numericalIndicatorCount": 27
+    },
+    {
+      "path": "src/ecology/EntityRelationshipGrammarSystem.js",
+      "sha256": "5b16908017da67c6647ca9ce024daabc491730b089fa67f051df0985c8203cd7",
+      "numericalIndicatorCount": 5
+    },
+    {
+      "path": "src/ecology/EntityResidueRecognitionSystem.js",
+      "sha256": "5b76802a3087fc4c4b1935db4ac8cb64b538a4967a0503ccc7ab2a95136c2025",
+      "numericalIndicatorCount": 5
+    },
+    {
+      "path": "src/ecology/EntitySystem.js",
+      "sha256": "d8d45810838b2b38d417b0687208618dcca740429aae170a8fb9d9c6b023df21",
+      "numericalIndicatorCount": 84
+    },
+    {
+      "path": "src/ecology/MaterialIdentityLedger.js",
+      "sha256": "30c0f5861ebd1cfd0a4af91ccca129d19c5ef854ab22a8d35529a0ea34374511",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/ecology/OrbiterSystem.js",
+      "sha256": "bf23c773f8d8f435523674d799ff2d36e25beb7715d7e2e1eb79400330a07a40",
+      "numericalIndicatorCount": 69
+    },
+    {
+      "path": "src/fields/ApertureAdjacentTerritorySystem.js",
+      "sha256": "141f8ffb9c35e57b7ffa1736d6932e5a3b289cb7b3e245daeac26f7bbb1951d3",
+      "numericalIndicatorCount": 45
+    },
+    {
+      "path": "src/fields/ApertureFieldsArrivalSystem.js",
+      "sha256": "bde6409513bb4514c8f9399556502188fa76481f67fc7f8dd1bc160f032038d7",
+      "numericalIndicatorCount": 62
+    },
+    {
+      "path": "src/fields/GatheringGroundAliveSystem.js",
+      "sha256": "4f1aa47f53af6258ca1e64e7fc797d954b9bc08b72a18d0fb51f0a58b2d79c53",
+      "numericalIndicatorCount": 68
+    },
+    {
+      "path": "src/fields/MembraneRidgeGameplaySystem.js",
+      "sha256": "a57bbbc5f44793d61598f93e6237682d75410339415a5b239619ae6a8d249ff4",
+      "numericalIndicatorCount": 14
+    },
+    {
+      "path": "src/fields/SignalPlainEcologySystem.js",
+      "sha256": "fa225d356c5ab92685d4e3e94a8c73445dbaf2336f8204d4fbca722665411308",
+      "numericalIndicatorCount": 94
+    },
+    {
+      "path": "src/guide/GuidePromptSystem.js",
+      "sha256": "194e61a2f561ffb619e63067c70126eadb8f0240580f3e90ae2652c75a3260ae",
+      "numericalIndicatorCount": 7
+    },
+    {
+      "path": "src/hostCircuit/BoundedAccumulatorBehavior.js",
+      "sha256": "61dfe67770d22dae432dead31de8dc7739d697714999b956d17ff3b5217d6e9a",
+      "numericalIndicatorCount": 15
+    },
+    {
+      "path": "src/hub/HubChamberFoundationSystem.js",
+      "sha256": "8eb1dea7806ef9c035d165bb7ce0265897b54cbdbdef139082d8eb9000f3273c",
+      "numericalIndicatorCount": 277
+    },
+    {
+      "path": "src/hub/HubInvestigationGameplaySystem.js",
+      "sha256": "cb71ef14f310cd8b673ffa112da16315c99e3c771ec408d4ca1d592e04d0c6b2",
+      "numericalIndicatorCount": 16
+    },
+    {
+      "path": "src/input/ControllerComfortSystem.js",
+      "sha256": "51e57b9e9170dd64826081ff09494e3544b0f3214b0c7b4fc40980f552234779",
+      "numericalIndicatorCount": 5
+    },
+    {
+      "path": "src/input/ControlMap.js",
+      "sha256": "d7146f3ea0030cacb2ffb174eef4a24934c1c2c7d15e4d537bd75c9624c1b349",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/input/DeliberateCommitmentSystem.js",
+      "sha256": "f08dfd6205b95a55f8391c405795d3b0ae439cb50bb63779c696fe279029c629",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/input/InputSystem.js",
+      "sha256": "1c6cf54ca7ceac184affd204c38fcc0391178956146e70f16c612121fad66391",
+      "numericalIndicatorCount": 28
+    },
+    {
+      "path": "src/interaction/LayeredInteractionGrammar.js",
+      "sha256": "cd392e385c0e1282482b2acf7919a3f48e126ab82115dd7e728f934ec1516028",
+      "numericalIndicatorCount": 7
+    },
+    {
+      "path": "src/interaction/MaterialResponseScope.js",
+      "sha256": "1ec1c58edd97fe54b1bbf7bc658e0870d9b2349cf11e4791dea08a2ee1797256",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/interaction/ReactiveStateGrammarSystem.js",
+      "sha256": "211fe0fc745ca6d3380fb7c6f847df2e4fe2d2a3ec038178dadf2cfa14fee0f1",
+      "numericalIndicatorCount": 30
+    },
+    {
+      "path": "src/interaction/ResponsePersonalitySystem.js",
+      "sha256": "1d31a364e71c605cace1490c9197027ba475bba42e3250146c238e5953f4561c",
+      "numericalIndicatorCount": 2
+    },
+    {
+      "path": "src/interaction/SiltFlowContract.js",
+      "sha256": "e6f050e699c833dd8b829dc788d1ec318142ea1c4d84261a8e2241ee01ed8c45",
+      "numericalIndicatorCount": 7
+    },
+    {
+      "path": "src/interaction/StabilizedProjectionSystem.js",
+      "sha256": "9f06dfc2641cd08b8b01d8f1aa56ea07f3b44538883031e51d5f8072f804a14f",
+      "numericalIndicatorCount": 6
+    },
+    {
+      "path": "src/interaction/VerbCompositionSystem.js",
+      "sha256": "ebaf7e20872b7bf5395c361c1683209f1fb44d1ce9505d046d78cbe7f12a42e5",
+      "numericalIndicatorCount": 10
+    },
+    {
+      "path": "src/language/HostLanguageGrammar.js",
+      "sha256": "ba3bdc7595e54b6fd2829db1025b30717241ac02f00737fc68be99324db0d83f",
+      "numericalIndicatorCount": 11
+    },
+    {
+      "path": "src/main.js",
+      "sha256": "7acc135b7126fd230a53de2559455bccbeb2d5e9c84dfeaef9b1e8228589ea9f",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/modes/ApertureFieldsArrivalMode.js",
+      "sha256": "056a1eff6a699cdaa49c832406e692ee71c3f4b7dff0d675cbff7f7514059428",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/modes/BaseMode.js",
+      "sha256": "d53ad121f235ac71d5450bb534d722996419290f8e99cdbef84dec9a8160b2a9",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/modes/CombThresholdMode.js",
+      "sha256": "212342a4e54b52969d49e4de20fd47de5ab99d01e8547c6614f9cd119746a39e",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/modes/HubMode.js",
+      "sha256": "8e497599a6065b53ea191c442b881437a43859d71b14cf2268681904f866bd9a",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/modes/LandingMode.js",
+      "sha256": "b5033f2285d0d4968ea8a5d45d02ade19f7e3db437ac6da2481f040acd1655d1",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/modes/MemoryRouteMode.js",
+      "sha256": "2c1b65216764760cd32bb924c1c1b6b10e718287c2cdf96f463ea3be9f0d8ed5",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/modes/ModeController.js",
+      "sha256": "5d4550a38a5d399d30b599ed8e05b4f3f8a4db67a5f15e9ac9489d0d99b86bc8",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/modes/RouteContractMode.js",
+      "sha256": "68eefa69d771c02498de70e62547345381b97622950162fcb0e282c51acc113e",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/modes/ThresholdMode.js",
+      "sha256": "0f2cc5470725c6e45f24f36fe83bb4a80a78eb6ea8cd1f16a36d0aea7fe5cfd1",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/modes/VascularRhythmMode.js",
+      "sha256": "f1bdb91ed84e207657f158f84cd265ce0360b07a0b8be13bfb2328b4e0c94001",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/morph/GuideThresholdGameplaySystem.js",
+      "sha256": "abc01a5c29cd9bb0426bcd4ca1e7c04341317a679d31a9617de5658a566d157c",
+      "numericalIndicatorCount": 77
+    },
+    {
+      "path": "src/morph/GuideThresholdLayeredInteractionSystem.js",
+      "sha256": "abba3389185601cbefbe27e3929a5a3f3ea0679225653bb8dc1574978faaec7c",
+      "numericalIndicatorCount": 92
+    },
+    {
+      "path": "src/morph/LocalCellBoundaryMorphSystem.js",
+      "sha256": "1df622bcdaa01a35c3475dd2ea439957faaabbb3f4a6ea407ac900cc1f8fbec1",
+      "numericalIndicatorCount": 50
+    },
+    {
+      "path": "src/morph/LocalCellBoundaryRecipeRegistry.js",
+      "sha256": "77a4cd52109ae5e459c0c6f6872ae546c1a9d69cf42225fcc5e3f65c01e77d5d",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/morph/LocalCellMorphSystem.js",
+      "sha256": "c8a35a714af7d19979cf6a9d14039b0ce77e6a13963d1901ede77fc8cb367671",
+      "numericalIndicatorCount": 18
+    },
+    {
+      "path": "src/morph/MorphCompletionSystem.js",
+      "sha256": "f0006a3851700a669b7d0e0531707733cf4381d46a3a4746c3491c1fdf848de0",
+      "numericalIndicatorCount": 21
+    },
+    {
+      "path": "src/morph/MorphReadabilitySystem.js",
+      "sha256": "6946724ece8c41a506aeaf26de2d74aade4eb55dde6cc9d428191fd4405f1bdd",
+      "numericalIndicatorCount": 23
+    },
+    {
+      "path": "src/morph/MorphStateSelector.js",
+      "sha256": "05c266facc96cd0e681f403d220760baccbe7c5a4cfb9ad7b7e64b50391366fa",
+      "numericalIndicatorCount": 6
+    },
+    {
+      "path": "src/morph/ScarFlowArrivalSystem.js",
+      "sha256": "c21c8d809209e3ac14217e42e5c5a86c22e5dad378105f0077230fb0b7129c34",
+      "numericalIndicatorCount": 13
+    },
+    {
+      "path": "src/morph/ScarFlowInteractionSystem.js",
+      "sha256": "71ff494977a72b3ca1887ee7c30d7097a3d2094660510e1a8431e07d8c7238d6",
+      "numericalIndicatorCount": 17
+    },
+    {
+      "path": "src/morph/SecondLocalCellMorphSystem.js",
+      "sha256": "2b04ade41d6c0aa3edd773b4ef633de2c33877c37b86be2cd73b68e53f0ea7d3",
+      "numericalIndicatorCount": 27
+    },
+    {
+      "path": "src/opening/BOT1CWatcherWitness.js",
+      "sha256": "e2f03b1745512efc5d4d8abcde20d42af75abf9da3c3c2f13d2335ac14f7ed85",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/opening/OpeningPacingSystem.js",
+      "sha256": "55fb389ab3ffff160f795c45794865b2da09d8b645306b1d12d99949aeffbe69",
+      "numericalIndicatorCount": 9
+    },
+    {
+      "path": "src/opening/SurfaceWakeEcologicalCausalitySystem.js",
+      "sha256": "d542f5d18a88c222f1927ace0f6f6cf7375d87ec288ab473692bbf02e3c99145",
+      "numericalIndicatorCount": 44
+    },
+    {
+      "path": "src/opening/SurfaceWakeGameplaySystem.js",
+      "sha256": "d70fab082826663f3d3b6fe333bc109f6eb644bed0615454d12d02a254b05765",
+      "numericalIndicatorCount": 95
+    },
+    {
+      "path": "src/opening/SurfaceWakeLayeredInteractionSystem.js",
+      "sha256": "3b4bdd896138bb2f157d4eda9e74e468b746731f781e4e1ec4858f2dc27d9315",
+      "numericalIndicatorCount": 66
+    },
+    {
+      "path": "src/player/CoreAuthoredContactBootstrap.js",
+      "sha256": "b1774553db119974ee3323e1d7f2307934fc7e37501584b9d13defe0345097e3",
+      "numericalIndicatorCount": 2
+    },
+    {
+      "path": "src/player/CoreEarnedEvolution.js",
+      "sha256": "a1a07b0b2a6d26b555ec6bd346f7f310622344cc147dcf2c1d8e95bd26ec64d2",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/player/CoreEmbodimentSystem.js",
+      "sha256": "b3b5b0df4df99dd2389ba39026aa7c231d165626acecdb48a2f179f77db173c8",
+      "numericalIndicatorCount": 331
+    },
+    {
+      "path": "src/player/CoreEngineSystem.js",
+      "sha256": "d12a0b028d48f55fddcd7b657ba024bc27f344a1484750eaf315066b2c535207",
+      "numericalIndicatorCount": 26
+    },
+    {
+      "path": "src/player/CoreFlowSystem.js",
+      "sha256": "1846e509ace61ebf6c3d3059035a97cb803c2d36a8d1750769d07d2e834912b6",
+      "numericalIndicatorCount": 21
+    },
+    {
+      "path": "src/player/CoreGrowthSystem.js",
+      "sha256": "93ac81d2a3c342454320af0cb707e348ad361d5101510365a44a0e8440964d37",
+      "numericalIndicatorCount": 31
+    },
+    {
+      "path": "src/player/CoreRadialPerformanceSystem.js",
+      "sha256": "55b1f35ce3602d6839bffc802d60a81aae91f0e9aea309083c1af49a9e8804c4",
+      "numericalIndicatorCount": 54
+    },
+    {
+      "path": "src/player/CoreSensoryResponseSystem.js",
+      "sha256": "87a098dea1616a2139b7073b1771899d407f1a74b76a137bb4d5638ea9f8e253",
+      "numericalIndicatorCount": 23
+    },
+    {
+      "path": "src/player/CoreStabilizeSample.js",
+      "sha256": "2c8f3659acc8df2a49255f5dbfae39f252ba8a100d0135f81780b54d2a2de586",
+      "numericalIndicatorCount": 10
+    },
+    {
+      "path": "src/player/CoreSurfaceTruthSystem.js",
+      "sha256": "17f03b81e433aae1102997c27dec628e712027cff87b0625148449f97b3f44a2",
+      "numericalIndicatorCount": 23
+    },
+    {
+      "path": "src/player/CoreTendrilSupportPlaneSystem.js",
+      "sha256": "67a0e1c02268c3d9c0bc977341abb8bbd4d4fe81349244d3082bade55d645841",
+      "numericalIndicatorCount": 10
+    },
+    {
+      "path": "src/player/CoreTendrilSurfaceContactSystem.js",
+      "sha256": "6524d3abd7e76629bd168a6d27803ba2f24cd6b09df138d56fa723dfea078807",
+      "numericalIndicatorCount": 77
+    },
+    {
+      "path": "src/player/CoreTopologyEnvironmentalHandlingSystem.js",
+      "sha256": "444a48f50ed64ff2d7356b48678882334a90844e6371cd538555114460a7d1f0",
+      "numericalIndicatorCount": 2
+    },
+    {
+      "path": "src/player/CoreTopologyResonanceSystem.js",
+      "sha256": "8555d8e9fdd2ffb77d09d61e09ceb4137b4d0d86aeca1478398de865628c66d3",
+      "numericalIndicatorCount": 12
+    },
+    {
+      "path": "src/player/CoreTopologyVerbCharacterSystem.js",
+      "sha256": "901f4e8ff13d01371b4b3ac1b3c7ffa586835f2600932f1b22c095e9335cb736",
+      "numericalIndicatorCount": 2
+    },
+    {
+      "path": "src/player/CoreVerbEngineCouplingSystem.js",
+      "sha256": "45df56aaac70c62e4ed0b9fe7762763434062ee0cfebdae98cb9371f575e34b5",
+      "numericalIndicatorCount": 13
+    },
+    {
+      "path": "src/player/CoreVerbPhysicalizationSystem.js",
+      "sha256": "dd2931fd5c09e9a8dbd74bc7df991097cfc7f8a2cb9645463f67825982a7d079",
+      "numericalIndicatorCount": 125
+    },
+    {
+      "path": "src/player/PlayerMovementController.js",
+      "sha256": "e77ad0036fc806ec272d1793d4c14fe1691023f0380e784ecbfc0b1929cb1388",
+      "numericalIndicatorCount": 117
+    },
+    {
+      "path": "src/presentation/CoreSightlinePresentation.js",
+      "sha256": "71dcd6a3907908dc910f2ecddff330beb7470036c7e66f810979da1b80533021",
+      "numericalIndicatorCount": 16
+    },
+    {
+      "path": "src/presentation/InteractionCompositionSystem.js",
+      "sha256": "7301049f783eabdce523f3f29a862b300cde2aa721ebd073f42d00f1f61f46cc",
+      "numericalIndicatorCount": 47
+    },
+    {
+      "path": "src/presentation/RenderBudgetSystem.js",
+      "sha256": "eb963eec13425e7adc7cc379d4da0e52adc98faa49c447d4d5ac820b30097cdd",
+      "numericalIndicatorCount": 11
+    },
+    {
+      "path": "src/presentation/VisualHierarchyCompressionSystem.js",
+      "sha256": "09208ef1e64e4a797b513cee362c3c5e9fa2237549e2d518ed9de300e2b5f2e8",
+      "numericalIndicatorCount": 12
+    },
+    {
+      "path": "src/routes/Act1RouteContractSystem.js",
+      "sha256": "3080d96bfb3d7563f10129d213d6334c8a87500729117f9ffeac71bb8c29f1d6",
+      "numericalIndicatorCount": 3
+    },
+    {
+      "path": "src/routes/GraveMemoryRouteSystem.js",
+      "sha256": "412a9bc4caf81ccc1d6db334ce7dcf6242dc2483fd9a4ec9eeafe9669d526eb6",
+      "numericalIndicatorCount": 154
+    },
+    {
+      "path": "src/routes/GraveRecoveryCoupling.js",
+      "sha256": "caebc0a536fdf3e781c11204715cb73d3120f6553bbd19a5e6e12aa7d11c86dd",
+      "numericalIndicatorCount": 3
+    },
+    {
+      "path": "src/routes/GraveResonanceGameplaySystem.js",
+      "sha256": "7860e87f877ffbab72b628a52c3cfb1282e1f9f8580cb1c12ae04ab9a273a966",
+      "numericalIndicatorCount": 50
+    },
+    {
+      "path": "src/routes/GraveReturnRegionSystem.js",
+      "sha256": "a5003cd184fd7c9485d67970f5cdbdb35986243d095601fe306642b8f9f25d89",
+      "numericalIndicatorCount": 24
+    },
+    {
+      "path": "src/routes/GraveVascularEffectMemory.js",
+      "sha256": "5efcf299c503df835a009e844867bd1ad31689fad9ddf59d95d10b98b2afc354",
+      "numericalIndicatorCount": 2
+    },
+    {
+      "path": "src/routes/ReturnRegionEngineSystem.js",
+      "sha256": "9fcf665dc49c13e168efa6f6cbc7cc32e0f18e01101bf19a490021eee8cf634b",
+      "numericalIndicatorCount": 11
+    },
+    {
+      "path": "src/routes/SiltLivingMaterialCycle.js",
+      "sha256": "a01faf9d26d5ce55fd84fe10a56b3becd9060015f74622fde4c1ad30736beccb",
+      "numericalIndicatorCount": 14
+    },
+    {
+      "path": "src/routes/SiltPressureRouteSystem.js",
+      "sha256": "3af3d8ab3c0e93c2a211eb377a8692f3f34a597d15a3efa40d4afc073b83cd9c",
+      "numericalIndicatorCount": 210
+    },
+    {
+      "path": "src/routes/SiltReturnRoundTrip.js",
+      "sha256": "64c906d83569d25e80c015155460bdb0e6934edbad5f6835130dd6b8200de143",
+      "numericalIndicatorCount": 1
+    },
+    {
+      "path": "src/routes/VascularReturnHandoff.js",
+      "sha256": "efe6b2f0a41e99bbbf1800c47547a7b831dd015d8e5f74397bcedd9426ab47fa",
+      "numericalIndicatorCount": 10
+    },
+    {
+      "path": "src/routes/VascularRhythmRouteSystem.js",
+      "sha256": "369e7a69d6b8b60a04854ed860c0b0a8fa2c0b52e23cce3c2358db53a26f6e61",
+      "numericalIndicatorCount": 174
+    },
+    {
+      "path": "src/routes/VascularSiltSignalReceiver.js",
+      "sha256": "999962272a1dfc45b233407ac5eaeeb74fa5b04eccb800e97bbc6f8dda3bc40a",
+      "numericalIndicatorCount": 7
+    },
+    {
+      "path": "src/systems/ObjectiveSystem.js",
+      "sha256": "e3a23f11c795f1ec48aabd4f8bdb03f62ec3fe24e34a05a1201a8fbafc24990f",
+      "numericalIndicatorCount": 8
+    },
+    {
+      "path": "src/targeting/TargetFocusRegistry.js",
+      "sha256": "255514b93f3f95b2a7338b0ecf68cea0e19c91417bca99c243ea3cab4d633e0a",
+      "numericalIndicatorCount": 1
+    },
+    {
+      "path": "src/targeting/TargetingSystem.js",
+      "sha256": "3a212674122b216793ce807e76d5eee7a69fc9269bbc58835b1c56f4eaa98ca0",
+      "numericalIndicatorCount": 62
+    },
+    {
+      "path": "src/thresholds/CombThresholdFoundationSystem.js",
+      "sha256": "e242577a11c4fb2c4191dc95e749ee725cff771698225a1ecd35030a1dde12a2",
+      "numericalIndicatorCount": 58
+    },
+    {
+      "path": "src/thresholds/CombThresholdPlayableSystem.js",
+      "sha256": "e488de7541860d10d3bad4edc0e63a3bfdb4673b91716701a210b6db896217f0",
+      "numericalIndicatorCount": 43
+    },
+    {
+      "path": "src/ui/ContextualWorldLabels.js",
+      "sha256": "fcd9d937c3b74580026cfb45692fb250c3273d176a94968c4376f7394f128621",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/ui/CoreArrangementLabels.js",
+      "sha256": "8b851d55cb530f459b5ec29949533451465d48be7db29757e78ec4aa42fb5f65",
+      "numericalIndicatorCount": 3
+    },
+    {
+      "path": "src/ui/PlayerInformationModel.js",
+      "sha256": "7dc2d7142a3206ff8f02eb858ef31eb1f002350b274fad28e1b7b11763186b2c",
+      "numericalIndicatorCount": 1
+    },
+    {
+      "path": "src/ui/PlaytestHudSystem.js",
+      "sha256": "56a22f590ec2c4d37f9aa3055427d4f0701a58909c806deb1debcdf022c8461b",
+      "numericalIndicatorCount": 35
+    },
+    {
+      "path": "src/ui/QuickLookInspectorSystem.js",
+      "sha256": "a3748a16f62c6ce935d8bae4754e520689c93a3eae2d5456f3d78e672a4f6e5d",
+      "numericalIndicatorCount": 24
+    },
+    {
+      "path": "src/ui/StatusPageSystem.js",
+      "sha256": "5e675b8c462f8a1d64cfdf2ef9df203b0fcf0d01916108b1c1e0a5a481f3339c",
+      "numericalIndicatorCount": 8
+    },
+    {
+      "path": "src/visual/CascadeCrests.js",
+      "sha256": "bf52fa7657dd4ef619d0e48d165d9ae585ce339caad7a8deec30ea3eeab9aa59",
+      "numericalIndicatorCount": 1
+    },
+    {
+      "path": "src/visual/composers/ChemObjectVisualComposer.js",
+      "sha256": "517ddcde3f06200959f13aa278cc62e55be1a79ab01be4e3992a3e364924451d",
+      "numericalIndicatorCount": 108
+    },
+    {
+      "path": "src/visual/composers/EntityVisualComposer.js",
+      "sha256": "f7062db17aeefd80a62e0a6b156d07add186e12e18c496b3ea597fd17067c0e6",
+      "numericalIndicatorCount": 9
+    },
+    {
+      "path": "src/visual/composers/EnvironmentVisualComposer.js",
+      "sha256": "75e91e9436864b1d0d3ce6bcdf504da88045b8414a4c2ec03d98683977bdaa08",
+      "numericalIndicatorCount": 43
+    },
+    {
+      "path": "src/visual/composers/OrbiterVisualComposer.js",
+      "sha256": "5590b6fcc70a855852b07a554dd0d061abd1632ca5fbbe477ed662cf395ddc0a",
+      "numericalIndicatorCount": 3
+    },
+    {
+      "path": "src/visual/CoreTendrilVisualLanguage.js",
+      "sha256": "1d472a96144b6a57f40a307c774a844c68e8b7d3cca3bc79abbd47e8a01f01c3",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/visual/CoreVisualPalette.js",
+      "sha256": "440e804a4b910826cabb23de44b4dcd76ae863a8e3b7dfdd3ac35a4cf3f4d7e3",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/visual/CoreWorkReadability.js",
+      "sha256": "e21b9321d86525308cd2dfaa0de13aa4f7e119a7a64e7024fd6b6aa5881c230e",
+      "numericalIndicatorCount": 4
+    },
+    {
+      "path": "src/visual/MotionSignatureSystem.js",
+      "sha256": "ee414be8ba1f9aa8f5d5f96eedb059900bb8b37b2bc5fc259579bd55973a2137",
+      "numericalIndicatorCount": 103
+    },
+    {
+      "path": "src/visual/PlaceholderValidator.js",
+      "sha256": "854664b6c72a9cf9367eadaac2782a91771d05241b82b501b0444327088e99ea",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/visual/VisualComposer.js",
+      "sha256": "3f7430ff4702491e1a2cc439e5ba957bc2363c7f3e974e721cd41040aef33535",
+      "numericalIndicatorCount": 15
+    },
+    {
+      "path": "src/visual/VisualRecipeRegistry.js",
+      "sha256": "b29f56e6a49a9522580a6bed67c9fdbd50045ba8a4be605f4db134114c04c913",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/world/AmbientMaterialInteractionSystem.js",
+      "sha256": "e3cfc1221f7fd4746fd60f03b9e7e1c53c9d5c79e847483605a621047961f446",
+      "numericalIndicatorCount": 164
+    },
+    {
+      "path": "src/world/AuthoredRegistry.js",
+      "sha256": "a897a7b1a245a59b599272d2d1927e4c297ff40f2ff19c3bd32fbbbe509aac18",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/world/CameraProfileRegistry.js",
+      "sha256": "859aab0032ba62cfe470f25b5cfc1927bdaeb391e88c059f5b0a9e6724cdcc70",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/world/CoreWorldResonanceSystem.js",
+      "sha256": "f5bbdd4085fbec5fec40eec003abb68bb723350c3dff978ff12278767d380d6f",
+      "numericalIndicatorCount": 21
+    },
+    {
+      "path": "src/world/CrawlableSurfaceRegistry.js",
+      "sha256": "78754aba444f06ca4aa3d08f51f2119e94612a29f57d1172fc50db83a5cfeaed",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/world/GateRegistry.js",
+      "sha256": "50630ae10b6d352f50a004da88f53162ff9e0de34f2eadb07efb517f1ec38ca9",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/world/HostConditionSystem.js",
+      "sha256": "5618e0849952059921ba6052addd9c2ff713763056adb9cb8966ac20679ba9aa",
+      "numericalIndicatorCount": 10
+    },
+    {
+      "path": "src/world/HostContactEcologyContinuationSystem.js",
+      "sha256": "a20cdf880cfd163b973ddea8141c9329de4141166b4c5b4d41a5ebc10bf3ce93",
+      "numericalIndicatorCount": 56
+    },
+    {
+      "path": "src/world/HostContactShelfSystem.js",
+      "sha256": "3e36e38ab6f8b79365d0e991f86828a830ef1c1bfac186eda93c869a20731f6f",
+      "numericalIndicatorCount": 18
+    },
+    {
+      "path": "src/world/HostRhythmSystem.js",
+      "sha256": "3ad5ff20da88f0bc8b46fe41e2addd7fa9e7f1491f1fdd7ae709e7ca3a35e4af",
+      "numericalIndicatorCount": 13
+    },
+    {
+      "path": "src/world/LiftFieldReadabilitySystem.js",
+      "sha256": "7f27fa645d1f13878438ff48ffd4ff341da50f42b4e9fedeab960f049e0f0d7f",
+      "numericalIndicatorCount": 36
+    },
+    {
+      "path": "src/world/ObjectiveRegistry.js",
+      "sha256": "5b81e7e6cc090959299ddbf82fdd5add8308a0e73eb2aba1e3e923025699b5e5",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/world/RegionalPhysicalEmbodimentSystem.js",
+      "sha256": "84b86b6c5e4fbc44e782fa20561acf7b9a01757c9223c614058348f6c4706651",
+      "numericalIndicatorCount": 2
+    },
+    {
+      "path": "src/world/RegionalTerritoryCoupling.js",
+      "sha256": "1e6cb1779b4a09c028675b76e684e0ff284ff65f112a4591eb6a16f61cabe0f5",
+      "numericalIndicatorCount": 4
+    },
+    {
+      "path": "src/world/RegionalTerritoryDefinitions.js",
+      "sha256": "05e4b76ffeb9530087966da1b5233ec649dedabd335a908c03f5b37349694fa8",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/world/RegionalTerritoryDynamics.js",
+      "sha256": "b50ef40c6eb254620d969f8ab42a70d074984350438b78eb7b9bc29471e16309",
+      "numericalIndicatorCount": 12
+    },
+    {
+      "path": "src/world/RegionalTerritoryExpansion.js",
+      "sha256": "d9d4011fbfa788a4fccb34f464f291de77bd3f26770de691a29636ee841b6497",
+      "numericalIndicatorCount": 53
+    },
+    {
+      "path": "src/world/RegionalTerritoryVolume.js",
+      "sha256": "971cd7fed757eb05f7f67c71230b3500f173ccb0df7c74c47c68864bddcfb45a",
+      "numericalIndicatorCount": 1
+    },
+    {
+      "path": "src/world/RegionRegistry.js",
+      "sha256": "bf09b653ed22acbbcc4999901cbd98f5970033a3e27c1f2a3cb6e4767061dfba",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/world/TemporalHistorySystem.js",
+      "sha256": "24c92874d471d2ca7f497f3dba4307e0c9b88b365cda1cee6050e8e9736698c4",
+      "numericalIndicatorCount": 7
+    },
+    {
+      "path": "src/world/VisualLanguageRegistry.js",
+      "sha256": "4ca66889079754cc3955b509384c8390d1118ce1ecc52f20df4a2d186b594526",
+      "numericalIndicatorCount": 0
+    },
+    {
+      "path": "src/world/WorldCompositionRegistry.js",
+      "sha256": "e0ecb1a7b1926e82225a83caacfe27240f5db47d251dc996f4fb3829f1dc022f",
+      "numericalIndicatorCount": 0
+    }
+  ]
+}
